@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>GTА YALTA CITY • TERRACE — афиша в Ялте · Местов.Нет</title>
-  <meta name="description" content="Концерты и живая музыка в GTА YALTA CITY • TERRACE, в Ялте. 1 ближайших событий. Расписание и билеты.">
+  <meta name="description" content="Концерты и живая музыка в GTА YALTA CITY • TERRACE, в Ялте. 0 ближайших событий. Расписание и билеты.">
   <link rel="canonical" href="https://mestov.net/venues/gta-yalta-city-terrace">
   <meta property="og:title" content="GTА YALTA CITY • TERRACE — афиша в Ялте · Местов.Нет">
-  <meta property="og:description" content="Концерты и живая музыка в GTА YALTA CITY • TERRACE, в Ялте. 1 ближайших событий. Расписание и билеты.">
+  <meta property="og:description" content="Концерты и живая музыка в GTА YALTA CITY • TERRACE, в Ялте. 0 ближайших событий. Расписание и билеты.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -34,21 +34,6 @@
         "addressLocality": "Ялта",
         "addressCountry": "RU"
       }
-    },
-    {
-      "@type": "MusicEvent",
-      "name": "Полина",
-      "startDate": "2026-11-28T20:00:00+03:00",
-      "location": {
-        "@type": "MusicVenue",
-        "name": "GTА YALTA CITY • TERRACE"
-      },
-      "description": "Самая трендовая вечеринка месяца! «Твой город. Твои правила. Сегодня ты босс»! Ночь неона, уличной эстетики, бешенного ритма. Живой вокал Полины, DJ ARKADA и MC Алекс.",
-      "performer": {
-        "@type": "MusicGroup",
-        "name": "Полина"
-      },
-      "image": "/images/events/d32eabc102b2367428263eb0ee3e95b2.jpg"
     }
   ]
 }
