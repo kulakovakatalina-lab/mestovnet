@@ -2930,13 +2930,27 @@
     "lon": null
   },
   {
-    "slug": "espanola",
-    "name": "Эспаньола",
+    "slug": "g-simferopol-ul-aleksandra-nevskogo-16-13",
+    "name": "г. Симферополь ул. Александра Невского, 16/13",
+    "city": "Симферополь",
+    "address": "",
+    "event_count": 1,
+    "aliases": [
+      "г. Симферополь ул. Александра Невского, 16/13"
+    ],
+    "description": null,
+    "desc_baseline_count": 0,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "slug": "restoran-espanola",
+    "name": "ресторан Эспаньола",
     "city": "Ялта",
     "address": "",
     "event_count": 1,
     "aliases": [
-      "Эспаньола"
+      "ресторан Эспаньола"
     ],
     "description": null,
     "desc_baseline_count": 0,
@@ -2958,13 +2972,27 @@
     "lon": null
   },
   {
-    "slug": "otel-palmira-palace-resort-spa",
-    "name": "Отель Palmira Palace Resort & SPA",
+    "slug": "otel-palmira-palace-resort-spa-g-yalta",
+    "name": "Отель Palmira Palace Resort & SPA, г. Ялта",
     "city": "Ялта",
     "address": "",
     "event_count": 1,
     "aliases": [
-      "Отель Palmira Palace Resort & SPA"
+      "Отель Palmira Palace Resort & SPA, г. Ялта"
+    ],
+    "description": null,
+    "desc_baseline_count": 0,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "slug": "ryumochnaya",
+    "name": "Рюмочная",
+    "city": "Севастополь",
+    "address": "",
+    "event_count": 1,
+    "aliases": [
+      "Рюмочная"
     ],
     "description": null,
     "desc_baseline_count": 0,
@@ -2986,27 +3014,13 @@
     "lon": null
   },
   {
-    "slug": "g-simferopol-ul-aleksandra-nevskogo-16-13",
-    "name": "г. Симферополь ул. Александра Невского, 16/13",
-    "city": "Симферополь",
-    "address": "",
+    "slug": "villa-vanilla",
+    "name": "Villa Vanilla",
+    "city": "Алушта",
+    "address": "ул. Парковая, 2",
     "event_count": 1,
     "aliases": [
-      "г. Симферополь ул. Александра Невского, 16/13"
-    ],
-    "description": null,
-    "desc_baseline_count": 0,
-    "lat": null,
-    "lon": null
-  },
-  {
-    "slug": "ryumochnaya",
-    "name": "Рюмочная",
-    "city": "Севастополь",
-    "address": "",
-    "event_count": 1,
-    "aliases": [
-      "Рюмочная"
+      "Villa Vanilla, Алушта, ул. Парковая, 2"
     ],
     "description": null,
     "desc_baseline_count": 0,
