@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ресторан «У Чёрного моря» — афиша в Севастополе · Местов.Нет</title>
-  <meta name="description" content="Концерты и живая музыка в Ресторан «У Чёрного моря», в Севастополе. 1 ближайших событий. Расписание и билеты.">
+  <meta name="description" content="Концерты и живая музыка в Ресторан «У Чёрного моря», в Севастополе. 3 ближайших событий. Расписание и билеты.">
   <link rel="canonical" href="https://mestov.net/venues/restoran-u-chernogo-morya">
   <meta property="og:title" content="Ресторан «У Чёрного моря» — афиша в Севастополе · Местов.Нет">
-  <meta property="og:description" content="Концерты и живая музыка в Ресторан «У Чёрного моря», в Севастополе. 1 ближайших событий. Расписание и билеты.">
+  <meta property="og:description" content="Концерты и живая музыка в Ресторан «У Чёрного моря», в Севастополе. 3 ближайших событий. Расписание и билеты.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -35,6 +35,36 @@
         "addressCountry": "RU",
         "streetAddress": "ул. Ленина, 8"
       }
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "Ирина Депутович",
+      "startDate": "2026-12-03T19:00:00+03:00",
+      "location": {
+        "@type": "MusicVenue",
+        "name": "Ресторан «У Чёрного моря»"
+      },
+      "description": "Живая музыка и дискотека под живое исполнение песен Ирины Депутович — любимые хиты нулевых прозвучат по-новому!",
+      "performer": {
+        "@type": "MusicGroup",
+        "name": "Ирина Депутович"
+      },
+      "image": "/images/events/2eaaaebf36cf402340400cb76a3fda08.jpg"
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "Максим Веселов, Севастопольский эстрадный оркестр, Эстрадный оркестр Валентина Таева",
+      "startDate": "2026-12-05T19:00:00+03:00",
+      "location": {
+        "@type": "MusicVenue",
+        "name": "Ресторан «У Чёрного моря»"
+      },
+      "description": "Погрузитесь в пронзительный диалог двух эпох — Серебряного века и переломных 1980–1990‑х.",
+      "performer": {
+        "@type": "MusicGroup",
+        "name": "Максим Веселов, Севастопольский эстрадный оркестр, Эстрадный оркестр Валентина Таева"
+      },
+      "image": "/images/events/fc294ac4a6f836662001e503078c0a80.jpg"
     },
     {
       "@type": "MusicEvent",
@@ -1122,7 +1152,7 @@ ymaps.ready(function() {
 </script>
 
 <script>
-const VENUE_ALIASES = ["Ресто-бар «У Чёрного моря»", "Ресторан 'У Чёрного моря'", "Ресторан «У Чёрного моря»", "ресто-бар «У Чёрного моря»", "Ресторан «У Чёрного моря»"];
+const VENUE_ALIASES = ["Ресто-бар «У Чёрного моря»", "Ресторан 'У Чёрного моря'", "Ресторан «У Чёрного моря»", "Ресторан «У Чёрного моря»"];
 
 const GENRE_MAP = {
   'джаз':'jazz','рок':'rock','русский рок':'rock','панк-рок':'rock',

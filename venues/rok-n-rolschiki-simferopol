@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Рок-н-рольщики (Симферополь) — афиша в Симферополе · Местов.Нет</title>
-  <meta name="description" content="Концерты и живая музыка в Рок-н-рольщики (Симферополь), в Симферополе. 0 ближайших событий. Расписание и билеты.">
+  <meta name="description" content="Концерты и живая музыка в Рок-н-рольщики (Симферополь), в Симферополе. 7 ближайших событий. Расписание и билеты.">
   <link rel="canonical" href="https://mestov.net/venues/rok-n-rolschiki-simferopol">
   <meta property="og:title" content="Рок-н-рольщики (Симферополь) — афиша в Симферополе · Местов.Нет">
-  <meta property="og:description" content="Концерты и живая музыка в Рок-н-рольщики (Симферополь), в Симферополе. 0 ближайших событий. Расписание и билеты.">
+  <meta property="og:description" content="Концерты и живая музыка в Рок-н-рольщики (Симферополь), в Симферополе. 7 ближайших событий. Расписание и билеты.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -34,6 +34,111 @@
         "addressLocality": "Симферополь",
         "addressCountry": "RU"
       }
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "Группа «Семь»",
+      "startDate": "2026-12-05T21:00:00+03:00",
+      "location": {
+        "@type": "MusicVenue",
+        "name": "Рок-н-рольщики (Симферополь)"
+      },
+      "description": "Премьера! Впервые на нашей сцене группа «Семь» с главными мировыми и русскими рок-хитами и саундтреками к легендарным голливудским фильмам.",
+      "performer": {
+        "@type": "MusicGroup",
+        "name": "Группа «Семь»"
+      },
+      "image": "/images/events/32e75ccf5b44d93f02c9b2b4f26172b0.jpg"
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "Игорь Симдянкин",
+      "startDate": "2026-12-11T21:00:00+03:00",
+      "location": {
+        "@type": "MusicVenue",
+        "name": "Рок-н-рольщики (Симферополь)"
+      },
+      "description": "Большой акустический трибьют «Зверей» в честь 26-летия группы и 49-летия Ромы Зверя.",
+      "performer": {
+        "@type": "MusicGroup",
+        "name": "Игорь Симдянкин"
+      },
+      "image": "/images/events/32e75ccf5b44d93f02c9b2b4f26172b0.jpg"
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "Группа «САБ»",
+      "startDate": "2026-12-12T21:00:00+03:00",
+      "location": {
+        "@type": "MusicVenue",
+        "name": "Рок-н-рольщики (Симферополь)"
+      },
+      "description": "Музыкальная ирония, а также мировые и русские рок-поп хиты в полном живом звучании.",
+      "performer": {
+        "@type": "MusicGroup",
+        "name": "Группа «САБ»"
+      },
+      "image": "/images/events/32e75ccf5b44d93f02c9b2b4f26172b0.jpg"
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "Евгений Громов",
+      "startDate": "2026-12-13T21:00:00+03:00",
+      "location": {
+        "@type": "MusicVenue",
+        "name": "Рок-н-рольщики (Симферополь)"
+      },
+      "description": "Русский рок в акустике, только хиты.",
+      "performer": {
+        "@type": "MusicGroup",
+        "name": "Евгений Громов"
+      },
+      "image": "/images/events/32e75ccf5b44d93f02c9b2b4f26172b0.jpg"
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "Группа «Грань»",
+      "startDate": "2026-12-19T21:00:00+03:00",
+      "location": {
+        "@type": "MusicVenue",
+        "name": "Рок-н-рольщики (Симферополь)"
+      },
+      "description": "Премьера! Впервые на нашей сцене группа «Грань» с большим кавер-концертом мировых и русскоязычных рок-хитов.",
+      "performer": {
+        "@type": "MusicGroup",
+        "name": "Группа «Грань»"
+      },
+      "image": "/images/events/32e75ccf5b44d93f02c9b2b4f26172b0.jpg"
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "Группа «Проект С»",
+      "startDate": "2026-12-25T21:00:00+03:00",
+      "location": {
+        "@type": "MusicVenue",
+        "name": "Рок-н-рольщики (Симферополь)"
+      },
+      "description": "Новогодняя музыка и любимые танцевальные хиты.",
+      "performer": {
+        "@type": "MusicGroup",
+        "name": "Группа «Проект С»"
+      },
+      "image": "/images/events/32e75ccf5b44d93f02c9b2b4f26172b0.jpg"
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "Группа «Домино»",
+      "startDate": "2026-12-26T21:00:00+03:00",
+      "location": {
+        "@type": "MusicVenue",
+        "name": "Рок-н-рольщики (Симферополь)"
+      },
+      "description": "Новогодняя музыка и хиты русского поп-рока.",
+      "performer": {
+        "@type": "MusicGroup",
+        "name": "Группа «Домино»"
+      },
+      "image": "/images/events/32e75ccf5b44d93f02c9b2b4f26172b0.jpg"
     }
   ]
 }
