@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Камелот — афиша в Керчи · Местов.Нет</title>
-  <meta name="description" content="Концерты и живая музыка в Камелот, в Керчи. 0 ближайших событий. Расписание и билеты.">
+  <meta name="description" content="Концерты и живая музыка в Камелот, в Керчи. 1 ближайших событий. Расписание и билеты.">
   <link rel="canonical" href="https://mestov.net/venues/kamelot">
   <meta property="og:title" content="Камелот — афиша в Керчи · Местов.Нет">
-  <meta property="og:description" content="Концерты и живая музыка в Камелот, в Керчи. 0 ближайших событий. Расписание и билеты.">
+  <meta property="og:description" content="Концерты и живая музыка в Камелот, в Керчи. 1 ближайших событий. Расписание и билеты.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -35,6 +35,21 @@
         "addressCountry": "RU",
         "streetAddress": "ул. Свердлова, 7"
       }
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "Костя Кулясов (АнимациЯ)",
+      "startDate": "2027-02-21T20:00:00+03:00",
+      "location": {
+        "@type": "MusicVenue",
+        "name": "Камелот"
+      },
+      "description": "Костя Кулясов (АнимациЯ) в Камелот, Керчь.",
+      "performer": {
+        "@type": "MusicGroup",
+        "name": "Костя Кулясов (АнимациЯ)"
+      },
+      "image": "/images/events/c49a832da8b2b4479098ee4a2ac48eca.jpg"
     }
   ]
 }

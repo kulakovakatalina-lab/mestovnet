@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Афиша Крыма — афиша в Крыму · Местов.Нет</title>
-  <meta name="description" content="Концерты и живая музыка в Афиша Крыма, в Крыму. 0 ближайших событий. Расписание и билеты.">
+  <meta name="description" content="Концерты и живая музыка в Афиша Крыма, в Крыму. 1 ближайших событий. Расписание и билеты.">
   <link rel="canonical" href="https://mestov.net/venues/afisha-kryma">
   <meta property="og:title" content="Афиша Крыма — афиша в Крыму · Местов.Нет">
-  <meta property="og:description" content="Концерты и живая музыка в Афиша Крыма, в Крыму. 0 ближайших событий. Расписание и билеты.">
+  <meta property="og:description" content="Концерты и живая музыка в Афиша Крыма, в Крыму. 1 ближайших событий. Расписание и билеты.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -34,6 +34,21 @@
         "addressLocality": "Крым",
         "addressCountry": "RU"
       }
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "Радиогорки (Гоша Солнцев, Анна Степанова)",
+      "startDate": "2026-12-13T16:00:00+03:00",
+      "location": {
+        "@type": "MusicVenue",
+        "name": "Афиша Крыма"
+      },
+      "description": "Концерт «Радиогорки» (Гоша Солнцев, Анна Степанова).",
+      "performer": {
+        "@type": "MusicGroup",
+        "name": "Радиогорки (Гоша Солнцев, Анна Степанова)"
+      },
+      "image": "/images/events/d9b36e65bfbd74c7f324b31baf5c0746.jpg"
     }
   ]
 }

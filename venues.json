@@ -18,7 +18,7 @@
     "name": "Арт-кафе «Снежинка»",
     "city": "Севастополь",
     "address": "",
-    "event_count": 51,
+    "event_count": 52,
     "aliases": [
       "Арт-кафе «Снежинка»",
       "арт-кафе «Снежинка»"
@@ -65,7 +65,8 @@
     "aliases": [
       "Ресто-бар «У Чёрного моря»",
       "Ресторан 'У Чёрного моря'",
-      "Ресторан «У Чёрного моря»"
+      "Ресторан «У Чёрного моря»",
+      "Ресторан «У Чёрного моря», Севастополь"
     ],
     "description": "За столиками здесь слушают живой вокал, танцуют под хиты 80–90-х и поют вместе с оркестром. Ирина Депутович ведёт ретровечеринки и музыкальные игры, Севастопольский эстрадный оркестр Валентина Таева привозит рок-хиты, а Любовь Фатеева играет мировые мелодии на виолончели.",
     "desc_baseline_count": 13,
@@ -532,6 +533,24 @@
     "lon": 33.520121
   },
   {
+    "slug": "yalta",
+    "name": "Ялта",
+    "city": "Ялта",
+    "address": "Пушкинская 2А",
+    "event_count": 5,
+    "aliases": [
+      "Ялта",
+      "Ялта, Ленина 15",
+      "Ялта, Пушкинская 2А",
+      "Ялта, Эспаньола 1953",
+      "Ялта, ул. Свердлова, 34Б, здание напротив"
+    ],
+    "description": null,
+    "desc_baseline_count": 0,
+    "lat": null,
+    "lon": null
+  },
+  {
     "slug": "nauchnyy",
     "name": "Научный",
     "city": "Научный",
@@ -699,23 +718,6 @@
     ],
     "description": "Закат, костёр и живая гитара: в Байдарской долине Денайро играет песни «Кино», «Жуков», «Агаты Кристи», Басты, Sting и «Чайфа». Конкретное место встречи организаторы указывают в анонсе.",
     "desc_baseline_count": 4,
-    "lat": null,
-    "lon": null
-  },
-  {
-    "slug": "yalta",
-    "name": "Ялта",
-    "city": "Ялта",
-    "address": "Пушкинская 2А",
-    "event_count": 4,
-    "aliases": [
-      "Ялта",
-      "Ялта, Ленина 15",
-      "Ялта, Пушкинская 2А",
-      "Ялта, ул. Свердлова, 34Б, здание напротив"
-    ],
-    "description": null,
-    "desc_baseline_count": 0,
     "lat": null,
     "lon": null
   },
@@ -1163,6 +1165,20 @@
     "lon": null
   },
   {
+    "slug": "afisha-kryma",
+    "name": "Афиша Крыма",
+    "city": "Крым",
+    "address": "",
+    "event_count": 2,
+    "aliases": [
+      "Афиша Крыма"
+    ],
+    "description": null,
+    "desc_baseline_count": 0,
+    "lat": null,
+    "lon": null
+  },
+  {
     "slug": "dlya-dushi-krym",
     "name": "Для души | Крым",
     "city": "Крым",
@@ -1232,6 +1248,20 @@
     "desc_baseline_count": 2,
     "lat": 44.492898,
     "lon": 34.163783
+  },
+  {
+    "slug": "kamelot",
+    "name": "Камелот",
+    "city": "Керчь",
+    "address": "ул. Свердлова, 7",
+    "event_count": 2,
+    "aliases": [
+      "Камелот"
+    ],
+    "description": "В керченском «Камелоте» поют песни «Короля и Шута»: группа «Джокер» из Сочи привозит сюда своё панк-шоу.",
+    "desc_baseline_count": 1,
+    "lat": 45.347114,
+    "lon": 36.471387
   },
   {
     "slug": "sevastopolskiy-tsentr-kultury-i-iskusstva",
@@ -1907,20 +1937,6 @@
     "lon": 34.015381
   },
   {
-    "slug": "afisha-kryma",
-    "name": "Афиша Крыма",
-    "city": "Крым",
-    "address": "",
-    "event_count": 1,
-    "aliases": [
-      "Афиша Крыма"
-    ],
-    "description": null,
-    "desc_baseline_count": 0,
-    "lat": null,
-    "lon": null
-  },
-  {
     "slug": "vinodelnya",
     "name": "Винодельня",
     "city": "Крым",
@@ -2381,20 +2397,6 @@
     "desc_baseline_count": 12,
     "lat": 45.300091,
     "lon": 36.427239
-  },
-  {
-    "slug": "kamelot",
-    "name": "Камелот",
-    "city": "Керчь",
-    "address": "ул. Свердлова, 7",
-    "event_count": 1,
-    "aliases": [
-      "Камелот"
-    ],
-    "description": "В керченском «Камелоте» поют песни «Короля и Шута»: группа «Джокер» из Сочи привозит сюда своё панк-шоу.",
-    "desc_baseline_count": 1,
-    "lat": 45.347114,
-    "lon": 36.471387
   },
   {
     "slug": "restoran-chayka-na-plyazhe",
@@ -2887,20 +2889,6 @@
     "lon": null
   },
   {
-    "slug": "klub-kamelot",
-    "name": "Клуб «Камелот»",
-    "city": "Керчь",
-    "address": "",
-    "event_count": 1,
-    "aliases": [
-      "Клуб «Камелот»"
-    ],
-    "description": null,
-    "desc_baseline_count": 0,
-    "lat": null,
-    "lon": null
-  },
-  {
     "slug": "lenina-8",
     "name": "Ленина, 8",
     "city": "Севастополь",
@@ -2943,13 +2931,13 @@
     "lon": null
   },
   {
-    "slug": "restoran-espanola",
-    "name": "ресторан Эспаньола",
-    "city": "Ялта",
+    "slug": "kontsertnyy-zal-krao-nauchnyy",
+    "name": "Концертный зал КРаО (Научный)",
+    "city": "Симферополь",
     "address": "",
     "event_count": 1,
     "aliases": [
-      "ресторан Эспаньола"
+      "Концертный зал КРаО (Научный)"
     ],
     "description": null,
     "desc_baseline_count": 0,
@@ -2957,13 +2945,27 @@
     "lon": null
   },
   {
-    "slug": "villa-vanilla",
-    "name": "Villa Vanilla",
+    "slug": "alushta",
+    "name": "Алушта",
     "city": "Алушта",
     "address": "ул. Парковая, 2",
     "event_count": 1,
     "aliases": [
-      "Villa Vanilla, Алушта, ул. Парковая, 2"
+      "Алушта, ул. Парковая, 2"
+    ],
+    "description": null,
+    "desc_baseline_count": 0,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "slug": "buhta-kazachya",
+    "name": "Бухта Казачья",
+    "city": "Севастополь",
+    "address": "",
+    "event_count": 1,
+    "aliases": [
+      "Бухта Казачья"
     ],
     "description": null,
     "desc_baseline_count": 0,
@@ -2985,13 +2987,13 @@
     "lon": null
   },
   {
-    "slug": "otel-palmira-palace-resort-spa-g-yalta",
-    "name": "Отель Palmira Palace Resort & SPA, г. Ялта",
+    "slug": "otel-palmira-palace-resort-spa",
+    "name": "Отель Palmira Palace Resort & SPA",
     "city": "Ялта",
     "address": "",
     "event_count": 1,
     "aliases": [
-      "Отель Palmira Palace Resort & SPA, г. Ялта"
+      "Отель Palmira Palace Resort & SPA"
     ],
     "description": null,
     "desc_baseline_count": 0,
@@ -3013,27 +3015,13 @@
     "lon": null
   },
   {
-    "slug": "kontsertnyy-zal-krao-nauchnyy",
-    "name": "Концертный зал КРаО (Научный)",
-    "city": "Симферополь",
+    "slug": "istoricheskiy-zal-massandry",
+    "name": "исторический зал Массандры",
+    "city": "Ялта",
     "address": "",
     "event_count": 1,
     "aliases": [
-      "Концертный зал КРаО (Научный)"
-    ],
-    "description": null,
-    "desc_baseline_count": 0,
-    "lat": null,
-    "lon": null
-  },
-  {
-    "slug": "sevastopol-buhta-kazachya",
-    "name": "Севастополь, Бухта Казачья",
-    "city": "Севастополь",
-    "address": "",
-    "event_count": 1,
-    "aliases": [
-      "Севастополь, Бухта Казачья"
+      "исторический зал Массандры"
     ],
     "description": null,
     "desc_baseline_count": 0,
