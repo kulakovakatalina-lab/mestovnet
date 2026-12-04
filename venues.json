@@ -4,7 +4,7 @@
     "name": "Jam Club",
     "city": "Симферополь",
     "address": "",
-    "event_count": 58,
+    "event_count": 59,
     "aliases": [
       "Jam Club"
     ],
@@ -33,7 +33,7 @@
     "name": "Рок-н-рольщики (Севастополь)",
     "city": "Севастополь",
     "address": "",
-    "event_count": 49,
+    "event_count": 50,
     "aliases": [
       "Рок-н-рольщики (Севастополь)"
     ],
@@ -47,7 +47,7 @@
     "name": "Рок-н-рольщики (Симферополь)",
     "city": "Симферополь",
     "address": "",
-    "event_count": 48,
+    "event_count": 49,
     "aliases": [
       "Рок-н-рольщики (Симферополь)"
     ],
@@ -187,6 +187,21 @@
     "lon": 34.106607
   },
   {
+    "slug": "sevastopolskiy-tskii",
+    "name": "Севастопольский ЦКиИ",
+    "city": "Севастополь",
+    "address": "",
+    "event_count": 12,
+    "aliases": [
+      "Севастопольский ЦКиИ",
+      "Центр культуры и искусства"
+    ],
+    "description": "За последние три месяца здесь прошло 7 концертов с платным входом — и афиша необычная: световое шоу «Симфония оживших картин» с оркестром и тысячами свечей, якутская горловая певица Олена Уутай с нео-шаманскими практиками.",
+    "desc_baseline_count": 7,
+    "lat": 44.610158,
+    "lon": 33.526829
+  },
+  {
     "slug": "el-capulco-0-0",
     "name": "El Capulco 0.0",
     "city": "Ялта",
@@ -249,19 +264,21 @@
     "lon": 34.143145
   },
   {
-    "slug": "sevastopolskiy-tskii",
-    "name": "Севастопольский ЦКиИ",
-    "city": "Севастополь",
-    "address": "",
+    "slug": "vinzavod-massandra",
+    "name": "Винзавод Массандра",
+    "city": "Ялта",
+    "address": "ул. Винодела Егорова, 9",
     "event_count": 11,
     "aliases": [
-      "Севастопольский ЦКиИ",
-      "Центр культуры и искусства"
+      "Винзавод «Массандра»",
+      "Винзавод Массандра",
+      "Массандра",
+      "Севастополь Джаз"
     ],
-    "description": "За последние три месяца здесь прошло 7 концертов с платным входом — и афиша необычная: световое шоу «Симфония оживших картин» с оркестром и тысячами свечей, якутская горловая певица Олена Уутай с нео-шаманскими практиками.",
+    "description": "Винзавод в Массандре под Ялтой — место летних концертов и джазовых фестивалей под открытым небом. На «Массандра.Джаз» живая музыка и танцы соседствуют с гастрономическими зонами, коктейлями и отдыхом среди исторической архитектуры.",
     "desc_baseline_count": 7,
-    "lat": 44.610158,
-    "lon": 33.526829
+    "lat": 44.51786,
+    "lon": 34.186504
   },
   {
     "slug": "dk-korabel",
@@ -280,23 +297,6 @@
     "desc_baseline_count": 12,
     "lat": 45.300091,
     "lon": 36.427239
-  },
-  {
-    "slug": "vinzavod-massandra",
-    "name": "Винзавод Массандра",
-    "city": "Ялта",
-    "address": "ул. Винодела Егорова, 9",
-    "event_count": 10,
-    "aliases": [
-      "Винзавод «Массандра»",
-      "Винзавод Массандра",
-      "Массандра",
-      "Севастополь Джаз"
-    ],
-    "description": "Винзавод в Массандре под Ялтой — место летних концертов и джазовых фестивалей под открытым небом. На «Массандра.Джаз» живая музыка и танцы соседствуют с гастрономическими зонами, коктейлями и отдыхом среди исторической архитектуры.",
-    "desc_baseline_count": 7,
-    "lat": 44.51786,
-    "lon": 34.186504
   },
   {
     "slug": "teatr-im-a-p-chehova",
@@ -1179,6 +1179,20 @@
     "lon": null
   },
   {
+    "slug": "feodosiya",
+    "name": "Феодосия",
+    "city": "Крым",
+    "address": "",
+    "event_count": 2,
+    "aliases": [
+      "Феодосия"
+    ],
+    "description": null,
+    "desc_baseline_count": 0,
+    "lat": null,
+    "lon": null
+  },
+  {
     "slug": "dlya-dushi-krym",
     "name": "Для души | Крым",
     "city": "Крым",
@@ -1356,6 +1370,35 @@
     "aliases": [
       "г. Севастополь, ул. Ленина, 8",
       "г. Севастополь, ул. Ленина, 8, ресторан «У Чёрного моря»"
+    ],
+    "description": null,
+    "desc_baseline_count": 0,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "slug": "muzykalnoe-uchilische-im-chaykovskogo",
+    "name": "Музыкальное училище им. Чайковского",
+    "city": "Симферополь",
+    "address": "",
+    "event_count": 2,
+    "aliases": [
+      "Музыкальное училище им. Чайковского"
+    ],
+    "description": null,
+    "desc_baseline_count": 0,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "slug": "dzhaz-klub-irey-simferopol",
+    "name": "Джаз-клуб «Ирей»",
+    "city": "Симферополь",
+    "address": "",
+    "event_count": 2,
+    "aliases": [
+      "Джаз-клуб «Ирей»",
+      "джаз-клуб «Ирей»"
     ],
     "description": null,
     "desc_baseline_count": 0,
@@ -2033,20 +2076,6 @@
     "desc_baseline_count": 1,
     "lat": 44.494701,
     "lon": 34.166155
-  },
-  {
-    "slug": "feodosiya",
-    "name": "Феодосия",
-    "city": "Крым",
-    "address": "",
-    "event_count": 1,
-    "aliases": [
-      "Феодосия"
-    ],
-    "description": null,
-    "desc_baseline_count": 0,
-    "lat": null,
-    "lon": null
   },
   {
     "slug": "muzey-a-s-pushkina-v-gurzufe",
@@ -2777,20 +2806,6 @@
     "lon": null
   },
   {
-    "slug": "muzykalnoe-uchilische-im-chaykovskogo",
-    "name": "Музыкальное училище им. Чайковского",
-    "city": "Симферополь",
-    "address": "",
-    "event_count": 1,
-    "aliases": [
-      "Музыкальное училище им. Чайковского"
-    ],
-    "description": null,
-    "desc_baseline_count": 0,
-    "lat": null,
-    "lon": null
-  },
-  {
     "slug": "muzykalnyy-teatr-respubliki-krym",
     "name": "Музыкальный театр Республики Крым",
     "city": "Симферополь",
@@ -2931,20 +2946,6 @@
     "lon": null
   },
   {
-    "slug": "kontsertnyy-zal-krao-nauchnyy",
-    "name": "Концертный зал КРаО (Научный)",
-    "city": "Симферополь",
-    "address": "",
-    "event_count": 1,
-    "aliases": [
-      "Концертный зал КРаО (Научный)"
-    ],
-    "description": null,
-    "desc_baseline_count": 0,
-    "lat": null,
-    "lon": null
-  },
-  {
     "slug": "alushta",
     "name": "Алушта",
     "city": "Алушта",
@@ -2966,20 +2967,6 @@
     "event_count": 1,
     "aliases": [
       "Бухта Казачья"
-    ],
-    "description": null,
-    "desc_baseline_count": 0,
-    "lat": null,
-    "lon": null
-  },
-  {
-    "slug": "dzhaz-klub-irey-simferopol",
-    "name": "Джаз-клуб «Ирей»",
-    "city": "Симферополь",
-    "address": "",
-    "event_count": 1,
-    "aliases": [
-      "Джаз-клуб «Ирей»"
     ],
     "description": null,
     "desc_baseline_count": 0,
@@ -3015,13 +3002,27 @@
     "lon": null
   },
   {
-    "slug": "istoricheskiy-zal-massandry",
-    "name": "исторический зал Массандры",
-    "city": "Ялта",
+    "slug": "kontsertnyy-zal-krao-nauchnyy",
+    "name": "Концертный зал КРаО (Научный)",
+    "city": "Симферополь",
     "address": "",
     "event_count": 1,
     "aliases": [
-      "исторический зал Массандры"
+      "Концертный зал КРаО (Научный)"
+    ],
+    "description": null,
+    "desc_baseline_count": 0,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "slug": "dana-tsentr-s-sokolinoe",
+    "name": "Дана Центр, с. Соколиное",
+    "city": "Севастополь",
+    "address": "",
+    "event_count": 1,
+    "aliases": [
+      "Дана Центр, с. Соколиное"
     ],
     "description": null,
     "desc_baseline_count": 0,

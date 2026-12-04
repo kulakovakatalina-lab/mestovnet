@@ -1091,7 +1091,7 @@ footer {
 
 
 <script>
-const VENUE_ALIASES = ["Джаз-клуб «Ирей»", "Джаз-клуб «Ирей»"];
+const VENUE_ALIASES = ["Джаз-клуб «Ирей»", "джаз-клуб «Ирей»", "Джаз-клуб «Ирей»"];
 
 const GENRE_MAP = {
   'джаз':'jazz','рок':'rock','русский рок':'rock','панк-рок':'rock',

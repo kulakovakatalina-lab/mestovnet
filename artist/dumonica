@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Dumonica — концерты в Крыму, Симферополь · Местов.Нет</title>
-  <meta name="description" content="Расписание концертов Dumonica в Крыму (Симферополь). 0 ближайших событий.">
+  <meta name="description" content="Расписание концертов Dumonica в Крыму (Симферополь). 1 ближайших событий.">
   <link rel="canonical" href="https://mestov.net/artist/dumonica">
   <meta property="og:title" content="Dumonica — концерты в Крыму, Симферополь · Местов.Нет">
-  <meta property="og:description" content="Расписание концертов Dumonica в Крыму (Симферополь). 0 ближайших событий.">
+  <meta property="og:description" content="Расписание концертов Dumonica в Крыму (Симферополь). 1 ближайших событий.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -29,6 +29,26 @@
     {
       "@type": "MusicGroup",
       "name": "Dumonica"
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "Dumonica",
+      "startDate": "2026-12-05T18:00:00+03:00",
+      "performer": {
+        "@type": "MusicGroup",
+        "name": "Dumonica"
+      },
+      "location": {
+        "@type": "MusicVenue",
+        "name": "Jam Club",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Симферополь",
+          "addressCountry": "RU"
+        }
+      },
+      "description": "В субботу, 5-го декабря, на сцене для вас выступят коллективы: Rechi | Infinity heart | Dumonica. А во втором зале в субботу тоже будет концерт, так что и пятницу и в субботу будет живая рок-музыка на любой вкус.",
+      "image": "/images/events/855f43c2cfd5050264b8418c377d3208.jpg"
     }
   ]
 }
