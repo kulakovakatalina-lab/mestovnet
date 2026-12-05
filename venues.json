@@ -2974,20 +2974,6 @@
     "lon": null
   },
   {
-    "slug": "otel-palmira-palace-resort-spa",
-    "name": "Отель Palmira Palace Resort & SPA",
-    "city": "Ялта",
-    "address": "",
-    "event_count": 1,
-    "aliases": [
-      "Отель Palmira Palace Resort & SPA"
-    ],
-    "description": null,
-    "desc_baseline_count": 0,
-    "lat": null,
-    "lon": null
-  },
-  {
     "slug": "ryumochnaya",
     "name": "Рюмочная",
     "city": "Севастополь",
@@ -3023,6 +3009,34 @@
     "event_count": 1,
     "aliases": [
       "Дана Центр, с. Соколиное"
+    ],
+    "description": null,
+    "desc_baseline_count": 0,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "slug": "otel-palmira-palace-resort-spa",
+    "name": "Отель Palmira Palace Resort & SPA",
+    "city": "Ялта",
+    "address": "",
+    "event_count": 1,
+    "aliases": [
+      "Отель Palmira Palace Resort & SPA"
+    ],
+    "description": null,
+    "desc_baseline_count": 0,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "slug": "dk-korabel-krym",
+    "name": "ДК «Корабель»",
+    "city": "Крым",
+    "address": "",
+    "event_count": 1,
+    "aliases": [
+      "ДК «Корабель»"
     ],
     "description": null,
     "desc_baseline_count": 0,

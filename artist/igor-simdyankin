@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Игорь Симдянкин — концерты в Крыму, Севастополь, Симферополь · Местов.Нет</title>
-  <meta name="description" content="Расписание концертов Игорь Симдянкин в Крыму (Севастополь, Симферополь). 2 ближайших событий.">
+  <meta name="description" content="Расписание концертов Игорь Симдянкин в Крыму (Севастополь, Симферополь). 1 ближайших событий.">
   <link rel="canonical" href="https://mestov.net/artist/igor-simdyankin">
   <meta property="og:title" content="Игорь Симдянкин — концерты в Крыму, Севастополь, Симферополь · Местов.Нет">
-  <meta property="og:description" content="Расписание концертов Игорь Симдянкин в Крыму (Севастополь, Симферополь). 2 ближайших событий.">
+  <meta property="og:description" content="Расписание концертов Игорь Симдянкин в Крыму (Севастополь, Симферополь). 1 ближайших событий.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -29,26 +29,6 @@
     {
       "@type": "MusicGroup",
       "name": "Игорь Симдянкин"
-    },
-    {
-      "@type": "MusicEvent",
-      "name": "Игорь Симдянкин",
-      "startDate": "2026-12-04T18:00:00+03:00",
-      "performer": {
-        "@type": "MusicGroup",
-        "name": "Игорь Симдянкин"
-      },
-      "location": {
-        "@type": "MusicVenue",
-        "name": "Рок-н-рольщики (Севастополь)",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Севастополь",
-          "addressCountry": "RU"
-        }
-      },
-      "description": "Акустический трибьют «Зверей» в исполнении Игоря Симдянкина. Отмечаем 26-летие группы и 49-летие Ромы Зверя.",
-      "image": "/images/events/29712bbba963d73b26bf924ecc37969e.jpg"
     },
     {
       "@type": "MusicEvent",
@@ -67,7 +47,7 @@
           "addressCountry": "RU"
         }
       },
-      "description": "Большой акустический трибьют «Зверей» в честь 26-летия группы и 49-летия Ромы Зверя.",
+      "description": "Игорь Симдянкин с трибьютом «Зверей».",
       "image": "/images/events/32e75ccf5b44d93f02c9b2b4f26172b0.jpg"
     }
   ]

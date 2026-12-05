@@ -1,22 +1,5 @@
 [
   {
-    "id": "675773dc",
-    "date": "2026-12-04",
-    "time": null,
-    "artist": "Олег Никулин",
-    "venue": "Афиша PayBerry",
-    "source_city": "Симферополь",
-    "price": "800 ₽",
-    "genre": "юмор",
-    "event_type": "концерт",
-    "description": "Немое кино и живая музыка: «Золотая лихорадка». Легендарная комедия Чарли Чаплина на большом экране в сопровождении фортепианных импровизаций Олега Никулина.",
-    "image": "/images/events/ca1f7d0cc9924db86a56ffc7c697921d.jpg",
-    "source_url": "https://t.me/afisha_payberry/1677",
-    "reasons": [
-      "нет времени"
-    ]
-  },
-  {
     "id": "dcb3bf11",
     "date": "2026-12-12",
     "time": null,
@@ -52,6 +35,24 @@
     ]
   },
   {
+    "id": "182c7ffd",
+    "date": "2026-12-25",
+    "time": null,
+    "artist": "Анна Шакель, трио «АЗ»",
+    "venue": "джаз-клуб «Ирей»",
+    "source_city": "Севастополь",
+    "price": null,
+    "genre": "поп",
+    "event_type": "концерт",
+    "description": "Концерт с участием Анны Шакель и трио «АЗ».",
+    "image": "/images/events/7d187bbfedf7bc92036f89745115a7c9.jpg",
+    "source_url": "https://t.me/sevastopol_jazz/1346",
+    "reasons": [
+      "нет времени",
+      "нет цены"
+    ]
+  },
+  {
     "id": "d6712809",
     "date": "2026-12-18",
     "time": "19:00",
@@ -69,18 +70,18 @@
     ]
   },
   {
-    "id": "182c7ffd",
-    "date": "2026-12-25",
+    "id": "fb4d7336",
+    "date": "2026-12-13",
     "time": null,
-    "artist": "Анна Шакель, трио «АЗ»",
-    "venue": "джаз-клуб «Ирей»",
-    "source_city": "Севастополь",
+    "artist": "Ансамбль «ХОРОШО»",
+    "venue": "ДК «Корабель»",
+    "source_city": "Крым",
     "price": null,
-    "genre": "поп",
+    "genre": "фолк",
     "event_type": "концерт",
-    "description": "Концерт с участием Анны Шакель и трио «АЗ».",
-    "image": "/images/events/7d187bbfedf7bc92036f89745115a7c9.jpg",
-    "source_url": "https://t.me/sevastopol_jazz/1346",
+    "description": "Ансамбль «ХОРОШО» исполнит для вас лучшие народные песни.",
+    "image": "/images/events/1df386e50844aeae99b90d85e6d2e0bc.jpg",
+    "source_url": "https://t.me/afisha_crimea/9243",
     "reasons": [
       "нет времени",
       "нет цены"
