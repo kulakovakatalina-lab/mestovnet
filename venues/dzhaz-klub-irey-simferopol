@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Джаз-клуб «Ирей» — афиша в Симферополе · Местов.Нет</title>
-  <meta name="description" content="Концерты и живая музыка в Джаз-клуб «Ирей», в Симферополе. 1 ближайших событий. Расписание и билеты.">
+  <meta name="description" content="Концерты и живая музыка в Джаз-клуб «Ирей», в Симферополе. 0 ближайших событий. Расписание и билеты.">
   <link rel="canonical" href="https://mestov.net/venues/dzhaz-klub-irey-simferopol">
   <meta property="og:title" content="Джаз-клуб «Ирей» — афиша в Симферополе · Местов.Нет">
-  <meta property="og:description" content="Концерты и живая музыка в Джаз-клуб «Ирей», в Симферополе. 1 ближайших событий. Расписание и билеты.">
+  <meta property="og:description" content="Концерты и живая музыка в Джаз-клуб «Ирей», в Симферополе. 0 ближайших событий. Расписание и билеты.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -34,21 +34,6 @@
         "addressLocality": "Симферополь",
         "addressCountry": "RU"
       }
-    },
-    {
-      "@type": "MusicEvent",
-      "name": "INSOMNIE",
-      "startDate": "2026-12-05",
-      "location": {
-        "@type": "MusicVenue",
-        "name": "Джаз-клуб «Ирей»"
-      },
-      "description": "INSOMNIE — одна история, в исполнении четырех музыкантов, в которой знакомые зарубежные хиты обретают новое звучание. В основе программы: выразительный вокал, гитара с лёгким рок-характером, атмосферные клавишные и живая перкуссия. Вместе они создают объёмное, тонкое и ритмичное настроение, где есть место чувственности соула, свободе блюза, джазовой выразительности и энергии современной поп-музыки! В программе: хиты OneRepublic, Aerosmith, Ed Sheeran, Rihanna, Duffy, Elvis Presley, Nina Simone и других исполнителей - музыка разных эпох и стилей в авторских аранжировках ИНСОМНИ для самого лучшего настроения!",
-      "performer": {
-        "@type": "MusicGroup",
-        "name": "INSOMNIE"
-      },
-      "image": "/images/events/820b078165dd3bddf76ded6f9c3915f1.jpg"
     }
   ]
 }

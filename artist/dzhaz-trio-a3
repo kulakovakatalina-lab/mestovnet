@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>джаз-трио «А3» — концерты в Крыму, Севастополь, Симферополь, Ялта · Местов.Нет</title>
-  <meta name="description" content="Расписание концертов джаз-трио «А3» в Крыму (Севастополь, Симферополь, Ялта). 0 ближайших событий.">
+  <meta name="description" content="Расписание концертов джаз-трио «А3» в Крыму (Севастополь, Симферополь, Ялта). 2 ближайших событий.">
   <link rel="canonical" href="https://mestov.net/artist/dzhaz-trio-a3">
   <meta property="og:title" content="джаз-трио «А3» — концерты в Крыму, Севастополь, Симферополь, Ялта · Местов.Нет">
-  <meta property="og:description" content="Расписание концертов джаз-трио «А3» в Крыму (Севастополь, Симферополь, Ялта). 0 ближайших событий.">
+  <meta property="og:description" content="Расписание концертов джаз-трио «А3» в Крыму (Севастополь, Симферополь, Ялта). 2 ближайших событий.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -29,6 +29,45 @@
     {
       "@type": "MusicGroup",
       "name": "джаз-трио «А3»"
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "джаз-трио «А3»",
+      "startDate": "2026-12-13T18:00:00+03:00",
+      "performer": {
+        "@type": "MusicGroup",
+        "name": "джаз-трио «А3»"
+      },
+      "location": {
+        "@type": "MusicVenue",
+        "name": "Научный",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Научный",
+          "addressCountry": "RU"
+        }
+      },
+      "description": "Иммерсивный музыкальный вечер, где музыка, свет и пространство станут частью одного впечатления. В окружении сотен свечей прозвучат произведения Ханса Циммера, Людовико Эйнауди, Яна Тирсена, Макса Рихтера и других известных композиторов современной неоклассики.",
+      "image": "/images/events/63b745ae7592d890303d606508849cf5.jpg"
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "джаз-трио «А3»",
+      "startDate": "2026-12-13T18:00:00+03:00",
+      "performer": {
+        "@type": "MusicGroup",
+        "name": "джаз-трио «А3»"
+      },
+      "location": {
+        "@type": "MusicVenue",
+        "name": "Крымская астрофизическая обсерватория",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Севастополь",
+          "addressCountry": "RU"
+        }
+      },
+      "description": "Иммерсивный музыкальный вечер с произведениями Ханса Циммера, Людовико Эйнауди, Яна Тирсена, Макса Рихтера и других известных композиторов современной неоклассики в исполнении джаз-трио «А3»."
     }
   ]
 }

@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>фортепианное трио — концерты в Крыму, Севастополь · Местов.Нет</title>
-  <meta name="description" content="Расписание концертов фортепианное трио в Крыму (Севастополь). 1 ближайших событий.">
+  <meta name="description" content="Расписание концертов фортепианное трио в Крыму (Севастополь). 0 ближайших событий.">
   <link rel="canonical" href="https://mestov.net/artist/fortepiannoe-trio">
   <meta property="og:title" content="фортепианное трио — концерты в Крыму, Севастополь · Местов.Нет">
-  <meta property="og:description" content="Расписание концертов фортепианное трио в Крыму (Севастополь). 1 ближайших событий.">
+  <meta property="og:description" content="Расписание концертов фортепианное трио в Крыму (Севастополь). 0 ближайших событий.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -29,26 +29,6 @@
     {
       "@type": "MusicGroup",
       "name": "фортепианное трио"
-    },
-    {
-      "@type": "MusicEvent",
-      "name": "фортепианное трио",
-      "startDate": "2026-12-05T18:00:00+03:00",
-      "performer": {
-        "@type": "MusicGroup",
-        "name": "фортепианное трио"
-      },
-      "location": {
-        "@type": "MusicVenue",
-        "name": "Бухта Казачья",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Севастополь",
-          "addressCountry": "RU"
-        }
-      },
-      "description": "Матвей Блюмин и фортепианное трио представляют: Бетховен, Моцарт, Шуберт.",
-      "image": "/images/events/8c386d15f752a59b70f4b227c5df5ff6.jpg"
     }
   ]
 }
