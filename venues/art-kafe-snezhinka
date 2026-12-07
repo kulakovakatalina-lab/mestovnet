@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Арт-кафе «Снежинка» — афиша в Севастополе · Местов.Нет</title>
-  <meta name="description" content="Концерты и живая музыка в Арт-кафе «Снежинка», в Севастополе. 3 ближайших событий. Расписание и билеты.">
+  <meta name="description" content="Концерты и живая музыка в Арт-кафе «Снежинка», в Севастополе. 2 ближайших событий. Расписание и билеты.">
   <link rel="canonical" href="https://mestov.net/venues/art-kafe-snezhinka">
   <meta property="og:title" content="Арт-кафе «Снежинка» — афиша в Севастополе · Местов.Нет">
-  <meta property="og:description" content="Концерты и живая музыка в Арт-кафе «Снежинка», в Севастополе. 3 ближайших событий. Расписание и билеты.">
+  <meta property="og:description" content="Концерты и живая музыка в Арт-кафе «Снежинка», в Севастополе. 2 ближайших событий. Расписание и билеты.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -33,20 +33,6 @@
         "@type": "PostalAddress",
         "addressLocality": "Севастополь",
         "addressCountry": "RU"
-      }
-    },
-    {
-      "@type": "MusicEvent",
-      "name": "Крутим Джаз, Виктор Никулин",
-      "startDate": "2026-12-06T19:00:00+03:00",
-      "location": {
-        "@type": "MusicVenue",
-        "name": "Арт-кафе «Снежинка»"
-      },
-      "description": "Вечер живого джаза, известных мелодий и любимых стандартов в камерной атмосфере «Снежинки». На сцене: Андрей Гнатюк — клавишные, Татьяна Сафронова — вокал, Виктор Никулин — саксофон, специальный гость вечера.",
-      "performer": {
-        "@type": "MusicGroup",
-        "name": "Крутим Джаз, Виктор Никулин"
       }
     },
     {

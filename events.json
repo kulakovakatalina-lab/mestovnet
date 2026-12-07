@@ -19076,7 +19076,7 @@
     "source_url": "https://kerch.afishagoroda.ru/events/kostya-kulyasov-animaciya-2027",
     "images": [
       "/images/events/c49a832da8b2b4479098ee4a2ac48eca.jpg",
-      "/images/events/85736abc1663fef6a28d5abe6e0d3ea6.jpg"
+      "/images/events/6f4853580b49fe4e11cbb68911aef007.jpg"
     ],
     "image": "/images/events/c49a832da8b2b4479098ee4a2ac48eca.jpg",
     "post_date": "2027-02-21",
@@ -19868,7 +19868,7 @@
     "review_reasons": [
       "нет постера"
     ],
-    "moderation_status": "approved"
+    "moderation_status": "archived"
   },
   {
     "id": "dcb3bf11",
@@ -19885,7 +19885,7 @@
     "source_url": "https://vk.com/wall-214055536_2498",
     "images": [
       "/images/events/aee0f463abd7989d52021478ec26b585.jpg",
-      "/images/events/0841fc9490ad27ec1ea96ceb42b2bfc6.jpg"
+      "/images/events/4d644024e4219284557c38e59673389c.jpg"
     ],
     "image": "/images/events/aee0f463abd7989d52021478ec26b585.jpg",
     "post_date": "2026-12-03T13:23:30+00:00",
@@ -20008,7 +20008,7 @@
     "source_url": "https://t.me/sevastopol_jazz/1346",
     "images": [
       "/images/events/7d187bbfedf7bc92036f89745115a7c9.jpg",
-      "/images/events/0841fc9490ad27ec1ea96ceb42b2bfc6.jpg"
+      "/images/events/4d644024e4219284557c38e59673389c.jpg"
     ],
     "image": "/images/events/7d187bbfedf7bc92036f89745115a7c9.jpg",
     "post_date": "2026-12-03T13:23:30+00:00",
@@ -20064,7 +20064,7 @@
     "genre": "поп",
     "needs_review": false,
     "review_reasons": [],
-    "moderation_status": "approved"
+    "moderation_status": "archived"
   },
   {
     "id": "4393807d",
@@ -20081,7 +20081,7 @@
     "source_url": "https://t.me/skazhitejazz/1608",
     "images": [
       "/images/events/91f04887d9a44de99e1cca819ce0bbbc.jpg",
-      "/images/events/e8616294e51216f06814448b5bb5c843.jpg"
+      "/images/events/12355e0d64d13e39d1bbc11e780d0d66.jpg"
     ],
     "image": "/images/events/91f04887d9a44de99e1cca819ce0bbbc.jpg",
     "post_date": "2026-11-30T10:17:21+00:00",
@@ -20342,24 +20342,35 @@
     "review_reasons": [
       "нет цены"
     ],
-    "moderation_status": "approved"
+    "moderation_status": "archived"
   },
   {
+    "id": "ee60a6e5",
     "date": "2026-12-13",
     "time": "18:00",
-    "artist": "джаз-трио «А3»",
+    "artist": "Джаз-трио «А3»",
     "event_type": "концерт",
     "venue": "Научный",
     "price": null,
-    "description": "Иммерсивный музыкальный вечер, где музыка, свет и пространство станут частью одного впечатления. В окружении сотен свечей прозвучат произведения Ханса Циммера, Людовико Эйнауди, Яна Тирсена, Макса Рихтера и других известных композиторов современной неоклассики.",
-    "image": "/images/events/63b745ae7592d890303d606508849cf5.jpg",
-    "images": null,
-    "source_channel": "afisha_crimea",
+    "description": "Иммерсивный музыкальный вечер с произведениями Ханса Циммера, Людовико Эйнауди, Яна Тирсена, Макса Рихтера и других известных композиторов современной неоклассики.",
     "source_city": "Научный",
-    "post_date": "2026-12-05T17:01:30+00:00",
-    "source_url": "https://t.me/afisha_crimea/9269",
-    "id": "ee60a6e5",
+    "source_channel": "crimea_event",
     "genre": "джаз",
+    "source_url": "https://t.me/afisha_crimea/9269",
+    "images": [
+      "/images/events/7445876bc6512be02ac9f54c79f88557.jpg",
+      "/images/events/5b2f48e4d8ec35745a0fb520a2666ef6.jpg"
+    ],
+    "image": "/images/events/7445876bc6512be02ac9f54c79f88557.jpg",
+    "post_date": "2026-12-07T00:46:27+00:00",
+    "source_status": "active",
+    "source_last_checked_at": "2026-12-07T04:31:43.597653+00:00",
+    "auto_updated": true,
+    "auto_updated_fields": [
+      "artist",
+      "description",
+      "genre"
+    ],
     "needs_review": false,
     "review_reasons": [
       "нет цены"
@@ -20381,6 +20392,12 @@
     "post_date": "2026-12-05T13:29:36+00:00",
     "source_url": "https://t.me/artcafesnezhinka/2229",
     "id": "c92690cd",
+    "source_status": "active",
+    "source_last_checked_at": "2026-12-07T04:31:43.597653+00:00",
+    "auto_updated": true,
+    "auto_updated_fields": [
+      "genre"
+    ],
     "genre": "джаз",
     "needs_review": false,
     "review_reasons": [
@@ -20403,10 +20420,38 @@
     "post_date": "2026-12-05T12:28:58+00:00",
     "source_url": "https://vk.com/wall-214055536_2505",
     "id": "9f61ddde",
+    "source_status": "active",
+    "source_last_checked_at": "2026-12-07T04:31:43.597653+00:00",
+    "auto_updated": true,
+    "auto_updated_fields": [
+      "genre"
+    ],
     "genre": "джаз",
     "needs_review": false,
     "review_reasons": [
       "нет цены",
+      "нет постера"
+    ],
+    "moderation_status": "approved"
+  },
+  {
+    "date": "2026-12-13",
+    "time": "16:00",
+    "artist": "Гоша Солнцев, Анна Степанова",
+    "event_type": "концерт",
+    "venue": "Музей Марины и Анастасии Цветаевых",
+    "price": "бесплатно",
+    "description": "Концерт 'Радиогорки' (Гоша Солнцев, Анна Степанова).",
+    "image": null,
+    "images": null,
+    "source_channel": "crimea_event",
+    "source_city": "Феодосия",
+    "post_date": "2026-12-03T07:54:56+00:00",
+    "source_url": "https://t.me/crimea_event/5717",
+    "id": "1a41305e",
+    "genre": "поп",
+    "needs_review": false,
+    "review_reasons": [
       "нет постера"
     ],
     "moderation_status": "approved"

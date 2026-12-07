@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Малый зал ДК «Корабел» — афиша в Керчи · Местов.Нет</title>
-  <meta name="description" content="Концерты и живая музыка в Малый зал ДК «Корабел», в Керчи. 1 ближайших событий. Расписание и билеты.">
+  <meta name="description" content="Концерты и живая музыка в Малый зал ДК «Корабел», в Керчи. 0 ближайших событий. Расписание и билеты.">
   <link rel="canonical" href="https://mestov.net/venues/malyy-zal-dk-korabel">
   <meta property="og:title" content="Малый зал ДК «Корабел» — афиша в Керчи · Местов.Нет">
-  <meta property="og:description" content="Концерты и живая музыка в Малый зал ДК «Корабел», в Керчи. 1 ближайших событий. Расписание и билеты.">
+  <meta property="og:description" content="Концерты и живая музыка в Малый зал ДК «Корабел», в Керчи. 0 ближайших событий. Расписание и билеты.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -34,21 +34,6 @@
         "addressLocality": "Керчь",
         "addressCountry": "RU"
       }
-    },
-    {
-      "@type": "MusicEvent",
-      "name": "Фестиваль вокально-хоровых коллективов",
-      "startDate": "2026-12-06T15:00:00+03:00",
-      "location": {
-        "@type": "MusicVenue",
-        "name": "Малый зал ДК «Корабел»"
-      },
-      "description": "Фестиваль вокально-хоровых коллективов «Ради Жизни»",
-      "performer": {
-        "@type": "MusicGroup",
-        "name": "Фестиваль вокально-хоровых коллективов"
-      },
-      "image": "/images/events/a57faa85bfc6532f91ec1225af10e561.jpg"
     }
   ]
 }

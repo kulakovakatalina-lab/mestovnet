@@ -132,8 +132,8 @@
     ],
     "venues": [
       "Арт-кафе «Снежинка»",
-      "Ресторан «Мотивы»",
       "Научный",
+      "Ресторан «Мотивы»",
       "Снежинка",
       "Севастополь",
       "Егоровский зал винодельни «Массандра»",
@@ -4746,6 +4746,44 @@
     ],
     "first_seen": "2026-12-12",
     "last_seen": "2026-12-25",
+    "description": null,
+    "desc_baseline_count": 0
+  },
+  {
+    "slug": "gosha-solntsev",
+    "name": "Гоша Солнцев",
+    "aliases": [
+      "Гоша Солнцев"
+    ],
+    "event_count": 2,
+    "cities": [
+      "Феодосия"
+    ],
+    "venues": [
+      "Музей Марины и Анастасии Цветаевых",
+      "Феодосия"
+    ],
+    "first_seen": "2026-12-13",
+    "last_seen": "2026-12-13",
+    "description": null,
+    "desc_baseline_count": 0
+  },
+  {
+    "slug": "anna-stepanova",
+    "name": "Анна Степанова",
+    "aliases": [
+      "Анна Степанова"
+    ],
+    "event_count": 2,
+    "cities": [
+      "Феодосия"
+    ],
+    "venues": [
+      "Музей Марины и Анастасии Цветаевых",
+      "Феодосия"
+    ],
+    "first_seen": "2026-12-13",
+    "last_seen": "2026-12-13",
     "description": null,
     "desc_baseline_count": 0
   },
