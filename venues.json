@@ -4,7 +4,7 @@
     "name": "Jam Club",
     "city": "Симферополь",
     "address": "",
-    "event_count": 59,
+    "event_count": 60,
     "aliases": [
       "Jam Club"
     ],
@@ -18,7 +18,7 @@
     "name": "Арт-кафе «Снежинка»",
     "city": "Севастополь",
     "address": "",
-    "event_count": 53,
+    "event_count": 54,
     "aliases": [
       "Арт-кафе «Снежинка»",
       "арт-кафе «Снежинка»"
@@ -3030,20 +3030,6 @@
     "lon": null
   },
   {
-    "slug": "kontsertnyy-zal-krao-nauchnyy",
-    "name": "Концертный зал КРаО (Научный)",
-    "city": "Симферополь",
-    "address": "",
-    "event_count": 1,
-    "aliases": [
-      "Концертный зал КРаО (Научный)"
-    ],
-    "description": null,
-    "desc_baseline_count": 0,
-    "lat": null,
-    "lon": null
-  },
-  {
     "slug": "malyy-zal-dk-korabel",
     "name": "Малый зал ДК «Корабел»",
     "city": "Керчь",
@@ -3065,6 +3051,20 @@
     "event_count": 1,
     "aliases": [
       "Музей Марины и Анастасии Цветаевых"
+    ],
+    "description": null,
+    "desc_baseline_count": 0,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "slug": "kontsertnyy-zal-krao-nauchnyy",
+    "name": "Концертный зал КРаО (Научный)",
+    "city": "Симферополь",
+    "address": "",
+    "event_count": 1,
+    "aliases": [
+      "Концертный зал КРаО (Научный)"
     ],
     "description": null,
     "desc_baseline_count": 0,
