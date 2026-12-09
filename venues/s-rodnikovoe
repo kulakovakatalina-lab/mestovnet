@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>с. Родниковое — афиша в Крыму · Местов.Нет</title>
-  <meta name="description" content="Концерты и живая музыка в с. Родниковое, в Крыму. 0 ближайших событий. Расписание и билеты.">
+  <meta name="description" content="Концерты и живая музыка в с. Родниковое, в Крыму. 1 ближайших событий. Расписание и билеты.">
   <link rel="canonical" href="https://mestov.net/venues/s-rodnikovoe">
   <meta property="og:title" content="с. Родниковое — афиша в Крыму · Местов.Нет">
-  <meta property="og:description" content="Концерты и живая музыка в с. Родниковое, в Крыму. 0 ближайших событий. Расписание и билеты.">
+  <meta property="og:description" content="Концерты и живая музыка в с. Родниковое, в Крыму. 1 ближайших событий. Расписание и билеты.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -34,6 +34,21 @@
         "addressLocality": "Крым",
         "addressCountry": "RU"
       }
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "Любовь Фатеева, дуэт Donna Cello: Ирина Романова",
+      "startDate": "2026-12-13T16:00:00+03:00",
+      "location": {
+        "@type": "MusicVenue",
+        "name": "с. Родниковое"
+      },
+      "description": "Уникальный музыкальный вечер под сводами древнейшей пещеры Крыма, где в обрамлении сталактитов и сталагмитов прозвучат любимые мелодии, мелодии из кинофильмов: Вечная Любовь, Вальс из к/ф «Мой ласковый и нежный зверь», Игра престолов и, конечно, новогодние композиции.",
+      "performer": {
+        "@type": "MusicGroup",
+        "name": "Любовь Фатеева, дуэт Donna Cello: Ирина Романова"
+      },
+      "image": "/images/events/f32092ab1ca277b4bce2e48e205a0883.jpg"
     }
   ]
 }

@@ -19076,7 +19076,7 @@
     "source_url": "https://kerch.afishagoroda.ru/events/kostya-kulyasov-animaciya-2027",
     "images": [
       "/images/events/c49a832da8b2b4479098ee4a2ac48eca.jpg",
-      "/images/events/85736abc1663fef6a28d5abe6e0d3ea6.jpg"
+      "/images/events/6f4853580b49fe4e11cbb68911aef007.jpg"
     ],
     "image": "/images/events/c49a832da8b2b4479098ee4a2ac48eca.jpg",
     "post_date": "2027-02-21",
@@ -19302,7 +19302,7 @@
       "/images/events/60b6ed7ad4a1d950fb35de8a1cf1ad29.jpg"
     ],
     "image": "/images/events/60b6ed7ad4a1d950fb35de8a1cf1ad29.jpg",
-    "post_date": "2026-12-08T08:28:42.914085+00:00",
+    "post_date": "2026-12-09T07:55:37.553677+00:00",
     "auto_updated": true,
     "auto_updated_fields": [
       "description"
@@ -19504,23 +19504,21 @@
     "artist": "Игорь Симдянкин",
     "event_type": "трибьют",
     "venue": "Рок-н-рольщики (Симферополь)",
-    "price": null,
-    "description": "Игорь Симдянкин с трибьютом «Зверей».",
+    "price": "бесплатно",
+    "description": "Большой акустический трибьют «Зверей» в честь 26-летия группы и 49-летия Ромы Зверя в исполнении Игоря Симдянкина.",
     "source_city": "Симферополь",
     "source_channel": "rocknroll_82",
     "genre": "рок",
-    "source_url": "https://vk.com/wall-237501275_275",
+    "source_url": "https://t.me/rocknroll_82/1272",
     "images": [
+      "/images/events/2a73334d6abc9d4b5a221453c6ca4301.jpg",
       "/images/events/32e75ccf5b44d93f02c9b2b4f26172b0.jpg"
     ],
-    "image": "/images/events/32e75ccf5b44d93f02c9b2b4f26172b0.jpg",
-    "post_date": "2026-12-04T21:04:45+00:00",
+    "image": "/images/events/2a73334d6abc9d4b5a221453c6ca4301.jpg",
+    "post_date": "2026-12-08T19:23:55+00:00",
     "source_status": "active",
     "needs_review": false,
-    "review_reasons": [
-      "нет цены"
-    ],
-    "moderation_status": "approved"
+    "review_reasons": []
   },
   {
     "id": "40c6c7f7",
@@ -19529,23 +19527,21 @@
     "artist": "Группа «САБ»",
     "event_type": "концерт",
     "venue": "Рок-н-рольщики (Симферополь)",
-    "price": null,
-    "description": "Музыкальная ирония, а также мировые и русские рок-поп хиты в полном живом звучании.",
+    "price": "бесплатно",
+    "description": "Музыкальная ирония, а также мировые и русские рок-поп хиты в полном живом звучании группы «САБ».",
     "source_city": "Симферополь",
     "source_channel": "rocknroll_82",
     "genre": "поп-рок",
-    "source_url": "https://vk.com/wall-237501275_275",
+    "source_url": "https://vk.com/wall-237501275_297",
     "images": [
+      "/images/events/2a73334d6abc9d4b5a221453c6ca4301.jpg",
       "/images/events/32e75ccf5b44d93f02c9b2b4f26172b0.jpg"
     ],
-    "image": "/images/events/32e75ccf5b44d93f02c9b2b4f26172b0.jpg",
-    "post_date": "2026-11-30T11:35:09+00:00",
+    "image": "/images/events/2a73334d6abc9d4b5a221453c6ca4301.jpg",
+    "post_date": "2026-12-08T19:23:55+00:00",
     "source_status": "active",
     "needs_review": false,
-    "review_reasons": [
-      "нет цены"
-    ],
-    "moderation_status": "approved"
+    "review_reasons": []
   },
   {
     "id": "aed9b06f",
@@ -19554,23 +19550,23 @@
     "artist": "Евгений Громов",
     "event_type": "концерт",
     "venue": "Рок-н-рольщики (Симферополь)",
-    "price": null,
-    "description": "Русский рок в акустике, только хиты.",
+    "price": "бесплатно",
+    "description": "Русский рок в акустике, только хиты в исполнении Евгения Громова.",
     "source_city": "Симферополь",
     "source_channel": "rocknroll_82",
     "genre": "русский рок",
-    "source_url": "https://vk.com/wall-237501275_275",
+    "source_url": "https://vk.com/wall-237501275_297",
     "images": [
+      "/images/events/2a73334d6abc9d4b5a221453c6ca4301.jpg",
       "/images/events/32e75ccf5b44d93f02c9b2b4f26172b0.jpg"
     ],
-    "image": "/images/events/32e75ccf5b44d93f02c9b2b4f26172b0.jpg",
-    "post_date": "2026-11-30T11:35:09+00:00",
+    "image": "/images/events/2a73334d6abc9d4b5a221453c6ca4301.jpg",
+    "post_date": "2026-12-08T19:23:55+00:00",
     "source_status": "active",
-    "needs_review": false,
+    "needs_review": true,
     "review_reasons": [
-      "нет цены"
-    ],
-    "moderation_status": "approved"
+      "разные исполнители на одной площадке в одно время: Группа «САБ» (id affadef9)"
+    ]
   },
   {
     "id": "0dcac558",
@@ -19885,7 +19881,7 @@
     "source_url": "https://vk.com/wall-214055536_2498",
     "images": [
       "/images/events/aee0f463abd7989d52021478ec26b585.jpg",
-      "/images/events/e3bc9957f40704f426d1810039c908c2.jpg"
+      "/images/events/2a9776ac8a21b14a927fb36cb87efcc9.jpg"
     ],
     "image": "/images/events/aee0f463abd7989d52021478ec26b585.jpg",
     "post_date": "2026-12-03T13:23:30+00:00",
@@ -20008,7 +20004,7 @@
     "source_url": "https://t.me/sevastopol_jazz/1346",
     "images": [
       "/images/events/7d187bbfedf7bc92036f89745115a7c9.jpg",
-      "/images/events/e3bc9957f40704f426d1810039c908c2.jpg"
+      "/images/events/2a9776ac8a21b14a927fb36cb87efcc9.jpg"
     ],
     "image": "/images/events/7d187bbfedf7bc92036f89745115a7c9.jpg",
     "post_date": "2026-12-03T13:23:30+00:00",
@@ -20081,7 +20077,7 @@
     "source_url": "https://t.me/skazhitejazz/1608",
     "images": [
       "/images/events/91f04887d9a44de99e1cca819ce0bbbc.jpg",
-      "/images/events/c503dfe3a8ccec25d787f85d43b9cab2.jpg"
+      "/images/events/9e770a5923de44ee6573708fdfe0a210.jpg"
     ],
     "image": "/images/events/91f04887d9a44de99e1cca819ce0bbbc.jpg",
     "post_date": "2026-11-30T10:17:21+00:00",
@@ -20272,10 +20268,39 @@
     "moderation_status": "approved"
   },
   {
+    "date": "2026-12-11",
+    "time": null,
+    "artist": "Энтропия, Минерва, Караруса",
+    "event_type": "концерт",
+    "venue": "Jam Club",
+    "price": null,
+    "description": "Особенно классный концерт. Как-то так удачно получилось, что в афише - как на подбор: только взрослые профессиональные проекты.",
+    "image": "/images/events/1901db1af2eda04065dbe4825ad0ca3e.jpg",
+    "images": null,
+    "source_channel": "clubjam",
+    "source_city": "Симферополь",
+    "post_date": "2026-12-07T08:27:37+00:00",
+    "source_url": "https://t.me/clubjam/1216",
+    "id": "c90602a8",
+    "source_status": "active",
+    "source_last_checked_at": "2026-12-09T07:55:57.736783+00:00",
+    "auto_updated": true,
+    "auto_updated_fields": [
+      "genre"
+    ],
+    "genre": "поп",
+    "needs_review": false,
+    "review_reasons": [
+      "нет времени",
+      "нет цены"
+    ],
+    "moderation_status": "approved"
+  },
+  {
     "id": "ee60a6e5",
     "date": "2026-12-13",
     "time": "18:00",
-    "artist": "Джаз-трио «А3»",
+    "artist": "джаз-трио «А3»",
     "event_type": "концерт",
     "venue": "Научный",
     "price": null,
@@ -20285,21 +20310,49 @@
     "genre": "джаз",
     "source_url": "https://t.me/afisha_crimea/9269",
     "images": [
-      "/images/events/3afb49dec10974d25b74a1d9362e9044.jpg",
-      "/images/events/310f9f24acf0a086ed6a8e91587a890c.jpg"
+      "/images/events/67673b2a407cd3a0ee5036d66a4706d8.jpg",
+      "/images/events/b3b8ca143be811dc9cc43ef2354321ce.jpg"
     ],
-    "image": "/images/events/3afb49dec10974d25b74a1d9362e9044.jpg",
+    "image": "/images/events/67673b2a407cd3a0ee5036d66a4706d8.jpg",
     "post_date": "2026-12-07T00:46:27+00:00",
     "source_status": "active",
-    "source_last_checked_at": "2026-12-08T08:28:59.748234+00:00",
+    "source_last_checked_at": "2026-12-09T07:55:57.736783+00:00",
     "auto_updated": true,
     "auto_updated_fields": [
+      "artist",
       "genre"
     ],
     "needs_review": false,
     "review_reasons": [
       "нет цены"
     ],
+    "moderation_status": "approved"
+  },
+  {
+    "date": "2026-12-12",
+    "time": "19:00",
+    "artist": "Антон Калиниченко, Диксиленд «Таврида Band»",
+    "event_type": "концерт",
+    "venue": "Арт-кафе «Снежинка»",
+    "price": "800–1 000 ₽",
+    "description": "Концерт-вечеринка в атмосфере джазового Нового Орлеана. Диксиленд «Таврида Band» и специальный гость Антон Калиниченко представят джазовые стандарты, музыкальные фантазии, латиноамериканские ритмы и праздничные мелодии в задорных аранжировках.",
+    "image": "/images/events/0c3ce0abbba33ca034234bd918b32ba4.jpg",
+    "images": null,
+    "source_channel": "artcafesnezhinka",
+    "source_city": "Севастополь",
+    "post_date": "2026-12-07T10:17:33+00:00",
+    "source_url": "https://t.me/artcafesnezhinka/2236",
+    "id": "d0f61905",
+    "source_status": "active",
+    "source_last_checked_at": "2026-12-09T07:55:57.736783+00:00",
+    "auto_updated": true,
+    "auto_updated_fields": [
+      "artist",
+      "genre"
+    ],
+    "genre": "джаз",
+    "needs_review": false,
+    "review_reasons": [],
     "moderation_status": "approved"
   },
   {
@@ -20318,7 +20371,7 @@
     "source_url": "https://vk.com/wall-214055536_2505",
     "id": "9f61ddde",
     "source_status": "active",
-    "source_last_checked_at": "2026-12-08T08:28:59.748234+00:00",
+    "source_last_checked_at": "2026-12-09T07:55:57.736783+00:00",
     "auto_updated": true,
     "auto_updated_fields": [
       "genre"
@@ -20346,10 +20399,9 @@
     "source_url": "https://afisha.yandex.ru/simferopol/concert/atmosfera-shou-estetika-zhivoi-muzyki",
     "id": "d3082b62",
     "source_status": "active",
-    "source_last_checked_at": "2026-12-08T08:28:59.748234+00:00",
+    "source_last_checked_at": "2026-12-09T07:55:57.736783+00:00",
     "auto_updated": true,
     "auto_updated_fields": [
-      "price",
       "genre"
     ],
     "genre": "поп",
@@ -20373,12 +20425,9 @@
     "source_url": "https://afisha.yandex.ru/simferopol/concert/atmosfera-garri-potter-orkestr-v-siianii-svechei",
     "id": "e7dcc715",
     "source_status": "active",
-    "source_last_checked_at": "2026-12-08T08:28:59.748234+00:00",
+    "source_last_checked_at": "2026-12-09T07:55:57.736783+00:00",
     "auto_updated": true,
     "auto_updated_fields": [
-      "artist",
-      "price",
-      "description",
       "genre"
     ],
     "genre": "поп",
@@ -20401,11 +20450,9 @@
     "source_url": "https://afisha.yandex.ru/simferopol/concert/kosmos-vnutri-simfo-rok-na-skripkakh-mirovye-khity",
     "id": "68d8abd9",
     "source_status": "active",
-    "source_last_checked_at": "2026-12-08T08:28:59.748234+00:00",
+    "source_last_checked_at": "2026-12-09T07:55:57.736783+00:00",
     "auto_updated": true,
     "auto_updated_fields": [
-      "artist",
-      "description",
       "genre"
     ],
     "genre": "рок",
@@ -20428,7 +20475,7 @@
     "source_url": "https://afisha.yandex.ru/simferopol/concert/aura-shou-novogodniaia-skazka",
     "id": "c2e7c368",
     "source_status": "active",
-    "source_last_checked_at": "2026-12-08T08:28:59.748234+00:00",
+    "source_last_checked_at": "2026-12-09T07:55:57.736783+00:00",
     "auto_updated": true,
     "auto_updated_fields": [
       "genre"
@@ -20448,16 +20495,15 @@
     "description": "О концерте «Атмосфера» — один из самых волнующих музыкальных вечеров сезона, где эстетика тысяч мерцающих свечей объединится с виртуозным исполнением живым оркестром мировых хитов разных эпох: от Баха и Вивальди до Ханса Циммера, Queen, Людовико Эйнауди, Adele и культовых саундтреков современности.\r\n\r\nЭто не академический концерт в привычном понимании. Это красивое оркестровое шоу, в котором музыка становится частью особенного момента. Пространство зала преображает тёплый блеск свечей, создавая эффект полного погружения, а за инструментами — настоящие маэстро, солисты оркестра.\r\n\r\nВ программе собраны произведения, которые давно стали частью нашей культурной ДНК: мелодии из любимых фильмов и сериалов, мировая классика, легендарные хиты, узнаваемые с первых нот.\r\n\r\n«Атмосфера» — идеальный повод для красивого выхода в свет: свидание, романтический сюрприз, подарок близкому человеку или встреча с друзьями.",
     "source_channel": "afisha_ru",
     "source_city": "Симферополь",
-    "post_date": "2026-12-08T08:28:42.914015+00:00",
+    "post_date": "2026-12-09T07:55:37.553652+00:00",
     "image": "/images/events/c79fe0dbf63babdd0c304d3ffd8aca5e.jpg",
     "source_url": "https://www.afisha.ru/concert/atmosfera-velikie-hity-orkestr-v-siyanii-svechiy-6059542/",
     "genre": "рок",
     "id": "d6712809",
     "source_status": "active",
-    "source_last_checked_at": "2026-12-08T08:28:59.748234+00:00",
+    "source_last_checked_at": "2026-12-09T07:55:57.736783+00:00",
     "auto_updated": true,
     "auto_updated_fields": [
-      "price",
       "genre"
     ],
     "needs_review": true,
@@ -20466,43 +20512,43 @@
     ]
   },
   {
-    "date": "2026-12-11",
-    "time": null,
-    "artist": "Энтропия, Минерва, Караруса",
+    "date": "2026-12-13",
+    "time": "21:00",
+    "artist": "Группа «САБ»",
     "event_type": "концерт",
-    "venue": "Jam Club",
-    "price": null,
-    "description": "Особенно классный концерт. Как-то так удачно получилось, что в афише - как на подбор: только взрослые профессиональные проекты.",
-    "image": "/images/events/1901db1af2eda04065dbe4825ad0ca3e.jpg",
+    "venue": "Рок-н-рольщики (Симферополь)",
+    "price": "бесплатно",
+    "description": "Музыкальная ирония, а также мировые и русские рок-поп хиты в полном живом звучании группы «САБ».",
+    "image": null,
     "images": null,
-    "source_channel": "clubjam",
+    "source_channel": "rocknroll_82",
     "source_city": "Симферополь",
-    "post_date": "2026-12-07T08:27:37+00:00",
-    "source_url": "https://t.me/clubjam/1216",
-    "id": "c90602a8",
-    "genre": "поп",
+    "post_date": "2026-12-08T19:22:10+00:00",
+    "source_url": "https://t.me/rocknroll_82/1272",
+    "id": "affadef9",
+    "genre": "поп-рок",
     "needs_review": true,
     "review_reasons": [
-      "нет времени",
-      "нет цены"
+      "нет постера",
+      "разные исполнители на одной площадке в одно время: Евгений Громов (id aed9b06f)"
     ]
   },
   {
-    "date": "2026-12-12",
-    "time": "19:00",
-    "artist": "Антон Калиниченко, Диксиленд «Таврида Band»",
+    "date": "2026-12-13",
+    "time": "16:00",
+    "artist": "Любовь Фатеева, дуэт Donna Cello: Ирина Романова",
     "event_type": "концерт",
-    "venue": "Арт-кафе «Снежинка»",
-    "price": "800–1 000 ₽",
-    "description": "Концерт-вечеринка в атмосфере джазового Нового Орлеана. Диксиленд «Таврида Band» и специальный гость Антон Калиниченко представят джазовые стандарты, музыкальные фантазии, латиноамериканские ритмы и праздничные мелодии в задорных аранжировках.",
-    "image": "/images/events/be76fda03177596c0a5b75133dd4a001.jpg",
+    "venue": "с. Родниковое",
+    "price": "Взрослый: 1500₽, детский: 900₽",
+    "description": "Уникальный музыкальный вечер под сводами древнейшей пещеры Крыма, где в обрамлении сталактитов и сталагмитов прозвучат любимые мелодии, мелодии из кинофильмов: Вечная Любовь, Вальс из к/ф «Мой ласковый и нежный зверь», Игра престолов и, конечно, новогодние композиции.",
+    "image": "/images/events/f32092ab1ca277b4bce2e48e205a0883.jpg",
     "images": null,
-    "source_channel": "artcafesnezhinka",
-    "source_city": "Севастополь",
-    "post_date": "2026-12-07T10:17:33+00:00",
-    "source_url": "https://t.me/artcafesnezhinka/2236",
-    "id": "d0f61905",
-    "genre": "джаз",
+    "source_channel": "afisha_crimea",
+    "source_city": "Крым",
+    "post_date": "2026-12-08T17:04:45+00:00",
+    "source_url": "https://t.me/afisha_crimea/9288",
+    "id": "bc94a40e",
+    "genre": "классика",
     "needs_review": false,
     "review_reasons": []
   },

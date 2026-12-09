@@ -16,11 +16,11 @@
 <!-- /Yandex.Metrika counter -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Любовь Фатеева — концерты в Крыму, Севастополь · Местов.Нет</title>
-  <meta name="description" content="Расписание концертов Любовь Фатеева в Крыму (Севастополь). 0 ближайших событий.">
+  <title>Любовь Фатеева — концерты в Крыму, Севастополь, Крым · Местов.Нет</title>
+  <meta name="description" content="Расписание концертов Любовь Фатеева в Крыму (Севастополь, Крым). 1 ближайших событий.">
   <link rel="canonical" href="https://mestov.net/artist/lyubov-fateeva">
-  <meta property="og:title" content="Любовь Фатеева — концерты в Крыму, Севастополь · Местов.Нет">
-  <meta property="og:description" content="Расписание концертов Любовь Фатеева в Крыму (Севастополь). 0 ближайших событий.">
+  <meta property="og:title" content="Любовь Фатеева — концерты в Крыму, Севастополь, Крым · Местов.Нет">
+  <meta property="og:description" content="Расписание концертов Любовь Фатеева в Крыму (Севастополь, Крым). 1 ближайших событий.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -29,6 +29,26 @@
     {
       "@type": "MusicGroup",
       "name": "Любовь Фатеева"
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "Любовь Фатеева",
+      "startDate": "2026-12-13T16:00:00+03:00",
+      "performer": {
+        "@type": "MusicGroup",
+        "name": "Любовь Фатеева"
+      },
+      "location": {
+        "@type": "MusicVenue",
+        "name": "с. Родниковое",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Крым",
+          "addressCountry": "RU"
+        }
+      },
+      "description": "Уникальный музыкальный вечер под сводами древнейшей пещеры Крыма, где в обрамлении сталактитов и сталагмитов прозвучат любимые мелодии, мелодии из кинофильмов: Вечная Любовь, Вальс из к/ф «Мой ласковый и нежный зверь», Игра престолов и, конечно, новогодние композиции.",
+      "image": "/images/events/f32092ab1ca277b4bce2e48e205a0883.jpg"
     }
   ]
 }
@@ -1000,7 +1020,7 @@ footer {
     </div>
     <h1 class="genre-hero-title">Любовь Фатеева</h1>
 <p class="venue-description">Виолончелистка с программами мировых хитов и авторских аранжировок. В афише — камерные вечера, включая «Романтика. Вечер. Виолончель» в ресторане «У Чёрного моря».</p>
-<div class="venue-address-block"><span class="venue-hero-address">Играет: Севастополь</span></div>
+<div class="venue-address-block"><span class="venue-hero-address">Играет: Севастополь, Крым</span></div>
   </div>
 <div class="genre-hero-meta" id="upcoming-count"></div>
 </div>

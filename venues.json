@@ -29,6 +29,20 @@
     "lon": 33.522078
   },
   {
+    "slug": "rok-n-rolschiki-simferopol",
+    "name": "Рок-н-рольщики (Симферополь)",
+    "city": "Симферополь",
+    "address": "",
+    "event_count": 50,
+    "aliases": [
+      "Рок-н-рольщики (Симферополь)"
+    ],
+    "description": "Рок, акустика и трибьюты в камерном барном формате. Здесь играют песни «Короля и Шута» и «Сектора Газа», выступают «Домино», «Кальвадос», Игорь Симдянкин и Максим Шеремет. Кроме живой музыки — дегустации домашних настоек, музыкальное лото и караоке с ведущим.",
+    "desc_baseline_count": 34,
+    "lat": 44.951251,
+    "lon": 34.098202
+  },
+  {
     "slug": "rok-n-rolschiki-sevastopol",
     "name": "Рок-н-рольщики (Севастополь)",
     "city": "Севастополь",
@@ -41,20 +55,6 @@
     "desc_baseline_count": 44,
     "lat": 44.614484,
     "lon": 33.525136
-  },
-  {
-    "slug": "rok-n-rolschiki-simferopol",
-    "name": "Рок-н-рольщики (Симферополь)",
-    "city": "Симферополь",
-    "address": "",
-    "event_count": 49,
-    "aliases": [
-      "Рок-н-рольщики (Симферополь)"
-    ],
-    "description": "Рок, акустика и трибьюты в камерном барном формате. Здесь играют песни «Короля и Шута» и «Сектора Газа», выступают «Домино», «Кальвадос», Игорь Симдянкин и Максим Шеремет. Кроме живой музыки — дегустации домашних настоек, музыкальное лото и караоке с ведущим.",
-    "desc_baseline_count": 34,
-    "lat": 44.951251,
-    "lon": 34.098202
   },
   {
     "slug": "restoran-u-chernogo-morya",
@@ -1384,6 +1384,20 @@
     "event_count": 2,
     "aliases": [
       "Музыкальное училище им. Чайковского"
+    ],
+    "description": null,
+    "desc_baseline_count": 0,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "slug": "s-rodnikovoe",
+    "name": "с. Родниковое",
+    "city": "Крым",
+    "address": "",
+    "event_count": 2,
+    "aliases": [
+      "с. Родниковое"
     ],
     "description": null,
     "desc_baseline_count": 0,
@@ -2883,20 +2897,6 @@
     "event_count": 1,
     "aliases": [
       "п. Научный"
-    ],
-    "description": null,
-    "desc_baseline_count": 0,
-    "lat": null,
-    "lon": null
-  },
-  {
-    "slug": "s-rodnikovoe",
-    "name": "с. Родниковое",
-    "city": "Крым",
-    "address": "",
-    "event_count": 1,
-    "aliases": [
-      "с. Родниковое"
     ],
     "description": null,
     "desc_baseline_count": 0,
