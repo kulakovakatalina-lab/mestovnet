@@ -1020,7 +1020,7 @@ footer {
 </footer>
 
 <script>
-const ARTIST_ALIASES = ["Группа «Тень Клоуна»", "Группа «Тень Клоуна»"];
+const ARTIST_ALIASES = ["Группа «Тень Клоуна»", "Тень клоуна", "Группа «Тень Клоуна»"];
 const ARTIST_ALIAS_SET = new Set(ARTIST_ALIASES);
 
 const GENRE_MAP = {

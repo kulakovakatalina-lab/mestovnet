@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Алим Куртмеметов — концерты в Крыму, Севастополь, Ялта · Местов.Нет</title>
-  <meta name="description" content="Расписание концертов Алим Куртмеметов в Крыму (Севастополь, Ялта). 0 ближайших событий.">
+  <meta name="description" content="Расписание концертов Алим Куртмеметов в Крыму (Севастополь, Ялта). 1 ближайших событий.">
   <link rel="canonical" href="https://mestov.net/artist/alim-kurtmemetov">
   <meta property="og:title" content="Алим Куртмеметов — концерты в Крыму, Севастополь, Ялта · Местов.Нет">
-  <meta property="og:description" content="Расписание концертов Алим Куртмеметов в Крыму (Севастополь, Ялта). 0 ближайших событий.">
+  <meta property="og:description" content="Расписание концертов Алим Куртмеметов в Крыму (Севастополь, Ялта). 1 ближайших событий.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -29,6 +29,26 @@
     {
       "@type": "MusicGroup",
       "name": "Алим Куртмеметов"
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "Алим Куртмеметов",
+      "startDate": "2026-12-12T18:00:00+03:00",
+      "performer": {
+        "@type": "MusicGroup",
+        "name": "Алим Куртмеметов"
+      },
+      "location": {
+        "@type": "MusicVenue",
+        "name": "Егоровский зал легендарной Массандры",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Ялта",
+          "addressCountry": "RU"
+        }
+      },
+      "description": "Золотая классика джаза, мировые хиты и песни, на которых мы выросли. Музыка Frank Sinatra, Elton John, Андрея Губина, Леонида Агутина, Алексея Чумакова и других известных исполнителей прозвучит в новом джазовом прочтении.",
+      "image": "/images/events/220f08bc036a3de5ed7249405cda5617.jpg"
     }
   ]
 }

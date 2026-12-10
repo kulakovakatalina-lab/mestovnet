@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Группа «Домино» — концерты в Крыму, Севастополь, Симферополь · Местов.Нет</title>
-  <meta name="description" content="Расписание концертов Группа «Домино» в Крыму (Севастополь, Симферополь). 1 ближайших событий.">
+  <meta name="description" content="Расписание концертов Группа «Домино» в Крыму (Севастополь, Симферополь). 2 ближайших событий.">
   <link rel="canonical" href="https://mestov.net/artist/domino">
   <meta property="og:title" content="Группа «Домино» — концерты в Крыму, Севастополь, Симферополь · Местов.Нет">
-  <meta property="og:description" content="Расписание концертов Группа «Домино» в Крыму (Севастополь, Симферополь). 1 ближайших событий.">
+  <meta property="og:description" content="Расписание концертов Группа «Домино» в Крыму (Севастополь, Симферополь). 2 ближайших событий.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -29,6 +29,25 @@
     {
       "@type": "MusicGroup",
       "name": "Группа «Домино»"
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "Группа «Домино»",
+      "startDate": "2026-12-13T19:00:00+03:00",
+      "performer": {
+        "@type": "MusicGroup",
+        "name": "Группа «Домино»"
+      },
+      "location": {
+        "@type": "MusicVenue",
+        "name": "Рок-н-рольщики (Севастополь)",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Севастополь",
+          "addressCountry": "RU"
+        }
+      },
+      "description": "Русскоязычные рок-поп хиты и любимая танцевальная музыка от группы «Домино». Не акустика."
     },
     {
       "@type": "MusicEvent",

@@ -17,42 +17,6 @@
     ]
   },
   {
-    "id": "dcb3bf11",
-    "date": "2026-12-12",
-    "time": null,
-    "artist": "трио «А3», ENWAY, Алим Куртмеметов, трио «АЗ»",
-    "venue": "Массандра",
-    "source_city": "Ялта",
-    "price": null,
-    "genre": "джаз",
-    "event_type": "концерт",
-    "description": "Джазовая классика и популярные композиции разных лет. От известных джазовых мелодий до песен Sting, Elton John, Леонида Агутина, Алексея Чумакова и других исполнителей.",
-    "image": "/images/events/aee0f463abd7989d52021478ec26b585.jpg",
-    "source_url": "https://vk.com/wall-214055536_2498",
-    "reasons": [
-      "нет времени",
-      "нет цены"
-    ]
-  },
-  {
-    "id": "182c7ffd",
-    "date": "2026-12-25",
-    "time": null,
-    "artist": "Анна Шакель, трио «АЗ»",
-    "venue": "джаз-клуб «Ирей»",
-    "source_city": "Севастополь",
-    "price": null,
-    "genre": "поп",
-    "event_type": "концерт",
-    "description": "Концерт с участием Анны Шакель и трио «АЗ».",
-    "image": "/images/events/7d187bbfedf7bc92036f89745115a7c9.jpg",
-    "source_url": "https://t.me/sevastopol_jazz/1346",
-    "reasons": [
-      "нет времени",
-      "нет цены"
-    ]
-  },
-  {
     "id": "fb4d7336",
     "date": "2026-12-13",
     "time": null,
@@ -71,6 +35,24 @@
     ]
   },
   {
+    "id": "affadef9",
+    "date": "2026-12-13",
+    "time": "21:00",
+    "artist": "Группа «САБ»",
+    "venue": "Рок-н-рольщики (Симферополь)",
+    "source_city": "Симферополь",
+    "price": "бесплатно",
+    "genre": "поп-рок",
+    "event_type": "концерт",
+    "description": "Музыкальная ирония, а также мировые и русские рок-поп хиты в полном живом звучании группы «САБ».",
+    "image": null,
+    "source_url": "https://t.me/rocknroll_82/1272",
+    "reasons": [
+      "нет постера",
+      "разные исполнители на одной площадке в одно время: Евгений Громов (id aed9b06f)"
+    ]
+  },
+  {
     "id": "d3082b62",
     "date": "2026-12-18",
     "time": "19:00",
@@ -81,7 +63,7 @@
     "genre": "поп",
     "event_type": "концерт",
     "description": "Оркестр в сиянии свечей «Атмосфера» в Дворец культуры профсоюзов, Симферополь.",
-    "image": "/images/events/e5c92defa997a12f139a4a539d403f8d.jpg",
+    "image": "/images/events/641d8163104a2bf442ebeeafa6832145.jpg",
     "source_url": "https://afisha.yandex.ru/simferopol/concert/atmosfera-shou-estetika-zhivoi-muzyki",
     "reasons": [
       "разные исполнители на одной площадке в одно время: «Атмосфера»: великие хиты. Оркестр в сиянии свечей (id d6712809)"
@@ -105,21 +87,38 @@
     ]
   },
   {
-    "id": "affadef9",
-    "date": "2026-12-13",
-    "time": "21:00",
-    "artist": "Группа «САБ»",
+    "id": "e71ae32a",
+    "date": "2026-12-10",
+    "time": null,
+    "artist": "Тень клоуна",
     "venue": "Рок-н-рольщики (Симферополь)",
     "source_city": "Симферополь",
-    "price": "бесплатно",
-    "genre": "поп-рок",
+    "price": null,
+    "genre": "поп",
     "event_type": "концерт",
-    "description": "Музыкальная ирония, а также мировые и русские рок-поп хиты в полном живом звучании группы «САБ».",
-    "image": null,
-    "source_url": "https://t.me/rocknroll_82/1272",
+    "description": "Концерт группы «Тень клоуна»",
+    "image": "/images/events/da012d30d1a113a15f10ea93d41c0649.jpg",
+    "source_url": "https://t.me/rocknroll_82/1283",
     "reasons": [
-      "нет постера",
-      "разные исполнители на одной площадке в одно время: Евгений Громов (id aed9b06f)"
+      "нет времени",
+      "нет цены"
+    ]
+  },
+  {
+    "id": "8bfbfae8",
+    "date": "2026-12-13",
+    "time": null,
+    "artist": "детская вокальная студия '9 планета'",
+    "venue": "Бахчисарайский районный дом культуры",
+    "source_city": "Бахчисарай",
+    "price": "бесплатно",
+    "genre": null,
+    "event_type": "творческий вечер",
+    "description": "Творческий вечер детской вокальной студии '9 планета'.",
+    "image": "/images/events/bb826c2bae2819244dff57bcb494cbe7.jpg",
+    "source_url": "https://vk.com/wall-210355908_1486",
+    "reasons": [
+      "нет времени"
     ]
   }
 ]

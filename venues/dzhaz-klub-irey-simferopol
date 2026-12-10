@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Джаз-клуб «Ирей» — афиша в Симферополе · Местов.Нет</title>
-  <meta name="description" content="Концерты и живая музыка в Джаз-клуб «Ирей», в Симферополе. 0 ближайших событий. Расписание и билеты.">
+  <meta name="description" content="Концерты и живая музыка в Джаз-клуб «Ирей», в Симферополе. 1 ближайших событий. Расписание и билеты.">
   <link rel="canonical" href="https://mestov.net/venues/dzhaz-klub-irey-simferopol">
   <meta property="og:title" content="Джаз-клуб «Ирей» — афиша в Симферополе · Местов.Нет">
-  <meta property="og:description" content="Концерты и живая музыка в Джаз-клуб «Ирей», в Симферополе. 0 ближайших событий. Расписание и билеты.">
+  <meta property="og:description" content="Концерты и живая музыка в Джаз-клуб «Ирей», в Симферополе. 1 ближайших событий. Расписание и билеты.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -34,6 +34,21 @@
         "addressLocality": "Симферополь",
         "addressCountry": "RU"
       }
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "Анна Шакель, трио «АЗ»",
+      "startDate": "2026-12-25",
+      "location": {
+        "@type": "MusicVenue",
+        "name": "Джаз-клуб «Ирей»"
+      },
+      "description": "Джазовая классика и популярные композиции разных лет.",
+      "performer": {
+        "@type": "MusicGroup",
+        "name": "Анна Шакель, трио «АЗ»"
+      },
+      "image": "/images/events/1463084d9f0f405af290a79fbd47fa45.jpg"
     }
   ]
 }
@@ -1076,7 +1091,7 @@ footer {
 
 
 <script>
-const VENUE_ALIASES = ["Джаз-клуб «Ирей»", "джаз-клуб «Ирей»", "Джаз-клуб «Ирей»"];
+const VENUE_ALIASES = ["Джаз-клуб «Ирей»", "Джаз-клуб «Ирей»"];
 
 const GENRE_MAP = {
   'джаз':'jazz','рок':'rock','русский рок':'rock','панк-рок':'rock',
