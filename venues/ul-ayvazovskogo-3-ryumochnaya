@@ -16,11 +16,11 @@
 <!-- /Yandex.Metrika counter -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Симферополь, «Чистые пруды» — афиша в Симферополе · Местов.Нет</title>
-  <meta name="description" content="Концерты и живая музыка в Симферополь, «Чистые пруды», в Симферополе. 1 ближайших событий. Расписание и билеты.">
-  <link rel="canonical" href="https://mestov.net/venues/simferopol-chistye-prudy">
-  <meta property="og:title" content="Симферополь, «Чистые пруды» — афиша в Симферополе · Местов.Нет">
-  <meta property="og:description" content="Концерты и живая музыка в Симферополь, «Чистые пруды», в Симферополе. 1 ближайших событий. Расписание и билеты.">
+  <title>ул. Айвазовского, 3, Рюмочная — афиша в Севастополе · Местов.Нет</title>
+  <meta name="description" content="Концерты и живая музыка в ул. Айвазовского, 3, Рюмочная, в Севастополе. 1 ближайших событий. Расписание и билеты.">
+  <link rel="canonical" href="https://mestov.net/venues/ul-ayvazovskogo-3-ryumochnaya">
+  <meta property="og:title" content="ул. Айвазовского, 3, Рюмочная — афиша в Севастополе · Местов.Нет">
+  <meta property="og:description" content="Концерты и живая музыка в ул. Айвазовского, 3, Рюмочная, в Севастополе. 1 ближайших событий. Расписание и билеты.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -28,34 +28,33 @@
   "@graph": [
     {
       "@type": "MusicVenue",
-      "name": "Симферополь, «Чистые пруды»",
+      "name": "ул. Айвазовского, 3, Рюмочная",
       "address": {
         "@type": "PostalAddress",
-        "addressLocality": "Симферополь",
-        "addressCountry": "RU",
-        "streetAddress": "Киевская, 80"
+        "addressLocality": "Севастополь",
+        "addressCountry": "RU"
       }
     },
     {
       "@type": "MusicEvent",
-      "name": "Крымский камерный оркестр «Новая гармония»",
-      "startDate": "2026-12-13T18:00:00+03:00",
+      "name": "ЛУИЗА",
+      "startDate": "2026-12-12T19:00:00+03:00",
       "location": {
         "@type": "MusicVenue",
-        "name": "Симферополь, «Чистые пруды»"
+        "name": "ул. Айвазовского, 3, Рюмочная"
       },
-      "description": "«Музыкальные вечера в Чистых прудах» — это не просто концерт, это встреча с прекрасным в самой уютной обстановке: мерцание свечей и мягкий свет, живая музыка в виртуозном исполнении, ожидание новогоднего чуда и волшебства.",
+      "description": "Концерт «МУЗЫКА ТРЁХ»: ЛУИЗА – вокал, гитара; Артём Нефеденков – бас-гитара; Кирилл Лирик – барабаны, клавишные.",
       "performer": {
         "@type": "MusicGroup",
-        "name": "Крымский камерный оркестр «Новая гармония»"
+        "name": "ЛУИЗА"
       },
-      "image": "/images/events/dafc510a7f9d32ba0b3b4dbef1c3bef5.jpg"
+      "image": "/images/events/e74f05691c7c01ae72e173f25fecd498.jpg"
     }
   ]
 }
 </script>
   <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Местов.Нет", "item": "https://mestov.net/"}, {"@type": "ListItem", "position": 2, "name": "Симферополь", "item": "https://mestov.net/cities/simferopol.html"}, {"@type": "ListItem", "position": 3, "name": "Симферополь, «Чистые пруды»"}]}
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Местов.Нет", "item": "https://mestov.net/"}, {"@type": "ListItem", "position": 2, "name": "Севастополь", "item": "https://mestov.net/cities/sevastopol.html"}, {"@type": "ListItem", "position": 3, "name": "ул. Айвазовского, 3, Рюмочная"}]}
 </script>
   <style>
 
@@ -1064,10 +1063,10 @@ footer {
   <div class="genre-hero-info">
     <div class="genre-hero-eyebrow">
       <a href="/">Местов.Нет</a>
-      · <a href="/cities/simferopol.html">Симферополь</a>
+      · <a href="/cities/sevastopol.html">Севастополь</a>
     </div>
-    <h1 class="genre-hero-title">Симферополь, «Чистые пруды»</h1>
-<div class="venue-address-block"><span class="venue-hero-address">Киевская, 80, Симферополь</span></div>
+    <h1 class="genre-hero-title">ул. Айвазовского, 3, Рюмочная</h1>
+
 
   </div>
 <div class="genre-hero-meta" id="upcoming-count"></div>
@@ -1092,7 +1091,7 @@ footer {
 
 
 <script>
-const VENUE_ALIASES = ["Симферополь, «Чистые пруды» (Киевская, 80)", "Симферополь, «Чистые пруды»"];
+const VENUE_ALIASES = ["ул. Айвазовского, 3, Рюмочная", "ул. Айвазовского, 3, Рюмочная"];
 
 const GENRE_MAP = {
   'джаз':'jazz','рок':'rock','русский рок':'rock','панк-рок':'rock',

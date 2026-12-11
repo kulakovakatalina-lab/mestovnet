@@ -40,15 +40,14 @@
       },
       "location": {
         "@type": "MusicVenue",
-        "name": "Феодосия",
+        "name": "Музей Марины и Анастасии Цветаевых",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Феодосия",
           "addressCountry": "RU"
         }
       },
-      "description": "концерт 'Радиогорки' (Гоша Солнцев, Анна Степанова)",
-      "image": "/images/events/0d2752176f8a40e34955854ecffc8ea8.jpg"
+      "description": "Концерт 'Радиогорки' (Гоша Солнцев, Анна Степанова)."
     },
     {
       "@type": "MusicEvent",
@@ -60,14 +59,15 @@
       },
       "location": {
         "@type": "MusicVenue",
-        "name": "Музей Марины и Анастасии Цветаевых",
+        "name": "Феодосия",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Феодосия",
           "addressCountry": "RU"
         }
       },
-      "description": "Концерт 'Радиогорки' (Гоша Солнцев, Анна Степанова)."
+      "description": "Концерт «Радиогорки»",
+      "image": "/images/events/99d6361d3f392f10a56b641697a170d5.jpg"
     }
   ]
 }

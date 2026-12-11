@@ -33,7 +33,7 @@
     "name": "Рок-н-рольщики (Симферополь)",
     "city": "Симферополь",
     "address": "",
-    "event_count": 51,
+    "event_count": 52,
     "aliases": [
       "Рок-н-рольщики (Симферополь)"
     ],
@@ -318,6 +318,22 @@
     "lon": 34.162337
   },
   {
+    "slug": "krymskaya-astrofizicheskaya-observatoriya",
+    "name": "Крымская астрофизическая обсерватория",
+    "city": "Научный",
+    "address": "ул. Научная, 46, п. Научный, Бахчисарайский р-н",
+    "event_count": 9,
+    "aliases": [
+      "Астрофизическая обсерватория РАН (Научный)",
+      "Крымская астрофизическая обсерватория",
+      "Телескоп Zeiss-48, ул. Научная, 46, п. Научный, Бахчисарайский р-н"
+    ],
+    "description": "Крымская астрофизическая обсерватория РАН близ посёлка Научный, открыта для экскурсий и наблюдений. Под куполом старейшего телескопа обсерватории (рефлектор Zeiss-48) проходят концерты: скрипач-виртуоз Матвей Блюмин и иммерсивные концерты-погружения «Космос внутри» Андрея Ясинского — фортепиано, можжевеловые флейты и электроника под звёздным небом.",
+    "desc_baseline_count": 3,
+    "lat": 44.726326,
+    "lon": 34.015381
+  },
+  {
     "slug": "centrum",
     "name": "Centrum",
     "city": "Симферополь",
@@ -363,22 +379,6 @@
     "desc_baseline_count": 7,
     "lat": 44.614062,
     "lon": 33.525728
-  },
-  {
-    "slug": "krymskaya-astrofizicheskaya-observatoriya",
-    "name": "Крымская астрофизическая обсерватория",
-    "city": "Научный",
-    "address": "ул. Научная, 46, п. Научный, Бахчисарайский р-н",
-    "event_count": 7,
-    "aliases": [
-      "Астрофизическая обсерватория РАН (Научный)",
-      "Крымская астрофизическая обсерватория",
-      "Телескоп Zeiss-48, ул. Научная, 46, п. Научный, Бахчисарайский р-н"
-    ],
-    "description": "Крымская астрофизическая обсерватория РАН близ посёлка Научный, открыта для экскурсий и наблюдений. Под куполом старейшего телескопа обсерватории (рефлектор Zeiss-48) проходят концерты: скрипач-виртуоз Матвей Блюмин и иммерсивные концерты-погружения «Космос внутри» Андрея Ясинского — фортепиано, можжевеловые флейты и электроника под звёздным небом.",
-    "desc_baseline_count": 3,
-    "lat": 44.726326,
-    "lon": 34.015381
   },
   {
     "slug": "krymskiy-muzykalnyy-teatr",
@@ -2973,34 +2973,6 @@
     "lon": null
   },
   {
-    "slug": "egorovskiy-zal-legendarnoy-massandry",
-    "name": "Егоровский зал легендарной Массандры",
-    "city": "Ялта",
-    "address": "",
-    "event_count": 1,
-    "aliases": [
-      "Егоровский зал легендарной Массандры"
-    ],
-    "description": null,
-    "desc_baseline_count": 0,
-    "lat": null,
-    "lon": null
-  },
-  {
-    "slug": "ryumochnaya",
-    "name": "Рюмочная",
-    "city": "Севастополь",
-    "address": "",
-    "event_count": 1,
-    "aliases": [
-      "Рюмочная"
-    ],
-    "description": null,
-    "desc_baseline_count": 0,
-    "lat": null,
-    "lon": null
-  },
-  {
     "slug": "dana-tsentr-s-sokolinoe",
     "name": "Дана Центр, с. Соколиное",
     "city": "Севастополь",
@@ -3071,20 +3043,6 @@
     "lon": null
   },
   {
-    "slug": "kontsertnyy-zal-krao-nauchnyy",
-    "name": "Концертный зал КРаО (Научный)",
-    "city": "Симферополь",
-    "address": "",
-    "event_count": 1,
-    "aliases": [
-      "Концертный зал КРаО (Научный)"
-    ],
-    "description": null,
-    "desc_baseline_count": 0,
-    "lat": null,
-    "lon": null
-  },
-  {
     "slug": "simferopol-chistye-prudy",
     "name": "Симферополь, «Чистые пруды»",
     "city": "Симферополь",
@@ -3092,6 +3050,48 @@
     "event_count": 1,
     "aliases": [
       "Симферополь, «Чистые пруды» (Киевская, 80)"
+    ],
+    "description": null,
+    "desc_baseline_count": 0,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "slug": "egorovskiy-zal-legendarnoy-massandry",
+    "name": "Егоровский зал легендарной Массандры",
+    "city": "Ялта",
+    "address": "",
+    "event_count": 1,
+    "aliases": [
+      "Егоровский зал легендарной Массандры"
+    ],
+    "description": null,
+    "desc_baseline_count": 0,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "slug": "ul-ayvazovskogo-3-ryumochnaya",
+    "name": "ул. Айвазовского, 3, Рюмочная",
+    "city": "Севастополь",
+    "address": "",
+    "event_count": 1,
+    "aliases": [
+      "ул. Айвазовского, 3, Рюмочная"
+    ],
+    "description": null,
+    "desc_baseline_count": 0,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "slug": "kontsertnyy-zal-krao-nauchnyy",
+    "name": "Концертный зал КРаО (Научный)",
+    "city": "Симферополь",
+    "address": "",
+    "event_count": 1,
+    "aliases": [
+      "Концертный зал КРаО (Научный)"
     ],
     "description": null,
     "desc_baseline_count": 0,

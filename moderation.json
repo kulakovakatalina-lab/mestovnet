@@ -1,5 +1,22 @@
 [
   {
+    "id": "af1e9144",
+    "date": "2026-12-13",
+    "time": "18:00",
+    "artist": "Через музыку к свету",
+    "venue": "Чистые пруды",
+    "source_city": "Симферополь",
+    "price": "от 900 ₽",
+    "genre": "классика",
+    "event_type": "концерт",
+    "description": "Впервые новый проект Дениса Карлова — Музыкальные вечера в «Чистых прудах».\n\nКонцерт камерного оркестра «Новая гармония» с программой «Через музыку к свету».\n\nКонцерт камерного оркестра «Новая гармония» под руководством стипендиата Правительства России, лауреата Государственной премии, Заслуженного деятеля Республики Крым — Дениса Карлова.",
+    "image": "/images/events/bd01a0cb982f30cf92d57c6b18386f58.jpg",
+    "source_url": "https://afisha.yandex.ru/simferopol/concert/cherez-muzyku-k-svetu-2025?source=selection-events&rubricCode=concert&refererSelection=main_page_landing&refererSurface=selection",
+    "reasons": [
+      "разные исполнители на одной площадке в одно время: Крымский камерный оркестр «Новая гармония» (id fcf0bd58)"
+    ]
+  },
+  {
     "id": "aed9b06f",
     "date": "2026-12-13",
     "time": "21:00",
@@ -53,6 +70,41 @@
     ]
   },
   {
+    "id": "fcf0bd58",
+    "date": "2026-12-13",
+    "time": "18:00",
+    "artist": "Крымский камерный оркестр «Новая гармония»",
+    "venue": "Симферополь, «Чистые пруды» (Киевская, 80)",
+    "source_city": "Симферополь",
+    "price": null,
+    "genre": "классика",
+    "event_type": "концерт",
+    "description": "«Музыкальные вечера в Чистых прудах» — это не просто концерт, это встреча с прекрасным в самой уютной обстановке: мерцание свечей и мягкий свет, живая музыка в виртуозном исполнении, ожидание новогоднего чуда и волшебства.",
+    "image": "/images/events/dafc510a7f9d32ba0b3b4dbef1c3bef5.jpg",
+    "source_url": "https://t.me/afisha_crimea/9295",
+    "reasons": [
+      "нет цены",
+      "разные исполнители на одной площадке в одно время: Через музыку к свету (id af1e9144)"
+    ]
+  },
+  {
+    "id": "8bfbfae8",
+    "date": "2026-12-13",
+    "time": null,
+    "artist": "детская вокальная студия '9 планета'",
+    "venue": "Бахчисарайский районный дом культуры",
+    "source_city": "Бахчисарай",
+    "price": "бесплатно",
+    "genre": null,
+    "event_type": "творческий вечер",
+    "description": "Творческий вечер детской вокальной студии '9 планета'.",
+    "image": "/images/events/bb826c2bae2819244dff57bcb494cbe7.jpg",
+    "source_url": "https://vk.com/wall-210355908_1486",
+    "reasons": [
+      "нет времени"
+    ]
+  },
+  {
     "id": "d3082b62",
     "date": "2026-12-18",
     "time": "19:00",
@@ -63,7 +115,7 @@
     "genre": "поп",
     "event_type": "концерт",
     "description": "Оркестр в сиянии свечей «Атмосфера» в Дворец культуры профсоюзов, Симферополь.",
-    "image": "/images/events/641d8163104a2bf442ebeeafa6832145.jpg",
+    "image": "/images/events/e5c92defa997a12f139a4a539d403f8d.jpg",
     "source_url": "https://afisha.yandex.ru/simferopol/concert/atmosfera-shou-estetika-zhivoi-muzyki",
     "reasons": [
       "разные исполнители на одной площадке в одно время: «Атмосфера»: великие хиты. Оркестр в сиянии свечей (id d6712809)"
@@ -87,38 +139,39 @@
     ]
   },
   {
-    "id": "e71ae32a",
-    "date": "2026-12-10",
-    "time": null,
-    "artist": "Тень клоуна",
+    "id": "dc4289c8",
+    "date": "2026-12-11",
+    "time": "21:30",
+    "artist": "Игорь Симдянкин",
     "venue": "Рок-н-рольщики (Симферополь)",
     "source_city": "Симферополь",
     "price": null,
-    "genre": "поп",
-    "event_type": "концерт",
-    "description": "Концерт группы «Тень клоуна»",
-    "image": "/images/events/da012d30d1a113a15f10ea93d41c0649.jpg",
-    "source_url": "https://t.me/rocknroll_82/1283",
+    "genre": "рок",
+    "event_type": "трибьют",
+    "description": "Акустический трибьют группы 'Звери' в исполнении Игоря Симдянкина.",
+    "image": "/images/events/0c75bf785955b9df2436dd1a3fcfb145.jpg",
+    "source_url": "https://t.me/rocknroll_82/1295",
     "reasons": [
-      "нет времени",
-      "нет цены"
+      "нет цены",
+      "дубли мета-тегов: совпадают title и description"
     ]
   },
   {
-    "id": "8bfbfae8",
-    "date": "2026-12-13",
+    "id": "4c9b5b4e",
+    "date": "2026-12-27",
     "time": null,
-    "artist": "детская вокальная студия '9 планета'",
-    "venue": "Бахчисарайский районный дом культуры",
-    "source_city": "Бахчисарай",
-    "price": "бесплатно",
-    "genre": null,
-    "event_type": "творческий вечер",
-    "description": "Творческий вечер детской вокальной студии '9 планета'.",
-    "image": "/images/events/bb826c2bae2819244dff57bcb494cbe7.jpg",
-    "source_url": "https://vk.com/wall-210355908_1486",
+    "artist": "Трио «А3»",
+    "venue": "Крымская астрофизическая обсерватория",
+    "source_city": "Научный",
+    "price": null,
+    "genre": "джаз",
+    "event_type": "концерт",
+    "description": "Новогодний джаз при свечах.",
+    "image": "/images/events/220f08bc036a3de5ed7249405cda5617.jpg",
+    "source_url": "https://vk.com/wall-214055536_2501",
     "reasons": [
-      "нет времени"
+      "нет времени",
+      "нет цены"
     ]
   }
 ]

@@ -18131,8 +18131,10 @@
     "image": "/images/events/bd01a0cb982f30cf92d57c6b18386f58.jpg",
     "post_date": "2026-12-13",
     "source_status": "active",
-    "needs_review": false,
-    "review_reasons": []
+    "needs_review": true,
+    "review_reasons": [
+      "разные исполнители на одной площадке в одно время: Крымский камерный оркестр «Новая гармония» (id fcf0bd58)"
+    ]
   },
   {
     "date": "2026-11-13",
@@ -19302,7 +19304,7 @@
       "/images/events/60b6ed7ad4a1d950fb35de8a1cf1ad29.jpg"
     ],
     "image": "/images/events/60b6ed7ad4a1d950fb35de8a1cf1ad29.jpg",
-    "post_date": "2026-12-10T11:33:47.912479+00:00",
+    "post_date": "2026-12-11T12:18:05.304186+00:00",
     "auto_updated": true,
     "auto_updated_fields": [
       "description"
@@ -19505,16 +19507,17 @@
     "event_type": "трибьют",
     "venue": "Рок-н-рольщики (Симферополь)",
     "price": "бесплатно",
-    "description": "Большой акустический трибьют «Зверей» в честь 26-летия группы и 49-летия Ромы Зверя в исполнении Игоря Симдянкина.",
+    "description": "Большой акустический трибьют группы 'Звери' в исполнении Игоря Симдянкина.",
     "source_city": "Симферополь",
     "source_channel": "rocknroll_82",
     "genre": "рок",
     "source_url": "https://t.me/rocknroll_82/1272",
     "images": [
-      "/images/events/2a73334d6abc9d4b5a221453c6ca4301.jpg"
+      "/images/events/2a73334d6abc9d4b5a221453c6ca4301.jpg",
+      "/images/events/aa254f25a083d3a6badc4eabeb0b93fa.jpg"
     ],
     "image": "/images/events/2a73334d6abc9d4b5a221453c6ca4301.jpg",
-    "post_date": "2026-12-08T19:23:55+00:00",
+    "post_date": "2026-12-11T08:11:01+00:00",
     "source_status": "active",
     "needs_review": false,
     "review_reasons": []
@@ -19864,59 +19867,6 @@
     "moderation_status": "archived"
   },
   {
-    "id": "dcb3bf11",
-    "date": "2026-12-12",
-    "time": "18:00",
-    "artist": "ENWAY, Алим Куртмеметов, трио «АЗ», Джазовое трио «А3»",
-    "event_type": "концерт",
-    "venue": "Егоровский зал легендарной Массандры",
-    "price": null,
-    "description": "Золотая классика джаза, мировые хиты и песни, на которых мы выросли. Музыка Frank Sinatra, Elton John, Андрея Губина, Леонида Агутина, Алексея Чумакова и других известных исполнителей прозвучит в новом джазовом прочтении.",
-    "source_city": "Ялта",
-    "source_channel": "sevastopol_jazz",
-    "genre": "джаз",
-    "source_url": "https://vk.com/wall-214055536_2509",
-    "images": [
-      "/images/events/220f08bc036a3de5ed7249405cda5617.jpg",
-      "/images/events/aee0f463abd7989d52021478ec26b585.jpg"
-    ],
-    "image": "/images/events/220f08bc036a3de5ed7249405cda5617.jpg",
-    "post_date": "2026-12-10T10:00:12+00:00",
-    "source_status": "active",
-    "needs_review": false,
-    "review_reasons": [
-      "нет цены"
-    ],
-    "moderation_status": "approved"
-  },
-  {
-    "date": "2026-12-12",
-    "time": "19:00",
-    "artist": "ЛУИЗА",
-    "event_type": "концерт",
-    "venue": "Рюмочная",
-    "price": "500₽ с репостом, 650₽ без",
-    "description": "Концерт «МУЗЫКА ТРЁХ»: Луиза – вокал, гитара; Артём Нефеденков – бас-гитара; Кирилл Лирик – барабаны, клавишные.",
-    "image": "/images/events/e74f05691c7c01ae72e173f25fecd498.jpg",
-    "images": null,
-    "source_channel": "ryumo4naya_sevastopol",
-    "source_city": "Севастополь",
-    "post_date": "2026-11-28T08:34:40+00:00",
-    "source_url": "https://vk.com/wall-222133026_1341",
-    "id": "2c494bf9",
-    "source_status": "active",
-    "source_last_checked_at": "2026-12-04T11:49:10.126933+00:00",
-    "auto_updated": true,
-    "auto_updated_fields": [
-      "artist",
-      "genre"
-    ],
-    "genre": "поп",
-    "needs_review": false,
-    "review_reasons": [],
-    "moderation_status": "approved"
-  },
-  {
     "date": "2026-12-05",
     "time": "18:00",
     "artist": "Rechi, Infinity heart, Dumonica",
@@ -19987,25 +19937,6 @@
     "moderation_status": "archived"
   },
   {
-    "date": "2026-12-13",
-    "time": "16:00",
-    "artist": "Гоша Солнцев, Анна Степанова",
-    "event_type": "концерт",
-    "venue": "Феодосия",
-    "price": "бесплатно",
-    "description": "концерт 'Радиогорки' (Гоша Солнцев, Анна Степанова)",
-    "image": "/images/events/0d2752176f8a40e34955854ecffc8ea8.jpg",
-    "images": null,
-    "source_channel": "crimea_event",
-    "source_city": "Феодосия",
-    "post_date": "2026-12-04T06:14:07+00:00",
-    "source_url": "https://t.me/crimea_event/5718",
-    "id": "b5440607",
-    "genre": "поп",
-    "needs_review": false,
-    "review_reasons": []
-  },
-  {
     "date": "2026-12-06",
     "time": "16:20",
     "artist": "восточная перкуссия), Дживанмукта Кайвалйа (ней, дудук), Семён Добрый (персидский сантур, фрейм-драм",
@@ -20064,56 +19995,6 @@
     "moderation_status": "approved"
   },
   {
-    "date": "2027-01-05",
-    "time": "18:00",
-    "artist": "Аура шоу. Новогодняя сказка",
-    "venue": "Центр культуры и искусства",
-    "event_type": "концерт",
-    "price": "от 1 690 ₽",
-    "description": "Аура шоу. Новогодняя сказка в Центр культуры и искусства, Севастополь.",
-    "source_channel": "yandex_afisha",
-    "source_city": "Севастополь",
-    "post_date": "2027-01-05",
-    "image": "/images/events/a5716df71991eb2319775d6e11314fde.jpg",
-    "source_url": "https://afisha.yandex.ru/sevastopol/concert/aura-shou-novogodniaia-skazka",
-    "id": "1b289f8f",
-    "source_status": "active",
-    "source_last_checked_at": "2026-12-05T04:39:27.472440+00:00",
-    "auto_updated": true,
-    "auto_updated_fields": [
-      "genre"
-    ],
-    "genre": "поп",
-    "needs_review": false,
-    "review_reasons": [],
-    "moderation_status": "approved"
-  },
-  {
-    "date": "2027-02-19",
-    "time": "20:00",
-    "artist": "АнимациЯ",
-    "venue": "Boombox",
-    "event_type": "концерт",
-    "price": "от 2 200 ₽",
-    "description": "АнимациЯ в Boombox, Севастополь.",
-    "source_channel": "yandex_afisha",
-    "source_city": "Севастополь",
-    "post_date": "2027-02-19",
-    "image": "/images/events/c3f70126fe555850b3cbf337e1df170c.jpg",
-    "source_url": "https://afisha.yandex.ru/sevastopol/concert/animatsiya-elektrichestvo-tour",
-    "id": "3d50442e",
-    "source_status": "active",
-    "source_last_checked_at": "2026-12-05T04:39:27.472440+00:00",
-    "auto_updated": true,
-    "auto_updated_fields": [
-      "genre"
-    ],
-    "genre": "поп",
-    "needs_review": false,
-    "review_reasons": [],
-    "moderation_status": "approved"
-  },
-  {
     "date": "2026-12-13",
     "time": null,
     "artist": "Ансамбль «ХОРОШО»",
@@ -20141,11 +20022,11 @@
     "time": "19:00",
     "artist": "Симфония Гарри Поттера, Саундтреки волшебных миров",
     "event_type": "концерт",
-    "venue": "Дворец культуры профсоюзов",
-    "price": "от 2 590 ₽",
-    "description": "Симфония Гарри Поттера и саундтреки волшебных… в Дворец культуры профсоюзов, Симферополь.",
+    "venue": "ДК профсоюзов",
+    "price": "от 1790 ₽",
+    "description": "О концерте А если письмо из Хогвартса всё-таки существует — и однажды вечером оно приведёт вас не на вокзал, а в концертный зал?\r\nВ окружении тысячи мерцающих свечей прозвучат самые известные саундтреки из фильмов о Гарри Поттере. Симфонический оркестр проведёт вас по всей истории любимой киносаги: от первого письма, прибытия на платформу 9¾ до больших сражений, важных решений и финальной битвы.\r\nВы снова услышите музыку Хогвартса, почувствуете атмосферу святочного бала, вспомните полёты, заклинания, тайные коридоры и встречи с героями, которые стали близкими миллионам зрителей.\r\nСияние свечей, живой оркестр и знакомые до мурашек мелодии создадут пространство, где граница между реальностью и волшебным миром исчезает. Здесь не нужно ждать сову с письмом — достаточно прийти на концерт и позволить музыке открыть дверь в Хогвартс.\r\nНа один вечер оставьте привычный мир за дверями. Вас ждёт путешествие туда, где невозможное становится возможным.\r\nВ программе:\r\nМузыка из фильмов:\r\n● «Гарри Поттер и философский камень»;\r\n● «Гарри Поттер и тайная комната»;\r\n● «Гарри Поттер и узник Азкабана»;\r\n● «Гарри Поттер и Кубок огня»;\r\n● «Гарри Поттер и Орден Феникса»;\r\n● «Гарри Поттер и Принц-полукровка»;\r\n● «Гарри Поттер и Дары смерти: Часть 1»;\r\n● «Гарри Поттер и Дары смерти: Часть 2»;\r\nИ другие саундтреки из:\r\n● «Как приручить дракона»\r\n● «Хроники Нарнии»\r\n● «Властелин колец»\r\n● «Ходячий замок»\r\n● «Унесённые призраками»\r\n● «Фантастические твари и где они обитают»",
     "source_city": "Симферополь",
-    "source_channel": "yandex_afisha",
+    "source_channel": "afisha_ru",
     "genre": "классика",
     "source_url": "https://afisha.yandex.ru/simferopol/concert/simfoniia-garri-pottera-i-saundtreki-volshebnykh-mirov",
     "images": [
@@ -20153,7 +20034,7 @@
       "/images/events/43ca23fa5175649fc0e0949b691c6357.jpg"
     ],
     "image": "/images/events/bde5f78bbb2cb9a114eede4c0a42762d.jpg",
-    "post_date": "2026-12-11",
+    "post_date": "2026-12-11T12:18:05.303969+00:00",
     "auto_updated": true,
     "auto_updated_fields": [
       "artist",
@@ -20225,7 +20106,7 @@
     "source_url": "https://t.me/afisha_crimea/9269",
     "images": [
       "/images/events/67673b2a407cd3a0ee5036d66a4706d8.jpg",
-      "/images/events/f2d9d4dd4736187d167fa7a5a96a0854.jpg"
+      "/images/events/9767a77008aa4970d480422b130a41c9.jpg"
     ],
     "image": "/images/events/67673b2a407cd3a0ee5036d66a4706d8.jpg",
     "post_date": "2026-12-07T00:46:27+00:00",
@@ -20314,69 +20195,6 @@
     "review_reasons": []
   },
   {
-    "date": "2026-12-11",
-    "time": null,
-    "artist": "Энтропия, Минерва, Караруса",
-    "event_type": "концерт",
-    "venue": "Jam Club",
-    "price": null,
-    "description": "Особенно классный концерт. Как-то так удачно получилось, что в афише - как на подбор: только взрослые профессиональные проекты.",
-    "image": "/images/events/7e9aaa836a929ba38dd900687bddf22e.jpg",
-    "images": null,
-    "source_channel": "clubjam",
-    "source_city": "Симферополь",
-    "post_date": "2026-12-07T08:27:37+00:00",
-    "source_url": "https://t.me/clubjam/1216",
-    "id": "c90602a8",
-    "source_status": "active",
-    "source_last_checked_at": "2026-12-10T11:34:08.517399+00:00",
-    "auto_updated": true,
-    "auto_updated_fields": [
-      "genre"
-    ],
-    "genre": "поп",
-    "needs_review": false,
-    "review_reasons": [
-      "нет времени",
-      "нет цены"
-    ],
-    "moderation_status": "approved"
-  },
-  {
-    "id": "182c7ffd",
-    "date": "2026-12-25",
-    "time": null,
-    "artist": "Анна Шакель, трио «АЗ»",
-    "event_type": "концерт",
-    "venue": "Джаз-клуб «Ирей»",
-    "price": null,
-    "description": "Джазовая классика и популярные композиции разных лет.",
-    "source_city": "Севастополь",
-    "source_channel": "sevastopol_jazz",
-    "genre": "джаз",
-    "source_url": "https://t.me/sevastopol_jazz/1346",
-    "images": [
-      "/images/events/1463084d9f0f405af290a79fbd47fa45.jpg",
-      "/images/events/220f08bc036a3de5ed7249405cda5617.jpg"
-    ],
-    "image": "/images/events/1463084d9f0f405af290a79fbd47fa45.jpg",
-    "post_date": "2026-12-03T13:23:30+00:00",
-    "source_status": "active",
-    "source_last_checked_at": "2026-12-10T11:34:08.517399+00:00",
-    "auto_updated": true,
-    "auto_updated_fields": [
-      "venue",
-      "description",
-      "genre"
-    ],
-    "needs_review": false,
-    "review_reasons": [
-      "нет времени",
-      "нет цены"
-    ],
-    "moderation_status": "approved"
-  },
-  {
     "date": "2026-12-24",
     "time": "19:00",
     "artist": "Елена Голофеева (вокал), Виталий Какурин (фортепиано), Иван Сыч (саксофон), Юрий Тараненко (контрабас), Руслан Сейдалиев (ударные)",
@@ -20406,188 +20224,6 @@
     "moderation_status": "approved"
   },
   {
-    "date": "2026-12-12",
-    "time": "19:00",
-    "artist": "Антон Калиниченко, Диксиленд «Таврида Band»",
-    "event_type": "концерт",
-    "venue": "Арт-кафе «Снежинка»",
-    "price": "800–1 000 ₽",
-    "description": "Концерт-вечеринка в атмосфере джазового Нового Орлеана. Диксиленд «Таврида Band» и специальный гость Антон Калиниченко представят джазовые стандарты, музыкальные фантазии, латиноамериканские ритмы и праздничные мелодии в задорных аранжировках.",
-    "image": "/images/events/995b4768117995136457ce1b47dea806.jpg",
-    "images": null,
-    "source_channel": "artcafesnezhinka",
-    "source_city": "Севастополь",
-    "post_date": "2026-12-07T10:17:33+00:00",
-    "source_url": "https://t.me/artcafesnezhinka/2236",
-    "id": "d0f61905",
-    "source_status": "active",
-    "source_last_checked_at": "2026-12-10T11:34:08.517399+00:00",
-    "auto_updated": true,
-    "auto_updated_fields": [
-      "artist",
-      "genre"
-    ],
-    "genre": "джаз",
-    "needs_review": false,
-    "review_reasons": [],
-    "moderation_status": "approved"
-  },
-  {
-    "date": "2026-12-18",
-    "time": "19:00",
-    "artist": "Оркестр в сиянии свечей «Атмосфера»",
-    "venue": "Дворец культуры профсоюзов",
-    "event_type": "концерт",
-    "price": "от 3 100 ₽",
-    "description": "Оркестр в сиянии свечей «Атмосфера» в Дворец культуры профсоюзов, Симферополь.",
-    "source_channel": "yandex_afisha",
-    "source_city": "Симферополь",
-    "post_date": "2026-12-18",
-    "image": "/images/events/641d8163104a2bf442ebeeafa6832145.jpg",
-    "source_url": "https://afisha.yandex.ru/simferopol/concert/atmosfera-shou-estetika-zhivoi-muzyki",
-    "id": "d3082b62",
-    "source_status": "active",
-    "source_last_checked_at": "2026-12-10T11:34:08.517399+00:00",
-    "auto_updated": true,
-    "auto_updated_fields": [
-      "genre"
-    ],
-    "genre": "поп",
-    "needs_review": true,
-    "review_reasons": [
-      "разные исполнители на одной площадке в одно время: «Атмосфера»: великие хиты. Оркестр в сиянии свечей (id d6712809)"
-    ]
-  },
-  {
-    "date": "2026-12-18",
-    "time": "21:00",
-    "artist": "Атмосфера: Гарри Поттер. Оркестр в сиянии свечей",
-    "venue": "Дворец культуры профсоюзов",
-    "event_type": "концерт",
-    "price": "от 2 500 ₽",
-    "description": "Атмосфера: Гарри Поттер. Оркестр в сиянии свечей в Дворец культуры профсоюзов, Симферополь.",
-    "source_channel": "yandex_afisha",
-    "source_city": "Симферополь",
-    "post_date": "2026-12-18",
-    "image": "/images/events/da3d0a11c8f544b5e98b5756b871e7a7.jpg",
-    "source_url": "https://afisha.yandex.ru/simferopol/concert/atmosfera-garri-potter-orkestr-v-siianii-svechei",
-    "id": "e7dcc715",
-    "source_status": "active",
-    "source_last_checked_at": "2026-12-10T11:34:08.517399+00:00",
-    "auto_updated": true,
-    "auto_updated_fields": [
-      "artist",
-      "price",
-      "description",
-      "genre"
-    ],
-    "genre": "поп",
-    "needs_review": false,
-    "review_reasons": [],
-    "moderation_status": "approved"
-  },
-  {
-    "date": "2026-12-25",
-    "time": "19:00",
-    "artist": "Космос внутри. Симфо-рок на скрипках. Мировые хиты",
-    "venue": "Концертный зал КРаО (Научный)",
-    "event_type": "концерт",
-    "price": "от 1 700 ₽",
-    "description": "Космос внутри. Симфо-рок на скрипках. Мировые хиты в Концертный зал КРаО (Научный), Симферополь.",
-    "source_channel": "yandex_afisha",
-    "source_city": "Симферополь",
-    "post_date": "2026-12-25",
-    "image": "/images/events/2b43dbde947817b694841b47eef66ae1.jpg",
-    "source_url": "https://afisha.yandex.ru/simferopol/concert/kosmos-vnutri-simfo-rok-na-skripkakh-mirovye-khity",
-    "id": "68d8abd9",
-    "source_status": "active",
-    "source_last_checked_at": "2026-12-10T11:34:08.517399+00:00",
-    "auto_updated": true,
-    "auto_updated_fields": [
-      "artist",
-      "description",
-      "genre"
-    ],
-    "genre": "рок",
-    "needs_review": false,
-    "review_reasons": [],
-    "moderation_status": "approved"
-  },
-  {
-    "date": "2027-01-06",
-    "time": "18:00",
-    "artist": "Аура шоу. Новогодняя сказка",
-    "venue": "Музыкальное училище им. Чайковского",
-    "event_type": "концерт",
-    "price": "от 1 590 ₽",
-    "description": "Аура шоу. Новогодняя сказка в Музыкальное училище им. Чайковского, Симферополь.",
-    "source_channel": "yandex_afisha",
-    "source_city": "Симферополь",
-    "post_date": "2027-01-06",
-    "image": "/images/events/a5716df71991eb2319775d6e11314fde.jpg",
-    "source_url": "https://afisha.yandex.ru/simferopol/concert/aura-shou-novogodniaia-skazka",
-    "id": "c2e7c368",
-    "source_status": "active",
-    "source_last_checked_at": "2026-12-10T11:34:08.517399+00:00",
-    "auto_updated": true,
-    "auto_updated_fields": [
-      "genre"
-    ],
-    "genre": "поп",
-    "needs_review": false,
-    "review_reasons": [],
-    "moderation_status": "approved"
-  },
-  {
-    "date": "2026-12-18",
-    "time": "19:00",
-    "artist": "«Атмосфера»: великие хиты. Оркестр в сиянии свечей",
-    "venue": "ДК профсоюзов",
-    "event_type": "концерт",
-    "price": "от 3100 ₽",
-    "description": "О концерте «Атмосфера» — один из самых волнующих музыкальных вечеров сезона, где эстетика тысяч мерцающих свечей объединится с виртуозным исполнением живым оркестром мировых хитов разных эпох: от Баха и Вивальди до Ханса Циммера, Queen, Людовико Эйнауди, Adele и культовых саундтреков современности.\r\n\r\nЭто не академический концерт в привычном понимании. Это красивое оркестровое шоу, в котором музыка становится частью особенного момента. Пространство зала преображает тёплый блеск свечей, создавая эффект полного погружения, а за инструментами — настоящие маэстро, солисты оркестра.\r\n\r\nВ программе собраны произведения, которые давно стали частью нашей культурной ДНК: мелодии из любимых фильмов и сериалов, мировая классика, легендарные хиты, узнаваемые с первых нот.\r\n\r\n«Атмосфера» — идеальный повод для красивого выхода в свет: свидание, романтический сюрприз, подарок близкому человеку или встреча с друзьями.",
-    "source_channel": "afisha_ru",
-    "source_city": "Симферополь",
-    "post_date": "2026-12-10T11:33:47.912446+00:00",
-    "image": "/images/events/c79fe0dbf63babdd0c304d3ffd8aca5e.jpg",
-    "source_url": "https://www.afisha.ru/concert/atmosfera-velikie-hity-orkestr-v-siyanii-svechiy-6059542/",
-    "genre": "рок",
-    "id": "d6712809",
-    "source_status": "active",
-    "source_last_checked_at": "2026-12-10T11:34:08.517399+00:00",
-    "auto_updated": true,
-    "auto_updated_fields": [
-      "genre"
-    ],
-    "needs_review": true,
-    "review_reasons": [
-      "разные исполнители на одной площадке в одно время: Оркестр в сиянии свечей «Атмосфера» (id d3082b62)"
-    ]
-  },
-  {
-    "date": "2026-12-13",
-    "time": "19:00",
-    "artist": "группа «Домино»",
-    "event_type": "концерт",
-    "venue": "Рок-н-рольщики (Севастополь)",
-    "price": null,
-    "description": "Русскоязычные рок-поп хиты и любимая танцевальная музыка от группы «Домино». Не акустика.",
-    "image": null,
-    "images": null,
-    "source_channel": "rocknroll_92",
-    "source_city": "Севастополь",
-    "post_date": "2026-12-09T18:49:48+00:00",
-    "source_url": "https://t.me/rocknroll_92/8048",
-    "id": "05f05b43",
-    "genre": "поп-рок",
-    "needs_review": false,
-    "review_reasons": [
-      "нет цены",
-      "нет постера"
-    ],
-    "moderation_status": "approved"
-  },
-  {
     "date": "2026-12-10",
     "time": null,
     "artist": "Тень клоуна",
@@ -20612,11 +20248,12 @@
     "source_url": "https://t.me/rocknroll_82/1283",
     "id": "e71ae32a",
     "genre": "поп",
-    "needs_review": true,
+    "needs_review": false,
     "review_reasons": [
       "нет времени",
       "нет цены"
-    ]
+    ],
+    "moderation_status": "archived"
   },
   {
     "id": "fcf0bd58",
@@ -20633,10 +20270,478 @@
     "source_url": "https://t.me/afisha_crimea/9295",
     "images": [
       "/images/events/dafc510a7f9d32ba0b3b4dbef1c3bef5.jpg",
-      "/images/events/d4236b593c72d7cc13af72f918b876df.jpg"
+      "/images/events/21b032edb09ee8a4e40776dcf775c188.jpg"
     ],
     "image": "/images/events/dafc510a7f9d32ba0b3b4dbef1c3bef5.jpg",
     "post_date": "2026-12-09T17:34:33+00:00",
+    "source_status": "active",
+    "needs_review": true,
+    "review_reasons": [
+      "нет цены",
+      "разные исполнители на одной площадке в одно время: Через музыку к свету (id af1e9144)"
+    ]
+  },
+  {
+    "id": "8bfbfae8",
+    "date": "2026-12-13",
+    "time": null,
+    "artist": "детская вокальная студия '9 планета'",
+    "event_type": "творческий вечер",
+    "venue": "Бахчисарайский районный дом культуры",
+    "price": "бесплатно",
+    "description": "Творческий вечер детской вокальной студии '9 планета'.",
+    "source_city": "Бахчисарай",
+    "source_channel": "public210355908",
+    "genre": null,
+    "source_url": "https://vk.com/wall-210355908_1486",
+    "images": [
+      "/images/events/bb826c2bae2819244dff57bcb494cbe7.jpg"
+    ],
+    "image": "/images/events/bb826c2bae2819244dff57bcb494cbe7.jpg",
+    "post_date": "2026-12-10T05:55:39+00:00",
+    "source_status": "active",
+    "needs_review": true,
+    "review_reasons": [
+      "нет времени"
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "time": "18:00",
+    "artist": "Энтропия, Минерва, Караруса",
+    "event_type": "концерт",
+    "venue": "Jam Club",
+    "price": "бесплатно",
+    "description": "Особенно классный концерт. В афише - как на подбор: только взрослые профессиональные проекты.",
+    "image": "/images/events/6d24471fd100473403441551be5ab827.jpg",
+    "images": null,
+    "source_channel": "clubjam",
+    "source_city": "Симферополь",
+    "post_date": "2026-12-07T08:27:37+00:00",
+    "source_url": "https://t.me/clubjam/1216",
+    "id": "c90602a8",
+    "source_status": "active",
+    "source_last_checked_at": "2026-12-11T12:18:25.031954+00:00",
+    "auto_updated": true,
+    "auto_updated_fields": [
+      "time",
+      "price",
+      "description",
+      "genre"
+    ],
+    "genre": "поп",
+    "needs_review": false,
+    "review_reasons": [],
+    "moderation_status": "approved"
+  },
+  {
+    "date": "2026-12-13",
+    "time": "19:00",
+    "artist": "группа «Домино»",
+    "event_type": "концерт",
+    "venue": "Рок-н-рольщики (Севастополь)",
+    "price": null,
+    "description": "Русскоязычные рок-поп хиты и любимая танцевальная музыка от группы «Домино». Не акустика.",
+    "image": null,
+    "images": null,
+    "source_channel": "rocknroll_92",
+    "source_city": "Севастополь",
+    "post_date": "2026-12-09T18:49:48+00:00",
+    "source_url": "https://t.me/rocknroll_92/8048",
+    "id": "05f05b43",
+    "source_status": "active",
+    "source_last_checked_at": "2026-12-11T12:18:25.031954+00:00",
+    "auto_updated": true,
+    "auto_updated_fields": [
+      "genre"
+    ],
+    "genre": "поп-рок",
+    "needs_review": false,
+    "review_reasons": [
+      "нет цены",
+      "нет постера"
+    ],
+    "moderation_status": "approved"
+  },
+  {
+    "id": "182c7ffd",
+    "date": "2026-12-25",
+    "time": null,
+    "artist": "Анна Шакель, трио «АЗ»",
+    "event_type": "концерт",
+    "venue": "Джаз-клуб «Ирей»",
+    "price": null,
+    "description": "Джазовая классика и популярные композиции разных лет.",
+    "source_city": "Севастополь",
+    "source_channel": "sevastopol_jazz",
+    "genre": "джаз",
+    "source_url": "https://t.me/sevastopol_jazz/1346",
+    "images": [
+      "/images/events/10a5268e413de6993557a6c9ff6b331e.jpg",
+      "/images/events/220f08bc036a3de5ed7249405cda5617.jpg"
+    ],
+    "image": "/images/events/10a5268e413de6993557a6c9ff6b331e.jpg",
+    "post_date": "2026-12-03T13:23:30+00:00",
+    "source_status": "active",
+    "source_last_checked_at": "2026-12-11T12:18:25.031954+00:00",
+    "auto_updated": true,
+    "auto_updated_fields": [
+      "genre"
+    ],
+    "needs_review": false,
+    "review_reasons": [
+      "нет времени",
+      "нет цены"
+    ],
+    "moderation_status": "approved"
+  },
+  {
+    "date": "2026-12-13",
+    "time": "16:00",
+    "artist": "Гоша Солнцев, Анна Степанова",
+    "event_type": "концерт",
+    "venue": "Феодосия",
+    "price": "бесплатно",
+    "description": "Концерт «Радиогорки»",
+    "image": "/images/events/99d6361d3f392f10a56b641697a170d5.jpg",
+    "images": null,
+    "source_channel": "crimea_event",
+    "source_city": "Феодосия",
+    "post_date": "2026-12-04T06:14:07+00:00",
+    "source_url": "https://t.me/crimea_event/5718",
+    "id": "b5440607",
+    "source_status": "active",
+    "source_last_checked_at": "2026-12-11T12:18:25.031954+00:00",
+    "auto_updated": true,
+    "auto_updated_fields": [
+      "description",
+      "genre"
+    ],
+    "genre": "поп",
+    "needs_review": false,
+    "review_reasons": [],
+    "moderation_status": "approved"
+  },
+  {
+    "date": "2026-12-12",
+    "time": "19:00",
+    "artist": "Антон Калиниченко, Диксиленд «Таврида Band»",
+    "event_type": "концерт",
+    "venue": "Арт-кафе «Снежинка»",
+    "price": "800–1 000 ₽",
+    "description": "Концерт-вечеринка в атмосфере джазового Нового Орлеана. Диксиленд «Таврида Band» и специальный гость Антон Калиниченко представят джазовые стандарты, музыкальные фантазии, латиноамериканские ритмы и праздничные мелодии в задорных аранжировках.",
+    "image": "/images/events/7f08ebbe6f10580bbf0398b469a21f90.jpg",
+    "images": null,
+    "source_channel": "artcafesnezhinka",
+    "source_city": "Севастополь",
+    "post_date": "2026-12-07T10:17:33+00:00",
+    "source_url": "https://t.me/artcafesnezhinka/2236",
+    "id": "d0f61905",
+    "source_status": "active",
+    "source_last_checked_at": "2026-12-11T12:18:25.031954+00:00",
+    "auto_updated": true,
+    "auto_updated_fields": [
+      "artist",
+      "genre"
+    ],
+    "genre": "джаз",
+    "needs_review": false,
+    "review_reasons": [],
+    "moderation_status": "approved"
+  },
+  {
+    "id": "dcb3bf11",
+    "date": "2026-12-12",
+    "time": "18:00",
+    "artist": "ENWAY, Алим Куртмеметов, трио «АЗ», Джазовое трио «А3»",
+    "event_type": "концерт",
+    "venue": "Егоровский зал легендарной Массандры",
+    "price": null,
+    "description": "Золотая классика джаза, мировые хиты и песни, на которых мы выросли. Музыка Frank Sinatra, Elton John, Андрея Губина, Леонида Агутина, Алексея Чумакова и других известных исполнителей прозвучит в новом джазовом прочтении.",
+    "source_city": "Ялта",
+    "source_channel": "sevastopol_jazz",
+    "genre": "джаз",
+    "source_url": "https://vk.com/wall-214055536_2509",
+    "images": [
+      "/images/events/220f08bc036a3de5ed7249405cda5617.jpg",
+      "/images/events/10a5268e413de6993557a6c9ff6b331e.jpg",
+      "/images/events/aee0f463abd7989d52021478ec26b585.jpg"
+    ],
+    "image": "/images/events/220f08bc036a3de5ed7249405cda5617.jpg",
+    "post_date": "2026-12-10T10:00:12+00:00",
+    "source_status": "active",
+    "source_last_checked_at": "2026-12-11T12:18:25.031954+00:00",
+    "auto_updated": true,
+    "auto_updated_fields": [
+      "genre"
+    ],
+    "needs_review": false,
+    "review_reasons": [
+      "нет цены"
+    ],
+    "moderation_status": "approved"
+  },
+  {
+    "date": "2026-12-12",
+    "time": "19:00",
+    "artist": "ЛУИЗА",
+    "event_type": "концерт",
+    "venue": "ул. Айвазовского, 3, Рюмочная",
+    "price": "500₽ с репостом, 650₽ без",
+    "description": "Концерт «МУЗЫКА ТРЁХ»: ЛУИЗА – вокал, гитара; Артём Нефеденков – бас-гитара; Кирилл Лирик – барабаны, клавишные.",
+    "image": "/images/events/e74f05691c7c01ae72e173f25fecd498.jpg",
+    "images": null,
+    "source_channel": "ryumo4naya_sevastopol",
+    "source_city": "Севастополь",
+    "post_date": "2026-11-28T08:34:40+00:00",
+    "source_url": "https://vk.com/wall-222133026_1341",
+    "id": "2c494bf9",
+    "source_status": "active",
+    "source_last_checked_at": "2026-12-11T12:18:25.031954+00:00",
+    "auto_updated": true,
+    "auto_updated_fields": [
+      "venue",
+      "description",
+      "genre"
+    ],
+    "genre": "поп",
+    "needs_review": false,
+    "review_reasons": [],
+    "moderation_status": "approved"
+  },
+  {
+    "date": "2026-12-18",
+    "time": "19:00",
+    "artist": "Оркестр в сиянии свечей «Атмосфера»",
+    "venue": "Дворец культуры профсоюзов",
+    "event_type": "концерт",
+    "price": "от 3 100 ₽",
+    "description": "Оркестр в сиянии свечей «Атмосфера» в Дворец культуры профсоюзов, Симферополь.",
+    "source_channel": "yandex_afisha",
+    "source_city": "Симферополь",
+    "post_date": "2026-12-18",
+    "image": "/images/events/e5c92defa997a12f139a4a539d403f8d.jpg",
+    "source_url": "https://afisha.yandex.ru/simferopol/concert/atmosfera-shou-estetika-zhivoi-muzyki",
+    "id": "d3082b62",
+    "source_status": "active",
+    "source_last_checked_at": "2026-12-11T12:18:25.031954+00:00",
+    "auto_updated": true,
+    "auto_updated_fields": [
+      "genre"
+    ],
+    "genre": "поп",
+    "needs_review": true,
+    "review_reasons": [
+      "разные исполнители на одной площадке в одно время: «Атмосфера»: великие хиты. Оркестр в сиянии свечей (id d6712809)"
+    ]
+  },
+  {
+    "id": "e7dcc715",
+    "date": "2026-12-18",
+    "time": "21:00",
+    "artist": "«Атмосфера»: Гарри Поттер. Оркестр в сиянии свечей",
+    "event_type": "концерт",
+    "venue": "Дворец культуры профсоюзов",
+    "price": "от 2 500 ₽",
+    "description": "Атмосфера: Гарри Поттер. Оркестр в сиянии… в Дворец культуры профсоюзов, Симферополь.",
+    "source_city": "Симферополь",
+    "source_channel": "yandex_afisha",
+    "genre": "поп",
+    "source_url": "https://afisha.yandex.ru/simferopol/concert/atmosfera-garri-potter-orkestr-v-siianii-svechei",
+    "images": [
+      "/images/events/3efe1e7216ea2f22cae0666c62b8f916.jpg",
+      "/images/events/c79fe0dbf63babdd0c304d3ffd8aca5e.jpg"
+    ],
+    "image": "/images/events/3efe1e7216ea2f22cae0666c62b8f916.jpg",
+    "post_date": "2026-12-18",
+    "source_status": "active",
+    "source_last_checked_at": "2026-12-11T12:18:25.031954+00:00",
+    "auto_updated": true,
+    "auto_updated_fields": [
+      "artist",
+      "description",
+      "genre"
+    ],
+    "needs_review": false,
+    "review_reasons": [],
+    "moderation_status": "approved"
+  },
+  {
+    "date": "2026-12-25",
+    "time": "19:00",
+    "artist": "Космос внутри. Симфо-рок на скрипках. Мировые…",
+    "venue": "Концертный зал КРаО (Научный)",
+    "event_type": "концерт",
+    "price": "от 1 700 ₽",
+    "description": "Космос внутри. Симфо-рок на скрипках. Мировые… в Концертный зал КРаО (Научный), Симферополь.",
+    "source_channel": "yandex_afisha",
+    "source_city": "Симферополь",
+    "post_date": "2026-12-25",
+    "image": "/images/events/6f98dc2acbd2cd51ff5e104aa37bc912.jpg",
+    "source_url": "https://afisha.yandex.ru/simferopol/concert/kosmos-vnutri-simfo-rok-na-skripkakh-mirovye-khity",
+    "id": "68d8abd9",
+    "source_status": "active",
+    "source_last_checked_at": "2026-12-11T12:18:25.031954+00:00",
+    "auto_updated": true,
+    "auto_updated_fields": [
+      "artist",
+      "description",
+      "genre"
+    ],
+    "genre": "рок",
+    "needs_review": false,
+    "review_reasons": [],
+    "moderation_status": "approved"
+  },
+  {
+    "date": "2027-01-06",
+    "time": "18:00",
+    "artist": "Аура шоу. Новогодняя сказка",
+    "venue": "Музыкальное училище им. Чайковского",
+    "event_type": "концерт",
+    "price": "от 1 590 ₽",
+    "description": "Аура шоу. Новогодняя сказка в Музыкальное училище им. Чайковского, Симферополь.",
+    "source_channel": "yandex_afisha",
+    "source_city": "Симферополь",
+    "post_date": "2027-01-06",
+    "image": "/images/events/9794d130028ffadb1cae03a6a0114d14.jpg",
+    "source_url": "https://afisha.yandex.ru/simferopol/concert/aura-shou-novogodniaia-skazka",
+    "id": "c2e7c368",
+    "source_status": "active",
+    "source_last_checked_at": "2026-12-11T12:18:25.031954+00:00",
+    "auto_updated": true,
+    "auto_updated_fields": [
+      "genre"
+    ],
+    "genre": "поп",
+    "needs_review": false,
+    "review_reasons": [],
+    "moderation_status": "approved"
+  },
+  {
+    "date": "2027-01-05",
+    "time": "18:00",
+    "artist": "Аура шоу. Новогодняя сказка",
+    "venue": "Центр культуры и искусства",
+    "event_type": "концерт",
+    "price": "от 1 690 ₽",
+    "description": "Аура шоу. Новогодняя сказка в Центр культуры и искусства, Севастополь.",
+    "source_channel": "yandex_afisha",
+    "source_city": "Севастополь",
+    "post_date": "2027-01-05",
+    "image": "/images/events/a5716df71991eb2319775d6e11314fde.jpg",
+    "source_url": "https://afisha.yandex.ru/sevastopol/concert/aura-shou-novogodniaia-skazka",
+    "id": "1b289f8f",
+    "source_status": "active",
+    "source_last_checked_at": "2026-12-11T12:18:25.031954+00:00",
+    "auto_updated": true,
+    "auto_updated_fields": [
+      "genre"
+    ],
+    "genre": "поп",
+    "needs_review": false,
+    "review_reasons": [],
+    "moderation_status": "approved"
+  },
+  {
+    "date": "2027-02-19",
+    "time": "20:00",
+    "artist": "АнимациЯ",
+    "venue": "Boombox",
+    "event_type": "концерт",
+    "price": "от 2 200 ₽",
+    "description": "АнимациЯ в Boombox, Севастополь.",
+    "source_channel": "yandex_afisha",
+    "source_city": "Севастополь",
+    "post_date": "2027-02-19",
+    "image": "/images/events/c3f70126fe555850b3cbf337e1df170c.jpg",
+    "source_url": "https://afisha.yandex.ru/sevastopol/concert/animatsiya-elektrichestvo-tour",
+    "id": "3d50442e",
+    "source_status": "active",
+    "source_last_checked_at": "2026-12-11T12:18:25.031954+00:00",
+    "auto_updated": true,
+    "auto_updated_fields": [
+      "genre"
+    ],
+    "genre": "поп",
+    "needs_review": false,
+    "review_reasons": [],
+    "moderation_status": "approved"
+  },
+  {
+    "date": "2026-12-18",
+    "time": "19:00",
+    "artist": "«Атмосфера»: великие хиты. Оркестр в сиянии свечей",
+    "venue": "ДК профсоюзов",
+    "event_type": "концерт",
+    "price": "от 3100 ₽",
+    "description": "О концерте «Атмосфера» — один из самых волнующих музыкальных вечеров сезона, где эстетика тысяч мерцающих свечей объединится с виртуозным исполнением живым оркестром мировых хитов разных эпох: от Баха и Вивальди до Ханса Циммера, Queen, Людовико Эйнауди, Adele и культовых саундтреков современности.\r\n\r\nЭто не академический концерт в привычном понимании. Это красивое оркестровое шоу, в котором музыка становится частью особенного момента. Пространство зала преображает тёплый блеск свечей, создавая эффект полного погружения, а за инструментами — настоящие маэстро, солисты оркестра.\r\n\r\nВ программе собраны произведения, которые давно стали частью нашей культурной ДНК: мелодии из любимых фильмов и сериалов, мировая классика, легендарные хиты, узнаваемые с первых нот.\r\n\r\n«Атмосфера» — идеальный повод для красивого выхода в свет: свидание, романтический сюрприз, подарок близкому человеку или встреча с друзьями.",
+    "source_channel": "afisha_ru",
+    "source_city": "Симферополь",
+    "post_date": "2026-12-11T12:18:05.304151+00:00",
+    "image": "/images/events/c79fe0dbf63babdd0c304d3ffd8aca5e.jpg",
+    "source_url": "https://www.afisha.ru/concert/atmosfera-velikie-hity-orkestr-v-siyanii-svechiy-6059542/",
+    "genre": "рок",
+    "id": "d6712809",
+    "source_status": "active",
+    "source_last_checked_at": "2026-12-11T12:18:25.031954+00:00",
+    "auto_updated": true,
+    "auto_updated_fields": [
+      "genre"
+    ],
+    "needs_review": true,
+    "review_reasons": [
+      "разные исполнители на одной площадке в одно время: Оркестр в сиянии свечей «Атмосфера» (id d3082b62)"
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "time": "21:30",
+    "artist": "Игорь Симдянкин",
+    "event_type": "трибьют",
+    "venue": "Рок-н-рольщики (Симферополь)",
+    "price": null,
+    "description": "Акустический трибьют группы 'Звери' в исполнении Игоря Симдянкина.",
+    "image": "/images/events/0c75bf785955b9df2436dd1a3fcfb145.jpg",
+    "images": [
+      "/images/events/0c75bf785955b9df2436dd1a3fcfb145.jpg",
+      "/images/events/61a849ff83babe20fd743515d81d2306.jpg",
+      "/images/events/bfa2e5d13bbc395db2443ebaca0b5463.jpg",
+      "/images/events/58d3d464c9c57cc6e4b04c7697d3f662.jpg",
+      "/images/events/e4af28e9756b938384f151b9a30a104e.jpg",
+      "/images/events/a68cbd0d00d22546c085189d02f2a6fe.jpg"
+    ],
+    "source_channel": "rocknroll_82",
+    "source_city": "Симферополь",
+    "post_date": "2026-12-11T08:11:01+00:00",
+    "source_url": "https://t.me/rocknroll_82/1295",
+    "id": "dc4289c8",
+    "genre": "рок",
+    "needs_review": true,
+    "review_reasons": [
+      "нет цены",
+      "дубли мета-тегов: совпадают title и description"
+    ]
+  },
+  {
+    "id": "3b58c69e",
+    "date": "2026-12-13",
+    "time": "18:00",
+    "artist": "Трио «А3»",
+    "event_type": "концерт",
+    "venue": "Крымская астрофизическая обсерватория",
+    "price": null,
+    "description": "Иммерсивный вечер «Неоклассика при свечах». В программе - произведения Ludovico Einaudi, Max Richter, Hans Zimmer, Yann Tiersen и других современных композиторов.",
+    "source_city": "Научный",
+    "source_channel": "sevastopol_jazz",
+    "genre": "поп",
+    "source_url": "https://vk.com/wall-214055536_2506",
+    "images": [
+      "/images/events/4ff28407a8d68092f0e665946ee5eb84.jpg",
+      "/images/events/220f08bc036a3de5ed7249405cda5617.jpg"
+    ],
+    "image": "/images/events/4ff28407a8d68092f0e665946ee5eb84.jpg",
+    "post_date": "2026-12-09T10:01:17+00:00",
     "source_status": "active",
     "needs_review": false,
     "review_reasons": [
@@ -20645,23 +20750,25 @@
     "moderation_status": "approved"
   },
   {
-    "date": "2026-12-13",
+    "date": "2026-12-27",
     "time": null,
-    "artist": "детская вокальная студия '9 планета'",
-    "event_type": "творческий вечер",
-    "venue": "Бахчисарайский районный дом культуры",
-    "price": "бесплатно",
-    "description": "Творческий вечер детской вокальной студии '9 планета'.",
-    "image": "/images/events/bb826c2bae2819244dff57bcb494cbe7.jpg",
+    "artist": "Трио «А3»",
+    "event_type": "концерт",
+    "venue": "Крымская астрофизическая обсерватория",
+    "price": null,
+    "description": "Новогодний джаз при свечах.",
+    "image": "/images/events/220f08bc036a3de5ed7249405cda5617.jpg",
     "images": null,
-    "source_channel": "public210355908",
-    "source_city": "Бахчисарай",
-    "post_date": "2026-12-10T05:55:39+00:00",
-    "source_url": "https://vk.com/wall-210355908_1486",
-    "id": "8bfbfae8",
+    "source_channel": "sevastopol_jazz",
+    "source_city": "Научный",
+    "post_date": "2026-12-03T13:23:30+00:00",
+    "source_url": "https://vk.com/wall-214055536_2501",
+    "id": "4c9b5b4e",
+    "genre": "джаз",
     "needs_review": true,
     "review_reasons": [
-      "нет времени"
+      "нет времени",
+      "нет цены"
     ]
   },
   {
