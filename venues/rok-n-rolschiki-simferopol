@@ -37,18 +37,18 @@
     },
     {
       "@type": "MusicEvent",
-      "name": "Игорь Симдянкин",
-      "startDate": "2026-12-11T21:00:00+03:00",
+      "name": "САБ",
+      "startDate": "2026-12-12T18:00:00+03:00",
       "location": {
         "@type": "MusicVenue",
         "name": "Рок-н-рольщики (Симферополь)"
       },
-      "description": "Большой акустический трибьют группы 'Звери' в исполнении Игоря Симдянкина.",
+      "description": "Выступление группы «САБ» с исполнением мировых и русских рок-поп хитов в живом звучании.",
       "performer": {
         "@type": "MusicGroup",
-        "name": "Игорь Симдянкин"
+        "name": "САБ"
       },
-      "image": "/images/events/2a73334d6abc9d4b5a221453c6ca4301.jpg"
+      "image": "/images/events/7cf7439cddc7d7e5a925a92cb0dead97.jpg"
     },
     {
       "@type": "MusicEvent",

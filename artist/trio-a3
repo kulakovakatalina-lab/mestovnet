@@ -16,11 +16,11 @@
 <!-- /Yandex.Metrika counter -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Трио «А3» — концерты в Крыму, Севастополь, Научный, Крым · Местов.Нет</title>
-  <meta name="description" content="Расписание концертов Трио «А3» в Крыму (Севастополь, Научный, Крым). 1 ближайших событий.">
+  <title>Трио «А3» — концерты в Крыму, Севастополь, Научный, Ялта · Местов.Нет</title>
+  <meta name="description" content="Расписание концертов Трио «А3» в Крыму (Севастополь, Научный, Ялта). 1 ближайших событий.">
   <link rel="canonical" href="https://mestov.net/artist/trio-a3">
-  <meta property="og:title" content="Трио «А3» — концерты в Крыму, Севастополь, Научный, Крым · Местов.Нет">
-  <meta property="og:description" content="Расписание концертов Трио «А3» в Крыму (Севастополь, Научный, Крым). 1 ближайших событий.">
+  <meta property="og:title" content="Трио «А3» — концерты в Крыму, Севастополь, Научный, Ялта · Местов.Нет">
+  <meta property="og:description" content="Расписание концертов Трио «А3» в Крыму (Севастополь, Научный, Ялта). 1 ближайших событий.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -33,22 +33,22 @@
     {
       "@type": "MusicEvent",
       "name": "Трио «А3»",
-      "startDate": "2026-12-13T18:00:00+03:00",
+      "startDate": "2026-12-12T18:00:00+03:00",
       "performer": {
         "@type": "MusicGroup",
         "name": "Трио «А3»"
       },
       "location": {
         "@type": "MusicVenue",
-        "name": "Крымская астрофизическая обсерватория",
+        "name": "Егоровский зал в Массандре",
         "address": {
           "@type": "PostalAddress",
-          "addressLocality": "Научный",
+          "addressLocality": "Ялта",
           "addressCountry": "RU"
         }
       },
-      "description": "Иммерсивный вечер «Неоклассика при свечах». В программе - произведения Ludovico Einaudi, Max Richter, Hans Zimmer, Yann Tiersen и других современных композиторов.",
-      "image": "/images/events/4ff28407a8d68092f0e665946ee5eb84.jpg"
+      "description": "Золотая классика джаза, мировые хиты и песни, на которых мы выросли. Музыка Frank Sinatra, Elton John, Андрея Губина, Леонида Агутина, Алексея Чумакова и других известных исполнителей прозвучит в новом джазовом прочтении.",
+      "image": "/images/events/220f08bc036a3de5ed7249405cda5617.jpg"
     }
   ]
 }
@@ -1020,7 +1020,7 @@ footer {
     </div>
     <h1 class="genre-hero-title">Трио «А3»</h1>
 <p class="venue-description">Джазовый коллектив, выступающий с Анной Шакель. В афише — поющие вечера с участием зрителей и концерты в живом лабиринте Крыма.</p>
-<div class="venue-address-block"><span class="venue-hero-address">Играет: Севастополь, Научный, Крым</span></div>
+<div class="venue-address-block"><span class="venue-hero-address">Играет: Севастополь, Научный, Ялта, Крым</span></div>
   </div>
 <div class="genre-hero-meta" id="upcoming-count"></div>
 </div>

@@ -37,18 +37,18 @@
     },
     {
       "@type": "MusicEvent",
-      "name": "Анна Шакель, трио «АЗ»",
+      "name": "трио «АЗ», Анна Шакель",
       "startDate": "2026-12-25",
       "location": {
         "@type": "MusicVenue",
         "name": "Джаз-клуб «Ирей»"
       },
-      "description": "Джазовая классика и популярные композиции разных лет.",
+      "description": "Концерт с участием Анны Шакель и трио «АЗ».",
       "performer": {
         "@type": "MusicGroup",
-        "name": "Анна Шакель, трио «АЗ»"
+        "name": "трио «АЗ», Анна Шакель"
       },
-      "image": "/images/events/10a5268e413de6993557a6c9ff6b331e.jpg"
+      "image": "/images/events/b612a65d2636cf94b6ca5939f0aeecbc.jpg"
     }
   ]
 }
@@ -1091,7 +1091,7 @@ footer {
 
 
 <script>
-const VENUE_ALIASES = ["Джаз-клуб «Ирей»", "Джаз-клуб «Ирей»"];
+const VENUE_ALIASES = ["Джаз-клуб «Ирей»", "джаз-клуб «Ирей»", "Джаз-клуб «Ирей»"];
 
 const GENRE_MAP = {
   'джаз':'jazz','рок':'rock','русский рок':'rock','панк-рок':'rock',

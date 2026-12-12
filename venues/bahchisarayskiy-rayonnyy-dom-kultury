@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Бахчисарайский районный дом культуры — афиша в Бахчисарае · Местов.Нет</title>
-  <meta name="description" content="Концерты и живая музыка в Бахчисарайский районный дом культуры, в Бахчисарае. 0 ближайших событий. Расписание и билеты.">
+  <meta name="description" content="Концерты и живая музыка в Бахчисарайский районный дом культуры, в Бахчисарае. 1 ближайших событий. Расписание и билеты.">
   <link rel="canonical" href="https://mestov.net/venues/bahchisarayskiy-rayonnyy-dom-kultury">
   <meta property="og:title" content="Бахчисарайский районный дом культуры — афиша в Бахчисарае · Местов.Нет">
-  <meta property="og:description" content="Концерты и живая музыка в Бахчисарайский районный дом культуры, в Бахчисарае. 0 ближайших событий. Расписание и билеты.">
+  <meta property="og:description" content="Концерты и живая музыка в Бахчисарайский районный дом культуры, в Бахчисарае. 1 ближайших событий. Расписание и билеты.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -35,6 +35,21 @@
         "addressCountry": "RU",
         "streetAddress": "ул. Симферопольская, 15"
       }
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "детская вокальная студия '9 планета'",
+      "startDate": "2026-12-13",
+      "location": {
+        "@type": "MusicVenue",
+        "name": "Бахчисарайский районный дом культуры"
+      },
+      "description": "Детская вокальная студия '9 планета' приглашает друзей на свой творческий вечер.",
+      "performer": {
+        "@type": "MusicGroup",
+        "name": "детская вокальная студия '9 планета'"
+      },
+      "image": "/images/events/bb826c2bae2819244dff57bcb494cbe7.jpg"
     }
   ]
 }

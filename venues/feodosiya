@@ -38,17 +38,17 @@
     {
       "@type": "MusicEvent",
       "name": "Гоша Солнцев, Анна Степанова",
-      "startDate": "2026-12-13T16:00:00+03:00",
+      "startDate": "2026-12-13",
       "location": {
         "@type": "MusicVenue",
         "name": "Феодосия"
       },
-      "description": "Концерт «Радиогорки»",
+      "description": "концерт «Радиогорки»",
       "performer": {
         "@type": "MusicGroup",
         "name": "Гоша Солнцев, Анна Степанова"
       },
-      "image": "/images/events/99d6361d3f392f10a56b641697a170d5.jpg"
+      "image": "/images/events/8e9cb58f6fb94e331b562156269561a4.jpg"
     }
   ]
 }

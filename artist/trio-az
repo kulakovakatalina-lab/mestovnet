@@ -40,7 +40,7 @@
       },
       "location": {
         "@type": "MusicVenue",
-        "name": "Егоровский зал легендарной Массандры",
+        "name": "Егоровский зал в Массандре",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Ялта",
@@ -60,15 +60,15 @@
       },
       "location": {
         "@type": "MusicVenue",
-        "name": "Джаз-клуб «Ирей»",
+        "name": "джаз-клуб «Ирей»",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Севастополь",
           "addressCountry": "RU"
         }
       },
-      "description": "Джазовая классика и популярные композиции разных лет.",
-      "image": "/images/events/10a5268e413de6993557a6c9ff6b331e.jpg"
+      "description": "Концерт с участием Анны Шакель и трио «АЗ».",
+      "image": "/images/events/b612a65d2636cf94b6ca5939f0aeecbc.jpg"
     }
   ]
 }
