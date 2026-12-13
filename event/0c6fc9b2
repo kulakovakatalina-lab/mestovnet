@@ -981,7 +981,7 @@ a { color: inherit; text-decoration: none; }
           "addressCountry": "RU"
         }
       },
-      "description": "Музыкальный Новый год в ресторане «У Чёрного моря». Вечером 31 декабря встречаем 2027 год с живым вокалом Ирины Депутович, DJ, танцевально-световым шоу и новогодним квизом.",
+      "description": "В новогоднюю ночь в ресторане «У Чёрного моря» выступят Ирина Депутович и DJ. В программе — танцевально-световое шоу, квиз, лотерея, Дед Мороз и Снегурочка. Гостей разместят в помещении.",
       "performer": {
         "@type": "MusicGroup",
         "name": "Ирина Депутович"
@@ -989,7 +989,7 @@ a { color: inherit; text-decoration: none; }
       "image": "/images/events/ffc87eac7263702e4f8cbb8de2b1c8b9.jpg",
       "offers": {
         "@type": "Offer",
-        "name": "10 000 руб. (взрослый билет), 7 000 руб. (детский билет)",
+        "name": "10 000 ₽ для взрослых, 7 000 ₽ для детей до 11 лет",
         "priceCurrency": "RUB",
         "availability": "https://schema.org/InStock"
       }

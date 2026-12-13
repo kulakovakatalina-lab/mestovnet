@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ресторан «У Чёрного моря» — афиша в Севастополе · Местов.Нет</title>
-  <meta name="description" content="Концерты и живая музыка в Ресторан «У Чёрного моря», в Севастополе. 2 ближайших событий. Расписание и билеты.">
+  <meta name="description" content="Концерты и живая музыка в Ресторан «У Чёрного моря», в Севастополе. 1 ближайших событий. Расписание и билеты.">
   <link rel="canonical" href="https://mestov.net/venues/restoran-u-chernogo-morya">
   <meta property="og:title" content="Ресторан «У Чёрного моря» — афиша в Севастополе · Местов.Нет">
-  <meta property="og:description" content="Концерты и живая музыка в Ресторан «У Чёрного моря», в Севастополе. 2 ближайших событий. Расписание и билеты.">
+  <meta property="og:description" content="Концерты и живая музыка в Ресторан «У Чёрного моря», в Севастополе. 1 ближайших событий. Расписание и билеты.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -44,27 +44,12 @@
         "@type": "MusicVenue",
         "name": "Ресторан «У Чёрного моря»"
       },
-      "description": "Музыкальный Новый год в ресторане «У Чёрного моря». Вечером 31 декабря встречаем 2027 год с живым вокалом Ирины Депутович, DJ, танцевально-световым шоу и новогодним квизом.",
+      "description": "В новогоднюю ночь в ресторане «У Чёрного моря» выступят Ирина Депутович и DJ. В программе — танцевально-световое шоу, квиз, лотерея, Дед Мороз и Снегурочка. Гостей разместят в помещении.",
       "performer": {
         "@type": "MusicGroup",
         "name": "Ирина Депутович"
       },
       "image": "/images/events/ffc87eac7263702e4f8cbb8de2b1c8b9.jpg"
-    },
-    {
-      "@type": "MusicEvent",
-      "name": "DJ, Ирина Депутович",
-      "startDate": "2027-01-01",
-      "location": {
-        "@type": "MusicVenue",
-        "name": "Ресторан «У Чёрного моря»"
-      },
-      "description": "Выступление Ирины Депутович + DJ, лазерное шоу с дымом, танцевально-световое шоу и танцы до утра, новогодний квиз и лотерея призов.",
-      "performer": {
-        "@type": "MusicGroup",
-        "name": "DJ, Ирина Депутович"
-      },
-      "image": "/images/events/30cf0c3fe12db1d26728e650e2ff5431.jpg"
     }
   ]
 }

@@ -1,0 +1,16 @@
+from generate_pages import write_event_redirects, cleanup_unpublished_event_pages
+from parser import deduplicate_events
+
+
+def test_new_year_duplicate_cannot_return_or_replace_updated_terms(tmp_path):
+    current = dict(id="0c6fc9b2", date="2026-12-31", source_url="https://vk.com/wall-233167471_1150")
+    for date in ("2027-01-01", "2026-12-31"):
+        old = dict(date=date, source_url="https://vk.ru/wall-233167471_1000/", price="старый тариф")
+        assert deduplicate_events([old, current]) == [current]
+    ids = {current["id"]}
+    write_event_redirects(tmp_path, ids)
+    cleanup_unpublished_event_pages(tmp_path, ids)
+    page = tmp_path / "9dd6645a"
+    assert 'content="0;url=/event/0c6fc9b2"' in page.read_text()
+    write_event_redirects(tmp_path, set())
+    assert not page.exists()

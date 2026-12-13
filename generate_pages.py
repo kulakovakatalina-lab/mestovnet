@@ -170,6 +170,27 @@ def cleanup_stale_generated_pages(previous: set[Path], current: set[Path]) -> in
     return removed
 
 
+def write_event_redirects(events_dir: Path, published_ids: set[str]) -> None:
+    marker = "<!-- merged-event -->"
+    for old, target in parser_mod.MERGED_ANNOUNCEMENTS.values():
+        if old in published_ids:
+            raise ValueError(f"Дубль {old} всё ещё опубликован")
+        path = events_dir / old
+        if target not in published_ids:
+            if path.exists() and marker in path.read_text(encoding="utf-8"):
+                path.unlink()
+            continue
+        url = f"/event/{target}"
+        path.write_text(
+            f'<!doctype html><html lang="ru"><head><meta charset="utf-8">{marker}'
+            f'<title>Карточка мероприятия перенесена</title>'
+            f'<link rel="canonical" href="{DOMAIN}{url}">'
+            f'<meta http-equiv="refresh" content="0;url={url}"></head>'
+            f'<body><a href="{url}">Перейти к мероприятию</a></body></html>',
+            encoding="utf-8",
+        )
+
+
 def cleanup_unpublished_event_pages(events_dir: Path, current_ids: set[str]) -> int:
     """Удаляет страницы событий, исключённые из публичной витрины.
 
@@ -2204,6 +2225,7 @@ def main() -> None:
         out  = events_dir / eid  # без расширения
         out.write_text(page, encoding="utf-8")
         generated_event_ids.append(eid)
+    write_event_redirects(events_dir, set(generated_event_ids))
     stale_event_pages = cleanup_unpublished_event_pages(events_dir, set(generated_event_ids))
     print(f"    ✓ event/  ({len(generated_event_ids)} страниц"
           + ")")

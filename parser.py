@@ -1835,11 +1835,22 @@ def _merge_group(group: list[dict]) -> dict:
     return merged
 
 
+# Только подтверждённые дубли отдельных анонсов. Старые ссылки сохраняем,
+# а устаревшие цену и дату не подмешиваем в новую карточку при повторном сборе.
+MERGED_ANNOUNCEMENTS = {
+    "https://vk.com/wall-233167471_1000": ("9dd6645a", "0c6fc9b2"),
+}
+
+
 def deduplicate_events(events: list[dict]) -> list[dict]:
     # Union-Find объединяет только подтверждённые дубли. Нельзя предварительно
     # схлопывать URL+дату: один недельный пост нередко содержит несколько
     # концертов в один день.
-    stage1 = list(events)
+    stage1 = [
+        e for e in events
+        if (e.get("source_url") or "").rstrip("/").replace("https://vk.ru/", "https://vk.com/")
+        not in MERGED_ANNOUNCEMENTS
+    ]
 
     n = len(stage1)
     parent = list(range(n))
