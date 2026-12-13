@@ -32,7 +32,8 @@
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Севастополь",
-        "addressCountry": "RU"
+        "addressCountry": "RU",
+        "streetAddress": "ул. Казачья, 47"
       }
     },
     {
@@ -1081,8 +1082,8 @@ footer {
       · <a href="/cities/sevastopol.html">Севастополь</a>
     </div>
     <h1 class="genre-hero-title">Бухта Казачья</h1>
-
-
+<div class="venue-address-block"><span class="venue-hero-address">ул. Казачья, 47, Севастополь</span></div>
+<p class="venue-description">У культурного центра «Бухта Казачья» есть киноконцертный зал и летняя эстрада. В афише центра соседствуют семейные программы с участием местных студий и концерты приглашённых музыкантов. Эстрадный оркестр Валентина Таева и Ольга Панкратова выступают здесь с джазом и новогодними песнями.</p>
   </div>
 <div class="genre-hero-meta" id="upcoming-count"></div>
 </div>

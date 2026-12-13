@@ -33,7 +33,7 @@
         "@type": "PostalAddress",
         "addressLocality": "Севастополь",
         "addressCountry": "RU",
-        "streetAddress": "на ул. Ленина, 35 музыканты исполнят фрагменты из «Щелкунчика» и «Лебединого озера» Чайковского и цикла «Времена года» Вивальди"
+        "streetAddress": "ул. Ленина, 35"
       }
     },
     {
@@ -1067,8 +1067,8 @@ footer {
       · <a href="/cities/sevastopol.html">Севастополь</a>
     </div>
     <h1 class="genre-hero-title">Ретрокинотеатр</h1>
-<div class="venue-address-block"><span class="venue-hero-address">на ул. Ленина, 35 музыканты исполнят фрагменты из «Щелкунчика» и «Лебединого озера» Чайковского и цикла «Времена года» Вивальди, Севастополь</span></div>
-
+<div class="venue-address-block"><span class="venue-hero-address">ул. Ленина, 35, Севастополь</span></div>
+<p class="venue-description">В здании ретрокинотеатра работает культурно-выставочный центр Музея обороны Севастополя. Здесь проходят выставки, камерные спектакли и концерты. В программе «Новогодней скрипки» музыканты исполняют произведения Чайковского и Вивальди.</p>
   </div>
 <div class="genre-hero-meta" id="upcoming-count"></div>
 </div>

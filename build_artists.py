@@ -308,6 +308,8 @@ def main():
             "last_seen": max(dates) if dates else None,
             "description": description,
             "desc_baseline_count": baseline,
+            **{key: prev[key] for key in ("description_sources", "description_checked_at")
+               if key in prev},
         })
 
     artists.sort(key=lambda a: -a["event_count"])

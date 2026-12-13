@@ -1044,8 +1044,12 @@
     "aliases": [
       "Пещера «Мраморная» (Мраморное)"
     ],
-    "description": null,
-    "desc_baseline_count": 0,
+    "description": "Концертная площадка внутри Мраморной пещеры у села Мраморное. Здесь оркестр «Новая гармония» под управлением Дениса Карлова исполняет программу «Звуковой сплав», в которой звучат произведения Моцарта, Чайковского и Штрауса.",
+    "desc_baseline_count": 3,
+    "description_sources": [
+      "https://denyskarlov.com/"
+    ],
+    "description_checked_at": "2026-12-13",
     "lat": null,
     "lon": null
   },
@@ -1072,8 +1076,13 @@
     "aliases": [
       "Чистые пруды"
     ],
-    "description": null,
-    "desc_baseline_count": 0,
+    "description": "Площадка камерных концертов на Киевской, 80 в Симферополе. В программе «Через музыку к свету» здесь выступает оркестр «Новая гармония» Дениса Карлова. Музыку слушают при свете свечей.",
+    "desc_baseline_count": 3,
+    "description_sources": [
+      "https://t.me/afisha_crimea/9295",
+      "https://denyskarlov.com/"
+    ],
+    "description_checked_at": "2026-12-13",
     "lat": null,
     "lon": null
   },
@@ -1081,13 +1090,20 @@
     "slug": "buhta-kazachya",
     "name": "Бухта Казачья",
     "city": "Севастополь",
-    "address": "",
+    "address": "ул. Казачья, 47",
     "event_count": 3,
     "aliases": [
       "Бухта Казачья"
     ],
-    "description": null,
-    "desc_baseline_count": 0,
+    "description": "У культурного центра «Бухта Казачья» есть киноконцертный зал и летняя эстрада. В афише центра соседствуют семейные программы с участием местных студий и концерты приглашённых музыкантов. Эстрадный оркестр Валентина Таева и Ольга Панкратова выступают здесь с джазом и новогодними песнями.",
+    "desc_baseline_count": 3,
+    "description_sources": [
+      "https://mkcsev.ru/about/",
+      "https://mkcsev.ru/areas/cinema-and-concert-hall/kinokontsertnyy-zal/",
+      "https://mkcsev.ru/events/novogodnie-meropriyatiya/navstrechu-novogodnemu-chudu-v-kazachey-bukhte/",
+      "https://mkcsev.ru/events/meropriyatiya/novogodniy-muzykalnyy-feyerverk-vstrechaem-prazdnik-pod-lyubimye-melodii/"
+    ],
+    "description_checked_at": "2026-12-13",
     "lat": null,
     "lon": null
   },
@@ -1351,14 +1367,21 @@
     "slug": "simferopol-kofeynya-turgenev",
     "name": "Симферополь, кофейня «ТУРГЕНЕВЪ»",
     "city": "Симферополь",
-    "address": "Аксакова 1",
+    "address": "ул. Аксакова, 1 / ул. Потёмкинская, 11",
     "event_count": 2,
     "aliases": [
       "Симферополь, кофейня «ТУРГЕНЕВЪ»",
       "Симферополь, кофейня «ТУРГЕНЕВЪ», Аксакова 1"
     ],
-    "description": null,
-    "desc_baseline_count": 0,
+    "description": "В кофейне «ТУРГЕНЕВЪ» проходят квартирники, концерты авторской музыки и вечера, где песни звучат вместе со стихами. В декабрьской афише есть дуэт вокалистки Анны Сингаевской и пианиста Эмиля Меметова с джазом, соулом и лирическими песнями.",
+    "desc_baseline_count": 2,
+    "description_sources": [
+      "https://t.me/turgenev_for_you/601",
+      "https://t.me/turgenev_for_you/585",
+      "https://t.me/turgenev_for_you/586",
+      "https://afisha.payberry.ru/poem_pro_zimy"
+    ],
+    "description_checked_at": "2026-12-13",
     "lat": null,
     "lon": null
   },
@@ -1436,14 +1459,21 @@
     "slug": "dzhaz-klub-irey-simferopol",
     "name": "Джаз-клуб «Ирей»",
     "city": "Симферополь",
-    "address": "",
+    "address": "ул. Ленина, 25",
     "event_count": 2,
     "aliases": [
       "Джаз-клуб «Ирей»",
       "джаз-клуб «Ирей»"
     ],
-    "description": null,
-    "desc_baseline_count": 0,
+    "description": "«Ирей» совмещает ресторан и музыкальный клуб. На его сцене звучат джаз, блюз и босанова. Здесь выступают Симферопольский диксиленд и участники проекта «Джазовые вечера в Севастополе», в том числе вокалистка Анна Шакель и трио «А3».",
+    "desc_baseline_count": 2,
+    "description_sources": [
+      "https://rest-irey.ru/",
+      "https://afisha.payberry.ru/irey",
+      "https://afisha.payberry.ru/jazzovii_express_irey",
+      "https://sevjazz.ru/"
+    ],
+    "description_checked_at": "2026-12-13",
     "lat": null,
     "lon": null
   },
@@ -2996,8 +3026,13 @@
     "aliases": [
       "Отель Palmira Palace Resort & SPA"
     ],
-    "description": null,
-    "desc_baseline_count": 0,
+    "description": "Отель на Южном берегу Крыма, где проходят музыкальные фестивали и концерты. На рождественском фестивале-маркете «Скажите Jazz» здесь выступают джазовые музыканты и вокальный ансамбль «Аксион», а музыкальную программу дополняют ярмарка и дегустации.",
+    "desc_baseline_count": 1,
+    "description_sources": [
+      "https://t.me/skazhitejazz/1608",
+      "https://t.me/skazhitejazz/1619"
+    ],
+    "description_checked_at": "2026-12-13",
     "lat": null,
     "lon": null
   },
@@ -3024,8 +3059,12 @@
     "aliases": [
       "Музей Марины и Анастасии Цветаевых"
     ],
-    "description": null,
-    "desc_baseline_count": 0,
+    "description": "Музей Марины и Анастасии Цветаевых в Феодосии принимает камерные концерты и встречи. Музыкальные выступления включают в программы выставок: так, в рамках выставки «12 месяцев» здесь прошёл концерт «Радиогорки» Гоши Солнцева и Анны Степановой.",
+    "desc_baseline_count": 1,
+    "description_sources": [
+      "https://t.me/crimea_event/5718"
+    ],
+    "description_checked_at": "2026-12-13",
     "lat": null,
     "lon": null
   },
@@ -3066,8 +3105,12 @@
     "aliases": [
       "Концертный зал КРаО (Научный)"
     ],
-    "description": null,
-    "desc_baseline_count": 0,
+    "description": "Концертная площадка Крымской астрофизической обсерватории в посёлке Научный. В афише встречаются камерные программы солистов «Новой гармонии» и симфо-рок на скрипках. Для конкретного концерта стоит сверить зал с анонсом организатора.",
+    "desc_baseline_count": 1,
+    "description_sources": [
+      "https://afisha.yandex.ru/simferopol/concert/kosmos-vnutri-simfo-rok-na-skripkakh-mirovye-khity"
+    ],
+    "description_checked_at": "2026-12-13",
     "lat": null,
     "lon": null
   },
@@ -3075,13 +3118,17 @@
     "slug": "dom-dvoryanskogo-sobraniya",
     "name": "Дом дворянского собрания",
     "city": "Симферополь",
-    "address": "на ул. Горького, 10",
+    "address": "ул. Горького, 10",
     "event_count": 1,
     "aliases": [
       "Дом дворянского собрания"
     ],
-    "description": null,
-    "desc_baseline_count": 0,
+    "description": "Зал в Симферополе на улице Горького, 10. Здесь Крымский академический симфонический оркестр исполняет программу «Музыка и свечи». Во время концерта у сцены используют безопасные свечи с искусственным пламенем.",
+    "desc_baseline_count": 1,
+    "description_sources": [
+      "https://simferopol.kassa24.ru/event/muzyka-i-sveci-3"
+    ],
+    "description_checked_at": "2026-12-13",
     "lat": null,
     "lon": null
   },
@@ -3089,13 +3136,19 @@
     "slug": "art-prostranstvo-uyutkompaniya",
     "name": "Арт-пространство «УютКомпаниЯ»",
     "city": "Симферополь",
-    "address": "на ул. Александра Невского, 16/13",
+    "address": "ул. Александра Невского, 16/13",
     "event_count": 1,
     "aliases": [
       "Арт-пространство «УютКомпаниЯ»"
     ],
-    "description": null,
-    "desc_baseline_count": 0,
+    "description": "«УютКомпаниЯ» — музыкальная студия и площадка для концертов. Здесь устраивают джазовые вечера, фортепианные программы и показы немого кино с живым сопровождением. Пианист Олег Никулин выступает здесь и как тапёр, и как аккомпаниатор вокальных программ.",
+    "desc_baseline_count": 1,
+    "description_sources": [
+      "https://simferopol.kassa24.ru/object/muzykalnaa-studia-uutkompania",
+      "https://afisha.payberry.ru/liubimie_novogodnie_pesni",
+      "https://travelcrimea.com/novosti/20260911/4220108.html"
+    ],
+    "description_checked_at": "2026-12-13",
     "lat": null,
     "lon": null
   },
@@ -3103,13 +3156,20 @@
     "slug": "retrokinoteatr",
     "name": "Ретрокинотеатр",
     "city": "Севастополь",
-    "address": "на ул. Ленина, 35 музыканты исполнят фрагменты из «Щелкунчика» и «Лебединого озера» Чайковского и цикла «Времена года» Вивальди",
+    "address": "ул. Ленина, 35",
     "event_count": 1,
     "aliases": [
       "Ретрокинотеатр"
     ],
-    "description": null,
-    "desc_baseline_count": 0,
+    "description": "В здании ретрокинотеатра работает культурно-выставочный центр Музея обороны Севастополя. Здесь проходят выставки, камерные спектакли и концерты. В программе «Новогодней скрипки» музыканты исполняют произведения Чайковского и Вивальди.",
+    "desc_baseline_count": 1,
+    "description_sources": [
+      "https://sevmuseum.ru/news/novosti-muzeya/v-svyazi-s-nedavnimi-tragicheskimi-sobytiyami-svyazannymi-s-panoramoy-oborona-sevastopolya-1854-1855/",
+      "https://www.sevmuseum.ru/events/novosti/6-noyabrya-sostoitsya-pokaz-spektaklya-v-ramkakh-proekta-potomstvu-v-primer/",
+      "https://www.sevmuseum.ru/events/vystavki/vystavka-vokrug-sveta-osvetitelnye-pribory-kontsa-xix-nachala-khkh-v-/",
+      "https://afisha.payberry.ru/ng_klassika"
+    ],
+    "description_checked_at": "2026-12-13",
     "lat": null,
     "lon": null
   }

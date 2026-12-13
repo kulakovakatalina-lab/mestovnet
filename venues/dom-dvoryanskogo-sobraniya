@@ -33,7 +33,7 @@
         "@type": "PostalAddress",
         "addressLocality": "Симферополь",
         "addressCountry": "RU",
-        "streetAddress": "на ул. Горького, 10"
+        "streetAddress": "ул. Горького, 10"
       }
     },
     {
@@ -1067,8 +1067,8 @@ footer {
       · <a href="/cities/simferopol.html">Симферополь</a>
     </div>
     <h1 class="genre-hero-title">Дом дворянского собрания</h1>
-<div class="venue-address-block"><span class="venue-hero-address">на ул. Горького, 10, Симферополь</span></div>
-
+<div class="venue-address-block"><span class="venue-hero-address">ул. Горького, 10, Симферополь</span></div>
+<p class="venue-description">Зал в Симферополе на улице Горького, 10. Здесь Крымский академический симфонический оркестр исполняет программу «Музыка и свечи». Во время концерта у сцены используют безопасные свечи с искусственным пламенем.</p>
   </div>
 <div class="genre-hero-meta" id="upcoming-count"></div>
 </div>

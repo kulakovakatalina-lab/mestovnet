@@ -1179,8 +1179,13 @@
     ],
     "first_seen": "2026-10-30",
     "last_seen": "2026-12-18",
-    "description": null,
-    "desc_baseline_count": 0
+    "description": "Анна Сидоренко — вокалистка, участница проекта «Джазовые вечера в Севастополе». На премьере программы «Франция и джаз» в Массандре она пела с трио «А3» и Рустемом Акимовым. В программе «Музыкальное конфетти» в севастопольской «Снежинке» она исполняет рождественские и новогодние песни.",
+    "desc_baseline_count": 5,
+    "description_sources": [
+      "https://t.me/sevastopol_jazz/1339",
+      "https://afisha.payberry.ru/novogodnee_konfetti"
+    ],
+    "description_checked_at": "2026-12-13"
   },
   {
     "slug": "andrey-rybalchenko-fortepiano",
@@ -2320,8 +2325,13 @@
     ],
     "first_seen": "2026-09-05",
     "last_seen": "2026-12-25",
-    "description": null,
-    "desc_baseline_count": 0
+    "description": "Группа «Проект С» играет рок-н-ролл и танцевальные хиты в симферопольском баре «Рок-н-рольщики». Для декабрьского концерта «(Не)голубой огонёк» музыканты подготовили новогоднюю программу.",
+    "desc_baseline_count": 3,
+    "description_sources": [
+      "https://t.me/rocknroll_82/1075",
+      "https://t.me/rocknroll_82/1225"
+    ],
+    "description_checked_at": "2026-12-13"
   },
   {
     "slug": "yakov-golovko",
@@ -2600,8 +2610,13 @@
     ],
     "first_seen": "2026-10-24",
     "last_seen": "2026-12-28",
-    "description": null,
-    "desc_baseline_count": 0
+    "description": "Ольга Панкратова — певица и автор песен, участница шоу «Голос». В севастопольском арт-кафе «Снежинка» она выступает с Максимом Перовым. В их совместную новогоднюю программу вошли песни Панкратовой и музыка Перова.",
+    "desc_baseline_count": 3,
+    "description_sources": [
+      "https://t.me/artcafesnezhinka/2163",
+      "https://afisha.payberry.ru/pervii_novogodnii_koncert"
+    ],
+    "description_checked_at": "2026-12-13"
   },
   {
     "slug": "kosmos-v-muzyke",
@@ -2641,8 +2656,14 @@
     ],
     "first_seen": "2026-11-01",
     "last_seen": "2027-01-03",
-    "description": null,
-    "desc_baseline_count": 0
+    "description": "ENWAY — вокалист проекта «Джазовые вечера в Севастополе». С трио «А3» он исполняет песни Стинга, Элтона Джона и Леонида Агутина. В программе «Новогодний джазовый экспресс» ENWAY и Анна Шакель поют рождественские стандарты и песни из советских фильмов.",
+    "desc_baseline_count": 3,
+    "description_sources": [
+      "https://vk.com/wall-214055536_2430",
+      "https://сцки.рф/?post_type=afisha&p=80992",
+      "https://t.me/sevastopol_jazz/1346"
+    ],
+    "description_checked_at": "2026-12-13"
   },
   {
     "slug": "ten-klouna",
@@ -3634,8 +3655,12 @@
     ],
     "first_seen": "2026-05-11",
     "last_seen": "2026-12-16",
-    "description": null,
-    "desc_baseline_count": 0
+    "description": "Вокалистка Анна Сингаевская исполняет джаз, соул и лирические песни. В программе «Слушаем и поём про зиму и любовь» в симферопольской кофейне «Тургеневъ» она выступает в дуэте с пианистом Эмилем Меметовым.",
+    "desc_baseline_count": 2,
+    "description_sources": [
+      "https://afisha.payberry.ru/poem_pro_zimy"
+    ],
+    "description_checked_at": "2026-12-13"
   },
   {
     "slug": "the-hatters",

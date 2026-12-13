@@ -32,7 +32,8 @@
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Симферополь",
-        "addressCountry": "RU"
+        "addressCountry": "RU",
+        "streetAddress": "ул. Ленина, 25"
       }
     },
     {
@@ -1066,8 +1067,8 @@ footer {
       · <a href="/cities/simferopol.html">Симферополь</a>
     </div>
     <h1 class="genre-hero-title">Джаз-клуб «Ирей»</h1>
-
-
+<div class="venue-address-block"><span class="venue-hero-address">ул. Ленина, 25, Симферополь</span></div>
+<p class="venue-description">«Ирей» совмещает ресторан и музыкальный клуб. На его сцене звучат джаз, блюз и босанова. Здесь выступают Симферопольский диксиленд и участники проекта «Джазовые вечера в Севастополе», в том числе вокалистка Анна Шакель и трио «А3».</p>
   </div>
 <div class="genre-hero-meta" id="upcoming-count"></div>
 </div>

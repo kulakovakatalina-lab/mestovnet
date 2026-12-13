@@ -175,6 +175,12 @@ VERIFIED_CITY_BY_SLUG = {
     "tsentr-vinodeliya-massandra": "Ялта",
 }
 VERIFIED_ADDRESS_BY_SLUG = {
+    "dzhaz-klub-irey-simferopol": "ул. Ленина, 25",
+    "buhta-kazachya": "ул. Казачья, 47",
+    "simferopol-kofeynya-turgenev": "ул. Аксакова, 1 / ул. Потёмкинская, 11",
+    "retrokinoteatr": "ул. Ленина, 35",
+    "art-prostranstvo-uyutkompaniya": "ул. Александра Невского, 16/13",
+    "dom-dvoryanskogo-sobraniya": "ул. Горького, 10",
     "rok-n-rolschiki-sevastopol": "ул. Ленина, 8",
     "chistye-prudy": "ул. Киевская, 80",
     "dk-korabel-kerch": "ул. Орджоникидзе, 88",
@@ -373,6 +379,8 @@ def main():
             "aliases": aliases,
             "description": description,
             "desc_baseline_count": baseline,
+            **{key: prev[key] for key in ("description_sources", "description_checked_at")
+               if key in prev},
             "lat": prev.get("lat"),
             "lon": prev.get("lon"),
         })
