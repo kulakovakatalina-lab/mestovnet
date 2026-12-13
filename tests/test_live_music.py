@@ -115,6 +115,7 @@ def configure_run(tmp_path, monkeypatch, fresh, refreshed=()):
     monkeypatch.setattr(parser, "process_yandex_afisha", lambda output, *a: output.extend(copy.deepcopy(fresh)))
     monkeypatch.setattr(parser, "process_afisha_ru", lambda *a: None)
     monkeypatch.setattr(parser, "process_afisha_goroda", lambda *a: None)
+    monkeypatch.setattr(parser, "process_sckii", lambda *a: None)
     monkeypatch.setattr(parser, "_redistribute_images", lambda *a: 0)
     monkeypatch.setattr(parser, "_drop_unpublished_image_links", lambda *a: 0)
     monkeypatch.setattr(parser, "recheck_published_telegram_sources", lambda *a: copy.deepcopy(list(refreshed)))
