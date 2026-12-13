@@ -140,6 +140,11 @@ def configured_sources(channels_path: Path) -> dict[str, dict]:
         "title": "Севастопольский ЦКиИ", "kind": "web", "city": "Севастополь",
         "type": "venue", "url": "https://xn--h1aduu.xn--p1ai/afishes_cat/koncerty/",
     }
+    for key, title, url in (
+        ("mkc_sev", "Бухта Казачья", "https://mkcsev.ru/events/"),
+        ("sev_dkr", "Дворец культуры рыбаков", "https://xn--b1aebw4ab.xn--p1ai/afishakicsevastopol/"),
+    ):
+        sources[key] = dict(title=title, kind="web", city="Севастополь", type="venue", url=url)
     return sources
 
 
@@ -247,7 +252,7 @@ def build_snapshot(configured: dict[str, dict], stats: dict[str, dict], errors: 
             # Пустую ленту не считаем сбоем извлечения. Предупреждаем
             # только при пересечении порога, не повторяем каждый день.
             zero_runs = 0
-            if label != "sckii" and result["posts"] > 0 and result["extracted"] == 0:
+            if label not in {"sckii", "mkc_sev", "sev_dkr"} and result["posts"] > 0 and result["extracted"] == 0:
                 prior = old.get("consecutive_zero_extractions", 0) if old.get("posts", 1) else 0
                 zero_runs = int(prior) + 1
             result["consecutive_zero_extractions"] = zero_runs
@@ -328,10 +333,10 @@ def main() -> int:
         })
     if args.log and args.log.exists():
         for line in args.log.read_text(encoding="utf-8", errors="replace").splitlines():
-            if line.strip().startswith("Проверить источник sckii: "):
+            match = re.match(r"Проверить источник (sckii|mkc_sev|sev_dkr): (.+)", line.strip())
+            if match:
                 snapshot["alerts"].append({
-                    "level": "warning", "source": "sckii",
-                    "message": line.strip().removeprefix("Проверить источник sckii: "),
+                    "level": "warning", "source": match[1], "message": match[2],
                 })
     save_snapshot(args.snapshot, snapshot)
     print(f"=== Контроль источников: {len(snapshot['sources'])} ===")

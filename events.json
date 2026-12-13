@@ -12766,7 +12766,13 @@
       "нет времени",
       "нет цены"
     ],
-    "moderation_status": "approved"
+    "moderation_status": "approved",
+    "moderated_at": "",
+    "moderation_decision_reasons": [
+      "нет времени",
+      "нет цены"
+    ],
+    "moderation_decision_fingerprint": "d4e2a734347dc48de461e7b782d62fb4a32aea690034a1055d7d53349086ef72"
   },
   {
     "date": "2026-09-18",
@@ -17968,7 +17974,10 @@
     "source_status": "active",
     "needs_review": false,
     "review_reasons": [],
-    "moderation_status": "approved"
+    "moderation_status": "approved",
+    "moderated_at": "",
+    "moderation_decision_reasons": [],
+    "moderation_decision_fingerprint": "bf6ac6f8651f76b68b480970aab2dfe2dd72e02141d1af8f1f2277a6e5a01f8b"
   },
   {
     "id": "f23bef70",
@@ -19033,7 +19042,10 @@
     "source_status": "active",
     "needs_review": false,
     "review_reasons": [],
-    "moderation_status": "approved"
+    "moderation_status": "approved",
+    "moderated_at": "",
+    "moderation_decision_reasons": [],
+    "moderation_decision_fingerprint": "d4b201a2ac6766182e2cf9381843317f61289df285965af4de3f86f6304c9b99"
   },
   {
     "date": "2026-11-27",
@@ -19092,7 +19104,12 @@
     "review_reasons": [
       "нет цены"
     ],
-    "moderation_status": "approved"
+    "moderation_status": "approved",
+    "moderated_at": "",
+    "moderation_decision_reasons": [
+      "нет цены"
+    ],
+    "moderation_decision_fingerprint": "aa230ebfa95efee657b5939d1195ca55a166dfb88f0dd51e7ea35bf6f01c84cc"
   },
   {
     "id": "c037a582",
@@ -19176,7 +19193,10 @@
     "genre": "классика",
     "needs_review": false,
     "review_reasons": [],
-    "moderation_status": "approved"
+    "moderation_status": "approved",
+    "moderated_at": "",
+    "moderation_decision_reasons": [],
+    "moderation_decision_fingerprint": "ef3c9d4cded0faa3ee609240a13e7755a1d58871ebdcac76b3d8375649490635"
   },
   {
     "date": "2026-11-27",
@@ -19257,7 +19277,10 @@
     "source_status": "active",
     "needs_review": false,
     "review_reasons": [],
-    "moderation_status": "approved"
+    "moderation_status": "approved",
+    "moderated_at": "",
+    "moderation_decision_reasons": [],
+    "moderation_decision_fingerprint": "ba05af22755c40e203dc9cf5daee0adaf8f1950a0e1a4b94f13a02aeb3b8e4a1"
   },
   {
     "date": "2026-11-29",
@@ -19503,7 +19526,12 @@
     "review_reasons": [
       "нет цены"
     ],
-    "moderation_status": "approved"
+    "moderation_status": "approved",
+    "moderated_at": "",
+    "moderation_decision_reasons": [
+      "нет цены"
+    ],
+    "moderation_decision_fingerprint": "2ba1f8ae9a1b59e68c4a8ae092815fa3c6c062dc14da3877c0ff7edff6e3821b"
   },
   {
     "id": "3c5b14d1",
@@ -19528,7 +19556,12 @@
     "review_reasons": [
       "нет цены"
     ],
-    "moderation_status": "approved"
+    "moderation_status": "approved",
+    "moderated_at": "",
+    "moderation_decision_reasons": [
+      "нет цены"
+    ],
+    "moderation_decision_fingerprint": "626bd893bee99fade399ad5f85998fe0aaca8a85beccd5100fd67f8a76345e5a"
   },
   {
     "id": "79525d14",
@@ -19553,7 +19586,12 @@
     "review_reasons": [
       "нет цены"
     ],
-    "moderation_status": "approved"
+    "moderation_status": "approved",
+    "moderated_at": "",
+    "moderation_decision_reasons": [
+      "нет цены"
+    ],
+    "moderation_decision_fingerprint": "cd53c8e9347425ea00bdeda2fe13bc50b426acd817cf7664d0ea43f57fe19a50"
   },
   {
     "date": "2026-12-31",
@@ -19586,7 +19624,12 @@
     "review_reasons": [
       "нет цены"
     ],
-    "moderation_status": "approved"
+    "moderation_status": "approved",
+    "moderated_at": "",
+    "moderation_decision_reasons": [
+      "нет цены"
+    ],
+    "moderation_decision_fingerprint": "49eca67962d254630bcecc63e3acc0d59e001862ac80fbe9f44661ca5238edbb"
   },
   {
     "date": "2026-12-04",
@@ -19858,11 +19901,11 @@
     "id": "4393807d",
     "date": "2027-01-07",
     "time": "13:00",
-    "artist": "Елена Голофеева, Руслан Кривцун, Андрей Морозов, Александр Мелентьев, музыканты из культовых джаз-клубов Москвы",
+    "artist": "Елена Голофеева, Руслан Кривцун, Андрей Морозов, Александр Мелентьев, ансамбль «Аксион»",
     "event_type": "фестиваль",
     "venue": "Отель Palmira Palace Resort & SPA",
-    "price": "1 000 ₽ до 7 декабря, 1 500 ₽ до 31 декабря, 2 000 ₽ до 6 января, 2 500 ₽ в день ивента",
-    "description": "Рождественский джаз & Хор: джазовые стандарты и рождественские хиты в исполнении звезды крымского джаза Елены Голофеевой и музыкантов из культовых джаз-клубов Москвы.",
+    "price": "1 500 ₽ до 31 декабря, 2 000 ₽ до 6 января, 2 500 ₽ в день фестиваля",
+    "description": "Рождественский фестиваль-маркет «Скажите Jazz» в Palmira Palace. Елена Голофеева и джазовый состав исполнят праздничные стандарты, а вокальный ансамбль «Аксион» — рождественские колядки.",
     "source_city": "Ялта",
     "source_channel": "skazhitejazz",
     "genre": "джаз",
@@ -19882,7 +19925,21 @@
     "source_status": "active",
     "needs_review": false,
     "review_reasons": [],
-    "moderation_status": "approved"
+    "moderation_status": "approved",
+    "ticket_url": "https://afisha.nethouse.ru/event/skazite-jazz-2027",
+    "additional_sources": [
+      "https://t.me/skazhitejazz/1619"
+    ],
+    "merged_ids": [
+      "546a5d2a"
+    ],
+    "editorial_fields": [
+      "artist",
+      "description"
+    ],
+    "moderated_at": "",
+    "moderation_decision_reasons": [],
+    "moderation_decision_fingerprint": "902e28c9050afffe4cabed28c793d04f35ee8c2d9e212317372d9f854a28b559"
   },
   {
     "date": "2026-12-13",
@@ -19904,7 +19961,12 @@
     "review_reasons": [
       "нет цены"
     ],
-    "moderation_status": "approved"
+    "moderation_status": "approved",
+    "moderated_at": "",
+    "moderation_decision_reasons": [
+      "нет цены"
+    ],
+    "moderation_decision_fingerprint": "d6fa32a30aeb62e30bc8cc20be7a40d777390651cc10c99953f3247a657e8fc7"
   },
   {
     "id": "ac92b02c",
@@ -20025,7 +20087,10 @@
       "https://t.me/crimea_event/5720",
       "https://vk.com/wall-214055536_2511"
     ],
-    "ticket_url": "https://afisha.payberry.ru/neoklassika_pri_sve4ax_"
+    "ticket_url": "https://afisha.payberry.ru/neoklassika_pri_sve4ax_",
+    "moderated_at": "",
+    "moderation_decision_reasons": [],
+    "moderation_decision_fingerprint": "beb6a24e2cf9e394063ed51c6f225d76b86c371327968f0c3ea66c2355755ed4"
   },
   {
     "date": "2026-12-13",
@@ -20074,7 +20139,10 @@
     "source_status": "active",
     "needs_review": false,
     "review_reasons": [],
-    "moderation_status": "approved"
+    "moderation_status": "approved",
+    "moderated_at": "",
+    "moderation_decision_reasons": [],
+    "moderation_decision_fingerprint": "cbb98fff9c193d8c95581f4cc827e86308b201e4fc5a36a9bf96171a570ad94e"
   },
   {
     "date": "2026-12-10",
@@ -20326,7 +20394,12 @@
     "review_reasons": [
       "нет времени"
     ],
-    "moderation_status": "approved"
+    "moderation_status": "approved",
+    "moderated_at": "",
+    "moderation_decision_reasons": [
+      "нет времени"
+    ],
+    "moderation_decision_fingerprint": "762718975fd4fdc801dd72e38c185f9894eb73aee51f4938b082311938919dd6"
   },
   {
     "id": "822332d1",
@@ -20351,7 +20424,12 @@
     "review_reasons": [
       "нет цены"
     ],
-    "moderation_status": "approved"
+    "moderation_status": "approved",
+    "moderated_at": "",
+    "moderation_decision_reasons": [
+      "нет цены"
+    ],
+    "moderation_decision_fingerprint": "9ff8ea8d0434c1a579e794d51525cbfe47d431de70570d72e517d05329993a8e"
   },
   {
     "id": "3ead6621",
@@ -20492,7 +20570,17 @@
     "review_reasons": [],
     "moderation_status": "approved",
     "ticket_url": "https://afisha.payberry.ru/jazzovii_express_irey",
-    "image_locked": true
+    "image_locked": true,
+    "editorial_fields": [
+      "source_city",
+      "time",
+      "price",
+      "description",
+      "genre"
+    ],
+    "moderated_at": "",
+    "moderation_decision_reasons": [],
+    "moderation_decision_fingerprint": "e0d55d5abd3ce28791b08ebe1b1f5eedee8f6486a9aaff7b17d8b3989c7263d7"
   },
   {
     "id": "aed9b06f",
@@ -20521,7 +20609,10 @@
     ],
     "needs_review": false,
     "review_reasons": [],
-    "moderation_status": "approved"
+    "moderation_status": "approved",
+    "moderated_at": "",
+    "moderation_decision_reasons": [],
+    "moderation_decision_fingerprint": "900dfb10a0c5c6884f233f4299a2c8eee0a8b4c637756acb376ee0242995b1c2"
   },
   {
     "date": "2026-12-18",
@@ -20548,7 +20639,10 @@
     "genre": "поп",
     "needs_review": false,
     "review_reasons": [],
-    "moderation_status": "approved"
+    "moderation_status": "approved",
+    "moderated_at": "",
+    "moderation_decision_reasons": [],
+    "moderation_decision_fingerprint": "da93d2de155118887c4fbab00e31dfb39d997f205e38ab1df6ae6d49101f0fb6"
   },
   {
     "id": "e7dcc715",
@@ -20577,7 +20671,10 @@
     ],
     "needs_review": false,
     "review_reasons": [],
-    "moderation_status": "approved"
+    "moderation_status": "approved",
+    "moderated_at": "",
+    "moderation_decision_reasons": [],
+    "moderation_decision_fingerprint": "0bc7015c1dbabec604d8fa7535c59228d56927f6e4d6c4957136b04421fa9036"
   },
   {
     "date": "2026-12-25",
@@ -20602,7 +20699,10 @@
     "genre": "рок",
     "needs_review": false,
     "review_reasons": [],
-    "moderation_status": "approved"
+    "moderation_status": "approved",
+    "moderated_at": "",
+    "moderation_decision_reasons": [],
+    "moderation_decision_fingerprint": "2fc857c4be1e6f0e899bdbb66be195b708aeba614cb6207e414715b6642a773b"
   },
   {
     "date": "2027-01-06",
@@ -20627,7 +20727,10 @@
     "genre": "поп",
     "needs_review": false,
     "review_reasons": [],
-    "moderation_status": "approved"
+    "moderation_status": "approved",
+    "moderated_at": "",
+    "moderation_decision_reasons": [],
+    "moderation_decision_fingerprint": "67fc446919796210c4135d6d4329293874eb8d84c4da1e9e78f2b7c9c17e1df6"
   },
   {
     "date": "2027-02-20",
@@ -20653,7 +20756,10 @@
     "genre": "поп",
     "needs_review": false,
     "review_reasons": [],
-    "moderation_status": "approved"
+    "moderation_status": "approved",
+    "moderated_at": "",
+    "moderation_decision_reasons": [],
+    "moderation_decision_fingerprint": "514950a446bcb061c200ccf22ed8991dcbc453323f9706c8a208b334c40e0306"
   },
   {
     "date": "2027-01-05",
@@ -20678,7 +20784,10 @@
     "genre": "поп",
     "needs_review": false,
     "review_reasons": [],
-    "moderation_status": "approved"
+    "moderation_status": "approved",
+    "moderated_at": "",
+    "moderation_decision_reasons": [],
+    "moderation_decision_fingerprint": "f54339a2617ccea53027208431c4d53f02b3d97a32b556e44567ce15493413d6"
   },
   {
     "date": "2027-02-19",
@@ -20703,29 +20812,10 @@
     "genre": "поп",
     "needs_review": false,
     "review_reasons": [],
-    "moderation_status": "approved"
-  },
-  {
-    "date": "2027-01-07",
-    "time": null,
-    "artist": "Детско-юношеский вокальный ансамбль 'Аксион'",
-    "event_type": "концерт",
-    "venue": "Пальмира Палас",
-    "price": null,
-    "description": "Выступление хора с Рождественскими Колядками и Детско-юношеский вокальный ансамбль 'Аксион'.",
-    "image": "/images/events/deb53fe3c1c185c8d5430256f6295998.jpg",
-    "images": null,
-    "source_channel": "skazhitejazz",
-    "source_city": "Ялта",
-    "post_date": "2026-12-13T09:35:51+00:00",
-    "source_url": "https://t.me/skazhitejazz/1619",
-    "id": "546a5d2a",
-    "genre": "джаз",
-    "needs_review": true,
-    "review_reasons": [
-      "нет времени",
-      "нет цены"
-    ]
+    "moderation_status": "approved",
+    "moderated_at": "",
+    "moderation_decision_reasons": [],
+    "moderation_decision_fingerprint": "2ed80e60841be29c9c9aee9cc6df983f8e85ec94ae8690c2f2b8cd0713d39189"
   },
   {
     "date": "2026-08-11",
@@ -20838,5 +20928,108 @@
     "image_locked": true,
     "needs_review": false,
     "review_reasons": []
+  },
+  {
+    "id": "3b8939f4",
+    "date": "2026-12-19",
+    "time": "16:00",
+    "artist": "Крымское киноконцертное объединение",
+    "venue": "Дом-музей А. П. Чехова",
+    "event_type": "концерт",
+    "genre": "классика",
+    "source_channel": "koncertykrym",
+    "source_url": "https://t.me/koncertykrym/2445",
+    "source_city": "Ялта",
+    "price": null,
+    "description": "«Чайка. Полёты и падения души» — концерт из цикла «Чехов в музыке». В доме-музее писателя солисты и музыканты Крымского киноконцертного объединения расскажут о мечтах и разочарованиях героев «Чайки» через музыку. 12+.",
+    "image": "/images/events/c32b14c3288f1251b05b01fa23fe7a7b.jpg",
+    "images": [
+      "/images/events/c32b14c3288f1251b05b01fa23fe7a7b.jpg"
+    ],
+    "image_locked": true,
+    "needs_review": false,
+    "review_reasons": [
+      "нет цены"
+    ],
+    "post_date": "2026-12-11T15:42:07+00:00",
+    "moderation_status": "approved"
+  },
+  {
+    "id": "5f2e49c9",
+    "date": "2027-01-07",
+    "time": "18:00",
+    "artist": "Анна Шакель, Дмитрий Байструченко, джаз-трио «А3»",
+    "venue": "Егоровский зал Центра виноделия «Массандра»",
+    "event_type": "концерт",
+    "genre": "джаз",
+    "source_channel": "payberry",
+    "source_url": "https://afisha.payberry.ru/jazz_v_massandre",
+    "source_city": "Ялта",
+    "price": "от 1 100 ₽",
+    "description": "«Рождественский джаз в Массандре» — концерт Анны Шакель, саксофониста Дмитрия Байструченко и трио «А3». Прозвучат рождественские стандарты и песни советского кино в джазовых аранжировках, в том числе «Пять минут» из «Карнавальной ночи».",
+    "image": "/images/events/e1405ba2580a0ca7289c3b06e7c19ad5.jpg",
+    "images": [
+      "/images/events/e1405ba2580a0ca7289c3b06e7c19ad5.jpg"
+    ],
+    "image_locked": true,
+    "needs_review": false,
+    "review_reasons": [],
+    "ticket_url": "https://afisha.payberry.ru/jazz_v_massandre"
+  },
+  {
+    "date": "2026-12-28",
+    "time": "18:30",
+    "artist": "Ольга Панкратова, Севастопольский эстрадный оркестр Валентина Таева",
+    "venue": "Бухта Казачья",
+    "event_type": "концерт",
+    "description": "Новогодний музыкальный фейерверк: встречаем праздник под любимые мелодии!. 28 декабря в 18:30 Многофункциональный культурный центр «Бухта Казачья» приглашает вас на большой праздничный концерт, который подарит яркие эмоции, любимую музыку и настоящее новогоднее настроение! В этот вечер на одной сцене встретятся заслуженная артистка России, участница шоу «Голос» Ольга Панкратова и эстрадный оркестр под управлением маэстро Валентина Таева. Живое звучание оркестра, виртуозное исполнение музыкантов и неповторимый голос солистки создадут настоящий музыкальный праздник! Вас ждут авторские песни Ольги Панкратовой, зажигательные джазовые композиции и, конечно, любимые новогодние хиты. Пусть этот музыкальный вечер станет прекрасным началом праздничных дней, подарит новые впечатления и зарядит отличным настроением перед Новым годом! Билеты можно приобрести на сайте или в кассе МКЦ «Бухта Казачья» *Билеты для льготных категорий приобретаются только в кассе МКЦ «Бухта Казачья»",
+    "price": null,
+    "source_url": "https://mkcsev.ru/events/meropriyatiya/novogodniy-muzykalnyy-feyerverk-vstrechaem-prazdnik-pod-lyubimye-melodii/",
+    "source_city": "Севастополь",
+    "ticket_url": "https://mkcsev.tn-cloud.ru/scheme/136F85DC7792705CABB0737DA6673C3A2FDAF8C7/2026-12-28/18:30",
+    "additional_sources": [
+      "https://mkcsev.ru/events/novogodnie-meropriyatiya/novogodniy-muzykalnyy-feyerverk-v-kazachey-bukhte/"
+    ],
+    "source_channel": "mkc_sev",
+    "id": "2ffc576d",
+    "image": "/images/events/59312912a89f743334706452918fc499.jpg",
+    "images": [
+      "/images/events/59312912a89f743334706452918fc499.jpg"
+    ],
+    "image_locked": true,
+    "needs_review": false,
+    "review_reasons": [
+      "нет цены"
+    ],
+    "genre": "джаз",
+    "moderation_status": "approved"
+  },
+  {
+    "date": "2026-12-25",
+    "time": "18:00",
+    "artist": "Навстречу новогоднему чуду в Казачьей бухте!",
+    "venue": "Бухта Казачья",
+    "event_type": "концерт",
+    "description": "Новый год все ближе, и улицы постепенно наполняются праздничным настроением, ожиданием волшебства и верой в чудеса. Самое время оставить повседневные заботы и подарить себе вечер, наполненный музыкой, теплом и предновогодней атмосферой! 25 декабря в 18:00 МКЦ «Бухта Казачья» приглашает вас на праздничную концертную программу, которая подарит незабываемые эмоции и поможет приблизить ощущение самого сказочного времени года! Для зрителей прозвучат любимые зимние и новогодние композиции в исполнении солистов и творческих коллективов нашего центра. Душевные песни, знакомые мелодии и яркие выступления создадут атмосферу настоящего праздника и подарят хорошее настроение. Приходите всей семьей, приглашайте друзей и близких! Проведем этот вечер вместе, насладимся праздничной музыкой и почувствуем, как Новый год становится все ближе! Билеты можно приобрести на сайте или в кассе МКЦ «Бухта Казачья». *Билеты для льготных категорий приобретаются только в кассе МКЦ «Бухта Казачья»",
+    "price": null,
+    "source_url": "https://mkcsev.ru/events/novogodnie-meropriyatiya/navstrechu-novogodnemu-chudu-v-kazachey-bukhte/",
+    "source_city": "Севастополь",
+    "ticket_url": "https://mkcsev.tn-cloud.ru/scheme/C3A243FF51E01CC0211C0EBED8559DC800B97FCC/2026-12-25/18:00",
+    "additional_sources": [
+      "https://mkcsev.ru/events/meropriyatiya/podarite-sebe-vstrechu-s-novogodnim-chudom-v-kazachey-bukhte/"
+    ],
+    "source_channel": "mkc_sev",
+    "id": "511201a8",
+    "image": "/images/events/d8e61ae5b5c1fb5f9698c1781e8bb266.jpg",
+    "images": [
+      "/images/events/d8e61ae5b5c1fb5f9698c1781e8bb266.jpg"
+    ],
+    "image_locked": true,
+    "needs_review": false,
+    "review_reasons": [
+      "нет цены"
+    ],
+    "genre": "поп",
+    "moderation_status": "approved"
   }
 ]

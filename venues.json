@@ -736,6 +736,20 @@
     "lon": 34.178866
   },
   {
+    "slug": "dom-muzey-a-p-chehova",
+    "name": "Дом-музей А. П. Чехова",
+    "city": "Ялта",
+    "address": "",
+    "event_count": 4,
+    "aliases": [
+      "Дом-музей А. П. Чехова"
+    ],
+    "description": "Герои Чехова становятся героями музыкальных вечеров: в музее проходит цикл «Чехов в музыке». В «Даме с собачкой» историю раскрывают вокал, музыка и художественное слово, а на гала-концерте соединяют четыре чеховских произведения.",
+    "desc_baseline_count": 2,
+    "lat": 44.491162,
+    "lon": 34.141539
+  },
+  {
     "slug": "bahchisarayskiy-rayonnyy-dom-kultury",
     "name": "Бахчисарайский районный дом культуры",
     "city": "Бахчисарай",
@@ -952,20 +966,6 @@
     "lon": null
   },
   {
-    "slug": "dom-muzey-a-p-chehova",
-    "name": "Дом-музей А. П. Чехова",
-    "city": "Ялта",
-    "address": "",
-    "event_count": 3,
-    "aliases": [
-      "Дом-музей А. П. Чехова"
-    ],
-    "description": "Герои Чехова становятся героями музыкальных вечеров: в музее проходит цикл «Чехов в музыке». В «Даме с собачкой» историю раскрывают вокал, музыка и художественное слово, а на гала-концерте соединяют четыре чеховских произведения.",
-    "desc_baseline_count": 2,
-    "lat": 44.491162,
-    "lon": 34.141539
-  },
-  {
     "slug": "kz-yubileynyy",
     "name": "КЗ «Юбилейный»",
     "city": "Ялта",
@@ -1015,6 +1015,20 @@
     "event_count": 3,
     "aliases": [
       "Театр юного зрителя"
+    ],
+    "description": null,
+    "desc_baseline_count": 0,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "slug": "buhta-kazachya",
+    "name": "Бухта Казачья",
+    "city": "Севастополь",
+    "address": "",
+    "event_count": 3,
+    "aliases": [
+      "Бухта Казачья"
     ],
     "description": null,
     "desc_baseline_count": 0,
@@ -1234,6 +1248,20 @@
     "desc_baseline_count": 2,
     "lat": 44.490592,
     "lon": 34.159768
+  },
+  {
+    "slug": "egorovskiy-zal-tsentra-vinodeliya-massandra",
+    "name": "Егоровский зал Центра виноделия «Массандра»",
+    "city": "Ялта",
+    "address": "ул. Винодела Егорова, 9",
+    "event_count": 2,
+    "aliases": [
+      "Егоровский зал Центра виноделия «Массандра»"
+    ],
+    "description": "Свечи, живая сцена и «Ритм & Грув» — в Егоровском зале Анна Шакель и джаз-трио «А3» представляют новую программу.",
+    "desc_baseline_count": 1,
+    "lat": 44.51786,
+    "lon": 34.186504
   },
   {
     "slug": "dk-korabel-kerch",
@@ -2357,20 +2385,6 @@
     "lon": 35.381104
   },
   {
-    "slug": "egorovskiy-zal-tsentra-vinodeliya-massandra",
-    "name": "Егоровский зал Центра виноделия «Массандра»",
-    "city": "Ялта",
-    "address": "ул. Винодела Егорова, 9",
-    "event_count": 1,
-    "aliases": [
-      "Егоровский зал Центра виноделия «Массандра»"
-    ],
-    "description": "Свечи, живая сцена и «Ритм & Грув» — в Егоровском зале Анна Шакель и джаз-трио «А3» представляют новую программу.",
-    "desc_baseline_count": 1,
-    "lat": 44.51786,
-    "lon": 34.186504
-  },
-  {
     "slug": "tsentr-vinodeliya-massandra",
     "name": "центр виноделия Массандра",
     "city": "Ялта",
@@ -2959,20 +2973,6 @@
     "lon": null
   },
   {
-    "slug": "buhta-kazachya",
-    "name": "Бухта Казачья",
-    "city": "Севастополь",
-    "address": "",
-    "event_count": 1,
-    "aliases": [
-      "Бухта Казачья"
-    ],
-    "description": null,
-    "desc_baseline_count": 0,
-    "lat": null,
-    "lon": null
-  },
-  {
     "slug": "dana-tsentr-s-sokolinoe",
     "name": "Дана Центр, с. Соколиное",
     "city": "Севастополь",
@@ -3064,20 +3064,6 @@
     "event_count": 1,
     "aliases": [
       "Концертный зал КРаО (Научный)"
-    ],
-    "description": null,
-    "desc_baseline_count": 0,
-    "lat": null,
-    "lon": null
-  },
-  {
-    "slug": "palmira-palas",
-    "name": "Пальмира Палас",
-    "city": "Ялта",
-    "address": "",
-    "event_count": 1,
-    "aliases": [
-      "Пальмира Палас"
     ],
     "description": null,
     "desc_baseline_count": 0,

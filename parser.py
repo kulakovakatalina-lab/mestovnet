@@ -18,6 +18,7 @@ from dotenv import load_dotenv
 from live_music import POLICY_VERSION, classify_event
 from source_health import source_key
 from fetch_sckii import process_sckii
+from fetch_sevastopol_venues import process_sevastopol_venues
 
 # Локально подхватываем ключи из .env. Уже заданные переменные
 # окружения (например, GitHub Actions Secrets) не перезаписываются.
@@ -66,11 +67,14 @@ _MONTH_NUMBER = {name: month for month, name in enumerate(
 
 _SCHEDULE_LINE = re.compile(
     r"(?m)^\s*([0-3]?\d)\s+(января|февраля|марта|апреля|мая|июня|июля|августа|"
-    r"сентября|октября|ноября|декабря)\s*[|—–-]\s*([01]?\d|2[0-3]):([0-5]\d)\s*$",
+    r"сентября|октября|ноября|декабря)[ \t]*"
+    r"(?:[|—–-]|,[ \t]*(?:понедельник|вторник|среда|четверг|пятница|суббота|воскресенье)[ \t]*,)"
+    r"[ \t]*([01]?\d|2[0-3]):([0-5]\d)[ \t]*$",
     re.IGNORECASE,
 )
 _MUSIC_SCHEDULE_CUE = re.compile(
-    r"концерт|трибьют|джаз|jazz|джем|пианист|музыкальн|piano|вокал|трио|группа",
+    r"концерт|трибьют|джаз|jazz|джем|пианист|музыкальн|piano|вокал|трио|группа|"
+    r"\bрок[- ](?:поп|хит)|\bакустик[аеу]\b|живом звучании",
     re.IGNORECASE,
 )
 _KEYCAP_DIGIT = re.compile(r"([0-9])\ufe0f?\u20e3")
@@ -1837,6 +1841,29 @@ def _events_are_duplicates(a: dict, b: dict) -> bool:
     return False
 
 
+def _preserve_editorial_fields(result: dict, group: list[dict]) -> None:
+    """Сохраняет подтверждённые поля, источники и историю склейки при повторном сборе."""
+    for key in ("additional_sources", "merged_ids"):
+        values = [value for row in group for value in (row.get(key) or []) if isinstance(value, str)]
+        if values:
+            result[key] = list(dict.fromkeys(values))
+    if not result.get("ticket_url"):
+        ticket = next((row["ticket_url"] for row in group if row.get("ticket_url")), None)
+        if ticket:
+            result["ticket_url"] = ticket
+    # Входящая выдача модели не может сама закрепить поля нового события.
+    locked = {}
+    for row in group:
+        if not row.get("id"):
+            continue
+        for key in ("artist", "venue", "source_city", "price", "description", "genre", "time"):
+            if key in (row.get("editorial_fields") or []) and row.get(key):
+                locked.setdefault(key, row[key])
+    if locked:
+        result.update(locked)
+        result["editorial_fields"] = list(locked)
+
+
 def _merge_group(group: list[dict]) -> dict:
     """Мёрджит группу событий: объединяет артистов, берёт лучшие поля."""
     merged = _merge_events(group)
@@ -1862,6 +1889,7 @@ def _merge_group(group: list[dict]) -> dict:
                 if not is_sub:
                     artists.append(name)
     merged["artist"] = ", ".join(artists) if artists else None
+    _preserve_editorial_fields(merged, group)
     return merged
 
 
@@ -1968,7 +1996,7 @@ def reconcile_source_updates(existing: list[dict], fresh: list[dict], source_upd
             continue
 
         new_group = fresh_by_url.get(url, [])
-        if len(old_group) != 1 or len(new_group) != 1:
+        if update.get("weekly_schedule") or len(old_group) != 1 or len(new_group) != 1:
             continue
         old, new = old_group[0], new_group[0]
         # Неполное распознавание афиши не отменяет подтверждённый анонс.
@@ -1980,12 +2008,13 @@ def reconcile_source_updates(existing: list[dict], fresh: list[dict], source_upd
             valid_date = False
         if not valid_date or new_date < today or not new.get("artist"):
             continue
-        changed_fields = [field for field in tracked if old.get(field) != new.get(field)]
+        updated = dict(new)
+        _preserve_editorial_fields(updated, [old, new])
+        changed_fields = [field for field in tracked if old.get(field) != updated.get(field)]
         # Редактирование отменённого поста обратно в актуальную карточку
         # восстанавливает событие, даже если остальные поля не менялись.
         if not changed_fields and old.get("source_status") != "cancelled":
             continue
-        updated = dict(new)
         if old.get("image_locked"):
             updated["image"] = old.get("image")
             updated["images"] = old.get("images")
@@ -2346,11 +2375,11 @@ def _extract_poster_events(post: dict, channel: dict, image_path: str) -> list[d
     return result
 
 
-def _assign_event_images(events: list[dict], local_images: list[str], *, multi_image_post: bool) -> None:
+def _assign_event_images(events: list[dict], local_images: list[str], *, multi_image_post: bool, weekly: bool = False) -> None:
     """Сопоставляет афиши по напечатанным дате и исполнителю, без угадывания по порядку."""
     if not events:
         return
-    if not multi_image_post or len(events) == 1:
+    if not multi_image_post or (len(events) == 1 and not weekly):
         for event in events:
             event["image"] = local_images[0] if local_images else None
             event["images"] = list(local_images) if len(local_images) > 1 else None
@@ -2417,6 +2446,13 @@ def process_channels(channels, all_events, get_posts_fn, days_back: int = DAYS_B
             post["url"]: _schedule_music_sections(post)
             for post in posts if channel.get("type") == "venue" and post.get("url")
         }
+        # Даже если остался всего один будущий концерт, у соседних дней
+        # в той же программе другие артисты, время и изображения.
+        weekly_urls = {
+            post["url"] for post in posts if post.get("url") in schedule_sections
+            and len(_SCHEDULE_LINE.findall(post.get("text") or "")) > 1
+            and _schedule_music_sections(post, today=_post_date_str(post))
+        }
         for url, sections in schedule_sections.items():
             for section in sections:
                 print(f"  Проверить программу: {url} {section['date']} {section['time']}")
@@ -2427,6 +2463,8 @@ def process_channels(channels, all_events, get_posts_fn, days_back: int = DAYS_B
                     source_updates[post["url"]] = {
                         "cancelled": _is_cancellation_text(post.get("text", "")),
                     }
+                    if post["url"] in weekly_urls:
+                        source_updates[post["url"]]["weekly_schedule"] = True
 
         # Разделяем: multi-image (отдельно) и single-image (батчим)
         multi_posts = [p for p in posts if p.get("images") and len(p["images"]) > 1]
@@ -2451,7 +2489,7 @@ def process_channels(channels, all_events, get_posts_fn, days_back: int = DAYS_B
             sections = schedule_sections.get(post_url, [])
             # Для подробной недельной программы каждый раздел читается отдельно:
             # модель не смешивает цену и описание соседних концертов.
-            events = [] if len(sections) > 1 else extract_events_multi(post, channel, local)
+            events = [] if post_url in weekly_urls else extract_events_multi(post, channel, local)
             events = _recover_schedule_events(
                 post, channel, events, sections,
                 local[0] if local else "",
@@ -2459,9 +2497,9 @@ def process_channels(channels, all_events, get_posts_fn, days_back: int = DAYS_B
             _apply_weekday_schedule_times(post, events)
             print(f" +{len(events)}")
 
-            _assign_event_images(events, local, multi_image_post=True)
+            _assign_event_images(events, local, multi_image_post=True, weekly=post_url in weekly_urls)
             for event in events:
-                if len(sections) > 1 and local and not event.get("image"):
+                if post_url in weekly_urls and local and not event.get("image"):
                     print(f"  Не сопоставлен постер: {post_url} {event.get('date')} {event.get('artist')}")
                 event["source_channel"] = label
                 event["source_city"] = resolve_city(event, channel, post.get("text") or "")
@@ -2492,6 +2530,8 @@ def process_channels(channels, all_events, get_posts_fn, days_back: int = DAYS_B
                 ordinary = []
                 for post in batch:
                     url = post.get("url") or ""
+                    if url in weekly_urls:
+                        continue
                     local = images_map.get(url, [])
                     if local and len(post.get("text") or "") < 50 and url not in explicit_urls:
                         posters[url] = _poster_announcement(post, local[0])
@@ -2502,9 +2542,10 @@ def process_channels(channels, all_events, get_posts_fn, days_back: int = DAYS_B
                 for post in batch:
                     post_url = post.get("url") or ""
                     sections = schedule_sections.get(post_url, [])
-                    events = [] if len(sections) > 1 else batch_result.get(post_url, [])
+                    events = [] if post_url in weekly_urls else batch_result.get(post_url, [])
                     local_images = images_map.get(post_url, [])
-                    if not events and local_images and not sections and post_url not in posters and post_url not in explicit_urls:
+                    if (not events and local_images and not sections and post_url not in weekly_urls
+                            and post_url not in posters and post_url not in explicit_urls):
                         posters[post_url] = _poster_announcement(post, local_images[0])
                     poster = posters.get(post_url)
                     if poster and not events:
@@ -2513,7 +2554,7 @@ def process_channels(channels, all_events, get_posts_fn, days_back: int = DAYS_B
                             event["_poster_extracted"] = True
                         if events:
                             post = poster
-                    if not events and post_url in explicit_urls:
+                    if not events and post_url in explicit_urls and post_url not in weekly_urls:
                         # Батч может пропустить отдельный короткий анонс.
                         # Повторяем только очевидные будущие концерты отдельно.
                         events = extract_events_single(
@@ -2937,6 +2978,8 @@ def main(days_back: int = DAYS_BACK, dry_run: bool = False):
             existing = []
     existing_before_cleanup = [dict(e) for e in existing]
     process_sckii(existing, all_events, source_stats, source_updates, download_image)
+    process_sevastopol_venues(existing, all_events, source_stats, download_image,
+                              same_event=_events_are_duplicates)
     all_events, music_held = filter_new_live_music(all_events, existing_before_cleanup)
     before = len(all_events)
     all_events = deduplicate_events(all_events)
