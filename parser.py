@@ -16,6 +16,8 @@ import httpx
 from bs4 import BeautifulSoup
 from dotenv import load_dotenv
 from live_music import POLICY_VERSION, classify_event
+from source_health import source_key
+from fetch_sckii import process_sckii
 
 # Локально подхватываем ключи из .env. Уже заданные переменные
 # окружения (например, GitHub Actions Secrets) не перезаписываются.
@@ -298,7 +300,7 @@ def fetch_posts(username: str, days_back: int) -> list[dict]:
         time_tag = msg.select_one(".tgme_widget_message_date time[datetime]") or msg.select_one("time[datetime]")
         text_tag = msg.select_one(".tgme_widget_message_text")
 
-        if not time_tag or not text_tag:
+        if not time_tag:
             continue
 
         post_dt = datetime.fromisoformat(time_tag["datetime"])
@@ -326,9 +328,12 @@ def fetch_posts(username: str, days_back: int) -> list[dict]:
         data_post = msg.get("data-post")  # "channel_name/123"
         post_url = f"https://t.me/{data_post}" if data_post else None
 
+        text = text_tag.get_text(separator="\n").strip() if text_tag else ""
+        if not text and (not post_url or len(image_urls) != 1):
+            continue
         posts.append({
             "date": post_dt.isoformat(),
-            "text": text_tag.get_text(separator="\n").strip(),
+            "text": text,
             "image": image_urls[0] if image_urls else None,
             "images": image_urls if len(image_urls) > 1 else None,
             "thumbnail": thumbnail_url,
@@ -373,7 +378,7 @@ def fetch_telegram_post(source_url: str):
     time_tag = (message.select_one(".tgme_widget_message_date time[datetime]")
                 or message.select_one("time[datetime]"))
     text_tag = message.select_one(".tgme_widget_message_text")
-    if not time_tag or not text_tag:
+    if not time_tag:
         return None
     try:
         post_date = datetime.fromisoformat(time_tag["datetime"])
@@ -387,9 +392,12 @@ def fetch_telegram_post(source_url: str):
             image_url = style.split("url('")[-1].split("')")[0]
             if image_url and image_url not in images:
                 images.append(image_url)
+    text = text_tag.get_text(separator="\n").strip() if text_tag else ""
+    if not text and len(images) != 1:
+        return None
     return {
         "date": post_date.isoformat(),
-        "text": text_tag.get_text(separator="\n").strip(),
+        "text": text,
         "image": images[0] if images else None,
         "images": images if len(images) > 1 else None,
         "url": source_url,
@@ -758,10 +766,11 @@ def fix_event_year(event: dict, post_date_iso: str) -> None:
 
 
 def extract_events_single(post: dict, channel_meta: dict, image_path: str) -> list[dict]:
-    """Извлекает события из одного поста. image_path сохраняется в кэш-ключе для уникальности."""
+    """Извлекает события из одного поста, учитывая изменения его текста и афиши."""
     text = post["text"]
     post_date = _post_date_str(post)
-    cache_key = hashlib.sha256(("single:" + post_date + ":" + text + ":" + image_path).encode("utf-8")).hexdigest()[:16]
+    cache_key = json.dumps(["single-v2", post.get("url"), post_date, text,
+                            post.get("_poster_hash", image_path), channel_meta["title"], channel_meta["city"]])
     cached = _cache_read(cache_key)
     if cached is not None:
         return cached
@@ -852,7 +861,7 @@ def extract_events_batch(posts: list[dict], channel_meta: dict) -> dict[str, lis
     if not posts:
         return {}
 
-    cache_texts = [_post_date_str(p) + ":" + p["text"] for p in posts]
+    cache_texts = [json.dumps(["batch-v2", p.get("url"), _post_date_str(p), p["text"]]) for p in posts]
     cached = _cache_read("\n---\n".join(cache_texts))
     if cached is not None:
         print(f" [кэш]", end="")
@@ -2249,6 +2258,81 @@ def _poster_has_event_time(event: dict, poster_text: str) -> bool:
                                for hour, minute in _POSTER_TIME.findall(poster_text)))
 
 
+def _poster_announcement(post: dict, image_path: str) -> dict | None:
+    """Читаем только отдельную афишу с датой и временем, без переноса чужих данных."""
+    url = post.get("url") or ""
+    text = post.get("text") or ""
+    if (not _TELEGRAM_POST_URL_RE.fullmatch(url) or not post.get("image")
+            or _is_cancellation_text(text)
+            or re.search(r"фотоотч[её]т|как это было|спасибо всем,? кто", text, re.I)):
+        return None
+    try:
+        path = Path(image_path.lstrip("/"))
+        if not path.is_file():
+            return None
+        digest = hashlib.sha256(path.read_bytes()).hexdigest()
+    except OSError:
+        return None
+    key = json.dumps(["poster-v1", url, digest, text])
+    ocr = _cache_read(key)
+    if not isinstance(ocr, str):
+        ocr = _ocr_image_text(image_path).strip()[:3000]
+        if ocr:
+            _cache_write(key, ocr)
+    if not ocr or _is_cancellation_text(ocr):
+        return None
+    days = _poster_dates(ocr)
+    likely_music_poster = len(text) < 50 and re.search(
+        r"\b(?:концерт|дуэт|трио|оркестр|выступление)\b", ocr, re.I
+    ) and any(re.search(rf"\b{month}\b", ocr, re.I) for month in _MONTH_NUMBER)
+    if not days or not _POSTER_TIME.search(ocr):
+        if likely_music_poster:
+            print(f"\n  Проверить анонс: {url}")
+        return None
+    try:
+        published = datetime.fromisoformat(post["date"]).astimezone(MOSCOW_TZ).date()
+    except (KeyError, TypeError, ValueError):
+        return None
+    # Не переносим фотоотчёт с прошедшей датой на следующий год.
+    possible = set()
+    for year in (published.year, published.year + 1):
+        for day, month in days:
+            try:
+                candidate = date(year, month, day)
+            except ValueError:
+                continue
+            if 0 <= (candidate - published).days <= 180 and candidate.isoformat() >= moscow_today():
+                possible.add(candidate.isoformat())
+    if not possible:
+        if likely_music_poster and len(days) == 1 and next(iter(days))[1] == published.month:
+            # На стилизованной афише OCR может прочитать неверное число.
+            print(f"\n  Проверить анонс: {url}")
+        return None
+    # Для неоднозначной даты не угадываем связи внутри общей афиши.
+    print(f"\n  Проверить анонс: {url}")
+    if len(days) != 1:
+        return None
+    return {**post, "_poster_hash": digest, "_ocr": ocr, "_possible_dates": possible,
+            "text": f"{text}\nТекст на афише (возможны ошибки распознавания):\n{ocr}"}
+
+
+def _extract_poster_events(post: dict, channel: dict, image_path: str) -> list[dict]:
+    """Результат сверяется с афишей. Недостающие сведения нельзя заполнять именем канала."""
+    ocr = post["_ocr"]
+    result = []
+    for event in extract_events_single(post, channel, image_path):
+        venue = event.get("venue") or ""
+        if not (isinstance(event.get("date"), str) and event["date"] in post["_possible_dates"]
+                and _poster_has_event_time(event, ocr)
+                and _poster_artist_overlap(str(event.get("artist") or ""), ocr)
+                and not is_placeholder_title(event.get("artist"))
+                and venue and (venue != channel["title"] or _normalize(venue) in _normalize(ocr))
+                and resolve_city(event, channel, ocr) != "Крым"):
+            continue
+        result.append(event)
+    return result
+
+
 def _assign_event_images(events: list[dict], local_images: list[str], *, multi_image_post: bool) -> None:
     """Сопоставляет афиши по напечатанным дате и исполнителю, без угадывания по порядку."""
     if not events:
@@ -2288,19 +2372,21 @@ def _assign_event_images(events: list[dict], local_images: list[str], *, multi_i
 
 
 def process_channels(channels, all_events, get_posts_fn, days_back: int = DAYS_BACK,
-                     source_stats: dict = None, source_updates: dict = None):
+                     source_stats: dict = None, source_updates: dict = None, *, kind="channels"):
     for channel in channels:
         label = channel.get("username") or channel.get("domain") or str(channel.get("chat_id"))
+        key = source_key(kind, label)
+        channel_start = len(all_events)
         if source_stats is not None:
-            source_stats[label] = {
-                "title": channel["title"], "posts": 0, "extracted": 0, "urls": set(),
+            source_stats[key] = {
+                "channel": label, "title": channel["title"], "posts": 0, "extracted": 0, "urls": set(),
             }
-        print(f"\nЧитаю {label} ({channel['title']})...")
+        print(f"\nЧитаю {key} ({channel['title']})...")
         try:
             posts = get_posts_fn(channel)
             print(f"  Постов за {days_back} дней: {len(posts)}")
             if source_stats is not None:
-                source_stats[label]["posts"] = len(posts)
+                source_stats[key]["posts"] = len(posts)
         except Exception as e:
             print(f"  Ошибка: {e}")
             continue
@@ -2388,13 +2474,32 @@ def process_channels(channels, all_events, get_posts_fn, days_back: int = DAYS_B
             for bi, batch in enumerate(batches):
                 print(f"  Батч {bi + 1}/{len(batches)} ({len(batch)} постов)...", end="")
 
-                batch_result = extract_events_batch(batch, channel)
+                # Афиши с короткой подписью читаются отдельно, чтобы не смешать их в батче.
+                posters = {}
+                ordinary = []
+                for post in batch:
+                    url = post.get("url") or ""
+                    local = images_map.get(url, [])
+                    if local and len(post.get("text") or "") < 50 and url not in explicit_urls:
+                        posters[url] = _poster_announcement(post, local[0])
+                    if not posters.get(url) and post.get("text"):
+                        ordinary.append(post)
+                batch_result = extract_events_batch(ordinary, channel) if ordinary else {}
 
                 for post in batch:
                     post_url = post.get("url") or ""
                     sections = schedule_sections.get(post_url, [])
                     events = [] if len(sections) > 1 else batch_result.get(post_url, [])
                     local_images = images_map.get(post_url, [])
+                    if not events and local_images and not sections and post_url not in posters and post_url not in explicit_urls:
+                        posters[post_url] = _poster_announcement(post, local_images[0])
+                    poster = posters.get(post_url)
+                    if poster and not events:
+                        events = _extract_poster_events(poster, channel, local_images[0])
+                        for event in events:
+                            event["_poster_extracted"] = True
+                        if events:
+                            post = poster
                     if not events and post_url in explicit_urls:
                         # Батч может пропустить отдельный короткий анонс.
                         # Повторяем только очевидные будущие концерты отдельно.
@@ -2428,10 +2533,10 @@ def process_channels(channels, all_events, get_posts_fn, days_back: int = DAYS_B
 
         print(f"  Найдено событий: {channel_events}          ")
         if source_stats is not None:
-            source_stats[label]["extracted"] = channel_events
-            source_stats[label]["urls"] = {
-                event.get("source_url") for event in all_events
-                if event.get("source_channel") == label and event.get("source_url")
+            source_stats[key]["extracted"] = channel_events
+            source_stats[key]["urls"] = {
+                event.get("source_url") for event in all_events[channel_start:]
+                if event.get("source_url")
             }
 
 
@@ -2442,7 +2547,7 @@ def _print_source_report(source_stats: dict, candidates: list[dict], accepted: l
     for label, stats in source_stats.items():
         urls = stats.get("urls", set())
         relevant = [event for event in candidates
-                    if event.get("source_channel") == label and event.get("source_url") in urls]
+                    if event.get("source_channel") == stats.get("channel", label) and event.get("source_url") in urls]
         passed = sum(id(event) in accepted_ids for event in relevant)
         rejected = Counter(
             reason for event in relevant
@@ -2500,10 +2605,14 @@ def filter_new_live_music(candidates: list[dict], existing: list[dict]) -> tuple
     remove it either. A shared source URL alone does not grant an exemption.
     """
     accepted, held = [], []
+    known_urls = {event.get("source_url") for event in existing}
     for candidate in candidates:
+        if candidate.get("_poster_extracted") and candidate.get("source_url") in known_urls:
+            # Распознанный текст не заменяет уже проверенную карточку.
+            continue
         decision = classify_event(candidate)
         clean = {key: value for key, value in candidate.items()
-                 if key not in {"_live_music_source_excerpt", "source_excerpt"}}
+                 if key not in {"_live_music_source_excerpt", "source_excerpt", "_poster_extracted"}}
         if decision.action == "publish":
             accepted.append(clean)
             continue
@@ -2763,7 +2872,7 @@ def main(days_back: int = DAYS_BACK, dry_run: bool = False):
     if active_max and max_token:
         process_channels(
             active_max, all_events, lambda ch: fetch_max_posts(ch["chat_id"], max_token, days_back),
-            days_back, source_stats, source_updates
+            days_back, source_stats, source_updates, kind="max_channels"
         )
     elif active_max:
         print("\nMax-каналы настроены, но MAX_BOT_TOKEN не задан — пропускаю.")
@@ -2772,7 +2881,7 @@ def main(days_back: int = DAYS_BACK, dry_run: bool = False):
     if vk_channels and vk_token:
         process_channels(
             vk_channels, all_events, lambda ch: fetch_vk_posts(ch["domain"], vk_token, days_back),
-            days_back, source_stats, source_updates
+            days_back, source_stats, source_updates, kind="vk_channels"
         )
     elif vk_channels:
         print("\nVK-каналы настроены, но VK_SERVICE_TOKEN не задан — пропускаю.")
@@ -2814,6 +2923,7 @@ def main(days_back: int = DAYS_BACK, dry_run: bool = False):
         except (json.JSONDecodeError, OSError):
             existing = []
     existing_before_cleanup = [dict(e) for e in existing]
+    process_sckii(existing, all_events, source_stats, source_updates, download_image)
     all_events, music_held = filter_new_live_music(all_events, existing_before_cleanup)
     before = len(all_events)
     all_events = deduplicate_events(all_events)
