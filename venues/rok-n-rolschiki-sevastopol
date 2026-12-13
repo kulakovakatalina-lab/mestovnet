@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Рок-н-рольщики (Севастополь) — афиша в Севастополе · Местов.Нет</title>
-  <meta name="description" content="Концерты и живая музыка в Рок-н-рольщики (Севастополь), в Севастополе. 1 ближайших событий. Расписание и билеты.">
+  <meta name="description" content="Концерты и живая музыка в Рок-н-рольщики (Севастополь), в Севастополе. 2 ближайших событий. Расписание и билеты.">
   <link rel="canonical" href="https://mestov.net/venues/rok-n-rolschiki-sevastopol">
   <meta property="og:title" content="Рок-н-рольщики (Севастополь) — афиша в Севастополе · Местов.Нет">
-  <meta property="og:description" content="Концерты и живая музыка в Рок-н-рольщики (Севастополь), в Севастополе. 1 ближайших событий. Расписание и билеты.">
+  <meta property="og:description" content="Концерты и живая музыка в Рок-н-рольщики (Севастополь), в Севастополе. 2 ближайших событий. Расписание и билеты.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -32,7 +32,8 @@
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Севастополь",
-        "addressCountry": "RU"
+        "addressCountry": "RU",
+        "streetAddress": "ул. Ленина, 8"
       }
     },
     {
@@ -48,6 +49,21 @@
         "@type": "MusicGroup",
         "name": "группа «Домино»"
       }
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "Хай'Петри",
+      "startDate": "2026-12-26T21:00:00+03:00",
+      "location": {
+        "@type": "MusicVenue",
+        "name": "Рок-н-рольщики (Севастополь)"
+      },
+      "description": "Вокально-инструментальный дуэт «Хай’Петри» выступит с программой «С юга на запад» в севастопольском баре «Рок-н-рольщики» на ул. Ленина, 8.",
+      "performer": {
+        "@type": "MusicGroup",
+        "name": "Хай'Петри"
+      },
+      "image": "/images/events/75cc55762042bb3d452ac0c580b037b5.jpg"
     }
   ]
 }
@@ -1065,7 +1081,7 @@ footer {
       · <a href="/cities/sevastopol.html">Севастополь</a>
     </div>
     <h1 class="genre-hero-title">Рок-н-рольщики (Севастополь)</h1>
-
+<div class="venue-address-block"><a href="#venue-map" class="venue-hero-address venue-hero-address-link">ул. Ленина, 8, Севастополь</a></div>
 <p class="venue-description">Один из самых активных концертных баров Севастополя: здесь играют русский рок и поп-рок — от акустических квартирников до полного электрического звука. На сцене — Игорь Симдянкин, Дима Резник, Паша Грей, «Домино», «Денайро» и «САБ». Среди трибьютов — Nirvana и «Король и Шут». Между концертами проводят дегустации настоек, пиво-понг и «Караоке с боссом» Фёдора Старовойтова. На многие вечера вход свободный.</p>
   </div>
 <div class="genre-hero-meta" id="upcoming-count"></div>
@@ -1096,7 +1112,7 @@ ymaps.ready(function() {
     });
   }
   var name = "Рок-н-рольщики (Севастополь)";
-  var addr = "Севастополь";
+  var addr = "ул. Ленина, 8, Севастополь";
   var routeUrl = "https://yandex.ru/maps/?rtext=~44.614484,33.525136";
   var el = document.getElementById('venue-map');
   if (!el) return;

@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>ул. Айвазовского, 3, Рюмочная — афиша в Севастополе · Местов.Нет</title>
-  <meta name="description" content="Концерты и живая музыка в ул. Айвазовского, 3, Рюмочная, в Севастополе. 1 ближайших событий. Расписание и билеты.">
+  <meta name="description" content="Концерты и живая музыка в ул. Айвазовского, 3, Рюмочная, в Севастополе. 0 ближайших событий. Расписание и билеты.">
   <link rel="canonical" href="https://mestov.net/venues/ul-ayvazovskogo-3-ryumochnaya">
   <meta property="og:title" content="ул. Айвазовского, 3, Рюмочная — афиша в Севастополе · Местов.Нет">
-  <meta property="og:description" content="Концерты и живая музыка в ул. Айвазовского, 3, Рюмочная, в Севастополе. 1 ближайших событий. Расписание и билеты.">
+  <meta property="og:description" content="Концерты и живая музыка в ул. Айвазовского, 3, Рюмочная, в Севастополе. 0 ближайших событий. Расписание и билеты.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -34,21 +34,6 @@
         "addressLocality": "Севастополь",
         "addressCountry": "RU"
       }
-    },
-    {
-      "@type": "MusicEvent",
-      "name": "ЛУИЗА",
-      "startDate": "2026-12-12T19:00:00+03:00",
-      "location": {
-        "@type": "MusicVenue",
-        "name": "ул. Айвазовского, 3, Рюмочная"
-      },
-      "description": "Концерт «МУЗЫКА ТРЁХ»: ЛУИЗА – вокал, гитара; Артём Нефеденков – бас-гитара; Кирилл Лирик – барабаны, клавишные.",
-      "performer": {
-        "@type": "MusicGroup",
-        "name": "ЛУИЗА"
-      },
-      "image": "/images/events/e74f05691c7c01ae72e173f25fecd498.jpg"
     }
   ]
 }

@@ -20808,5 +20808,30 @@
       "нет цены"
     ],
     "moderation_status": "archived"
+  },
+  {
+    "id": "822332d1",
+    "date": "2026-12-26",
+    "time": "21:00",
+    "artist": "Хай'Петри",
+    "event_type": "концерт",
+    "venue": "Рок-н-рольщики (Севастополь)",
+    "price": null,
+    "description": "Вокально-инструментальный дуэт «Хай’Петри» выступит с программой «С юга на запад» в севастопольском баре «Рок-н-рольщики» на ул. Ленина, 8.",
+    "source_city": "Севастополь",
+    "source_channel": "hp_band",
+    "genre": "поп-рок",
+    "source_url": "https://t.me/hp_band/102",
+    "image": "/images/events/75cc55762042bb3d452ac0c580b037b5.jpg",
+    "images": [
+      "/images/events/75cc55762042bb3d452ac0c580b037b5.jpg"
+    ],
+    "image_locked": true,
+    "post_date": "2026-12-09T08:47:43+00:00",
+    "needs_review": false,
+    "review_reasons": [
+      "нет цены"
+    ],
+    "moderation_status": "approved"
   }
 ]
