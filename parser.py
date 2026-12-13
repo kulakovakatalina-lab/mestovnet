@@ -704,6 +704,23 @@ def _post_date_str(post: dict) -> str:
     return (post.get("date") or "")[:10]
 
 
+# Исправляем только известные ошибки конкретного анонса до дедупликации.
+# На Ленина, 8 есть и другой клуб. Адрес не является глобальным псевдонимом.
+_SOURCE_CORRECTIONS = {
+    "https://vk.com/wall-233167471_1150": {
+        "date": {"2027-12-31": "2026-12-31"},  # «Встречаем 2027-й»
+        "venue": {"г. Севастополь, ул. Ленина, 8": "Ресторан «У Чёрного моря»"},
+    },
+}
+
+
+def apply_source_corrections(event: dict) -> None:
+    for field, replacements in _SOURCE_CORRECTIONS.get(event.get("source_url"), {}).items():
+        value = event.get(field)
+        if isinstance(value, str) and value in replacements:
+            event[field] = replacements[value]
+
+
 def fix_event_year(event: dict, post_date_iso: str) -> None:
     """Страховка от неверно угаданного года: анонс не может быть сильно раньше поста.
 
@@ -2327,6 +2344,7 @@ def process_channels(channels, all_events, get_posts_fn, days_back: int = DAYS_B
                 event.pop("image_indices", None)
                 event.pop("image_index", None)
                 event["source_url"] = post_url
+                apply_source_corrections(event)
                 _verify_music_excerpt(event, post)
                 all_events.append(event)
                 channel_events += 1
@@ -2370,6 +2388,7 @@ def process_channels(channels, all_events, get_posts_fn, days_back: int = DAYS_B
                         fix_event_year(event, post["date"])
 
                         event["source_url"] = post_url
+                        apply_source_corrections(event)
                         _verify_music_excerpt(event, post)
                         all_events.append(event)
                         channel_events += 1

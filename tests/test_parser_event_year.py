@@ -59,3 +59,19 @@ class TestPostDateStr:
 
     def test_missing_date(self):
         assert _post_date_str({}) == ""
+
+
+def test_new_year_announcement_keeps_confirmed_date_and_restaurant():
+    from parser import apply_source_corrections
+
+    raw = {"source_url": "https://vk.com/wall-233167471_1150",
+           "date": "2027-12-31", "venue": "г. Севастополь, ул. Ленина, 8"}
+    event = raw.copy()
+    apply_source_corrections(event)
+    assert event["date"] == "2026-12-31"
+    assert event["venue"] == "Ресторан «У Чёрного моря»"
+    for change in ({"source_url": "https://example.org/other"},
+                   {"date": "2026-12-30", "venue": "Другой зал"}):
+        other = {**raw, **change}
+        apply_source_corrections(other)
+        assert other == {**raw, **change}
