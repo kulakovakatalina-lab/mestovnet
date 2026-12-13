@@ -33,7 +33,7 @@
     {
       "@type": "MusicEvent",
       "name": "Анна Шакель",
-      "startDate": "2026-12-25T19:30:00+03:00",
+      "startDate": "2026-12-25",
       "performer": {
         "@type": "MusicGroup",
         "name": "Анна Шакель"
@@ -43,12 +43,12 @@
         "name": "джаз-клуб «Ирей»",
         "address": {
           "@type": "PostalAddress",
-          "addressLocality": "Симферополь",
+          "addressLocality": "Севастополь",
           "addressCountry": "RU"
         }
       },
-      "description": "«Новогодний джазовый экспресс» в клубе «Ирей». Анна Шакель и трио «А3» исполнят рождественские стандарты и «Пять минут» из «Карнавальной ночи» в джазовой аранжировке.",
-      "image": "/images/events/b612a65d2636cf94b6ca5939f0aeecbc.jpg"
+      "description": "Концерт с участием Анны Шакель и трио «АЗ».",
+      "image": "/images/events/8f17a9c71d2ea7e1534e5a8e8bf7c2f0.jpg"
     },
     {
       "@type": "MusicEvent",

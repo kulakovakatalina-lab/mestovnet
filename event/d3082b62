@@ -981,7 +981,7 @@ a { color: inherit; text-decoration: none; }
           "addressCountry": "RU"
         }
       },
-      "description": "Программа «Великие хиты» оркестра «Атмосфера» в сиянии свечей. Прозвучат произведения Ханса Циммера и Людовико Эйнауди, музыка Ланы Дель Рей и саундтреки из кинофильмов.",
+      "description": "Оркестр в сиянии свечей «Атмосфера» в Дворец культуры профсоюзов, Симферополь.",
       "performer": {
         "@type": "MusicGroup",
         "name": "Оркестр в сиянии свечей «Атмосфера»"
@@ -989,7 +989,7 @@ a { color: inherit; text-decoration: none; }
       "image": "/images/events/e5c92defa997a12f139a4a539d403f8d.jpg",
       "offers": {
         "@type": "Offer",
-        "name": "от 3 100 ₽",
+        "name": "от 4 200 ₽",
         "priceCurrency": "RUB",
         "availability": "https://schema.org/InStock"
       }
