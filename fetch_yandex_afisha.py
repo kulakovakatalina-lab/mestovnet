@@ -4,6 +4,8 @@
 Картинки — из атрибута data-src (lazy-loading).
 """
 
+import json
+from urllib.parse import urljoin
 import random
 import re
 import time
@@ -108,13 +110,66 @@ def _fetch_event_description(event_url: str) -> Optional[str]:
         return None
 
 
+def parse_apollo_listing(html: str, city_slug: str, city_name: str) -> Optional[list[dict]]:
+    """Читает данные той же выдачи с точными ISO-датами и единственным залом."""
+    soup = BeautifulSoup(html, "html.parser")
+    script = next((node.get_text() for node in soup.select("script")
+                   if "window['__APOLLO_STATE__'] =" in node.get_text()), None)
+    if script is None:
+        return None
+    state = json.JSONDecoder().raw_decode(script.split("window['__APOLLO_STATE__'] =", 1)[1].lstrip())[0]
+    root = state.get("ROOT_QUERY", {})
+    rows = [item for key, value in root.items() if key.startswith("actualEventsById")
+            and isinstance(value, list) for item in value]
+    posts = []
+    for row in rows:
+        event = state.get(row.get("event", {}).get("__ref"), {})
+        info = row.get("scheduleInfo") or {}
+        place = state.get((info.get("onlyPlace") or {}).get("__ref"), {})
+        stamp = (info.get("regularity") or {}).get("singleShowtime")
+        if not stamp or not place.get("title") or not event.get("title"):
+            print(f"  Проверить Яндекс: неоднозначное расписание {event.get('url', '')}")
+            continue
+        link = event.get("url") or ""
+        if not link.startswith(f"/{city_slug}/concert/") or event.get("type", {}).get("code") != "concert":
+            continue
+        try:
+            when = datetime.fromisoformat(stamp)
+        except (ValueError, TypeError):
+            continue
+        if info.get("dates") != [when.date().isoformat()]:
+            continue
+        image_sizes = [v for k, v in (event.get("image") or {}).items()
+                       if k.startswith("image(") and isinstance(v, dict) and v.get("url", "").startswith("https://")]
+        image = max(image_sizes, key=lambda v: (v.get("width") or 0)*(v.get("height") or 0), default={}).get("url")
+        prices = [v["value"]/100 for v in info.get("prices", [])
+                  if v.get("currency") == "rub" and isinstance(v.get("value"), (int, float))]
+        price = f"от {min(prices):g} ₽" if prices else None
+        day, clock = when.date().isoformat(), when.strftime("%H:%M")
+        artist, venue = event["title"], place["title"]
+        link = urljoin("https://afisha.yandex.ru", link)
+        posts.append({"date": day, "image": image, "_city": city_name,
+                      "text": f"{artist} — концерт. {day} {clock}. {venue}, {city_name}.",
+                      "_prefilled": {"date": day, "time": clock, "artist": artist, "venue": venue,
+                                     "price": price, "event_type": "концерт", "source_url": link,
+                                     "description": f"{artist} — концерт в {venue}, {city_name}."}})
+    if not rows and not any(k.startswith("actualEventsById") for k in root):
+        raise ValueError("Яндекс: изменился формат списка событий")
+    return posts
+
+
 def fetch_yandex_afisha_posts(city_slug: str, city_name: str) -> list[dict]:
     url = f"https://afisha.yandex.ru/{city_slug}/concert"
 
     resp = _fetch_with_retry(url)
 
+    structured = parse_apollo_listing(resp.text, city_slug, city_name)
+    if structured is not None:
+        return structured
     soup = BeautifulSoup(resp.text, "html.parser")
     posts = []
+    if not soup.select("div.DggLY9"):
+        raise ValueError("Яндекс: список концертов не распознан")
 
     for card in soup.select("div.DggLY9"):
         lis = [li.get_text(strip=True) for li in card.select("li")]

@@ -986,7 +986,13 @@ a { color: inherit; text-decoration: none; }
         "@type": "MusicGroup",
         "name": "Крымское киноконцертное объединение"
       },
-      "image": "/images/events/c32b14c3288f1251b05b01fa23fe7a7b.jpg"
+      "image": "/images/events/c32b14c3288f1251b05b01fa23fe7a7b.jpg",
+      "offers": {
+        "@type": "Offer",
+        "name": "500–900 ₽",
+        "priceCurrency": "RUB",
+        "availability": "https://schema.org/InStock"
+      }
     }
   ]
 }

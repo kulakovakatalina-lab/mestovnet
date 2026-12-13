@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Симферополь, кофейня «ТУРГЕНЕВЪ» — афиша в Симферополе · Местов.Нет</title>
-  <meta name="description" content="Концерты и живая музыка в Симферополь, кофейня «ТУРГЕНЕВЪ», в Симферополе. 0 ближайших событий. Расписание и билеты.">
+  <meta name="description" content="Концерты и живая музыка в Симферополь, кофейня «ТУРГЕНЕВЪ», в Симферополе. 1 ближайших событий. Расписание и билеты.">
   <link rel="canonical" href="https://mestov.net/venues/simferopol-kofeynya-turgenev">
   <meta property="og:title" content="Симферополь, кофейня «ТУРГЕНЕВЪ» — афиша в Симферополе · Местов.Нет">
-  <meta property="og:description" content="Концерты и живая музыка в Симферополь, кофейня «ТУРГЕНЕВЪ», в Симферополе. 0 ближайших событий. Расписание и билеты.">
+  <meta property="og:description" content="Концерты и живая музыка в Симферополь, кофейня «ТУРГЕНЕВЪ», в Симферополе. 1 ближайших событий. Расписание и билеты.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -35,6 +35,21 @@
         "addressCountry": "RU",
         "streetAddress": "Аксакова 1"
       }
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "Анна Сингаевская, Эмиль Меметов",
+      "startDate": "2026-12-16T19:30:00+03:00",
+      "location": {
+        "@type": "MusicVenue",
+        "name": "Симферополь, кофейня «ТУРГЕНЕВЪ»"
+      },
+      "description": "«Слушаем и поём про зиму и любовь» — квартирник Анны Сингаевской и пианиста Эмиля Меметова. Дуэт исполнит джаз, соул и лирические песни в кофейне на ул. Потёмкинской, 11. 12+.",
+      "performer": {
+        "@type": "MusicGroup",
+        "name": "Анна Сингаевская, Эмиль Меметов"
+      },
+      "image": "/images/events/88a639c9eebc667f6ee39b063ace3c5f.jpg"
     }
   ]
 }
@@ -1077,7 +1092,7 @@ footer {
 
 
 <script>
-const VENUE_ALIASES = ["Симферополь, кофейня «ТУРГЕНЕВЪ», Аксакова 1", "Симферополь, кофейня «ТУРГЕНЕВЪ»"];
+const VENUE_ALIASES = ["Симферополь, кофейня «ТУРГЕНЕВЪ»", "Симферополь, кофейня «ТУРГЕНЕВЪ», Аксакова 1", "Симферополь, кофейня «ТУРГЕНЕВЪ»"];
 
 const GENRE_MAP = {
   'джаз':'jazz','рок':'rock','русский рок':'rock','панк-рок':'rock',

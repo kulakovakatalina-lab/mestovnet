@@ -333,7 +333,7 @@ def main() -> int:
         })
     if args.log and args.log.exists():
         for line in args.log.read_text(encoding="utf-8", errors="replace").splitlines():
-            match = re.match(r"Проверить источник (sckii|mkc_sev|sev_dkr): (.+)", line.strip())
+            match = re.match(r"Проверить источник (sckii|mkc_sev|sev_dkr|afisha_goroda): (.+)", line.strip())
             if match:
                 snapshot["alerts"].append({
                     "level": "warning", "source": match[1], "message": match[2],

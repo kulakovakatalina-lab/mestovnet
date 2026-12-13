@@ -20940,7 +20940,7 @@
     "source_channel": "koncertykrym",
     "source_url": "https://t.me/koncertykrym/2445",
     "source_city": "Ялта",
-    "price": null,
+    "price": "500–900 ₽",
     "description": "«Чайка. Полёты и падения души» — концерт из цикла «Чехов в музыке». В доме-музее писателя солисты и музыканты Крымского киноконцертного объединения расскажут о мечтах и разочарованиях героев «Чайки» через музыку. 12+.",
     "image": "/images/events/c32b14c3288f1251b05b01fa23fe7a7b.jpg",
     "images": [
@@ -20948,11 +20948,10 @@
     ],
     "image_locked": true,
     "needs_review": false,
-    "review_reasons": [
-      "нет цены"
-    ],
+    "review_reasons": [],
     "post_date": "2026-12-11T15:42:07+00:00",
-    "moderation_status": "approved"
+    "moderation_status": "approved",
+    "ticket_url": "https://yalta.kassa24.ru/event/ci-kl-cehov-v-muzyke"
   },
   {
     "id": "5f2e49c9",
@@ -21031,5 +21030,203 @@
     ],
     "genre": "поп",
     "moderation_status": "approved"
+  },
+  {
+    "id": "a11aa55e",
+    "date": "2026-12-16",
+    "time": "19:30",
+    "artist": "Анна Сингаевская, Эмиль Меметов",
+    "venue": "Симферополь, кофейня «ТУРГЕНЕВЪ»",
+    "event_type": "концерт",
+    "genre": "джаз",
+    "source_channel": "payberry",
+    "source_url": "https://afisha.payberry.ru/poem_pro_zimy",
+    "ticket_url": "https://afisha.payberry.ru/poem_pro_zimy",
+    "source_city": "Симферополь",
+    "price": "1 200 ₽",
+    "description": "«Слушаем и поём про зиму и любовь» — квартирник Анны Сингаевской и пианиста Эмиля Меметова. Дуэт исполнит джаз, соул и лирические песни в кофейне на ул. Потёмкинской, 11. 12+.",
+    "image": "/images/events/88a639c9eebc667f6ee39b063ace3c5f.jpg",
+    "images": [
+      "/images/events/88a639c9eebc667f6ee39b063ace3c5f.jpg"
+    ],
+    "image_locked": true,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "id": "ff252b2e",
+    "date": "2026-12-18",
+    "time": "19:00",
+    "artist": "Матвей Блюмин, Анна Сидоренко",
+    "venue": "Арт-кафе «Снежинка»",
+    "event_type": "концерт",
+    "genre": "классика",
+    "source_channel": "payberry",
+    "source_url": "https://afisha.payberry.ru/novogodnee_konfetti",
+    "ticket_url": "https://afisha.payberry.ru/novogodnee_konfetti",
+    "source_city": "Севастополь",
+    "price": "500–800 ₽",
+    "description": "На концерте «Музыкальное конфетти» Анна Сидоренко исполнит рождественские и новогодние песни. Скрипач Матвей Блюмин сыграет «Зиму» Вивальди и другие классические произведения. 6+.",
+    "image": "/images/events/770201af359d8b9a5043d864f9ba2f58.png",
+    "images": [
+      "/images/events/770201af359d8b9a5043d864f9ba2f58.png"
+    ],
+    "image_locked": true,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "id": "fa509073",
+    "date": "2026-12-20",
+    "time": "16:00",
+    "artist": "Роланди Ниавадзе, Геннадий Юрченко, Виктор Мартыненко",
+    "venue": "Скельская пещера",
+    "event_type": "концерт",
+    "genre": "джаз",
+    "source_channel": "payberry",
+    "source_url": "https://afisha.payberry.ru/5_minyt_do_yanvarya",
+    "ticket_url": "https://afisha.payberry.ru/5_minyt_do_yanvarya",
+    "source_city": "Севастополь",
+    "price": "1 500 ₽ для взрослых, 900 ₽ для детей до 14 лет",
+    "description": "«Пять минут до января» — концерт в Скельской пещере у села Родникового. Саксофон, клавишные и бас-гитара прозвучат в импровизациях на темы новогодних мелодий. Продолжительность — 45 минут. 6+.",
+    "image": "/images/events/3a4eb9df6bb5882b355b070d697d8f48.jpg",
+    "images": [
+      "/images/events/3a4eb9df6bb5882b355b070d697d8f48.jpg"
+    ],
+    "image_locked": true,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "id": "49fb8331",
+    "date": "2026-12-26",
+    "time": "18:00",
+    "artist": "Екатерина Шмидт, Олег Никулин",
+    "venue": "Арт-пространство «УютКомпаниЯ»",
+    "event_type": "концерт",
+    "genre": "поп",
+    "source_channel": "payberry",
+    "source_url": "https://afisha.payberry.ru/liubimie_novogodnie_pesni",
+    "ticket_url": "https://afisha.payberry.ru/liubimie_novogodnie_pesni",
+    "source_city": "Симферополь",
+    "price": "1 200 ₽",
+    "description": "Концерт «Любимые новогодние песни» в арт-пространстве на ул. Александра Невского, 16/13. Екатерина Шмидт исполнит праздничные песни под аккомпанемент Олега Никулина на рояле. 12+.",
+    "image": "/images/events/79c3c5a1eed6b61915b2b0a9ed9a0d53.png",
+    "images": [
+      "/images/events/79c3c5a1eed6b61915b2b0a9ed9a0d53.png"
+    ],
+    "image_locked": true,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "id": "53a190d6",
+    "date": "2026-12-27",
+    "time": "18:00",
+    "artist": "Матвей Блюмин, Тимофей Блюмин, Марк Блюмин, Евгения Литвинова",
+    "venue": "Ретрокинотеатр",
+    "event_type": "концерт",
+    "genre": "классика",
+    "source_channel": "payberry",
+    "source_url": "https://afisha.payberry.ru/ng_klassika",
+    "ticket_url": "https://afisha.payberry.ru/ng_klassika",
+    "source_city": "Севастополь",
+    "price": "750–1 300 ₽",
+    "description": "На концерте «Новогодняя скрипка» в Ретрокинотеатре на ул. Ленина, 35 музыканты исполнят фрагменты из «Щелкунчика» и «Лебединого озера» Чайковского и цикла «Времена года» Вивальди. Ведущая — музыковед Елена Карлова. 0+.",
+    "image": "/images/events/10c419bfe5e82f3c042c98e6810f62b1.jpg",
+    "images": [
+      "/images/events/10c419bfe5e82f3c042c98e6810f62b1.jpg"
+    ],
+    "image_locked": true,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "id": "0cbd2ebf",
+    "date": "2027-01-02",
+    "time": "21:00",
+    "artist": "Хай'Петри",
+    "venue": "Ресторан «У Чёрного моря»",
+    "event_type": "концерт",
+    "genre": "поп-рок",
+    "source_channel": "kassa24",
+    "source_url": "https://sevastopol.kassa24.ru/event/hajpetri",
+    "ticket_url": "https://sevastopol.kassa24.ru/event/hajpetri",
+    "source_city": "Севастополь",
+    "price": "500 ₽",
+    "description": "В новогодние каникулы вокально-инструментальный дуэт «Хай’Петри» сыграет рок-н-ролл и танцевальные хиты в ресторане «У Чёрного моря». 18+.",
+    "image": "/images/events/881233be621db0b7f21b505b6e390eec.png",
+    "images": [
+      "/images/events/881233be621db0b7f21b505b6e390eec.png"
+    ],
+    "image_locked": true,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "artist": "Крымский камерный оркестр «Новая гармония»",
+    "venue": "Галерея им. Айвазовского",
+    "date": "2026-12-25",
+    "time": "18:30",
+    "price": "1 200–2 300 ₽",
+    "event_type": "концерт",
+    "description": "Крымский камерный оркестр «Новая гармония» под управлением Дениса Карлова откроет концертный сезон программой «В гостях у Айвазовского». Шедевры мировой музыки прозвучат в Большом зале галереи.",
+    "source_url": "https://feo.afishagoroda.ru/events/v-gostiax-u-aivazovskogo",
+    "id": "25dc31e3",
+    "source_channel": "afisha_goroda",
+    "source_city": "Феодосия",
+    "ticket_url": "https://feo.afishagoroda.ru/events/v-gostiax-u-aivazovskogo#buy",
+    "genre": "классика",
+    "image": "/images/events/b296612b4c23c8848601d43c3c7f6907.jpg",
+    "images": [
+      "/images/events/b296612b4c23c8848601d43c3c7f6907.jpg"
+    ],
+    "image_locked": true,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "artist": "Крымский камерный оркестр «Новая гармония»",
+    "venue": "Галерея им. Айвазовского",
+    "date": "2027-01-09",
+    "time": "18:30",
+    "price": "1 200–2 300 ₽",
+    "event_type": "концерт",
+    "description": "Крымский камерный оркестр «Новая гармония» под управлением Дениса Карлова откроет концертный сезон программой «В гостях у Айвазовского». Шедевры мировой музыки прозвучат в Большом зале галереи.",
+    "source_url": "https://feo.afishagoroda.ru/events/v-gostiax-u-aivazovskogo",
+    "id": "fde901f5",
+    "source_channel": "afisha_goroda",
+    "source_city": "Феодосия",
+    "ticket_url": "https://feo.afishagoroda.ru/events/v-gostiax-u-aivazovskogo#buy",
+    "genre": "классика",
+    "image": "/images/events/b296612b4c23c8848601d43c3c7f6907.jpg",
+    "images": [
+      "/images/events/b296612b4c23c8848601d43c3c7f6907.jpg"
+    ],
+    "image_locked": true,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "id": "474a2926",
+    "date": "2027-01-05",
+    "time": "18:00",
+    "artist": "Крымский камерный оркестр «Новая гармония»",
+    "venue": "Чистые пруды",
+    "event_type": "концерт",
+    "genre": "классика",
+    "source_channel": "yandex_afisha",
+    "source_url": "https://afisha.yandex.ru/simferopol/concert/cherez-muzyku-k-svetu-2025",
+    "ticket_url": "https://afisha.yandex.ru/simferopol/concert/cherez-muzyku-k-svetu-2025",
+    "source_city": "Симферополь",
+    "price": "900–2 000 ₽",
+    "description": "«Через музыку к свету» — концерт камерного оркестра «Новая гармония» под управлением Дениса Карлова. В программе вечера в «Чистых прудах» на Киевской, 80 — рождественская классика. 0+.",
+    "image": "/images/events/1af505103ed570f26651b0d3ca5a1b84.jpg",
+    "images": [
+      "/images/events/1af505103ed570f26651b0d3ca5a1b84.jpg"
+    ],
+    "image_locked": true,
+    "needs_review": false,
+    "review_reasons": []
   }
 ]
