@@ -1040,7 +1040,7 @@ footer {
 </footer>
 
 <script>
-const ARTIST_ALIASES = ["Любовь Фатеева", "Любовь Фатеева"];
+const ARTIST_ALIASES = ["Любовь Фатеева", "Любовь Фатеева (виолончель)", "Любовь Фатеева"];
 const ARTIST_ALIAS_SET = new Set(ARTIST_ALIASES);
 
 const GENRE_MAP = {

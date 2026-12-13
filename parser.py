@@ -28,6 +28,7 @@ load_dotenv(override=False)
 CHANNELS_FILE = "channels.json"
 OUTPUT_FILE = "events.json"
 EXCLUDED_VENUES_FILE = "excluded_venues.json"
+EXCLUDED_ARTISTS_FILE = "excluded_artists.json"
 DAYS_BACK = 2
 # Точечная перепроверка старых анонсов не должна превращать обычный запуск
 # парсера в полный обход архива. Проверяем только ограниченное число публичных
@@ -1655,6 +1656,7 @@ _VALIDATION_LABELS = {
     "missing_source": "нет ссылки на источник",
     "excluded_venue": "заведение исключено (вне Крыма)",
     "excluded_source": "анонс исключён (вне Крыма)",
+    "excluded_artist": "артист исключён редакцией",
 }
 
 
@@ -1702,6 +1704,70 @@ def _is_excluded_source(event: dict) -> bool:
     return key(event.get("source_url")) in {key(entry["url"]) for entry in entries}
 
 
+def load_excluded_artist_keys(path: "str | None" = None) -> set[str]:
+    """Загружает редакционный стоп-лист артистов.
+
+    Сопоставление идёт по точному имени (норм-ключ и транслит-ключ), а не по
+    подстроке: «Шаман» и «SHAMAN» — одна запись, а «Шаманский оркестр» — нет.
+    """
+    path = path or os.path.join(os.path.dirname(__file__), EXCLUDED_ARTISTS_FILE)
+    try:
+        with open(path, encoding="utf-8") as f:
+            data = json.load(f)
+    except FileNotFoundError:
+        return set()
+    except (json.JSONDecodeError, OSError) as exc:
+        print(f"⚠️  Не удалось прочитать стоп-лист артистов {path}: {exc}")
+        return set()
+
+    entries = data.get("artists", []) if isinstance(data, dict) else data
+    keys: set[str] = set()
+    for entry in entries:
+        if isinstance(entry, str):
+            names = [entry]
+        elif isinstance(entry, dict):
+            names = [entry.get("name"), *(entry.get("aliases") or [])]
+        else:
+            names = []
+        for name in names:
+            if name:
+                keys.add(_normalize(name))
+                keys.add(_translit_key(name))
+    return keys
+
+
+def _artist_name_keys(name: str) -> set[str]:
+    """Ключи каждого отдельного исполнителя из поля artist."""
+    keys: set[str] = set()
+    for part in _split_artist_field(name):
+        for piece in _artist_parts(part.strip()):
+            piece = piece.strip()
+            if not piece:
+                continue
+            keys.add(_normalize(piece))
+            keys.add(_translit_key(piece))
+    return keys
+
+
+def _is_excluded_artist(event: dict) -> bool:
+    artist = (event.get("artist") or "").strip()
+    return bool(artist and _artist_name_keys(artist) & load_excluded_artist_keys())
+
+
+def drop_excluded_artists(events: list[dict]) -> tuple[list[dict], list[dict]]:
+    """Убирает карточки исключённых артистов, включая возвращённый архив.
+
+    retain_existing_events восстанавливает строки, которых нет в новом проходе,
+    поэтому фильтр проверки недостаточно: исключение применяется ещё раз уже к
+    готовому списку. Возвращает (оставшиеся, удалённые) для отчёта.
+    """
+    kept: list[dict] = []
+    removed: list[dict] = []
+    for event in events:
+        (removed if _is_excluded_artist(event) else kept).append(event)
+    return kept, removed
+
+
 def _event_validation_reason(event: dict) -> "str | None":
     """Возвращает первую причину отказа или None для готового события."""
     if not event.get("date"):
@@ -1717,6 +1783,8 @@ def _event_validation_reason(event: dict) -> "str | None":
         return "artist_too_long"
     if _is_refusal_event(event):
         return "non_music"
+    if _is_excluded_artist(event):
+        return "excluded_artist"
     if _is_excluded_source(event):
         return "excluded_source"
     if _is_excluded_venue(event):
@@ -1959,6 +2027,9 @@ def _merge_group(group: list[dict]) -> dict:
 # а устаревшие цену и дату не подмешиваем в новую карточку при повторном сборе.
 MERGED_ANNOUNCEMENTS = {
     "https://vk.com/wall-233167471_1000": ("9dd6645a", "0c6fc9b2"),
+    # Концерт 22.11 в «У Чёрного моря»: два поста об одном вечере (1160 и
+    # 1176). Основной адрес — исправленная архивная карточка 4744bf0a.
+    "https://vk.com/wall-233167471_1176": ("596d5770", "4744bf0a"),
 }
 
 
@@ -3210,6 +3281,13 @@ def main(days_back: int = DAYS_BACK, dry_run: bool = False):
     # очистка артистов не могут переписать архивные карточки.
     merged = preserve_past_events(existing_before_cleanup, merged)
     merged = retain_existing_events(existing_before_cleanup, merged)
+    # Стоп-лист артистов действует и на уже сохранённые карточки: архив
+    # возвращается после проверки, поэтому исключение применяем ещё раз.
+    merged, removed_excluded_artists = drop_excluded_artists(merged)
+    if removed_excluded_artists:
+        print("Убрано карточек исключённых артистов: "
+              f"{len(removed_excluded_artists)} "
+              f"({', '.join(sorted({str(e.get('artist')) for e in removed_excluded_artists}))})")
     merged = finalize_event_ids(
         merged, existing=existing_before_cleanup, stage="after-archive-restoration"
     )

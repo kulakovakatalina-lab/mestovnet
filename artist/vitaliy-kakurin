@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Виталий Какурин — концерты в Крыму, Севастополь · Местов.Нет</title>
-  <meta name="description" content="Расписание концертов Виталий Какурин в Крыму (Севастополь). 0 ближайших событий.">
+  <meta name="description" content="Расписание концертов Виталий Какурин в Крыму (Севастополь). 1 ближайших событий.">
   <link rel="canonical" href="https://mestov.net/artist/vitaliy-kakurin">
   <meta property="og:title" content="Виталий Какурин — концерты в Крыму, Севастополь · Местов.Нет">
-  <meta property="og:description" content="Расписание концертов Виталий Какурин в Крыму (Севастополь). 0 ближайших событий.">
+  <meta property="og:description" content="Расписание концертов Виталий Какурин в Крыму (Севастополь). 1 ближайших событий.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -29,6 +29,26 @@
     {
       "@type": "MusicGroup",
       "name": "Виталий Какурин"
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "Виталий Какурин",
+      "startDate": "2026-12-24T19:00:00+03:00",
+      "performer": {
+        "@type": "MusicGroup",
+        "name": "Виталий Какурин"
+      },
+      "location": {
+        "@type": "MusicVenue",
+        "name": "Арт-кафе «Снежинка»",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Севастополь",
+          "addressCountry": "RU"
+        }
+      },
+      "description": "Роскошная музыкальная программа в лучших традициях Голливуда: джаз, блюз, свинг, рок-н-ролл, знаменитые мелодии из кинофильмов и любимые новогодние композиции.",
+      "image": "/images/events/feb58a56376ab3a7550404da4178d862.jpg"
     }
   ]
 }
@@ -999,7 +1019,7 @@ footer {
       · Артист
     </div>
     <h1 class="genre-hero-title">Виталий Какурин</h1>
-
+<p class="venue-description">Виталий Какурин — пианист. На концерте «Осенний джаз» в севастопольской «Снежинке» он аккомпанировал Елене Голофеевой. В программе песен Леонида Агутина и Анжелики Варум он выступает с вокалистами Виталием и Юлией Бакшинскими.</p>
 <div class="venue-address-block"><span class="venue-hero-address">Играет: Севастополь</span></div>
   </div>
 <div class="genre-hero-meta" id="upcoming-count"></div>
@@ -1020,7 +1040,7 @@ footer {
 </footer>
 
 <script>
-const ARTIST_ALIASES = ["Виталий Какурин", "Виталий Какурин"];
+const ARTIST_ALIASES = ["Виталий Какурин", "Виталий Какурин (фортепиано)", "Виталий Какурин"];
 const ARTIST_ALIAS_SET = new Set(ARTIST_ALIASES);
 
 const GENRE_MAP = {

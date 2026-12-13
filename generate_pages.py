@@ -38,9 +38,25 @@ MOSCOW_TZ = ZoneInfo("Europe/Moscow")
 GENERATED_PAGES_MANIFEST = BASE_DIR / ".generated-pages.json"
 # Старые адреса объединённых заведений остаются доступными как переходы.
 VENUE_PAGE_REDIRECTS = {
+    "muzykalnoe-uchilische-im-p-i-chaykovskogo-simferopol": "muzykalnoe-uchilische-im-p-i-chaykovskogo",
+    "muzykalnoe-uchilische-im-chaykovskogo": "muzykalnoe-uchilische-im-p-i-chaykovskogo",
+    "muzykalnoe-uchilische-imeni-p-i-chaykovskogo": "muzykalnoe-uchilische-im-p-i-chaykovskogo",
+    "stski": "sevastopolskiy-tskii",
+    "stski-ul-lenina-25": "sevastopolskiy-tskii",
     "dk-korabel-krym": "dk-korabel-kerch",
     "simferopol-chistye-prudy": "chistye-prudy",
     "resto-bar-u-chernogo-morya": "restoran-u-chernogo-morya",
+}
+ARTIST_PAGE_REDIRECTS = {
+    "elena-golofeeva-vokal": "elena-golofeeva",
+    "ruslan-seydaliev-udarnye": "ruslan-seydaliev",
+    "vitaliy-kakurin-fortepiano": "vitaliy-kakurin",
+    "ivan-sych-saksofon": "ivan-sych",
+    "yuriy-taranenko-kontrabas": "yuriy-taranenko",
+    "anna-shakel-vokal": "anna-shakel",
+    "andrey-rybalchenko-fortepiano": "andrey-rybalchenko",
+    "lyubov-fateeva-violonchel": "lyubov-fateeva",
+    "proekt-s-171": "proekt-s",
 }
 # Разовый инвентарь страниц, созданных старой сборкой до появления
 # .generated-pages.json. Он намеренно ограничен подборками, а не архивом.
@@ -862,9 +878,13 @@ def load_venues() -> list[dict]:
 
 
 def make_venue_redirect_page(venue: dict) -> str:
-    path = f"/venues/{venue['slug']}"
+    return make_entity_redirect_page(venue, "venues", "площадки")
+
+
+def make_entity_redirect_page(entity: dict, directory: str, label: str) -> str:
+    path = f"/{directory}/{entity['slug']}"
     canonical = f"{DOMAIN}{path}"
-    name = esc(venue["name"])
+    name = esc(entity["name"])
     return (
         '<!doctype html>\n<html lang="ru">\n<head>\n'
         '<meta charset="utf-8">\n'
@@ -873,7 +893,7 @@ def make_venue_redirect_page(venue: dict) -> str:
         f'<meta http-equiv="refresh" content="0; url={path}">\n'
         f'<script>location.replace({json.dumps(path)});</script>\n'
         '</head>\n<body>\n'
-        f'<p>Страница площадки перемещена: <a href="{path}">{name}</a>.</p>\n'
+        f'<p>Страница {label} перемещена: <a href="{path}">{name}</a>.</p>\n'
         '</body>\n</html>\n'
     )
 
@@ -2220,6 +2240,15 @@ def main() -> None:
         generated_artist_slugs.append(artist["slug"])
         print(f"    ✓ artist/{artist['slug']}  "
               f"({a_upcoming} предстоящих, {a_past} прошедших)")
+    # Архив artist/ не входит в манифест очистки. Старые ссылки сохраняем,
+    # не перезаписывая действующие страницы и не создавая переходов в никуда.
+    artist_by_slug = {a["slug"]: a for a in artists_with_events}
+    for old_slug, canonical_slug in ARTIST_PAGE_REDIRECTS.items():
+        if old_slug in artist_by_slug or canonical_slug not in artist_by_slug:
+            continue
+        page = make_entity_redirect_page(artist_by_slug[canonical_slug], "artist", "артиста")
+        (artist_dir / old_slug).write_text(page, encoding="utf-8")
+
     # 4. Генерируем страницы событий (event/{id} без расширения)
     events_dir = BASE_DIR / "event"
     events_dir.mkdir(exist_ok=True)

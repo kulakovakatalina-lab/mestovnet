@@ -1100,7 +1100,7 @@ footer {
 </footer>
 
 <script>
-const ARTIST_ALIASES = ["Анна Шакель", "Анна Шакель"];
+const ARTIST_ALIASES = ["Анна Шакель", "Анна Шакель (вокал)", "Анна Шакель"];
 const ARTIST_ALIAS_SET = new Set(ARTIST_ALIASES);
 
 const GENRE_MAP = {

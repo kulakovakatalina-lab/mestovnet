@@ -16,11 +16,11 @@
 <!-- /Yandex.Metrika counter -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Елена Голофеева — концерты в Крыму, Севастополь, Ялта, Симферополь · Местов.Нет</title>
-  <meta name="description" content="Расписание концертов Елена Голофеева в Крыму (Севастополь, Ялта, Симферополь). 1 ближайших событий.">
+  <title>Елена Голофеева — концерты в Крыму, Севастополь, Ялта, Крым · Местов.Нет</title>
+  <meta name="description" content="Расписание концертов Елена Голофеева в Крыму (Севастополь, Ялта, Крым). 2 ближайших событий.">
   <link rel="canonical" href="https://mestov.net/artist/elena-golofeeva">
-  <meta property="og:title" content="Елена Голофеева — концерты в Крыму, Севастополь, Ялта, Симферополь · Местов.Нет">
-  <meta property="og:description" content="Расписание концертов Елена Голофеева в Крыму (Севастополь, Ялта, Симферополь). 1 ближайших событий.">
+  <meta property="og:title" content="Елена Голофеева — концерты в Крыму, Севастополь, Ялта, Крым · Местов.Нет">
+  <meta property="og:description" content="Расписание концертов Елена Голофеева в Крыму (Севастополь, Ялта, Крым). 2 ближайших событий.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -29,6 +29,26 @@
     {
       "@type": "MusicGroup",
       "name": "Елена Голофеева"
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "Елена Голофеева",
+      "startDate": "2026-12-24T19:00:00+03:00",
+      "performer": {
+        "@type": "MusicGroup",
+        "name": "Елена Голофеева"
+      },
+      "location": {
+        "@type": "MusicVenue",
+        "name": "Арт-кафе «Снежинка»",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Севастополь",
+          "addressCountry": "RU"
+        }
+      },
+      "description": "Роскошная музыкальная программа в лучших традициях Голливуда: джаз, блюз, свинг, рок-н-ролл, знаменитые мелодии из кинофильмов и любимые новогодние композиции.",
+      "image": "/images/events/feb58a56376ab3a7550404da4178d862.jpg"
     },
     {
       "@type": "MusicEvent",
@@ -1020,7 +1040,7 @@ footer {
     </div>
     <h1 class="genre-hero-title">Елена Голофеева</h1>
 <p class="venue-description">Вокалистка с джазом, свингом, латино и киномузыкой в репертуаре. Выступает с квартетом Виктора Никулина, участвует в программах дворца Дюльбер, Русского театра им. Горького и джазовых вечерах усадьбы «Родное гнездо».</p>
-<div class="venue-address-block"><span class="venue-hero-address">Играет: Севастополь, Ялта, Симферополь, Крым</span></div>
+<div class="venue-address-block"><span class="venue-hero-address">Играет: Севастополь, Ялта, Крым, Симферополь</span></div>
   </div>
 <div class="genre-hero-meta" id="upcoming-count"></div>
 </div>
@@ -1040,7 +1060,7 @@ footer {
 </footer>
 
 <script>
-const ARTIST_ALIASES = ["Елена Голофеева", "Елена Голофеева"];
+const ARTIST_ALIASES = ["Елена Голофеева", "Елена Голофеева (вокал)", "Елена Голофеева"];
 const ARTIST_ALIAS_SET = new Set(ARTIST_ALIASES);
 
 const GENRE_MAP = {
