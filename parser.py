@@ -731,6 +731,15 @@ def apply_source_corrections(event: dict) -> None:
     if (event.get("source_url") == "https://t.me/rocknroll_92/8048"
             and event.get("date") == "2026-12-13" and "домино" in (event.get("artist") or "").lower()):
         event.update(date="2026-12-12", time="21:00")
+    if (event.get("source_url") == "https://t.me/sevastopol_jazz/1346"
+            and event.get("date") == "2026-12-25"
+            and "шакель" in (event.get("artist") or "").casefold()
+            and "ирей" in (event.get("venue") or "").casefold()):
+        event["source_city"] = "Симферополь"
+        if not event.get("time"):
+            event["time"] = "19:30"
+        if not event.get("price"):
+            event["price"] = "от 1 000 ₽"
     for field, replacements in _SOURCE_CORRECTIONS.get(event.get("source_url"), {}).items():
         value = event.get(field)
         if (value is None or isinstance(value, str)) and value in replacements:

@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Георг Эннарис — концерты в Крыму, Ялта · Местов.Нет</title>
-  <meta name="description" content="Расписание концертов Георг Эннарис в Крыму (Ялта). 0 ближайших событий.">
+  <meta name="description" content="Расписание концертов Георг Эннарис в Крыму (Ялта). 1 ближайших событий.">
   <link rel="canonical" href="https://mestov.net/artist/georg-ennaris">
   <meta property="og:title" content="Георг Эннарис — концерты в Крыму, Ялта · Местов.Нет">
-  <meta property="og:description" content="Расписание концертов Георг Эннарис в Крыму (Ялта). 0 ближайших событий.">
+  <meta property="og:description" content="Расписание концертов Георг Эннарис в Крыму (Ялта). 1 ближайших событий.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -29,6 +29,26 @@
     {
       "@type": "MusicGroup",
       "name": "Георг Эннарис"
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "Георг Эннарис",
+      "startDate": "2026-12-29T17:00:00+03:00",
+      "performer": {
+        "@type": "MusicGroup",
+        "name": "Георг Эннарис"
+      },
+      "location": {
+        "@type": "MusicVenue",
+        "name": "КЗ «Юбилейный»",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Ялта",
+          "addressCountry": "RU"
+        }
+      },
+      "description": "«Анекдот под Новый год» — музыкальная программа с оперными ариями, джазовыми импровизациями и пародиями. 12+.",
+      "image": "/images/events/8615b6bfa4cdf8800765761883e0c5b4.jpg"
     }
   ]
 }

@@ -20015,10 +20015,14 @@
     "review_reasons": [],
     "moderation_status": "approved",
     "merged_ids": [
-      "ee60a6e5"
+      "ee60a6e5",
+      "001aca03",
+      "d2e2fdc2"
     ],
     "additional_sources": [
-      "https://t.me/afisha_crimea/9269"
+      "https://t.me/afisha_crimea/9269",
+      "https://t.me/crimea_event/5720",
+      "https://vk.com/wall-214055536_2511"
     ],
     "ticket_url": "https://afisha.payberry.ru/neoklassika_pri_sve4ax_"
   },
@@ -20458,16 +20462,16 @@
   },
   {
     "date": "2026-12-25",
-    "time": null,
-    "artist": "трио «АЗ», Анна Шакель",
+    "time": "19:30",
+    "artist": "Анна Шакель, джаз-трио «А3»",
     "event_type": "концерт",
     "venue": "джаз-клуб «Ирей»",
-    "price": null,
-    "description": "Концерт с участием Анны Шакель и трио «АЗ».",
-    "image": "/images/events/8f17a9c71d2ea7e1534e5a8e8bf7c2f0.jpg",
+    "price": "от 1 000 ₽",
+    "description": "«Новогодний джазовый экспресс» в клубе «Ирей». Анна Шакель и трио «А3» исполнят рождественские стандарты и «Пять минут» из «Карнавальной ночи» в джазовой аранжировке.",
+    "image": "/images/events/b612a65d2636cf94b6ca5939f0aeecbc.jpg",
     "images": null,
     "source_channel": "sevastopol_jazz",
-    "source_city": "Севастополь",
+    "source_city": "Симферополь",
     "post_date": "2026-12-03T13:21:36+00:00",
     "source_url": "https://t.me/sevastopol_jazz/1346",
     "id": "182c7ffd",
@@ -20482,13 +20486,12 @@
       "source_city",
       "genre"
     ],
-    "genre": "поп",
+    "genre": "джаз",
     "needs_review": false,
-    "review_reasons": [
-      "нет времени",
-      "нет цены"
-    ],
-    "moderation_status": "approved"
+    "review_reasons": [],
+    "moderation_status": "approved",
+    "ticket_url": "https://afisha.payberry.ru/jazzovii_express_irey",
+    "image_locked": true
   },
   {
     "id": "aed9b06f",
@@ -20724,53 +20727,6 @@
     ]
   },
   {
-    "date": "2026-12-13",
-    "time": "18:00",
-    "artist": "джаз-трио «А3»",
-    "event_type": "концерт",
-    "venue": "Научный",
-    "price": null,
-    "description": "Иммерсивный музыкальный вечер, где музыка, свет и пространство станут частью одного впечатления. В окружении сотен свечей прозвучат произведения Ханса Циммера, Людовико Эйнауди, Яна Тирсена, Макса Рихтера и других известных композиторов современной неоклассики.",
-    "image": "/images/events/1e21516a92730ae35e0c12d30b0eecf6.jpg",
-    "images": null,
-    "source_channel": "crimea_event",
-    "source_city": "Научный",
-    "post_date": "2026-12-07T00:46:27+00:00",
-    "source_url": "https://t.me/crimea_event/5720",
-    "id": "001aca03",
-    "genre": "джаз",
-    "needs_review": false,
-    "review_reasons": [
-      "нет цены"
-    ],
-    "moderation_status": "approved"
-  },
-  {
-    "id": "d2e2fdc2",
-    "date": "2026-12-13",
-    "time": "18:00",
-    "artist": "трио «А3»",
-    "event_type": "концерт",
-    "venue": "Крымская астрофизическая обсерватория",
-    "price": null,
-    "description": "Иммерсивный музыкальный вечер «Неоклассика при свечах». В программе вечера - произведения Людовико Эйнауди, Макса Рихтера, Ханса Циммера, Яна Тирсена: от лирических фортепианных мелодий до музыки из известных кинофильмов.",
-    "source_city": "Севастополь",
-    "source_channel": "sevastopol_jazz",
-    "genre": "поп",
-    "source_url": "https://vk.com/wall-214055536_2511",
-    "images": [
-      "/images/events/4ff28407a8d68092f0e665946ee5eb84.jpg"
-    ],
-    "image": "/images/events/4ff28407a8d68092f0e665946ee5eb84.jpg",
-    "post_date": "2026-12-11T13:08:19+00:00",
-    "source_status": "active",
-    "needs_review": false,
-    "review_reasons": [
-      "нет цены"
-    ],
-    "moderation_status": "approved"
-  },
-  {
     "date": "2026-08-11",
     "time": null,
     "artist": "неизвестно",
@@ -20793,5 +20749,93 @@
       "нет цены"
     ],
     "moderation_status": "archived"
+  },
+  {
+    "id": "c85b0405",
+    "date": "2026-12-20",
+    "time": "13:00",
+    "artist": "Крымский академический симфонический оркестр",
+    "venue": "Музыкальное училище им. П.И. Чайковского",
+    "description": "«Сказки с оркестром. Новогоднее приключение ёлочных игрушек» — семейный концерт с музыкой Чайковского, Делиба и Понкьелли, балетом и цирковыми номерами. Дирижёр — Олег Рябов. 6+.",
+    "event_type": "концерт",
+    "genre": "классика",
+    "price": "300 ₽",
+    "source_city": "Симферополь",
+    "source_channel": "koncertykrym",
+    "source_url": "https://t.me/koncertykrym/2432",
+    "ticket_url": "https://simferopol.kassa24.ru/event/skazki-s-orkestrom-novogodnee-priklucenie-elocnyh-igrusek-1",
+    "image": "/images/events/e6d6cb73769a16b2a9d6aea865ab767e.jpg",
+    "images": [
+      "/images/events/e6d6cb73769a16b2a9d6aea865ab767e.jpg"
+    ],
+    "image_locked": true,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "id": "efdffb46",
+    "date": "2026-12-20",
+    "time": "15:30",
+    "artist": "Крымский академический симфонический оркестр, Иван Прасолов",
+    "venue": "Музыкальное училище им. П.И. Чайковского",
+    "description": "Третий концерт цикла «Виват виртуозы!». В программе — увертюры Карла Марии фон Вебера и его Концерт № 2 для кларнета с оркестром. Солист — Иван Прасолов, дирижёр — Александр Долинский. 12+.",
+    "event_type": "концерт",
+    "genre": "классика",
+    "price": "500–700 ₽",
+    "source_city": "Симферополь",
+    "source_channel": "koncertykrym",
+    "source_url": "https://t.me/koncertykrym/2436",
+    "ticket_url": "https://simferopol.kassa24.ru/event/tretij-koncert-abonementa-vivat-virtuozy-4",
+    "image": "/images/events/73c578db06b3688420ea579fe78ac831.jpg",
+    "images": [
+      "/images/events/73c578db06b3688420ea579fe78ac831.jpg"
+    ],
+    "image_locked": true,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "id": "ec41eb5d",
+    "date": "2026-12-25",
+    "time": "19:00",
+    "artist": "Крымский академический симфонический оркестр",
+    "venue": "Дом дворянского собрания",
+    "description": "«Музыка и свечи» — вечер классической музыки в Доме дворянского собрания на ул. Горького, 10. У сцены используют безопасные свечи с искусственным пламенем. 12+.",
+    "event_type": "концерт",
+    "genre": "классика",
+    "price": "2 000–2 500 ₽",
+    "source_city": "Симферополь",
+    "source_channel": "koncertykrym",
+    "source_url": "https://t.me/koncertykrym/2427",
+    "ticket_url": "https://simferopol.kassa24.ru/event/muzyka-i-sveci-3",
+    "image": "/images/events/dc11056e4de4e15d4e56995ddada3d29.jpg",
+    "images": [
+      "/images/events/dc11056e4de4e15d4e56995ddada3d29.jpg"
+    ],
+    "image_locked": true,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "id": "193cdc0e",
+    "date": "2026-12-29",
+    "time": "17:00",
+    "artist": "Яков Головко, Георг Эннарис, Арзы Меджидова, Анна Глушко, Марина Герман",
+    "venue": "КЗ «Юбилейный»",
+    "description": "«Анекдот под Новый год» — музыкальная программа с оперными ариями, джазовыми импровизациями и пародиями. 12+.",
+    "event_type": "концерт",
+    "genre": "классика",
+    "price": "400–600 ₽",
+    "source_city": "Ялта",
+    "source_channel": "koncertykrym",
+    "source_url": "https://t.me/koncertykrym/2444",
+    "ticket_url": "https://yalta.kassa24.ru/event/anekdot-pod-novyj-god-0",
+    "image": "/images/events/8615b6bfa4cdf8800765761883e0c5b4.jpg",
+    "images": [
+      "/images/events/8615b6bfa4cdf8800765761883e0c5b4.jpg"
+    ],
+    "image_locked": true,
+    "needs_review": false,
+    "review_reasons": []
   }
 ]

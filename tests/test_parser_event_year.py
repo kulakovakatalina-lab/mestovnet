@@ -75,3 +75,13 @@ def test_new_year_announcement_keeps_confirmed_date_and_restaurant():
         other = {**raw, **change}
         apply_source_corrections(other)
         assert other == {**raw, **change}
+
+
+def test_irey_monthly_announcement_keeps_city_and_fills_missing_ticket_facts():
+    from parser import apply_source_corrections
+
+    event = {"source_url": "https://t.me/sevastopol_jazz/1346", "date": "2026-12-25",
+             "venue": "джаз-клуб «Ирей»", "artist": "Анна Шакель, трио «А3»",
+             "source_city": "Севастополь"}
+    apply_source_corrections(event)
+    assert (event["source_city"], event["time"], event["price"]) == ("Симферополь", "19:30", "от 1 000 ₽")
