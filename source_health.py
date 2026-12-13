@@ -77,6 +77,12 @@ def unmatched_posters(log_path: Optional[Path]) -> list[tuple[str, str, str]]:
     return sorted(set(_UNMATCHED_POSTER.findall(log_path.read_text(encoding="utf-8"))))
 
 
+def source_key(kind: str, label: str) -> str:
+    platform = {"channels": "telegram", "vk_channels": "vk", "max_channels": "max",
+                "instagram_channels": "instagram"}[kind]
+    return f"{platform}:{label}"
+
+
 def _source_label(channel: dict) -> str:
     return str(channel.get("username") or channel.get("domain") or channel.get("chat_id") or "")
 
@@ -110,7 +116,7 @@ def configured_sources(channels_path: Path) -> dict[str, dict]:
                 continue
             label = _source_label(channel)
             if label:
-                sources[label] = {
+                sources[source_key(group_name, label)] = {
                     "title": channel.get("title", label),
                     "kind": group_name,
                     "city": channel.get("city", "Крым"),
@@ -130,6 +136,10 @@ def configured_sources(channels_path: Path) -> dict[str, dict]:
         "title": "Афиша Города", "kind": "web", "city": "Крым", "type": "afisha",
         "url": "https://afishagoroda.ru/",
     })
+    sources["sckii"] = {
+        "title": "Севастопольский ЦКиИ", "kind": "web", "city": "Севастополь",
+        "type": "venue", "url": "https://xn--h1aduu.xn--p1ai/afishes_cat/koncerty/",
+    }
     return sources
 
 
@@ -172,6 +182,9 @@ def parse_parser_log(log_path: Optional[Path]) -> tuple[dict[str, dict], dict[st
             continue
         if current_label and line.startswith("Ошибка:"):
             errors[current_label] = line.removeprefix("Ошибка:").strip()
+            current_label = None
+        if line.startswith("Найдено событий:"):
+            current_label = None
         match = _REPORT_LINE.match(line)
         if match:
             values = match.groupdict()
@@ -209,11 +222,19 @@ def build_snapshot(configured: dict[str, dict], stats: dict[str, dict], errors: 
     sources = {}
     for label, meta in configured.items():
         old = previous_sources.get(label, {})
+        if not old and ":" in label:
+            # В версии 2 у одноимённых каналов оставалась только последняя
+            # платформа. Не переносим её историю другому источнику.
+            legacy = previous_sources.get(label.split(":", 1)[1], {})
+            if legacy.get("kind") == meta["kind"]:
+                old = legacy
         result = {
             "title": meta["title"], "kind": meta["kind"], "city": meta.get("city", "Крым"),
             "type": meta.get("type", "afisha"), "url": meta.get("url", ""),
             "last_checked_at": now.astimezone(timezone.utc).isoformat(),
         }
+        if old.get("last_successful_fetch_at"):
+            result["last_successful_fetch_at"] = old["last_successful_fetch_at"]
         if label in errors:
             result.update({"status": "error", "error": errors[label]})
             alerts.append({"level": "error", "source": label, "message": "источник недоступен"})
@@ -223,9 +244,14 @@ def build_snapshot(configured: dict[str, dict], stats: dict[str, dict], errors: 
         else:
             result.update({"status": "checked", **stats[label]})
             result["last_successful_fetch_at"] = now.astimezone(timezone.utc).isoformat()
-            zero_runs = int(old.get("consecutive_zero_extractions", 0)) + 1 if result["extracted"] == 0 else 0
+            # Пустую ленту не считаем сбоем извлечения. Предупреждаем
+            # только при пересечении порога, не повторяем каждый день.
+            zero_runs = 0
+            if label != "sckii" and result["posts"] > 0 and result["extracted"] == 0:
+                prior = old.get("consecutive_zero_extractions", 0) if old.get("posts", 1) else 0
+                zero_runs = int(prior) + 1
             result["consecutive_zero_extractions"] = zero_runs
-            if zero_runs >= 2 and int(old.get("extracted", 0)) > 0:
+            if zero_runs == 2:
                 alerts.append({"level": "warning", "source": label,
                                "message": f"нет извлечённых событий {zero_runs} запуска подряд"})
         sources[label] = result
@@ -246,7 +272,7 @@ def build_snapshot(configured: dict[str, dict], stats: dict[str, dict], errors: 
                            "message": "все будущие события города исчезли из витрины"})
 
     return {
-        "version": 2,
+        "version": 3,
         "checked_at": now.astimezone(timezone.utc).isoformat(),
         "sources": sources,
         "cities": city_counts,
@@ -300,6 +326,13 @@ def main() -> int:
             "level": "warning", "source": url,
             "message": f"не удалось сопоставить афишу с событием {day}: {artist}",
         })
+    if args.log and args.log.exists():
+        for line in args.log.read_text(encoding="utf-8", errors="replace").splitlines():
+            if line.strip().startswith("Проверить источник sckii: "):
+                snapshot["alerts"].append({
+                    "level": "warning", "source": "sckii",
+                    "message": line.strip().removeprefix("Проверить источник sckii: "),
+                })
     save_snapshot(args.snapshot, snapshot)
     print(f"=== Контроль источников: {len(snapshot['sources'])} ===")
     for alert in snapshot["alerts"]:
