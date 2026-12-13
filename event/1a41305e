@@ -963,6 +963,7 @@ a { color: inherit; text-decoration: none; }
 <meta property="og:title" content="Гоша Солнцев, Анна Степанова — Музей Марины и Анастасии Цветаевых, Феодосия, 13 декабря · Местов.Нет">
 <meta property="og:description" content="Гоша Солнцев, Анна Степанова, Музей Марины и Анастасии Цветаевых, в Феодосии, 13 декабря, вс. Билеты и подробности на Местов.Нет.">
 <meta property="og:type" content="article">
+<meta property="og:image" content="https://mestov.net/images/events/d17357776e87290d65a272fa01f21d32.jpg">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -980,11 +981,12 @@ a { color: inherit; text-decoration: none; }
           "addressCountry": "RU"
         }
       },
-      "description": "Концерт 'Радиогорки' (Гоша Солнцев, Анна Степанова).",
+      "description": "Концерт «Радиогорки» Гоши Солнцева и Анны Степановой в рамках выставки «12 месяцев» в музее Марины и Анастасии Цветаевых.",
       "performer": {
         "@type": "MusicGroup",
         "name": "Гоша Солнцев, Анна Степанова"
       },
+      "image": "/images/events/d17357776e87290d65a272fa01f21d32.jpg",
       "offers": {
         "@type": "Offer",
         "price": "0",

@@ -175,6 +175,10 @@ VERIFIED_CITY_BY_SLUG = {
     "tsentr-vinodeliya-massandra": "Ялта",
 }
 VERIFIED_ADDRESS_BY_SLUG = {
+    "rok-n-rolschiki-sevastopol": "ул. Ленина, 8",
+    "chistye-prudy": "ул. Киевская, 80",
+    "dk-korabel-kerch": "ул. Орджоникидзе, 88",
+    "sevastopolskiy-tskii": "ул. Ленина, 25",
     "restoran-u-chernogo-morya": "ул. Ленина, 8",
     "dom-kultury-korabel": "ул. Орджоникидзе, 88",
     "nasledie": "ул. Гурзуфская, 13",

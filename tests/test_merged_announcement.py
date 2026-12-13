@@ -14,3 +14,17 @@ def test_new_year_duplicate_cannot_return_or_replace_updated_terms(tmp_path):
     assert 'content="0;url=/event/0c6fc9b2"' in page.read_text()
     write_event_redirects(tmp_path, set())
     assert not page.exists()
+
+
+def test_merging_one_concert_preserves_other_weekly_slots():
+    post = "https://t.me/rocknroll_82/1272"
+    wrong = dict(source_url=post, date="2026-12-13", artist="Группа «САБ»")
+    singer = dict(wrong, artist="Евгений Громов")
+    other_day = dict(wrong, date="2026-12-12")
+    assert deduplicate_events([wrong, singer, other_day]) == [singer, other_day]
+
+
+def test_corrected_source_can_be_shared_with_a_retired_card():
+    event = dict(id="1a41305e", date="2026-12-13", artist="Гоша Солнцев, Анна Степанова",
+                 source_url="https://t.me/crimea_event/5718")
+    assert deduplicate_events([event, dict(event, id="b5440607")]) == [event]

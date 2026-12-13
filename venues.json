@@ -29,20 +29,6 @@
     "lon": 33.522078
   },
   {
-    "slug": "rok-n-rolschiki-simferopol",
-    "name": "Рок-н-рольщики (Симферополь)",
-    "city": "Симферополь",
-    "address": "",
-    "event_count": 53,
-    "aliases": [
-      "Рок-н-рольщики (Симферополь)"
-    ],
-    "description": "Рок, акустика и трибьюты в камерном барном формате. Здесь играют песни «Короля и Шута» и «Сектора Газа», выступают «Домино», «Кальвадос», Игорь Симдянкин и Максим Шеремет. Кроме живой музыки — дегустации домашних настоек, музыкальное лото и караоке с ведущим.",
-    "desc_baseline_count": 34,
-    "lat": 44.951251,
-    "lon": 34.098202
-  },
-  {
     "slug": "rok-n-rolschiki-sevastopol",
     "name": "Рок-н-рольщики (Севастополь)",
     "city": "Севастополь",
@@ -55,6 +41,20 @@
     "desc_baseline_count": 44,
     "lat": 44.614484,
     "lon": 33.525136
+  },
+  {
+    "slug": "rok-n-rolschiki-simferopol",
+    "name": "Рок-н-рольщики (Симферополь)",
+    "city": "Симферополь",
+    "address": "",
+    "event_count": 50,
+    "aliases": [
+      "Рок-н-рольщики (Симферополь)"
+    ],
+    "description": "Рок, акустика и трибьюты в камерном барном формате. Здесь играют песни «Короля и Шута» и «Сектора Газа», выступают «Домино», «Кальвадос», Игорь Симдянкин и Максим Шеремет. Кроме живой музыки — дегустации домашних настоек, музыкальное лото и караоке с ведущим.",
+    "desc_baseline_count": 34,
+    "lat": 44.951251,
+    "lon": 34.098202
   },
   {
     "slug": "restoran-u-chernogo-morya",
@@ -176,7 +176,7 @@
     "name": "Дворец культуры профсоюзов",
     "city": "Симферополь",
     "address": "",
-    "event_count": 14,
+    "event_count": 13,
     "aliases": [
       "ДК профсоюзов",
       "Дворец культуры профсоюзов"
@@ -190,7 +190,7 @@
     "slug": "sevastopolskiy-tskii",
     "name": "Севастопольский ЦКиИ",
     "city": "Севастополь",
-    "address": "",
+    "address": "ул. Ленина, 25",
     "event_count": 12,
     "aliases": [
       "Севастопольский ЦКиИ",
@@ -487,20 +487,6 @@
     "lon": 34.143145
   },
   {
-    "slug": "nauchnyy",
-    "name": "Научный",
-    "city": "Научный",
-    "address": "",
-    "event_count": 6,
-    "aliases": [
-      "Научный"
-    ],
-    "description": null,
-    "desc_baseline_count": 0,
-    "lat": null,
-    "lon": null
-  },
-  {
     "slug": "yaltinskiy-teatr-imeni-a-p-chehova",
     "name": "Ялтинский театр имени А. П. Чехова",
     "city": "Ялта",
@@ -558,6 +544,20 @@
       "Ялта, Пушкинская 2А",
       "Ялта, Эспаньола 1953",
       "Ялта, ул. Свердлова, 34Б, здание напротив"
+    ],
+    "description": null,
+    "desc_baseline_count": 0,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "slug": "nauchnyy",
+    "name": "Научный",
+    "city": "Научный",
+    "address": "",
+    "event_count": 5,
+    "aliases": [
+      "Научный"
     ],
     "description": null,
     "desc_baseline_count": 0,
@@ -1165,34 +1165,6 @@
     "lon": null
   },
   {
-    "slug": "afisha-kryma",
-    "name": "Афиша Крыма",
-    "city": "Крым",
-    "address": "",
-    "event_count": 2,
-    "aliases": [
-      "Афиша Крыма"
-    ],
-    "description": null,
-    "desc_baseline_count": 0,
-    "lat": null,
-    "lon": null
-  },
-  {
-    "slug": "feodosiya",
-    "name": "Феодосия",
-    "city": "Крым",
-    "address": "",
-    "event_count": 2,
-    "aliases": [
-      "Феодосия"
-    ],
-    "description": null,
-    "desc_baseline_count": 0,
-    "lat": null,
-    "lon": null
-  },
-  {
     "slug": "dlya-dushi-krym",
     "name": "Для души | Крым",
     "city": "Крым",
@@ -1262,6 +1234,20 @@
     "desc_baseline_count": 2,
     "lat": 44.492898,
     "lon": 34.163783
+  },
+  {
+    "slug": "dk-korabel-kerch",
+    "name": "ДК «Корабел»",
+    "city": "Керчь",
+    "address": "ул. Орджоникидзе, 88",
+    "event_count": 2,
+    "aliases": [
+      "ДК «Корабел»"
+    ],
+    "description": "За чуть больше года здесь прошло 12 концертов — это площадка для гастролей больших имён, а не камерных квартирников. Выступал SHAMAN, играл Владимир Ждамиров из «Бутырки», приезжали финалисты шоу «ВИА Суперстар» — группа «Лесоповал». Билеты в основном платные.",
+    "desc_baseline_count": 12,
+    "lat": 45.300091,
+    "lon": 36.427239
   },
   {
     "slug": "kamelot",
@@ -1337,7 +1323,7 @@
     "slug": "chistye-prudy",
     "name": "Чистые пруды",
     "city": "Симферополь",
-    "address": "",
+    "address": "ул. Киевская, 80",
     "event_count": 2,
     "aliases": [
       "Чистые пруды"
@@ -1355,20 +1341,6 @@
     "event_count": 2,
     "aliases": [
       "Екатерининская, 14, Симферополь"
-    ],
-    "description": null,
-    "desc_baseline_count": 0,
-    "lat": null,
-    "lon": null
-  },
-  {
-    "slug": "g-sevastopol",
-    "name": "г. Севастополь",
-    "city": "Севастополь",
-    "address": "ул. Ленина, 8, ресторан «У Чёрного моря»",
-    "event_count": 1,
-    "aliases": [
-      "г. Севастополь, ул. Ленина, 8, ресторан «У Чёрного моря»"
     ],
     "description": null,
     "desc_baseline_count": 0,
@@ -1993,6 +1965,20 @@
     "lon": 34.015381
   },
   {
+    "slug": "afisha-kryma",
+    "name": "Афиша Крыма",
+    "city": "Крым",
+    "address": "",
+    "event_count": 1,
+    "aliases": [
+      "Афиша Крыма"
+    ],
+    "description": null,
+    "desc_baseline_count": 0,
+    "lat": null,
+    "lon": null
+  },
+  {
     "slug": "vinodelnya",
     "name": "Винодельня",
     "city": "Крым",
@@ -2089,6 +2075,20 @@
     "desc_baseline_count": 1,
     "lat": 44.494701,
     "lon": 34.166155
+  },
+  {
+    "slug": "feodosiya",
+    "name": "Феодосия",
+    "city": "Крым",
+    "address": "",
+    "event_count": 1,
+    "aliases": [
+      "Феодосия"
+    ],
+    "description": null,
+    "desc_baseline_count": 0,
+    "lat": null,
+    "lon": null
   },
   {
     "slug": "muzey-a-s-pushkina-v-gurzufe",
@@ -2427,20 +2427,6 @@
     "lon": null
   },
   {
-    "slug": "dk-korabel-kerch",
-    "name": "ДК «Корабел»",
-    "city": "Керчь",
-    "address": "",
-    "event_count": 1,
-    "aliases": [
-      "ДК «Корабел»"
-    ],
-    "description": "За чуть больше года здесь прошло 12 концертов — это площадка для гастролей больших имён, а не камерных квартирников. Выступал SHAMAN, играл Владимир Ждамиров из «Бутырки», приезжали финалисты шоу «ВИА Суперстар» — группа «Лесоповал». Билеты в основном платные.",
-    "desc_baseline_count": 12,
-    "lat": 45.300091,
-    "lon": 36.427239
-  },
-  {
     "slug": "restoran-chayka-na-plyazhe",
     "name": "ресторан «Чайка на Пляже»",
     "city": "Ялта",
@@ -2777,6 +2763,20 @@
     "lon": null
   },
   {
+    "slug": "g-sevastopol",
+    "name": "г. Севастополь",
+    "city": "Севастополь",
+    "address": "ул. Ленина, 8, ресторан «У Чёрного моря»",
+    "event_count": 1,
+    "aliases": [
+      "г. Севастополь, ул. Ленина, 8, ресторан «У Чёрного моря»"
+    ],
+    "description": null,
+    "desc_baseline_count": 0,
+    "lat": null,
+    "lon": null
+  },
+  {
     "slug": "egorovskiy-zal-vinodelni-massandra",
     "name": "Егоровский зал винодельни «Массандра»",
     "city": "Ялта",
@@ -3001,20 +3001,6 @@
     "lon": null
   },
   {
-    "slug": "dk-korabel-krym",
-    "name": "ДК «Корабель»",
-    "city": "Крым",
-    "address": "",
-    "event_count": 1,
-    "aliases": [
-      "ДК «Корабель»"
-    ],
-    "description": null,
-    "desc_baseline_count": 0,
-    "lat": null,
-    "lon": null
-  },
-  {
     "slug": "malyy-zal-dk-korabel",
     "name": "Малый зал ДК «Корабел»",
     "city": "Керчь",
@@ -3036,20 +3022,6 @@
     "event_count": 1,
     "aliases": [
       "Музей Марины и Анастасии Цветаевых"
-    ],
-    "description": null,
-    "desc_baseline_count": 0,
-    "lat": null,
-    "lon": null
-  },
-  {
-    "slug": "simferopol-chistye-prudy",
-    "name": "Симферополь, «Чистые пруды»",
-    "city": "Симферополь",
-    "address": "Киевская, 80",
-    "event_count": 1,
-    "aliases": [
-      "Симферополь, «Чистые пруды» (Киевская, 80)"
     ],
     "description": null,
     "desc_baseline_count": 0,

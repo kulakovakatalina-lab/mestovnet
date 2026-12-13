@@ -32,7 +32,8 @@
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Севастополь",
-        "addressCountry": "RU"
+        "addressCountry": "RU",
+        "streetAddress": "ул. Ленина, 25"
       }
     },
     {
@@ -1081,7 +1082,7 @@ footer {
       · <a href="/cities/sevastopol.html">Севастополь</a>
     </div>
     <h1 class="genre-hero-title">Севастопольский ЦКиИ</h1>
-
+<div class="venue-address-block"><a href="#venue-map" class="venue-hero-address venue-hero-address-link">ул. Ленина, 25, Севастополь</a></div>
 <p class="venue-description">За последние три месяца здесь прошло 7 концертов с платным входом — и афиша необычная: световое шоу «Симфония оживших картин» с оркестром и тысячами свечей, якутская горловая певица Олена Уутай с нео-шаманскими практиками.</p>
   </div>
 <div class="genre-hero-meta" id="upcoming-count"></div>
@@ -1112,7 +1113,7 @@ ymaps.ready(function() {
     });
   }
   var name = "Севастопольский ЦКиИ";
-  var addr = "Севастополь";
+  var addr = "ул. Ленина, 25, Севастополь";
   var routeUrl = "https://yandex.ru/maps/?rtext=~44.610158,33.526829";
   var el = document.getElementById('venue-map');
   if (!el) return;

@@ -38,6 +38,8 @@ MOSCOW_TZ = ZoneInfo("Europe/Moscow")
 GENERATED_PAGES_MANIFEST = BASE_DIR / ".generated-pages.json"
 # Старые адреса объединённых заведений остаются доступными как переходы.
 VENUE_PAGE_REDIRECTS = {
+    "dk-korabel-krym": "dk-korabel-kerch",
+    "simferopol-chistye-prudy": "chistye-prudy",
     "resto-bar-u-chernogo-morya": "restoran-u-chernogo-morya",
 }
 # Разовый инвентарь страниц, созданных старой сборкой до появления
@@ -172,7 +174,11 @@ def cleanup_stale_generated_pages(previous: set[Path], current: set[Path]) -> in
 
 def write_event_redirects(events_dir: Path, published_ids: set[str]) -> None:
     marker = "<!-- merged-event -->"
-    for old, target in parser_mod.MERGED_ANNOUNCEMENTS.values():
+    redirects = dict(parser_mod.MERGED_ANNOUNCEMENTS.values())
+    redirects.update({m["old"]: m["target"] for m in parser_mod.MERGED_SESSIONS})
+    for old, target in redirects.items():
+        if not all(re.fullmatch(r"[a-f0-9]{8}", key) for key in (old, target)):
+            raise ValueError("Некорректный ID перенаправления")
         if old in published_ids:
             raise ValueError(f"Дубль {old} всё ещё опубликован")
         path = events_dir / old
@@ -183,7 +189,9 @@ def write_event_redirects(events_dir: Path, published_ids: set[str]) -> None:
         url = f"/event/{target}"
         path.write_text(
             f'<!doctype html><html lang="ru"><head><meta charset="utf-8">{marker}'
-            f'<title>Карточка мероприятия перенесена</title>'
+            f'<title>Карточка {old} перенесена · Местов.Нет</title>'
+            f'<meta name="robots" content="noindex,follow">'
+            f'<meta name="description" content="Актуальная программа и билеты для события {old} — в объединённой карточке.">'
             f'<link rel="canonical" href="{DOMAIN}{url}">'
             f'<meta http-equiv="refresh" content="0;url={url}"></head>'
             f'<body><a href="{url}">Перейти к мероприятию</a></body></html>',

@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Чистые пруды — афиша в Симферополе · Местов.Нет</title>
-  <meta name="description" content="Концерты и живая музыка в Чистые пруды, в Симферополе. 0 ближайших событий. Расписание и билеты.">
+  <meta name="description" content="Концерты и живая музыка в Чистые пруды, в Симферополе. 1 ближайших событий. Расписание и билеты.">
   <link rel="canonical" href="https://mestov.net/venues/chistye-prudy">
   <meta property="og:title" content="Чистые пруды — афиша в Симферополе · Местов.Нет">
-  <meta property="og:description" content="Концерты и живая музыка в Чистые пруды, в Симферополе. 0 ближайших событий. Расписание и билеты.">
+  <meta property="og:description" content="Концерты и живая музыка в Чистые пруды, в Симферополе. 1 ближайших событий. Расписание и билеты.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -32,8 +32,24 @@
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Симферополь",
-        "addressCountry": "RU"
+        "addressCountry": "RU",
+        "streetAddress": "ул. Киевская, 80"
       }
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "Крымский камерный оркестр «Новая гармония»",
+      "startDate": "2026-12-13T18:00:00+03:00",
+      "location": {
+        "@type": "MusicVenue",
+        "name": "Чистые пруды"
+      },
+      "description": "«Через музыку к свету» — концерт Крымского камерного оркестра «Новая гармония» под управлением Дениса Карлова. Музыкальный вечер при свечах пройдёт в «Чистых прудах» на Киевской, 80.",
+      "performer": {
+        "@type": "MusicGroup",
+        "name": "Крымский камерный оркестр «Новая гармония»"
+      },
+      "image": "/images/events/dafc510a7f9d32ba0b3b4dbef1c3bef5.jpg"
     }
   ]
 }
@@ -1051,7 +1067,7 @@ footer {
       · <a href="/cities/simferopol.html">Симферополь</a>
     </div>
     <h1 class="genre-hero-title">Чистые пруды</h1>
-
+<div class="venue-address-block"><span class="venue-hero-address">ул. Киевская, 80, Симферополь</span></div>
 
   </div>
 <div class="genre-hero-meta" id="upcoming-count"></div>

@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Анна Шакель — концерты в Крыму, Севастополь, Симферополь, Научный · Местов.Нет</title>
-  <meta name="description" content="Расписание концертов Анна Шакель в Крыму (Севастополь, Симферополь, Научный). 1 ближайших событий.">
+  <meta name="description" content="Расписание концертов Анна Шакель в Крыму (Севастополь, Симферополь, Научный). 2 ближайших событий.">
   <link rel="canonical" href="https://mestov.net/artist/anna-shakel">
   <meta property="og:title" content="Анна Шакель — концерты в Крыму, Севастополь, Симферополь, Научный · Местов.Нет">
-  <meta property="og:description" content="Расписание концертов Анна Шакель в Крыму (Севастополь, Симферополь, Научный). 1 ближайших событий.">
+  <meta property="og:description" content="Расписание концертов Анна Шакель в Крыму (Севастополь, Симферополь, Научный). 2 ближайших событий.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -49,6 +49,26 @@
       },
       "description": "Концерт с участием Анны Шакель и трио «АЗ».",
       "image": "/images/events/b612a65d2636cf94b6ca5939f0aeecbc.jpg"
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "Анна Шакель",
+      "startDate": "2026-12-27T18:00:00+03:00",
+      "performer": {
+        "@type": "MusicGroup",
+        "name": "Анна Шакель"
+      },
+      "location": {
+        "@type": "MusicVenue",
+        "name": "Крымская астрофизическая обсерватория",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Научный",
+          "addressCountry": "RU"
+        }
+      },
+      "description": "«Новогодний джаз при свечах» в музыкальной гостиной Крымской астрофизической обсерватории. Анна Шакель и трио «А3» исполнят рождественские стандарты и мелодии из советских фильмов.",
+      "image": "/images/events/220f08bc036a3de5ed7249405cda5617.jpg"
     }
   ]
 }

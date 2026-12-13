@@ -707,6 +707,11 @@ def _post_date_str(post: dict) -> str:
 # Исправляем только известные ошибки конкретного анонса до дедупликации.
 # На Ленина, 8 есть и другой клуб. Адрес не является глобальным псевдонимом.
 _SOURCE_CORRECTIONS = {
+    "https://t.me/afisha_crimea/9243": {
+        "venue": {"ДК «Корабель»": "ДК «Корабел»"},
+        "source_city": {"Крым": "Керчь"},
+        "time": {None: "15:00"},
+    },
     "https://vk.com/wall-233167471_1150": {
         "date": {"2027-12-31": "2026-12-31"},  # «Встречаем 2027-й»
         "venue": {"г. Севастополь, ул. Ленина, 8": "Ресторан «У Чёрного моря»"},
@@ -715,9 +720,12 @@ _SOURCE_CORRECTIONS = {
 
 
 def apply_source_corrections(event: dict) -> None:
+    if (event.get("source_url") == "https://t.me/rocknroll_92/8048"
+            and event.get("date") == "2026-12-13" and "домино" in (event.get("artist") or "").lower()):
+        event.update(date="2026-12-12", time="21:00")
     for field, replacements in _SOURCE_CORRECTIONS.get(event.get("source_url"), {}).items():
         value = event.get(field)
-        if isinstance(value, str) and value in replacements:
+        if (value is None or isinstance(value, str)) and value in replacements:
             event[field] = replacements[value]
 
 
@@ -1842,6 +1850,18 @@ MERGED_ANNOUNCEMENTS = {
 }
 
 
+# Решения об отдельных сеансах. Одна ссылка может вести на целую неделю.
+with open(os.path.join(os.path.dirname(__file__), "merged_events.json"), encoding="utf-8") as _f:
+    MERGED_SESSIONS = json.load(_f)
+
+
+def _merged_session(event: dict) -> bool:
+    url = (event.get("source_url") or "").split("?")[0].rstrip("/").replace("https://vk.ru/", "https://vk.com/")
+    return any(event.get("id") != rule["target"] and url == rule["url"]
+               and event.get("date") == rule["date"]
+               and event.get("artist") == rule["artist"] for rule in MERGED_SESSIONS)
+
+
 def deduplicate_events(events: list[dict]) -> list[dict]:
     # Union-Find объединяет только подтверждённые дубли. Нельзя предварительно
     # схлопывать URL+дату: один недельный пост нередко содержит несколько
@@ -1849,7 +1869,7 @@ def deduplicate_events(events: list[dict]) -> list[dict]:
     stage1 = [
         e for e in events
         if (e.get("source_url") or "").rstrip("/").replace("https://vk.ru/", "https://vk.com/")
-        not in MERGED_ANNOUNCEMENTS
+        not in MERGED_ANNOUNCEMENTS and not _merged_session(e)
     ]
 
     n = len(stage1)
