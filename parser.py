@@ -1589,6 +1589,9 @@ def _merge_events(group: list[dict]) -> dict:
         merged["image"] = locked_image.get("image")
         merged["images"] = locked_image.get("images")
         merged["image_locked"] = True
+        for key in ("image_origin", "original_poster"):
+            if locked_image.get(key):
+                merged[key] = locked_image[key]
         merged["field_sources"]["image"] = (locked_image.get("field_sources") or {}).get("image", locked_image.get("source_url"))
 
     merged["post_date"] = most_recent.get("post_date")
@@ -2078,6 +2081,9 @@ def reconcile_source_updates(existing: list[dict], fresh: list[dict], source_upd
             updated["image"] = old.get("image")
             updated["images"] = old.get("images")
             updated["image_locked"] = True
+            for key in ("image_origin", "original_poster"):
+                if old.get(key):
+                    updated[key] = old[key]
         updated["id"] = old.get("id")
         updated["source_status"] = "active"
         updated["source_last_checked_at"] = checked_at

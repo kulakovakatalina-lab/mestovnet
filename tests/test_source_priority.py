@@ -39,3 +39,14 @@ def test_official_time_conflict_has_both_sources_and_requires_review():
     assert row["source_conflicts"][0]["values"] == {
         "20:00": [band["source_url"]], "21:00": [venue["source_url"]]}
     assert any("официальные источники" in reason for reason in reasons(row))
+
+
+def test_site_cover_keeps_label_and_original_programme_during_merge():
+    from parser import _merge_events
+
+    cover = dict(source_url="https://t.me/rocknroll_82/1225", image="/cover.jpg",
+                 image_locked=True, image_origin="mestov_cover", original_poster="/programme.jpg",
+                 images=["/cover.jpg", "/programme.jpg"])
+    row = _merge_events([cover, dict(source_url="https://example.com", image="/random.jpg")])
+    assert (row["image"], row["image_origin"], row["original_poster"]) == (
+        "/cover.jpg", "mestov_cover", "/programme.jpg")
