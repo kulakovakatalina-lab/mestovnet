@@ -90,3 +90,43 @@ def test_integration_keeps_only_future_sessions(monkeypatch):
     pages = {base + "/events/koncert": listing, url: detail}
     rows = module.fetch_all_crimea(today=date(2026, 12, 13), fetch_html=pages.__getitem__)
     assert [row["date"] for row in rows] == ["2026-12-25", "2027-01-09"]
+
+
+def test_nauchny_uses_verified_location_instead_of_listing_city():
+    from fetch_afisha_goroda import parse_detail
+
+    url = "https://sim.afishagoroda.ru/events/concert"
+    body = _detail(url, "2026-12-25T18:30+03:00", city="Научный")
+    body = body.replace('"streetAddress":', '"addressLocality": "Научный", "streetAddress":')
+    rows = parse_detail(body, url, "Симферополь")
+    assert rows[0]["_city"] == "Научный"
+    assert parse_detail(body.replace(r'\u041d\u0430\u0443\u0447\u043d\u044b\u0439,', 'Anytown,'),
+                        url, "Симферополь", warn=lambda _: None) == []
+
+
+def test_single_session_uses_detail_price_and_verified_venue_alias():
+    from fetch_afisha_goroda import parse_detail
+    import json
+    from bs4 import BeautifulSoup
+
+    url = "https://sev.afishagoroda.ru/events/concert"
+    soup = BeautifulSoup(_detail(url, "2027-01-22T18:00+03:00", city="Севастополь"), "html.parser")
+    tag = soup.select_one('script[type="application/ld+json"]')
+    schema = json.loads(tag.string)
+    schema["location"] = {"name": "Центр Культуры и Искусства",
+                          "address": {"streetAddress": "г. Севастополь, ул. Ленина, 25"}}
+    tag.string = json.dumps(schema)
+    html = str(soup) + '<div class="k-co"><b class="k-co__p">1 500–4 200 ₽</b></div>'
+    rows = parse_detail(html, url, "Севастополь", listing_price="от 1 500 ₽")
+    assert rows[0]["_prefilled"]["price"] == "1 500–4 200 ₽"
+    assert rows[0]["_prefilled"]["venue"] == "Севастопольский ЦКиИ"
+
+
+def test_invalid_status_is_reported_as_warning():
+    from fetch_afisha_goroda import parse_detail
+    errors = []
+    url = "https://feo.afishagoroda.ru/events/art"
+    html = _detail(url, "2026-12-25T18:30+03:00").replace(
+        '"eventStatus": "https://schema.org/EventScheduled"', '"eventStatus": null')
+    assert parse_detail(html, url, "Феодосия", warn=errors.append) == []
+    assert len(errors) == 1

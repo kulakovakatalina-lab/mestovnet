@@ -1,6 +1,7 @@
 import argparse
 import difflib
 import hashlib
+from functools import lru_cache
 import json
 import mimetypes
 import os
@@ -1497,23 +1498,61 @@ def _field_count(e: dict) -> int:
     return sum(1 for f in fields if e.get(f))
 
 
+@lru_cache(maxsize=1)
+def _configured_source_roles() -> dict:
+    path = Path(__file__).with_name("channels.json")
+    data = json.loads(path.read_text(encoding="utf-8"))
+    roles = {}
+    for kind, platform in (("channels", "telegram"), ("vk_channels", "vk"),
+                           ("max_channels", "max"), ("instagram_channels", "instagram")):
+        for channel in data.get(kind, []):
+            label = str(channel.get("username") or channel.get("domain") or channel.get("chat_id") or "")
+            roles[(platform, label.casefold())] = channel.get("type")
+    return roles
+
+
+def _source_rank(event: dict) -> int:
+    url = (event.get("source_url") or "").lower()
+    platform = ("telegram" if url.startswith("https://t.me/") else
+                "vk" if url.startswith(("https://vk.com/", "https://vk.ru/")) else
+                "instagram" if "instagram.com/" in url else "web")
+    role = _configured_source_roles().get((platform, str(event.get("source_channel") or "").casefold()))
+    if role in {"artist", "organizer"}:
+        return 0 if role == "artist" else 1
+    if role == "venue":
+        return 2
+    if event.get("source_channel") in {"sckii", "mkc_sev", "sev_dkr"}:
+        return 3
+    return 4 if platform == "web" else 5
+
+
 def _merge_events(group: list[dict]) -> dict:
     group_sorted = sorted(group, key=lambda e: e.get("post_date") or "", reverse=True)
     most_recent = group_sorted[0]
 
     # Выбираем источник с самой полной информацией
-    best = max(group, key=_field_count)
+    best = min(group_sorted, key=lambda e: (_source_rank(e), -_field_count(e)))
 
     merged = {}
+    field_sources = {}
     for field in ("id", "date", "time", "artist", "event_type", "venue", "price", "description", "source_city", "source_channel", "genre"):
-        for e in group_sorted:
+        candidates = sorted(group_sorted, key=_source_rank) if field in {"artist", "description", "genre"} else group_sorted
+        for e in candidates:
             v = e.get(field)
             if v and str(v).strip():
                 merged[field] = v
+                if e.get("source_url"):
+                    field_sources[field] = (e.get("field_sources") or {}).get(field, e["source_url"])
                 break
         else:
             merged[field] = None
     merged["source_url"] = best.get("source_url") or most_recent.get("source_url")
+    merged["source_channel"] = best.get("source_channel")
+    merged["field_sources"] = field_sources
+    merged["additional_sources"] = list(dict.fromkeys(
+        link for e in group_sorted for link in [e.get("source_url"), *(e.get("additional_sources") or [])]
+        if link and link != merged["source_url"]
+    ))
 
     # Собираем все постеры
     all_images = []
@@ -1528,11 +1567,14 @@ def _merge_events(group: list[dict]) -> dict:
         all_images.insert(0, best_img)
     merged["images"] = all_images if all_images else None
     merged["image"] = all_images[0] if all_images else None
+    if best.get("image"):
+        merged["field_sources"]["image"] = best.get("source_url")
     locked_image = next((e for e in group_sorted if e.get("image_locked")), None)
     if locked_image:
         merged["image"] = locked_image.get("image")
         merged["images"] = locked_image.get("images")
         merged["image_locked"] = True
+        merged["field_sources"]["image"] = (locked_image.get("field_sources") or {}).get("image", locked_image.get("source_url"))
 
     merged["post_date"] = most_recent.get("post_date")
 
@@ -1844,7 +1886,7 @@ def _events_are_duplicates(a: dict, b: dict) -> bool:
 def _preserve_editorial_fields(result: dict, group: list[dict]) -> None:
     """Сохраняет подтверждённые поля, источники и историю склейки при повторном сборе."""
     for key in ("additional_sources", "merged_ids"):
-        values = [value for row in group for value in (row.get(key) or []) if isinstance(value, str)]
+        values = [value for row in [result, *group] for value in (row.get(key) or []) if isinstance(value, str)]
         if values:
             result[key] = list(dict.fromkeys(values))
     if not result.get("ticket_url"):
@@ -1857,8 +1899,10 @@ def _preserve_editorial_fields(result: dict, group: list[dict]) -> None:
         if not row.get("id"):
             continue
         for key in ("artist", "venue", "source_city", "price", "description", "genre", "time"):
-            if key in (row.get("editorial_fields") or []) and row.get(key):
-                locked.setdefault(key, row[key])
+            if key in (row.get("editorial_fields") or []) and row.get(key) and key not in locked:
+                locked[key] = row[key]
+                if row.get("source_url"):
+                    result.setdefault("field_sources", {})[key] = (row.get("field_sources") or {}).get(key, row["source_url"])
     if locked:
         result.update(locked)
         result["editorial_fields"] = list(locked)

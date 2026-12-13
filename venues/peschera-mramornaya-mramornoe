@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Пещера «Мраморная» (Мраморное) — афиша в Симферополе · Местов.Нет</title>
-  <meta name="description" content="Концерты и живая музыка в Пещера «Мраморная» (Мраморное), в Симферополе. 0 ближайших событий. Расписание и билеты.">
+  <meta name="description" content="Концерты и живая музыка в Пещера «Мраморная» (Мраморное), в Симферополе. 2 ближайших событий. Расписание и билеты.">
   <link rel="canonical" href="https://mestov.net/venues/peschera-mramornaya-mramornoe">
   <meta property="og:title" content="Пещера «Мраморная» (Мраморное) — афиша в Симферополе · Местов.Нет">
-  <meta property="og:description" content="Концерты и живая музыка в Пещера «Мраморная» (Мраморное), в Симферополе. 0 ближайших событий. Расписание и билеты.">
+  <meta property="og:description" content="Концерты и живая музыка в Пещера «Мраморная» (Мраморное), в Симферополе. 2 ближайших событий. Расписание и билеты.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -34,6 +34,36 @@
         "addressLocality": "Симферополь",
         "addressCountry": "RU"
       }
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "Крымский камерный оркестр «Новая гармония»",
+      "startDate": "2026-12-26T16:00:00+03:00",
+      "location": {
+        "@type": "MusicVenue",
+        "name": "Пещера «Мраморная» (Мраморное)"
+      },
+      "description": "«Звуковой сплав. Новогодний» — концерт оркестра «Новая гармония» под управлением Дениса Карлова в Мраморной пещере. В программе — музыка Моцарта, Чайковского и Штрауса. 6+.",
+      "performer": {
+        "@type": "MusicGroup",
+        "name": "Крымский камерный оркестр «Новая гармония»"
+      },
+      "image": "/images/events/8018b6ee367c9f4d031ca7fa7da5421e.jpg"
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "Крымский камерный оркестр «Новая гармония»",
+      "startDate": "2026-12-27T16:00:00+03:00",
+      "location": {
+        "@type": "MusicVenue",
+        "name": "Пещера «Мраморная» (Мраморное)"
+      },
+      "description": "«Звуковой сплав. Новогодний» — концерт оркестра «Новая гармония» под управлением Дениса Карлова в Мраморной пещере. В программе — музыка Моцарта, Чайковского и Штрауса. 6+.",
+      "performer": {
+        "@type": "MusicGroup",
+        "name": "Крымский камерный оркестр «Новая гармония»"
+      },
+      "image": "/images/events/9b21d21dc278cc2f0e8e99a4e9f275a7.jpg"
     }
   ]
 }

@@ -21177,9 +21177,9 @@
     "source_city": "Феодосия",
     "ticket_url": "https://feo.afishagoroda.ru/events/v-gostiax-u-aivazovskogo#buy",
     "genre": "классика",
-    "image": "/images/events/b296612b4c23c8848601d43c3c7f6907.jpg",
+    "image": "/images/events/d1693cbd524783dfbeade1fab66dd129.jpg",
     "images": [
-      "/images/events/b296612b4c23c8848601d43c3c7f6907.jpg"
+      "/images/events/d1693cbd524783dfbeade1fab66dd129.jpg"
     ],
     "image_locked": true,
     "needs_review": false,
@@ -21199,9 +21199,9 @@
     "source_city": "Феодосия",
     "ticket_url": "https://feo.afishagoroda.ru/events/v-gostiax-u-aivazovskogo#buy",
     "genre": "классика",
-    "image": "/images/events/b296612b4c23c8848601d43c3c7f6907.jpg",
+    "image": "/images/events/ea35199322e6aaa471c762fc254944fe.jpg",
     "images": [
-      "/images/events/b296612b4c23c8848601d43c3c7f6907.jpg"
+      "/images/events/ea35199322e6aaa471c762fc254944fe.jpg"
     ],
     "image_locked": true,
     "needs_review": false,
@@ -21224,6 +21224,72 @@
     "image": "/images/events/1af505103ed570f26651b0d3ca5a1b84.jpg",
     "images": [
       "/images/events/1af505103ed570f26651b0d3ca5a1b84.jpg"
+    ],
+    "image_locked": true,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "id": "d16346d5",
+    "date": "2026-12-26",
+    "time": "16:00",
+    "artist": "Крымский камерный оркестр «Новая гармония»",
+    "venue": "Пещера «Мраморная» (Мраморное)",
+    "event_type": "концерт",
+    "genre": "классика",
+    "source_channel": "denyskarlov",
+    "source_url": "https://denyskarlov.com/#rec2304845741",
+    "ticket_url": "https://widget.afisha.yandex.ru/w/sessions/ticketsteam-4003@63920100?clientKey=45083ce9-3169-4d59-92e2-5174798e4fb8&regionId=27509",
+    "source_city": "Симферополь",
+    "price": "2 500–3 500 ₽",
+    "description": "«Звуковой сплав. Новогодний» — концерт оркестра «Новая гармония» под управлением Дениса Карлова в Мраморной пещере. В программе — музыка Моцарта, Чайковского и Штрауса. 6+.",
+    "image": "/images/events/8018b6ee367c9f4d031ca7fa7da5421e.jpg",
+    "images": [
+      "/images/events/8018b6ee367c9f4d031ca7fa7da5421e.jpg"
+    ],
+    "image_locked": true,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "id": "3a07ac0e",
+    "date": "2026-12-27",
+    "time": "16:00",
+    "artist": "Крымский камерный оркестр «Новая гармония»",
+    "venue": "Пещера «Мраморная» (Мраморное)",
+    "event_type": "концерт",
+    "genre": "классика",
+    "source_channel": "denyskarlov",
+    "source_url": "https://denyskarlov.com/#rec565390870",
+    "ticket_url": "https://widget.afisha.yandex.ru/w/sessions/ticketsteam-4003@63920930?clientKey=45083ce9-3169-4d59-92e2-5174798e4fb8&regionId=27509",
+    "source_city": "Симферополь",
+    "price": "2 000–3 500 ₽",
+    "description": "«Звуковой сплав. Новогодний» — концерт оркестра «Новая гармония» под управлением Дениса Карлова в Мраморной пещере. В программе — музыка Моцарта, Чайковского и Штрауса. 6+.",
+    "image": "/images/events/9b21d21dc278cc2f0e8e99a4e9f275a7.jpg",
+    "images": [
+      "/images/events/9b21d21dc278cc2f0e8e99a4e9f275a7.jpg"
+    ],
+    "image_locked": true,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "id": "481da8da",
+    "date": "2027-01-04",
+    "time": "17:30",
+    "artist": "Солисты Крымского камерного оркестра «Новая гармония»",
+    "venue": "Крымская астрофизическая обсерватория",
+    "event_type": "концерт",
+    "genre": "классика",
+    "source_channel": "yandex_afisha",
+    "source_url": "https://afisha.yandex.ru/simferopol/concert/kosmos-v-muzyke-2024",
+    "ticket_url": "https://afisha.yandex.ru/simferopol/concert/kosmos-v-muzyke-2024",
+    "source_city": "Научный",
+    "price": "1 700–3 000 ₽",
+    "description": "«Космос в музыке» — концерт солистов камерного оркестра «Новая гармония» в круглом зале гостиницы Крымской астрофизической обсерватории в Научном.",
+    "image": "/images/events/a59f2c487461fa043374853dd2cd5121.jpg",
+    "images": [
+      "/images/events/a59f2c487461fa043374853dd2cd5121.jpg"
     ],
     "image_locked": true,
     "needs_review": false,

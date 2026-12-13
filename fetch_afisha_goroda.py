@@ -104,6 +104,17 @@ def _is_city(address, city):
                          normalize(address.get("streetAddress")).strip()))
 
 
+def _event_city(address, listing_city):
+    if _is_city(address, listing_city):
+        return listing_city
+    # В витрине Симферополя есть отдельные концерты в обсерватории.
+    if listing_city == "Симферополь" and isinstance(address, dict):
+        street = str(address.get("streetAddress") or "")
+        if address.get("addressLocality") == "Научный" and re.search(r"\bНаучный\b", street, re.I):
+            return "Научный"
+    return None
+
+
 def _first_event_schema(soup):
     for tag in soup.select('script[type="application/ld+json"]'):
         try:
@@ -133,17 +144,25 @@ def parse_detail(html, url, city, listing_price=None, *, warn=print):
     kinds = {_text(node) for node in soup.select(".hero__kind span")}
     if not CONCERT_TYPES.intersection(kinds | {schema.get("@type")}):
         return []
-    if schema.get("eventStatus", "").rsplit("/", 1)[-1] != "EventScheduled":
+    status = schema.get("eventStatus")
+    if not isinstance(status, str) or status.rsplit("/", 1)[-1] != "EventScheduled":
         warn(f"{url} — статус события изменился, проверьте вручную")
         return []
     host = urlsplit(url).netloc
     canonical = _safe_url(schema.get("url"), url, {host})
     venue = schema.get("location") or {}
-    if not isinstance(venue, dict) or canonical != url or not _is_city(venue.get("address"), city):
+    actual_city = _event_city(venue.get("address"), city) if isinstance(venue, dict) else None
+    if not actual_city or canonical != url:
         warn(f"{url} — город или ссылка не совпадает с карточкой")
         return []
     artist, venue_name = schema.get("name"), venue.get("name")
-    programme = soup.get_text(" ", strip=True)
+    about = soup.select_one("#h-about")
+    content = about.find_next_sibling() if about else None
+    programme = _text(content)
+    if actual_city == "Севастополь" and venue_name and venue_name.casefold() == "центр культуры и искусства":
+        address = venue["address"].get("streetAddress") or ""
+        if re.search(r"\bЛенина\s*[,]?\s*(?:д\.\s*)?25\b", address, re.I):
+            venue_name = "Севастопольский ЦКиИ"
     if "В гостях у Айвазовского" in (artist or "") and "Новая гармония" in programme:
         artist = "Крымский камерный оркестр «Новая гармония»"
 
@@ -158,9 +177,7 @@ def parse_detail(html, url, city, listing_price=None, *, warn=print):
         poster = soup.select_one(".hero__poster img[src]")
         image = _safe_url(poster["src"], url, image_hosts) if poster else None
     # Prefer the visible programme to the SEO description, which often opens with ticket copy.
-    about = soup.select_one("#h-about")
-    content = about.find_next_sibling() if about else None
-    description = _text(content) or schema.get("description") or f"{artist} — концерт в {venue_name}, {city}."
+    description = programme or schema.get("description") or f"{artist} — концерт в {venue_name}, {actual_city}."
     price = listing_price
     if not price:
         offer = schema.get("offers") or {}
@@ -173,15 +190,16 @@ def parse_detail(html, url, city, listing_price=None, *, warn=print):
         if when:
             sessions.append((when, _text(row.select_one(".k-co__p")) or price))
     if not sessions and (when := _clock(schema.get("startDate"))):
-        sessions.append((when, price))
+        detail_price = _text(soup.select_one(".k-co .k-co__p"))
+        sessions.append((when, detail_price or price))
     if not sessions:
         warn(f"{url} — нет точного расписания")
-    return [_post(artist, venue_name, day, cost, description, url, image, city) for day, cost in sessions]
+    return [_post(artist, venue_name, day, cost, description, url, image, actual_city) for day, cost in sessions]
 
 
 def parse_card_links(html, base_url, *, warn=print):
     soup = BeautifulSoup(html, "html.parser")
-    cards = soup.select("li.k-rich[data-event-card], li.k-card[data-event-card], .events-elem")
+    cards = soup.select("li[data-event-card], .events-elem")
     if not cards:
         # The site explicitly marks a legitimate empty search.
         if not soup.select_one("#h-list") or not soup.select_one(".k-empty"):
