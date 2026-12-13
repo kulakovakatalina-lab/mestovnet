@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Анна Шакель — концерты в Крыму, Севастополь, Симферополь, Научный · Местов.Нет</title>
-  <meta name="description" content="Расписание концертов Анна Шакель в Крыму (Севастополь, Симферополь, Научный). 2 ближайших событий.">
+  <meta name="description" content="Расписание концертов Анна Шакель в Крыму (Севастополь, Симферополь, Научный). 3 ближайших событий.">
   <link rel="canonical" href="https://mestov.net/artist/anna-shakel">
   <meta property="og:title" content="Анна Шакель — концерты в Крыму, Севастополь, Симферополь, Научный · Местов.Нет">
-  <meta property="og:description" content="Расписание концертов Анна Шакель в Крыму (Севастополь, Симферополь, Научный). 2 ближайших событий.">
+  <meta property="og:description" content="Расписание концертов Анна Шакель в Крыму (Севастополь, Симферополь, Научный). 3 ближайших событий.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -33,7 +33,7 @@
     {
       "@type": "MusicEvent",
       "name": "Анна Шакель",
-      "startDate": "2026-12-25",
+      "startDate": "2026-12-25T19:30:00+03:00",
       "performer": {
         "@type": "MusicGroup",
         "name": "Анна Шакель"
@@ -43,11 +43,11 @@
         "name": "джаз-клуб «Ирей»",
         "address": {
           "@type": "PostalAddress",
-          "addressLocality": "Севастополь",
+          "addressLocality": "Симферополь",
           "addressCountry": "RU"
         }
       },
-      "description": "Концерт с участием Анны Шакель и трио «АЗ».",
+      "description": "«Новогодний джазовый экспресс» в клубе «Ирей». Анна Шакель и трио «А3» исполнят рождественские стандарты и «Пять минут» из «Карнавальной ночи» в джазовой аранжировке.",
       "image": "/images/events/b612a65d2636cf94b6ca5939f0aeecbc.jpg"
     },
     {
@@ -69,6 +69,26 @@
       },
       "description": "«Новогодний джаз при свечах» в музыкальной гостиной Крымской астрофизической обсерватории. Анна Шакель и трио «А3» исполнят рождественские стандарты и мелодии из советских фильмов.",
       "image": "/images/events/220f08bc036a3de5ed7249405cda5617.jpg"
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "Анна Шакель",
+      "startDate": "2027-01-03T18:00:00+03:00",
+      "performer": {
+        "@type": "MusicGroup",
+        "name": "Анна Шакель"
+      },
+      "location": {
+        "@type": "MusicVenue",
+        "name": "Севастопольский ЦКиИ",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Севастополь",
+          "addressCountry": "RU"
+        }
+      },
+      "description": "«Новогодний джазовый экспресс» объединит рождественские стандарты и песни советского кино. Анна Шакель и ENWAY споют под аккомпанемент саксофониста Алима Куртмеметова и трио «А3». В программе — Let It Snow и «Пять минут» из «Карнавальной ночи».",
+      "image": "/images/events/fec482bc5cadc8837a901782c898ec9d.jpg"
     }
   ]
 }

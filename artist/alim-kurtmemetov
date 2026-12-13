@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Алим Куртмеметов — концерты в Крыму, Севастополь, Ялта · Местов.Нет</title>
-  <meta name="description" content="Расписание концертов Алим Куртмеметов в Крыму (Севастополь, Ялта). 0 ближайших событий.">
+  <meta name="description" content="Расписание концертов Алим Куртмеметов в Крыму (Севастополь, Ялта). 1 ближайших событий.">
   <link rel="canonical" href="https://mestov.net/artist/alim-kurtmemetov">
   <meta property="og:title" content="Алим Куртмеметов — концерты в Крыму, Севастополь, Ялта · Местов.Нет">
-  <meta property="og:description" content="Расписание концертов Алим Куртмеметов в Крыму (Севастополь, Ялта). 0 ближайших событий.">
+  <meta property="og:description" content="Расписание концертов Алим Куртмеметов в Крыму (Севастополь, Ялта). 1 ближайших событий.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -29,6 +29,26 @@
     {
       "@type": "MusicGroup",
       "name": "Алим Куртмеметов"
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "Алим Куртмеметов",
+      "startDate": "2027-01-03T18:00:00+03:00",
+      "performer": {
+        "@type": "MusicGroup",
+        "name": "Алим Куртмеметов"
+      },
+      "location": {
+        "@type": "MusicVenue",
+        "name": "Севастопольский ЦКиИ",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Севастополь",
+          "addressCountry": "RU"
+        }
+      },
+      "description": "«Новогодний джазовый экспресс» объединит рождественские стандарты и песни советского кино. Анна Шакель и ENWAY споют под аккомпанемент саксофониста Алима Куртмеметова и трио «А3». В программе — Let It Snow и «Пять минут» из «Карнавальной ночи».",
+      "image": "/images/events/fec482bc5cadc8837a901782c898ec9d.jpg"
     }
   ]
 }

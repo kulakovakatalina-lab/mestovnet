@@ -20401,16 +20401,16 @@
   },
   {
     "date": "2026-12-25",
-    "time": null,
-    "artist": "трио «АЗ», Анна Шакель",
+    "time": "19:30",
+    "artist": "Анна Шакель, джаз-трио «А3»",
     "event_type": "концерт",
     "venue": "джаз-клуб «Ирей»",
-    "price": null,
-    "description": "Концерт с участием Анны Шакель и трио «АЗ».",
+    "price": "от 1 000 ₽",
+    "description": "«Новогодний джазовый экспресс» в клубе «Ирей». Анна Шакель и трио «А3» исполнят рождественские стандарты и «Пять минут» из «Карнавальной ночи» в джазовой аранжировке.",
     "image": "/images/events/b612a65d2636cf94b6ca5939f0aeecbc.jpg",
     "images": null,
     "source_channel": "sevastopol_jazz",
-    "source_city": "Севастополь",
+    "source_city": "Симферополь",
     "post_date": "2026-12-03T13:21:36+00:00",
     "source_url": "https://t.me/sevastopol_jazz/1346",
     "id": "182c7ffd",
@@ -20423,13 +20423,11 @@
       "description",
       "genre"
     ],
-    "genre": "поп",
+    "genre": "джаз",
     "needs_review": false,
-    "review_reasons": [
-      "нет времени",
-      "нет цены"
-    ],
-    "moderation_status": "approved"
+    "review_reasons": [],
+    "moderation_status": "approved",
+    "ticket_url": "https://afisha.payberry.ru/jazzovii_express_irey"
   },
   {
     "date": "2026-12-12",
@@ -20617,5 +20615,113 @@
       "нет цены"
     ],
     "moderation_status": "approved"
+  },
+  {
+    "id": "3ead6621",
+    "date": "2026-12-27",
+    "time": "18:00",
+    "artist": "Группа «Мюзик-экс», Марина Соколенко",
+    "event_type": "концерт",
+    "venue": "Севастопольский ЦКиИ",
+    "price": "1 000–1 200 ₽",
+    "description": "«По волнам нашей памяти. Новогодний выпуск» — концерт советской эстрады 1970-х и 1980-х. Группа «Мюзик-экс» и Марина Соколенко исполнят песни из репертуара «Самоцветов», «Воскресенья» и «Песняров». 12+.",
+    "source_city": "Севастополь",
+    "source_channel": "sckii",
+    "genre": "поп",
+    "source_url": "https://xn--h1aduu.xn--p1ai/?post_type=afisha&p=61723",
+    "image": "/images/events/8537bd5705acd7a69d7ecb3746c9828c.jpg",
+    "images": [
+      "/images/events/8537bd5705acd7a69d7ecb3746c9828c.jpg"
+    ],
+    "image_locked": true,
+    "needs_review": false,
+    "review_reasons": [],
+    "ticket_url": "https://quicktickets.ru/sevastopol-cki/e279"
+  },
+  {
+    "id": "cebbfe5d",
+    "date": "2026-12-29",
+    "time": "18:00",
+    "artist": "Севастопольский симфонический оркестр",
+    "event_type": "концерт",
+    "venue": "Севастопольский ЦКиИ",
+    "price": "1 100–1 300 ₽",
+    "description": "На концерте «Новый год с симфоническим оркестром» под управлением Владимира Кима прозвучат сюита из балета «Щелкунчик» Чайковского и «Шехеразада» Римского-Корсакова. Ведущая — музыковед Ирина Слуцкая. 6+.",
+    "source_city": "Севастополь",
+    "source_channel": "sckii",
+    "genre": "классика",
+    "source_url": "https://xn--h1aduu.xn--p1ai/?post_type=afisha&p=77755",
+    "image": "/images/events/ff4ed6d9c47c2493863326bb0a6338e5.jpg",
+    "images": [
+      "/images/events/ff4ed6d9c47c2493863326bb0a6338e5.jpg"
+    ],
+    "image_locked": true,
+    "needs_review": false,
+    "review_reasons": [],
+    "ticket_url": "https://quicktickets.ru/sevastopol-cki/e280"
+  },
+  {
+    "id": "ee3e3160",
+    "date": "2027-01-03",
+    "time": "18:00",
+    "artist": "Анна Шакель, ENWAY, Алим Куртмеметов, джаз-трио «А3»",
+    "event_type": "концерт",
+    "venue": "Севастопольский ЦКиИ",
+    "price": "700–1 700 ₽",
+    "description": "«Новогодний джазовый экспресс» объединит рождественские стандарты и песни советского кино. Анна Шакель и ENWAY споют под аккомпанемент саксофониста Алима Куртмеметова и трио «А3». В программе — Let It Snow и «Пять минут» из «Карнавальной ночи».",
+    "source_city": "Севастополь",
+    "source_channel": "sckii",
+    "genre": "джаз",
+    "source_url": "https://xn--h1aduu.xn--p1ai/?post_type=afisha&p=80992",
+    "image": "/images/events/fec482bc5cadc8837a901782c898ec9d.jpg",
+    "images": [
+      "/images/events/fec482bc5cadc8837a901782c898ec9d.jpg"
+    ],
+    "image_locked": true,
+    "needs_review": false,
+    "review_reasons": [],
+    "ticket_url": "https://afisha.payberry.ru/novogodnii_jazzovii_express"
+  },
+  {
+    "id": "40c79d88",
+    "date": "2027-01-16",
+    "time": "15:00",
+    "artist": "Ансамбль «Русь», ансамбль «Играй, гармонь!»",
+    "event_type": "концерт",
+    "venue": "Севастопольский ЦКиИ",
+    "price": "Бесплатно по пригласительным",
+    "description": "«Гуляй на святки, запевай колядки» — театрализованный концерт о святочных традициях. Вместе с ансамблями выступят воспитанники студии фольклорной песни при ансамбле «Русь». Пригласительные можно получить в кассе СЦКиИ на ул. Ленина, 25. 6+.",
+    "source_city": "Севастополь",
+    "source_channel": "sckii",
+    "genre": "фолк",
+    "source_url": "https://xn--h1aduu.xn--p1ai/?post_type=afisha&p=74067",
+    "image": "/images/events/2ef499883a77f4e353a8a2925baa1829.jpg",
+    "images": [
+      "/images/events/2ef499883a77f4e353a8a2925baa1829.jpg"
+    ],
+    "image_locked": true,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "id": "5bc2f2ad",
+    "date": "2026-12-25",
+    "time": "19:00",
+    "artist": "Rocking Ham",
+    "event_type": "концерт",
+    "venue": "Арт-кафе «Снежинка»",
+    "price": "от 800 ₽",
+    "description": "На вечере «Новогодний рок-н-ролл» группа Rocking Ham сыграет рокабилли, джамп-блюз и свинг. В «Снежинке» ждут гостей в нарядной одежде и приглашают танцевать.",
+    "source_city": "Севастополь",
+    "source_channel": "payberry",
+    "genre": "рок",
+    "source_url": "https://afisha.payberry.ru/rocking_ham_snejinka",
+    "image": "/images/events/27f405e4772f5d6cea741788b99abe23.jpg",
+    "images": [
+      "/images/events/27f405e4772f5d6cea741788b99abe23.jpg"
+    ],
+    "image_locked": true,
+    "needs_review": false,
+    "review_reasons": []
   }
 ]

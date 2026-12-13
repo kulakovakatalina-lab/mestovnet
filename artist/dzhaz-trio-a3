@@ -16,11 +16,11 @@
 <!-- /Yandex.Metrika counter -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>джаз-трио «А3» — концерты в Крыму, Севастополь, Научный, Симферополь · Местов.Нет</title>
-  <meta name="description" content="Расписание концертов джаз-трио «А3» в Крыму (Севастополь, Научный, Симферополь). 2 ближайших событий.">
+  <title>джаз-трио «А3» — концерты в Крыму, Севастополь, Симферополь, Научный · Местов.Нет</title>
+  <meta name="description" content="Расписание концертов джаз-трио «А3» в Крыму (Севастополь, Симферополь, Научный). 4 ближайших событий.">
   <link rel="canonical" href="https://mestov.net/artist/dzhaz-trio-a3">
-  <meta property="og:title" content="джаз-трио «А3» — концерты в Крыму, Севастополь, Научный, Симферополь · Местов.Нет">
-  <meta property="og:description" content="Расписание концертов джаз-трио «А3» в Крыму (Севастополь, Научный, Симферополь). 2 ближайших событий.">
+  <meta property="og:title" content="джаз-трио «А3» — концерты в Крыму, Севастополь, Симферополь, Научный · Местов.Нет">
+  <meta property="og:description" content="Расписание концертов джаз-трио «А3» в Крыму (Севастополь, Симферополь, Научный). 4 ближайших событий.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -53,6 +53,26 @@
     {
       "@type": "MusicEvent",
       "name": "джаз-трио «А3»",
+      "startDate": "2026-12-25T19:30:00+03:00",
+      "performer": {
+        "@type": "MusicGroup",
+        "name": "джаз-трио «А3»"
+      },
+      "location": {
+        "@type": "MusicVenue",
+        "name": "джаз-клуб «Ирей»",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Симферополь",
+          "addressCountry": "RU"
+        }
+      },
+      "description": "«Новогодний джазовый экспресс» в клубе «Ирей». Анна Шакель и трио «А3» исполнят рождественские стандарты и «Пять минут» из «Карнавальной ночи» в джазовой аранжировке.",
+      "image": "/images/events/b612a65d2636cf94b6ca5939f0aeecbc.jpg"
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "джаз-трио «А3»",
       "startDate": "2026-12-27T18:00:00+03:00",
       "performer": {
         "@type": "MusicGroup",
@@ -69,6 +89,26 @@
       },
       "description": "«Новогодний джаз при свечах» в музыкальной гостиной Крымской астрофизической обсерватории. Анна Шакель и трио «А3» исполнят рождественские стандарты и мелодии из советских фильмов.",
       "image": "/images/events/220f08bc036a3de5ed7249405cda5617.jpg"
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "джаз-трио «А3»",
+      "startDate": "2027-01-03T18:00:00+03:00",
+      "performer": {
+        "@type": "MusicGroup",
+        "name": "джаз-трио «А3»"
+      },
+      "location": {
+        "@type": "MusicVenue",
+        "name": "Севастопольский ЦКиИ",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Севастополь",
+          "addressCountry": "RU"
+        }
+      },
+      "description": "«Новогодний джазовый экспресс» объединит рождественские стандарты и песни советского кино. Анна Шакель и ENWAY споют под аккомпанемент саксофониста Алима Куртмеметова и трио «А3». В программе — Let It Snow и «Пять минут» из «Карнавальной ночи».",
+      "image": "/images/events/fec482bc5cadc8837a901782c898ec9d.jpg"
     }
   ]
 }
@@ -1040,7 +1080,7 @@ footer {
     </div>
     <h1 class="genre-hero-title">джаз-трио «А3»</h1>
 <p class="venue-description">Джазовый коллектив с программами от неоклассики до джаза и мировых хитов. Выступает с Анной Шакель и Виктором Никулиным; среди программ — «Неоклассика и джаз» в «Снежинке» и «Ритм &amp; Грув» в Центре виноделия «Массандра».</p>
-<div class="venue-address-block"><span class="venue-hero-address">Играет: Севастополь, Научный, Симферополь, Ялта</span></div>
+<div class="venue-address-block"><span class="venue-hero-address">Играет: Севастополь, Симферополь, Научный, Ялта</span></div>
   </div>
 <div class="genre-hero-meta" id="upcoming-count"></div>
 </div>

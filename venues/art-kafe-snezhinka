@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Арт-кафе «Снежинка» — афиша в Севастополе · Местов.Нет</title>
-  <meta name="description" content="Концерты и живая музыка в Арт-кафе «Снежинка», в Севастополе. 2 ближайших событий. Расписание и билеты.">
+  <meta name="description" content="Концерты и живая музыка в Арт-кафе «Снежинка», в Севастополе. 3 ближайших событий. Расписание и билеты.">
   <link rel="canonical" href="https://mestov.net/venues/art-kafe-snezhinka">
   <meta property="og:title" content="Арт-кафе «Снежинка» — афиша в Севастополе · Местов.Нет">
-  <meta property="og:description" content="Концерты и живая музыка в Арт-кафе «Снежинка», в Севастополе. 2 ближайших событий. Расписание и билеты.">
+  <meta property="og:description" content="Концерты и живая музыка в Арт-кафе «Снежинка», в Севастополе. 3 ближайших событий. Расписание и билеты.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -64,6 +64,21 @@
         "name": "Елена Голофеева (вокал), Виталий Какурин (фортепиано), Иван Сыч (саксофон), Юрий Тараненко (контрабас), Руслан Сейдалиев (ударные)"
       },
       "image": "/images/events/feb58a56376ab3a7550404da4178d862.jpg"
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "Rocking Ham",
+      "startDate": "2026-12-25T19:00:00+03:00",
+      "location": {
+        "@type": "MusicVenue",
+        "name": "Арт-кафе «Снежинка»"
+      },
+      "description": "На вечере «Новогодний рок-н-ролл» группа Rocking Ham сыграет рокабилли, джамп-блюз и свинг. В «Снежинке» ждут гостей в нарядной одежде и приглашают танцевать.",
+      "performer": {
+        "@type": "MusicGroup",
+        "name": "Rocking Ham"
+      },
+      "image": "/images/events/27f405e4772f5d6cea741788b99abe23.jpg"
     }
   ]
 }
