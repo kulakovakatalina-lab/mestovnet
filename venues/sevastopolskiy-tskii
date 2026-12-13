@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Севастопольский ЦКиИ — афиша в Севастополе · Местов.Нет</title>
-  <meta name="description" content="Концерты и живая музыка в Севастопольский ЦКиИ, в Севастополе. 6 ближайших событий. Расписание и билеты.">
+  <meta name="description" content="Концерты и живая музыка в Севастопольский ЦКиИ, в Севастополе. 8 ближайших событий. Расписание и билеты.">
   <link rel="canonical" href="https://mestov.net/venues/sevastopolskiy-tskii">
   <meta property="og:title" content="Севастопольский ЦКиИ — афиша в Севастополе · Местов.Нет">
-  <meta property="og:description" content="Концерты и живая музыка в Севастопольский ЦКиИ, в Севастополе. 6 ближайших событий. Расписание и билеты.">
+  <meta property="og:description" content="Концерты и живая музыка в Севастопольский ЦКиИ, в Севастополе. 8 ближайших событий. Расписание и билеты.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -35,6 +35,21 @@
         "addressCountry": "RU",
         "streetAddress": "ул. Ленина, 25"
       }
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "Концерт «Симфония Гарри Поттера и Саундтреки волшебных миров»",
+      "startDate": "2026-12-23T18:00:00+03:00",
+      "location": {
+        "@type": "MusicVenue",
+        "name": "Севастопольский ЦКиИ"
+      },
+      "description": "«Симфония Гарри Поттера и саундтреки волшебных миров» — оркестровый концерт при свечах с музыкой из фильмов о Гарри Поттере.",
+      "performer": {
+        "@type": "MusicGroup",
+        "name": "Концерт «Симфония Гарри Поттера и Саундтреки волшебных миров»"
+      },
+      "image": "/images/events/6a7de2d0c9c494143268f63b7a123b71.jpg"
     },
     {
       "@type": "MusicEvent",
@@ -125,6 +140,21 @@
         "name": "Ансамбль «Русь», ансамбль «Играй, гармонь!»"
       },
       "image": "/images/events/2ef499883a77f4e353a8a2925baa1829.jpg"
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "«Атмосфера»: великие хиты столетий. Оркестр в сиянии свечей",
+      "startDate": "2027-01-22T18:00:00+03:00",
+      "location": {
+        "@type": "MusicVenue",
+        "name": "Севастопольский ЦКиИ"
+      },
+      "description": "Оркестр «Атмосфера» сыграет «Великие хиты столетий» при свечах. В программе — музыка Ханса Циммера, Людовико Эйнауди, Ланы Дель Рей и саундтреки из фильмов.",
+      "performer": {
+        "@type": "MusicGroup",
+        "name": "«Атмосфера»: великие хиты столетий. Оркестр в сиянии свечей"
+      },
+      "image": "/images/events/af1bfa2bc0ab4d0243b09240e0c1e9c2.jpg"
     }
   ]
 }

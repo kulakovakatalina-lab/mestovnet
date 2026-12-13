@@ -152,6 +152,10 @@ def reasons(event: dict) -> list[str]:
                          ("price", "нет цены"), ("image", "нет постера")):
         if not event.get(field):
             result.append(label)
+    for conflict in event.get("source_conflicts") or []:
+        label = {"time": "времени", "source_city": "городу"}.get(conflict.get("field"), "данным")
+        result.append(f"официальные источники расходятся по {label}: "
+                      + json.dumps(conflict.get("values"), ensure_ascii=False, sort_keys=True))
     city = (event.get("source_city") or "").casefold()
     mentioned = {m.group(1).casefold() for m in CITY_RE.finditer(event.get("description") or "")}
     if mentioned and city and city not in mentioned:
@@ -312,7 +316,7 @@ def main() -> None:
         # Однозначно сверенные изменения существующей карточки применяются
         # автоматически: это не новый LLM-кандидат, а обновление того же
         # первоисточника с сохранённым event_id.
-        auto_approved = not seo_collision and not schedule_conflict and "нет названия" not in issues and (
+        auto_approved = not event.get("source_conflicts") and not seo_collision and not schedule_conflict and "нет названия" not in issues and (
             bool(event.get("auto_updated"))
             or (bool(issues) and set(issues).issubset(OPTIONAL_ISSUES))
         )

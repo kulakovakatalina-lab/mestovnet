@@ -1549,6 +1549,21 @@ def _merge_events(group: list[dict]) -> dict:
     merged["source_url"] = best.get("source_url") or most_recent.get("source_url")
     merged["source_channel"] = best.get("source_channel")
     merged["field_sources"] = field_sources
+    conflicts = [item for event in group for item in event.get("source_conflicts", [])]
+    official = [event for event in group if _source_rank(event) <= 3 and event.get("source_url")]
+    for field in ("time", "source_city"):
+        values = {}
+        for event in official:
+            value = event.get(field)
+            if value:
+                key = (_canon_city(value) or value) if field == "source_city" else value
+                values.setdefault(str(key), []).append(event["source_url"])
+        if len(values) > 1 and len({url for urls in values.values() for url in urls}) > 1:
+            conflicts.append({"field": field, "values": values})
+    if conflicts:
+        unique = {json.dumps(item, ensure_ascii=False, sort_keys=True): item for item in conflicts}
+        merged["source_conflicts"] = list(unique.values())[:10]
+
     merged["additional_sources"] = list(dict.fromkeys(
         link for e in group_sorted for link in [e.get("source_url"), *(e.get("additional_sources") or [])]
         if link and link != merged["source_url"]

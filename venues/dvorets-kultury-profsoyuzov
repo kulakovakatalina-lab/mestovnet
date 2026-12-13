@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Дворец культуры профсоюзов — афиша в Симферополе · Местов.Нет</title>
-  <meta name="description" content="Концерты и живая музыка в Дворец культуры профсоюзов, в Симферополе. 2 ближайших событий. Расписание и билеты.">
+  <meta name="description" content="Концерты и живая музыка в Дворец культуры профсоюзов, в Симферополе. 3 ближайших событий. Расписание и билеты.">
   <link rel="canonical" href="https://mestov.net/venues/dvorets-kultury-profsoyuzov">
   <meta property="og:title" content="Дворец культуры профсоюзов — афиша в Симферополе · Местов.Нет">
-  <meta property="og:description" content="Концерты и живая музыка в Дворец культуры профсоюзов, в Симферополе. 2 ближайших событий. Расписание и билеты.">
+  <meta property="og:description" content="Концерты и живая музыка в Дворец культуры профсоюзов, в Симферополе. 3 ближайших событий. Расписание и билеты.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -64,6 +64,21 @@
         "name": "«Атмосфера»: Гарри Поттер. Оркестр в сиянии свечей"
       },
       "image": "/images/events/3efe1e7216ea2f22cae0666c62b8f916.jpg"
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "«Атмосфера»: саундтреки Голливуда. Оркестр в сиянии свечей",
+      "startDate": "2027-01-29T19:00:00+03:00",
+      "location": {
+        "@type": "MusicVenue",
+        "name": "Дворец культуры профсоюзов"
+      },
+      "description": "Оркестр «Атмосфера» сыграет при свечах музыку из «Интерстеллара», «Властелина колец», «Титаника» и фильма «Звезда родилась».",
+      "performer": {
+        "@type": "MusicGroup",
+        "name": "«Атмосфера»: саундтреки Голливуда. Оркестр в сиянии свечей"
+      },
+      "image": "/images/events/b53481f6357e284e897e5b700705888b.jpg"
     }
   ]
 }

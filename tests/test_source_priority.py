@@ -28,3 +28,14 @@ def test_full_merge_keeps_all_original_sources_and_editorial_provenance():
     assert venue["source_url"] in row["additional_sources"]
     assert "https://example.com/older" in row["additional_sources"]
     assert row["field_sources"]["description"] == band["source_url"]
+
+
+def test_official_time_conflict_has_both_sources_and_requires_review():
+    from moderation_queue import reasons
+
+    band = dict(source_url="https://t.me/hp_band/103", source_channel="hp_band", time="20:00")
+    venue = dict(source_url="https://t.me/rocknroll_92/8100", source_channel="rocknroll_92", time="21:00")
+    row = _merge_events([band, venue])
+    assert row["source_conflicts"][0]["values"] == {
+        "20:00": [band["source_url"]], "21:00": [venue["source_url"]]}
+    assert any("официальные источники" in reason for reason in reasons(row))

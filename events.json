@@ -19179,7 +19179,7 @@
     "price": "от 1 700 ₽",
     "description": "Концерт солистов камерного оркестра «Новая гармония»",
     "source_channel": "yandex_afisha",
-    "source_city": "Симферополь",
+    "source_city": "Научный",
     "post_date": "2026-12-19",
     "image": "/images/events/92d979738e604b67991d9fb9b4f0b603.jpg",
     "source_url": "https://afisha.yandex.ru/simferopol/concert/kosmos-v-muzyke-2024",
@@ -19196,7 +19196,10 @@
     "moderation_status": "approved",
     "moderated_at": "",
     "moderation_decision_reasons": [],
-    "moderation_decision_fingerprint": "ef3c9d4cded0faa3ee609240a13e7755a1d58871ebdcac76b3d8375649490635"
+    "moderation_decision_fingerprint": "ef3c9d4cded0faa3ee609240a13e7755a1d58871ebdcac76b3d8375649490635",
+    "editorial_fields": [
+      "source_city"
+    ]
   },
   {
     "date": "2026-11-27",
@@ -20683,9 +20686,9 @@
     "venue": "Концертный зал КРаО (Научный)",
     "event_type": "концерт",
     "price": "от 1 700 ₽",
-    "description": "Космос внутри. Симфо-рок на скрипках. Мировые… в Концертный зал КРаО (Научный), Симферополь.",
+    "description": "«Космос внутри. Симфо-рок на скрипках» — концерт в зале Крымской астрофизической обсерватории в Научном.",
     "source_channel": "yandex_afisha",
-    "source_city": "Симферополь",
+    "source_city": "Научный",
     "post_date": "2026-12-25",
     "image": "/images/events/6f98dc2acbd2cd51ff5e104aa37bc912.jpg",
     "source_url": "https://afisha.yandex.ru/simferopol/concert/kosmos-vnutri-simfo-rok-na-skripkakh-mirovye-khity",
@@ -20702,7 +20705,10 @@
     "moderation_status": "approved",
     "moderated_at": "",
     "moderation_decision_reasons": [],
-    "moderation_decision_fingerprint": "2fc857c4be1e6f0e899bdbb66be195b708aeba614cb6207e414715b6642a773b"
+    "moderation_decision_fingerprint": "2fc857c4be1e6f0e899bdbb66be195b708aeba614cb6207e414715b6642a773b",
+    "editorial_fields": [
+      "source_city"
+    ]
   },
   {
     "date": "2027-01-06",
@@ -21290,6 +21296,72 @@
     "image": "/images/events/a59f2c487461fa043374853dd2cd5121.jpg",
     "images": [
       "/images/events/a59f2c487461fa043374853dd2cd5121.jpg"
+    ],
+    "image_locked": true,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "artist": "Концерт «Симфония Гарри Поттера и Саундтреки волшебных миров»",
+    "venue": "Севастопольский ЦКиИ",
+    "date": "2026-12-23",
+    "time": "18:00",
+    "price": "1 990–3 490 ₽",
+    "event_type": "концерт",
+    "description": "«Симфония Гарри Поттера и саундтреки волшебных миров» — оркестровый концерт при свечах с музыкой из фильмов о Гарри Поттере.",
+    "source_url": "https://sev.afishagoroda.ru/events/koncert-simfoniya-garri-pottera-i-saundtreki-volshebnyh-mirov-2026",
+    "source_city": "Севастополь",
+    "source_channel": "afisha_goroda",
+    "genre": "классика",
+    "ticket_url": "https://sev.afishagoroda.ru/events/koncert-simfoniya-garri-pottera-i-saundtreki-volshebnyh-mirov-2026#buy",
+    "id": "caeb5fbd",
+    "image": "/images/events/6a7de2d0c9c494143268f63b7a123b71.jpg",
+    "images": [
+      "/images/events/6a7de2d0c9c494143268f63b7a123b71.jpg"
+    ],
+    "image_locked": true,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "artist": "«Атмосфера»: великие хиты столетий. Оркестр в сиянии свечей",
+    "venue": "Севастопольский ЦКиИ",
+    "date": "2027-01-22",
+    "time": "18:00",
+    "price": "1 500–4 200 ₽",
+    "event_type": "концерт",
+    "description": "Оркестр «Атмосфера» сыграет «Великие хиты столетий» при свечах. В программе — музыка Ханса Циммера, Людовико Эйнауди, Ланы Дель Рей и саундтреки из фильмов.",
+    "source_url": "https://sev.afishagoroda.ru/events/atmosfera-velikie-hity-stoletij-orkestr-v-siyanii-svechej-korolev-2027-1",
+    "source_city": "Севастополь",
+    "source_channel": "afisha_goroda",
+    "genre": "классика",
+    "ticket_url": "https://sev.afishagoroda.ru/events/atmosfera-velikie-hity-stoletij-orkestr-v-siyanii-svechej-korolev-2027-1#buy",
+    "id": "c07c03f3",
+    "image": "/images/events/af1bfa2bc0ab4d0243b09240e0c1e9c2.jpg",
+    "images": [
+      "/images/events/af1bfa2bc0ab4d0243b09240e0c1e9c2.jpg"
+    ],
+    "image_locked": true,
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "artist": "«Атмосфера»: саундтреки Голливуда. Оркестр в сиянии свечей",
+    "venue": "Дворец культуры профсоюзов",
+    "date": "2027-01-29",
+    "time": "19:00",
+    "price": "1 500–4 200 ₽",
+    "event_type": "концерт",
+    "description": "Оркестр «Атмосфера» сыграет при свечах музыку из «Интерстеллара», «Властелина колец», «Титаника» и фильма «Звезда родилась».",
+    "source_url": "https://sim.afishagoroda.ru/events/atmosfera-saundtreki-gollivuda-orkestr-v-siyanii-svechej-solnechnogorsk-2027",
+    "source_city": "Симферополь",
+    "source_channel": "afisha_goroda",
+    "genre": "классика",
+    "ticket_url": "https://sim.afishagoroda.ru/events/atmosfera-saundtreki-gollivuda-orkestr-v-siyanii-svechej-solnechnogorsk-2027#buy",
+    "id": "cad766d9",
+    "image": "/images/events/b53481f6357e284e897e5b700705888b.jpg",
+    "images": [
+      "/images/events/b53481f6357e284e897e5b700705888b.jpg"
     ],
     "image_locked": true,
     "needs_review": false,
