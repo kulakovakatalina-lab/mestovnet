@@ -33,7 +33,7 @@
     {
       "@type": "MusicEvent",
       "name": "Ирина Депутович",
-      "startDate": "2026-12-31",
+      "startDate": "2026-12-31T22:00:00+03:00",
       "performer": {
         "@type": "MusicGroup",
         "name": "Ирина Депутович"

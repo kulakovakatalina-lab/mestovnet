@@ -19124,7 +19124,7 @@
   },
   {
     "date": "2026-12-31",
-    "time": null,
+    "time": "22:00",
     "artist": "Ирина Депутович",
     "event_type": "концерт",
     "venue": "Ресторан «У Чёрного моря»",
@@ -19147,10 +19147,11 @@
     ],
     "genre": "поп",
     "needs_review": false,
-    "review_reasons": [
-      "нет времени"
-    ],
-    "moderation_status": "approved"
+    "review_reasons": [],
+    "moderation_status": "approved",
+    "additional_sources": [
+      "https://vk.ru/wall-233167471_1218"
+    ]
   },
   {
     "date": "2026-12-19",

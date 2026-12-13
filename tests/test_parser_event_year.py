@@ -69,6 +69,7 @@ def test_new_year_announcement_keeps_confirmed_date_and_restaurant():
     event = raw.copy()
     apply_source_corrections(event)
     assert event["date"] == "2026-12-31"
+    assert event["time"] == "22:00"
     assert event["venue"] == "Ресторан «У Чёрного моря»"
     for change in ({"source_url": "https://example.org/other"},
                    {"date": "2026-12-30", "venue": "Другой зал"}):

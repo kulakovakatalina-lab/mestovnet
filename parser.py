@@ -744,6 +744,10 @@ def apply_source_corrections(event: dict) -> None:
         value = event.get(field)
         if (value is None or isinstance(value, str)) and value in replacements:
             event[field] = replacements[value]
+    if (event.get("source_url") == "https://vk.com/wall-233167471_1150"
+            and event.get("date") == "2026-12-31" and not event.get("time")):
+        event["time"] = "22:00"  # Уточнение в объявлении wall-233167471_1218.
+
 
 
 def fix_event_year(event: dict, post_date_iso: str) -> None:
