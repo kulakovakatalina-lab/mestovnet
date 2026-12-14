@@ -21,6 +21,7 @@ artists.json) и отправляет сообщение со ссылками �
 """
 
 import argparse
+from datetime import date
 import html as html_escape
 import json
 import os
@@ -142,8 +143,19 @@ def build_message(before_dir: Path, after_dir: Path) -> Optional[str]:
         published_events(after["events.json"]),
         "id",
     )
-    new_events = [e for e in new_events
-                  if (after_dir / "event" / e["id"]).is_file()]
+    today = date.fromisoformat(parser_mod.moscow_today())
+    eligible = []
+    for event in new_events:
+        try:
+            event_date = date.fromisoformat(event.get("date") or "")
+        except (TypeError, ValueError):
+            continue
+        if (event_date < today or event.get("moderation_status") == "archived"
+                or event.get("source_status") == "cancelled" or event.get("cancelled")):
+            continue
+        if (after_dir / "event" / event["id"]).is_file():
+            eligible.append(event)
+    new_events = eligible
 
     if not new_events:
         return None

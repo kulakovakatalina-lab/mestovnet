@@ -43,6 +43,12 @@ jobs:
         with:
           fetch-depth: 0
 
+      - name: Сохранить точки отката до сбора
+        run: |
+          git config user.name "MestovNet Bot"
+          git config user.email "mestovnet-bot@users.noreply.github.com"
+          python3 scripts/version_snapshot.py protect --output /tmp/content-versions/before.json
+
       - name: Установить Python
         uses: actions/setup-python@v5
         with:
@@ -126,10 +132,18 @@ jobs:
             sitemap.xml robots.txt images/events/
           COUNT=$(python3 -c "import json; d=json.load(open('events.json')); print(len(d))")
           git commit -m "parser: обновить события [автоматически] ($COUNT в базе)"
-          git push origin HEAD:main
+          python3 scripts/version_snapshot.py publish --before /tmp/content-versions/before.json --output /tmp/content-versions/after.json
           echo "changed=true" >> "$GITHUB_OUTPUT"
           echo "deploy_ref=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
 
+      - name: Сохранить журнал версий
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: content-versions
+          path: /tmp/content-versions/*.json
+          retention-days: 90
+          if-no-files-found: ignore
 
   # Reusable workflow позволяет дождаться не только запуска, но и
   # фактического завершения деплоя перед Telegram-уведомлением.
@@ -186,7 +200,7 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: python notify_new.py --before-dir /tmp/before --notify-empty
+        run: python notify_new.py --before-dir /tmp/before
         continue-on-error: true
 
       - name: Отправить очередь модерации в Telegram
