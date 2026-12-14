@@ -38,7 +38,7 @@
     },
     {
       "@type": "MusicEvent",
-      "name": "АнимациЯ",
+      "name": "АнимациЯ, Костя Кулясов",
       "startDate": "2027-02-19T20:00:00+03:00",
       "location": {
         "@type": "MusicVenue",
@@ -47,9 +47,9 @@
       "description": "Концерт группы «АнимациЯ» и Кости Кулясова в баре Boombox. Программа «Все хиты».",
       "performer": {
         "@type": "MusicGroup",
-        "name": "АнимациЯ"
+        "name": "АнимациЯ, Костя Кулясов"
       },
-      "image": "/images/events/3ec81341d1175575122ec6db54bbf9d0.jpg"
+      "image": "/images/events/addd6a5b3066c590242ebf6ddfd9d001.jpg"
     }
   ]
 }
@@ -1122,7 +1122,7 @@ ymaps.ready(function() {
 </script>
 
 <script>
-const VENUE_ALIASES = ["Boombox", "Boombox"];
+const VENUE_ALIASES = ["Boombox", "Бар «Бумбокс»", "Boombox"];
 
 const GENRE_MAP = {
   'джаз':'jazz','рок':'rock','русский рок':'rock','панк-рок':'rock',

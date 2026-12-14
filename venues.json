@@ -85,7 +85,7 @@
     "name": "Севастопольский ЦКиИ",
     "city": "Севастополь",
     "address": "ул. Ленина, 25",
-    "event_count": 22,
+    "event_count": 23,
     "aliases": [
       "СЦКИ",
       "СЦКИ, ул Ленина, 25, Севастополь",
@@ -119,6 +119,7 @@
     "event_count": 16,
     "aliases": [
       "Депо",
+      "Клуб «Депо»",
       "Клуб ДЕПО",
       "Клуб ДЕПО, ул. Киевская, д. 4н"
     ],
@@ -662,7 +663,8 @@
     "address": "ул. Одесская, 27Б",
     "event_count": 4,
     "aliases": [
-      "Boombox"
+      "Boombox",
+      "Бар «Бумбокс»"
     ],
     "description": "Boombox — диско-бар и концертная площадка в Севастополе с живыми концертами и тематическими вечеринками. Среди гостей — Игорь Растеряев, панк-рок-группа «Йорш» и Helvegen, соединяющие фольклор с тяжёлым современным звучанием.",
     "desc_baseline_count": 3,
@@ -1077,25 +1079,6 @@
     "lon": null
   },
   {
-    "slug": "chistye-prudy",
-    "name": "Чистые пруды",
-    "city": "Симферополь",
-    "address": "ул. Киевская, 80",
-    "event_count": 3,
-    "aliases": [
-      "Чистые пруды"
-    ],
-    "description": "Площадка камерных концертов на Киевской, 80 в Симферополе. В программе «Через музыку к свету» здесь выступает оркестр «Новая гармония» Дениса Карлова. Музыку слушают при свете свечей.",
-    "desc_baseline_count": 3,
-    "description_sources": [
-      "https://t.me/afisha_crimea/9295",
-      "https://denyskarlov.com/"
-    ],
-    "description_checked_at": "2026-12-13",
-    "lat": null,
-    "lon": null
-  },
-  {
     "slug": "buhta-kazachya",
     "name": "Бухта Казачья",
     "city": "Севастополь",
@@ -1304,20 +1287,6 @@
     "lon": 34.159768
   },
   {
-    "slug": "kamelot",
-    "name": "Камелот",
-    "city": "Керчь",
-    "address": "ул. Свердлова, 7",
-    "event_count": 2,
-    "aliases": [
-      "Камелот"
-    ],
-    "description": "В керченском «Камелоте» поют песни «Короля и Шута»: группа «Джокер» из Сочи привозит сюда своё панк-шоу.",
-    "desc_baseline_count": 1,
-    "lat": 45.347114,
-    "lon": 36.471387
-  },
-  {
     "slug": "sevastopolskiy-tsentr-kultury-i-iskusstva",
     "name": "Севастопольский центр культуры и искусства",
     "city": "Севастополь",
@@ -1364,6 +1333,25 @@
     ],
     "description": null,
     "desc_baseline_count": 0,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "slug": "chistye-prudy",
+    "name": "Чистые пруды",
+    "city": "Симферополь",
+    "address": "ул. Киевская, 80",
+    "event_count": 2,
+    "aliases": [
+      "Чистые пруды"
+    ],
+    "description": "Площадка камерных концертов на Киевской, 80 в Симферополе. В программе «Через музыку к свету» здесь выступает оркестр «Новая гармония» Дениса Карлова. Музыку слушают при свете свечей.",
+    "desc_baseline_count": 3,
+    "description_sources": [
+      "https://t.me/afisha_crimea/9295",
+      "https://denyskarlov.com/"
+    ],
+    "description_checked_at": "2026-12-13",
     "lat": null,
     "lon": null
   },
@@ -2356,6 +2344,20 @@
     "lon": null
   },
   {
+    "slug": "kamelot",
+    "name": "Камелот",
+    "city": "Керчь",
+    "address": "ул. Свердлова, 7",
+    "event_count": 1,
+    "aliases": [
+      "Камелот"
+    ],
+    "description": "В керченском «Камелоте» поют песни «Короля и Шута»: группа «Джокер» из Сочи привозит сюда своё панк-шоу.",
+    "desc_baseline_count": 1,
+    "lat": 45.347114,
+    "lon": 36.471387
+  },
+  {
     "slug": "restoran-chayka-na-plyazhe",
     "name": "ресторан «Чайка на Пляже»",
     "city": "Ялта",
@@ -2905,20 +2907,44 @@
     "lon": null
   },
   {
-    "slug": "kontsertnyy-zal-krao-nauchnyy",
-    "name": "Концертный зал КРаО (Научный)",
+    "slug": "restoran-chistye-prudy",
+    "name": "Ресторан «Чистые пруды»",
+    "city": "Симферополь",
+    "address": "",
+    "event_count": 1,
+    "aliases": [
+      "Ресторан «Чистые пруды»"
+    ],
+    "description": null,
+    "desc_baseline_count": 0,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "slug": "kontsertnyy-zal-krao",
+    "name": "Концертный зал КРаО",
     "city": "Научный",
     "address": "",
     "event_count": 1,
     "aliases": [
-      "Концертный зал КРаО (Научный)"
+      "Концертный зал КРаО"
     ],
-    "description": "Концертная площадка Крымской астрофизической обсерватории в посёлке Научный. В афише встречаются камерные программы солистов «Новой гармонии» и симфо-рок на скрипках. Для конкретного концерта стоит сверить зал с анонсом организатора.",
-    "desc_baseline_count": 1,
-    "description_sources": [
-      "https://afisha.yandex.ru/simferopol/concert/kosmos-vnutri-simfo-rok-na-skripkakh-mirovye-khity"
+    "description": null,
+    "desc_baseline_count": 0,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "slug": "klub-kamelot",
+    "name": "Клуб «Камелот»",
+    "city": "Керчь",
+    "address": "",
+    "event_count": 1,
+    "aliases": [
+      "Клуб «Камелот»"
     ],
-    "description_checked_at": "2026-12-13",
+    "description": null,
+    "desc_baseline_count": 0,
     "lat": null,
     "lon": null
   }
