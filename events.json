@@ -10787,37 +10787,6 @@
     "moderation_status": "archived"
   },
   {
-    "date": "2026-08-05",
-    "time": null,
-    "artist": "Снежинки",
-    "event_type": "концерт",
-    "venue": "Севастополь",
-    "price": "1200–2900 ₽",
-    "description": "Вечер на стыке поэзии, музыки и театра. Серебряный век. Премьера в Севастополе: лекция-перфоманс со стихами, романсами и историей искусства. Ахматова, Блок, Цветаева, Мандельштам, Вертинский и гастрономическое сопровождение от «Снежинки». Количество мест ограничено.",
-    "image": "/images/events/bef61810726838b56564beb25d529fe9.jpg",
-    "images": null,
-    "source_channel": "afisha_payberry",
-    "source_city": "Севастополь",
-    "post_date": "2026-08-30T11:05:27+00:00",
-    "source_url": "https://t.me/afisha_payberry/1623",
-    "id": "f4cad0ef",
-    "source_status": "active",
-    "source_last_checked_at": "2026-09-01T06:14:34.536690+00:00",
-    "auto_updated": true,
-    "auto_updated_fields": [
-      "date",
-      "artist",
-      "genre"
-    ],
-    "artist_is_generic": false,
-    "genre": "поп",
-    "needs_review": false,
-    "review_reasons": [
-      "нет времени"
-    ],
-    "moderation_status": "archived"
-  },
-  {
     "id": "620ba537",
     "date": "2026-08-29",
     "time": "18:00",
@@ -11280,15 +11249,28 @@
     "source_channel": "artcafesnezhinka",
     "genre": "поп",
     "source_url": "https://t.me/artcafesnezhinka/1991",
-    "images": null,
-    "image": null,
+    "images": [
+      "/images/events/371e62babb6abd26e523f06aa06ab0ce.jpg"
+    ],
+    "image": "/images/events/371e62babb6abd26e523f06aa06ab0ce.jpg",
     "post_date": "2026-08-31T06:11:46+00:00",
     "source_status": "active",
     "needs_review": false,
-    "review_reasons": [
-      "нет постера"
+    "review_reasons": [],
+    "moderation_status": "archived",
+    "merged_ids": [
+      "f4cad0ef",
+      "09a6f1c9"
     ],
-    "moderation_status": "archived"
+    "additional_sources": [
+      "https://t.me/afisha_payberry/1623"
+    ],
+    "image_locked": true,
+    "editorial_fields": [
+      "venue",
+      "time",
+      "description"
+    ]
   },
   {
     "id": "29db4e3a",
@@ -11373,38 +11355,6 @@
     "needs_review": false,
     "review_reasons": [
       "нет цены"
-    ],
-    "moderation_status": "archived"
-  },
-  {
-    "id": "09a6f1c9",
-    "date": "2026-09-05",
-    "time": null,
-    "artist": "Серебряный век",
-    "event_type": "концерт",
-    "venue": "Севастополь",
-    "price": "1200–2900 ₽",
-    "description": "Премьера в Севастополе: лекция-перфоманс со стихами, романсами и историей искусства. Ахматова, Блок, Цветаева, Мандельштам, Вертинский и гастрономическое сопровождение от «Снежинки». Количество мест ограничено.",
-    "source_city": "Севастополь",
-    "source_channel": "afisha_payberry",
-    "genre": "поп",
-    "source_url": "https://t.me/afisha_payberry/1623",
-    "images": [
-      "/images/events/d525b6d6a80a6a2d7cb986a84054cf50.jpg",
-      "/images/events/371e62babb6abd26e523f06aa06ab0ce.jpg"
-    ],
-    "image": "/images/events/d525b6d6a80a6a2d7cb986a84054cf50.jpg",
-    "post_date": "2026-08-30T11:05:27+00:00",
-    "source_status": "active",
-    "source_last_checked_at": "2026-09-05T05:29:26.473403+00:00",
-    "auto_updated": true,
-    "auto_updated_fields": [
-      "source_city",
-      "genre"
-    ],
-    "needs_review": false,
-    "review_reasons": [
-      "нет времени"
     ],
     "moderation_status": "archived"
   },
@@ -13706,18 +13656,20 @@
   },
   {
     "date": "2026-10-02",
-    "time": null,
+    "time": "19:00",
     "artist": "Paranormal Jazz Trio",
     "event_type": "концерт",
-    "venue": "Севастополь",
+    "venue": "Арт-кафе «Снежинка»",
     "price": "300–500 ₽",
-    "description": "Новая программа с авторскими композициями и живым инструментальным звучанием.",
-    "image": "/images/events/58c1e5e6558fbb7dd58c0eeeb88f9627.jpg",
-    "images": null,
-    "source_channel": "afisha_payberry",
+    "description": "Авторский джаз и инструментальная музыка в исполнении Paranormal Jazz Trio: Евгения Попова, Александра Ветрогона и Дениса Мельникова.",
+    "image": "/images/events/ddb57a66237face00ca218a612048894.jpg",
+    "images": [
+      "/images/events/ddb57a66237face00ca218a612048894.jpg"
+    ],
+    "source_channel": "artcafesnezhinka",
     "source_city": "Севастополь",
-    "post_date": "2026-09-29T09:00:40+00:00",
-    "source_url": "https://t.me/afisha_payberry/1641",
+    "post_date": "2026-09-29T11:59:33+00:00",
+    "source_url": "https://t.me/artcafesnezhinka/2034",
     "id": "e1411024",
     "source_status": "active",
     "source_last_checked_at": "2026-10-01T07:07:38.947478+00:00",
@@ -13728,10 +13680,21 @@
     ],
     "genre": "джаз",
     "needs_review": false,
-    "review_reasons": [
-      "нет времени"
+    "review_reasons": [],
+    "moderation_status": "archived",
+    "merged_ids": [
+      "7940ff36"
     ],
-    "moderation_status": "archived"
+    "additional_sources": [
+      "https://t.me/afisha_payberry/1641",
+      "https://vk.com/wall-221587243_2489"
+    ],
+    "editorial_fields": [
+      "venue",
+      "time",
+      "description"
+    ],
+    "image_locked": true
   },
   {
     "id": "360551b2",
@@ -13868,34 +13831,6 @@
       "genre"
     ],
     "genre": "рок",
-    "needs_review": false,
-    "review_reasons": [
-      "нет времени"
-    ],
-    "moderation_status": "archived"
-  },
-  {
-    "date": "2026-10-02",
-    "time": null,
-    "artist": "Paranormal Jazz Trio",
-    "event_type": "концерт",
-    "venue": "Снежинка",
-    "price": "300–500 ₽",
-    "description": "Новая программа с авторскими композициями и живым инструментальным звучанием. Фортепиано, контрабас и барабаны.",
-    "image": "/images/events/ddb57a66237face00ca218a612048894.jpg",
-    "images": null,
-    "source_channel": "afisha_payberry",
-    "source_city": "Севастополь",
-    "post_date": "2026-09-29T09:00:07+00:00",
-    "source_url": "https://vk.com/wall-221587243_2489",
-    "id": "7940ff36",
-    "source_status": "active",
-    "source_last_checked_at": "2026-10-02T06:56:37.248775+00:00",
-    "auto_updated": true,
-    "auto_updated_fields": [
-      "genre"
-    ],
-    "genre": "джаз",
     "needs_review": false,
     "review_reasons": [
       "нет времени"
@@ -16751,38 +16686,6 @@
     "moderation_status": "archived"
   },
   {
-    "id": "5e3be212",
-    "date": "2026-11-01",
-    "time": null,
-    "artist": "Энвер Каримов",
-    "event_type": "концерт",
-    "venue": "Научный",
-    "price": null,
-    "description": "«Музыка при свечах». Концертом со специальным гостем Энвером Каримовым откроем новый сезон. Музыка, мягкий свет свечей и особая атмосфера, в которой хочется задержаться подольше.",
-    "source_city": "Научный",
-    "source_channel": "sevastopol_jazz",
-    "genre": "поп",
-    "source_url": "https://vk.com/wall-214055536_2413",
-    "images": [
-      "/images/events/c95cc8ad85cf443417a70708d54342e4.jpg"
-    ],
-    "image": "/images/events/c95cc8ad85cf443417a70708d54342e4.jpg",
-    "post_date": "2026-10-20T16:08:38+00:00",
-    "auto_updated": true,
-    "auto_updated_fields": [
-      "description",
-      "genre"
-    ],
-    "source_last_checked_at": "2026-10-30T02:55:22.685435+00:00",
-    "source_status": "active",
-    "needs_review": false,
-    "review_reasons": [
-      "нет времени",
-      "нет цены"
-    ],
-    "moderation_status": "archived"
-  },
-  {
     "date": "2026-10-30",
     "time": "19:00",
     "artist": "Нуар при свечах",
@@ -16963,11 +16866,11 @@
   {
     "date": "2026-11-01",
     "time": "18:00",
-    "artist": "ENWAY",
+    "artist": "ENWAY, джаз-трио «А3»",
     "event_type": "концерт",
-    "venue": "Научный",
+    "venue": "Круглый зал гостиницы Крымской астрофизической обсерватории",
     "price": null,
-    "description": "Специальный гость вечера - ENWAY. В сопровождении джаз-трио «А3» он исполнит известные композиции Стинга, Элтона Джона, Леонида Агутина, Алексея Чумакова и других популярных артистов.",
+    "description": "Открытие сезона «Музыки при свечах» в Научном. ENWAY и джаз-трио «А3»: Андрей Рыбальченко — клавишные, Андрей Аминов — контрабас, Андрей Дегурко — ударные. В программе — песни Стинга, Элтона Джона, Леонида Агутина и других исполнителей.",
     "image": "/images/events/b0c636814c4ba50ea9649e634006075f.jpg",
     "images": null,
     "source_channel": "sevastopol_jazz",
@@ -16987,7 +16890,22 @@
     "review_reasons": [
       "нет цены"
     ],
-    "moderation_status": "archived"
+    "moderation_status": "archived",
+    "merged_ids": [
+      "5e3be212"
+    ],
+    "additional_sources": [
+      "https://vk.com/wall-214055536_2413",
+      "https://t.me/sevastopol_jazz/1329",
+      "https://t.me/sevastopol_jazz/1330"
+    ],
+    "editorial_fields": [
+      "artist",
+      "venue",
+      "time",
+      "description"
+    ],
+    "image_locked": true
   },
   {
     "date": "2026-11-08",

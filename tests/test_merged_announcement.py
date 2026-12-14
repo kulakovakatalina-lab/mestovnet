@@ -28,3 +28,34 @@ def test_corrected_source_can_be_shared_with_a_retired_card():
     event = dict(id="1a41305e", date="2026-12-13", artist="Гоша Солнцев, Анна Степанова",
                  source_url="https://t.me/crimea_event/5718")
     assert deduplicate_events([event, dict(event, id="b5440607")]) == [event]
+
+
+def test_archived_silver_age_wrong_month_cannot_return():
+    current = dict(id="196a1c6e", date="2026-09-05", artist="Серебряный век",
+                   source_url="https://t.me/artcafesnezhinka/1991")
+    wrong_month = dict(id="f4cad0ef", date="2026-08-05", artist="Снежинки",
+                       source_url="https://t.me/afisha_payberry/1623")
+    duplicate = dict(wrong_month, id="09a6f1c9", date="2026-09-05", artist="Серебряный век")
+    assert deduplicate_events([wrong_month, duplicate, current]) == [current]
+
+
+def test_archived_nauchny_merge_keeps_other_dates_in_weekly_post():
+    current = dict(id="b9c1c3d4", date="2026-11-01", artist="ENWAY, джаз-трио «А3»",
+                   source_url="https://vk.com/wall-214055536_2430")
+    for url in ("https://vk.com/wall-214055536_2413", "https://t.me/sevastopol_jazz/1329"):
+        duplicate = dict(id="5e3be212", date="2026-11-01", artist="Энвер Каримов", source_url=url)
+        other = dict(duplicate, id="other", date="2026-10-27")
+        assert deduplicate_events([duplicate, other, current]) == [other, current]
+
+
+def test_archived_paranormal_duplicate_redirect_survives_cleanup(tmp_path):
+    current = dict(id="e1411024", date="2026-10-02", artist="Paranormal Jazz Trio",
+                   source_url="https://t.me/artcafesnezhinka/2034")
+    duplicate = dict(current, id="7940ff36", source_url="https://vk.com/wall-221587243_2489")
+    assert deduplicate_events([duplicate, current]) == [current]
+    published = {"e1411024", "196a1c6e", "b9c1c3d4"}
+    write_event_redirects(tmp_path, published)
+    cleanup_unpublished_event_pages(tmp_path, published)
+    for old, target in {"7940ff36": "e1411024", "f4cad0ef": "196a1c6e",
+                        "09a6f1c9": "196a1c6e", "5e3be212": "b9c1c3d4"}.items():
+        assert f'content="0;url=/event/{target}"' in (tmp_path / old).read_text()

@@ -265,3 +265,21 @@ def test_snezhinka_rebuild_keeps_one_venue_and_all_old_names(tmp_path):
     snapshot = (tmp_path / "venues.json").read_bytes()
     _run(tmp_path, "build_venues.py")
     assert (tmp_path / "venues.json").read_bytes() == snapshot
+
+
+def test_nauchny_hotel_hall_canonical_name_does_not_create_second_venue(tmp_path):
+    _copy_for_build(tmp_path)
+    variants = ["Круглый зал гостиницы Крымской астрофизической обсерватории",
+                "Научный, Крымская астрофизическая обсерватория, Круглый зал гостиницы"]
+    (tmp_path / "events.json").write_text(json.dumps([
+        {"venue": name, "source_city": "Научный"} for name in variants
+    ] + [{"venue": "Научный", "source_city": "Крым"}], ensure_ascii=False))
+    _run(tmp_path, "build_venues.py")
+    venues = json.loads((tmp_path / "venues.json").read_text())
+    hall = [v for v in venues if "Круглый зал" in v["name"]]
+    assert len(hall) == 1
+    assert hall[0]["slug"] == "kruglyy-zal-gostinitsy-krymskoy-astrofizicheskoy-observatorii"
+    assert hall[0]["event_count"] == 2
+    assert hall[0]["address"] == "ул. Научная, 56"
+    assert set(hall[0]["aliases"]) == set(variants)
+    assert next(v for v in venues if v["slug"] == "nauchnyy")["city"] == "Научный"

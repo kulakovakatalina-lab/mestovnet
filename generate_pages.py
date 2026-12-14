@@ -66,6 +66,7 @@ VENUE_PAGE_REDIRECTS = {
     "resto-bar-u-chernogo-morya": "restoran-u-chernogo-morya",
 }
 ARTIST_PAGE_REDIRECTS = {
+    "enver-karimov": "enway",
     "trio-a3": "dzhaz-trio-a3",
     "jazz-trio-a3": "dzhaz-trio-a3",
     "glavnyy-dirizher-denis-karlov": "dirizher-denis-karlov",
