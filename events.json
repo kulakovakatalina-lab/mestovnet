@@ -12641,13 +12641,18 @@
     ],
     "source_last_checked_at": "2026-09-18T05:48:06.922153+00:00",
     "source_status": "active",
-    "needs_review": true,
+    "needs_review": false,
     "review_reasons": [
       "Источник рекламирует встречу Нового года и бронирование номера; отдельный концерт 1 января не подтверждён.",
       "нет времени",
       "нет цены"
     ],
-    "editorial_review": "Источник рекламирует встречу Нового года и бронирование номера; отдельный концерт 1 января не подтверждён."
+    "editorial_review": "Источник рекламирует встречу Нового года и бронирование номера; отдельный концерт 1 января не подтверждён.",
+    "moderation_status": "rejected",
+    "moderated_at": "2026-12-14",
+    "moderation_decision_reasons": [
+      "Реклама новогоднего проживания; отдельный концерт 1 января не подтверждён"
+    ]
   },
   {
     "date": "2026-09-18",
@@ -21614,5 +21619,155 @@
       "нет цены"
     ],
     "moderation_status": "archived"
+  },
+  {
+    "date": "2026-12-17",
+    "time": "18:00",
+    "artist": "Волшебное созвездие классики",
+    "event_type": "концерт",
+    "venue": "Ботанический сад КФУ (розовая гостиная)",
+    "price": "650–1100 ₽",
+    "description": "Волшебное созвездие классики — концерт солистов Крымской государственной филармонии. В программе — классические произведения русских и зарубежных композиторов. 17 декабря в 18:00, розовая гостиная ботанического сада КФУ, просп. Вернадского, 2. 6+.",
+    "source_city": "Симферополь",
+    "source_channel": "krim_gf",
+    "source_url": "https://krim-gf.ru/events/%d0%b2%d0%be%d0%bb%d1%88%d0%b5%d0%b1%d0%bd%d0%be%d0%b5-%d1%81%d0%be%d0%b7%d0%b2%d0%b5%d0%b7%d0%b4%d0%b8%d0%b5-%d0%ba%d0%bb%d0%b0%d1%81%d1%81%d0%b8%d0%ba%d0%b8-2/",
+    "genre": "классика",
+    "image": "/images/events/4e56ac8f0df1a53629354bfcd5e187e5.jpg",
+    "images": [
+      "/images/events/4e56ac8f0df1a53629354bfcd5e187e5.jpg"
+    ],
+    "image_locked": true,
+    "ticket_url": "https://quicktickets.ru/simferopol-filarmoniya/s3105",
+    "additional_sources": [
+      "https://simferopol.kassa24.ru/event/volsebnoe-sozvezdie-klassiki-0",
+      "https://quicktickets.ru/simferopol-filarmoniya/s3105"
+    ],
+    "source_fetched_at": "2026-12-14T16:50:56.106569+00:00",
+    "editorial_fields": [
+      "artist",
+      "venue",
+      "source_city",
+      "description",
+      "genre",
+      "price",
+      "date",
+      "time"
+    ],
+    "field_sources": {
+      "artist": "https://krim-gf.ru/events/%d0%b2%d0%be%d0%bb%d1%88%d0%b5%d0%b1%d0%bd%d0%be%d0%b5-%d1%81%d0%be%d0%b7%d0%b2%d0%b5%d0%b7%d0%b4%d0%b8%d0%b5-%d0%ba%d0%bb%d0%b0%d1%81%d1%81%d0%b8%d0%ba%d0%b8-2/",
+      "venue": "https://krim-gf.ru/events/%d0%b2%d0%be%d0%bb%d1%88%d0%b5%d0%b1%d0%bd%d0%be%d0%b5-%d1%81%d0%be%d0%b7%d0%b2%d0%b5%d0%b7%d0%b4%d0%b8%d0%b5-%d0%ba%d0%bb%d0%b0%d1%81%d1%81%d0%b8%d0%ba%d0%b8-2/",
+      "source_city": "https://krim-gf.ru/events/%d0%b2%d0%be%d0%bb%d1%88%d0%b5%d0%b1%d0%bd%d0%be%d0%b5-%d1%81%d0%be%d0%b7%d0%b2%d0%b5%d0%b7%d0%b4%d0%b8%d0%b5-%d0%ba%d0%bb%d0%b0%d1%81%d1%81%d0%b8%d0%ba%d0%b8-2/",
+      "description": "https://krim-gf.ru/events/%d0%b2%d0%be%d0%bb%d1%88%d0%b5%d0%b1%d0%bd%d0%be%d0%b5-%d1%81%d0%be%d0%b7%d0%b2%d0%b5%d0%b7%d0%b4%d0%b8%d0%b5-%d0%ba%d0%bb%d0%b0%d1%81%d1%81%d0%b8%d0%ba%d0%b8-2/",
+      "genre": "https://krim-gf.ru/events/%d0%b2%d0%be%d0%bb%d1%88%d0%b5%d0%b1%d0%bd%d0%be%d0%b5-%d1%81%d0%be%d0%b7%d0%b2%d0%b5%d0%b7%d0%b4%d0%b8%d0%b5-%d0%ba%d0%bb%d0%b0%d1%81%d1%81%d0%b8%d0%ba%d0%b8-2/",
+      "price": "https://krim-gf.ru/events/%d0%b2%d0%be%d0%bb%d1%88%d0%b5%d0%b1%d0%bd%d0%be%d0%b5-%d1%81%d0%be%d0%b7%d0%b2%d0%b5%d0%b7%d0%b4%d0%b8%d0%b5-%d0%ba%d0%bb%d0%b0%d1%81%d1%81%d0%b8%d0%ba%d0%b8-2/",
+      "date": "https://krim-gf.ru/events/%d0%b2%d0%be%d0%bb%d1%88%d0%b5%d0%b1%d0%bd%d0%be%d0%b5-%d1%81%d0%be%d0%b7%d0%b2%d0%b5%d0%b7%d0%b4%d0%b8%d0%b5-%d0%ba%d0%bb%d0%b0%d1%81%d1%81%d0%b8%d0%ba%d0%b8-2/",
+      "time": "https://krim-gf.ru/events/%d0%b2%d0%be%d0%bb%d1%88%d0%b5%d0%b1%d0%bd%d0%be%d0%b5-%d1%81%d0%be%d0%b7%d0%b2%d0%b5%d0%b7%d0%b4%d0%b8%d0%b5-%d0%ba%d0%bb%d0%b0%d1%81%d1%81%d0%b8%d0%ba%d0%b8-2/",
+      "image": "https://krim-gf.ru/events/%d0%b2%d0%be%d0%bb%d1%88%d0%b5%d0%b1%d0%bd%d0%be%d0%b5-%d1%81%d0%be%d0%b7%d0%b2%d0%b5%d0%b7%d0%b4%d0%b8%d0%b5-%d0%ba%d0%bb%d0%b0%d1%81%d1%81%d0%b8%d0%ba%d0%b8-2/"
+    },
+    "needs_review": false,
+    "moderation_status": "approved",
+    "moderated_at": "2026-12-14",
+    "review_reasons": [],
+    "id": "f25c2578"
+  },
+  {
+    "date": "2026-12-18",
+    "time": "18:30",
+    "artist": "Камерата Крыма",
+    "event_type": "концерт",
+    "venue": "Дом дворянского собрания",
+    "price": "700–1200 ₽",
+    "description": "«Музыка небесных сфер» — программа оркестра «Камерата Крыма» под управлением Михаила Сербиненко. Прозвучат произведения И. С. Баха, Г. Ф. Телемана и Ф. Э. Баха. 18 декабря в 18:30, зал Дома дворянского собрания, ул. Горького, 10. 6+.",
+    "source_city": "Симферополь",
+    "source_channel": "krim_gf",
+    "source_url": "https://krim-gf.ru/events/%d0%bc%d1%83%d0%b7%d1%8b%d0%ba%d0%b0-%d0%bd%d0%b5%d0%b1%d0%b5%d1%81%d0%bd%d1%8b%d1%85-%d1%81%d1%84%d0%b5%d1%80/",
+    "genre": "классика",
+    "image": "/images/events/7c062df2c683148700ba1eee4a90173e.jpg",
+    "images": [
+      "/images/events/7c062df2c683148700ba1eee4a90173e.jpg"
+    ],
+    "image_locked": true,
+    "ticket_url": "https://quicktickets.ru/simferopol-filarmoniya/s3100",
+    "additional_sources": [
+      "https://simferopol.kassa24.ru/event/muzyka-nebesnyh-sfer",
+      "https://quicktickets.ru/simferopol-filarmoniya/s3100"
+    ],
+    "source_fetched_at": "2026-12-14T16:50:56.158091+00:00",
+    "editorial_fields": [
+      "artist",
+      "venue",
+      "source_city",
+      "description",
+      "genre",
+      "price",
+      "date",
+      "time"
+    ],
+    "field_sources": {
+      "artist": "https://krim-gf.ru/events/%d0%bc%d1%83%d0%b7%d1%8b%d0%ba%d0%b0-%d0%bd%d0%b5%d0%b1%d0%b5%d1%81%d0%bd%d1%8b%d1%85-%d1%81%d1%84%d0%b5%d1%80/",
+      "venue": "https://krim-gf.ru/events/%d0%bc%d1%83%d0%b7%d1%8b%d0%ba%d0%b0-%d0%bd%d0%b5%d0%b1%d0%b5%d1%81%d0%bd%d1%8b%d1%85-%d1%81%d1%84%d0%b5%d1%80/",
+      "source_city": "https://krim-gf.ru/events/%d0%bc%d1%83%d0%b7%d1%8b%d0%ba%d0%b0-%d0%bd%d0%b5%d0%b1%d0%b5%d1%81%d0%bd%d1%8b%d1%85-%d1%81%d1%84%d0%b5%d1%80/",
+      "description": "https://krim-gf.ru/events/%d0%bc%d1%83%d0%b7%d1%8b%d0%ba%d0%b0-%d0%bd%d0%b5%d0%b1%d0%b5%d1%81%d0%bd%d1%8b%d1%85-%d1%81%d1%84%d0%b5%d1%80/",
+      "genre": "https://krim-gf.ru/events/%d0%bc%d1%83%d0%b7%d1%8b%d0%ba%d0%b0-%d0%bd%d0%b5%d0%b1%d0%b5%d1%81%d0%bd%d1%8b%d1%85-%d1%81%d1%84%d0%b5%d1%80/",
+      "price": "https://krim-gf.ru/events/%d0%bc%d1%83%d0%b7%d1%8b%d0%ba%d0%b0-%d0%bd%d0%b5%d0%b1%d0%b5%d1%81%d0%bd%d1%8b%d1%85-%d1%81%d1%84%d0%b5%d1%80/",
+      "date": "https://krim-gf.ru/events/%d0%bc%d1%83%d0%b7%d1%8b%d0%ba%d0%b0-%d0%bd%d0%b5%d0%b1%d0%b5%d1%81%d0%bd%d1%8b%d1%85-%d1%81%d1%84%d0%b5%d1%80/",
+      "time": "https://krim-gf.ru/events/%d0%bc%d1%83%d0%b7%d1%8b%d0%ba%d0%b0-%d0%bd%d0%b5%d0%b1%d0%b5%d1%81%d0%bd%d1%8b%d1%85-%d1%81%d1%84%d0%b5%d1%80/",
+      "image": "https://krim-gf.ru/events/%d0%bc%d1%83%d0%b7%d1%8b%d0%ba%d0%b0-%d0%bd%d0%b5%d0%b1%d0%b5%d1%81%d0%bd%d1%8b%d1%85-%d1%81%d1%84%d0%b5%d1%80/"
+    },
+    "needs_review": false,
+    "moderation_status": "approved",
+    "moderated_at": "2026-12-14",
+    "review_reasons": [],
+    "id": "67f70f16"
+  },
+  {
+    "date": "2026-12-20",
+    "time": "16:00",
+    "artist": "Тёплый вечер декабря",
+    "event_type": "концерт",
+    "venue": "Ретрокинотеатр",
+    "price": "600–800 ₽",
+    "description": "«Тёплый вечер декабря» — концерт солистов Крымской государственной филармонии. Русские народные песни, обработки народных мелодий и произведения русских композиторов. Среди участников — Марина Семёнова, Назим Амедов и Маргарита Акулова. 20 декабря в 16:00, фойе ретрокинотеатра «Украина», ул. Ленина, 35. 6+.",
+    "source_city": "Севастополь",
+    "source_channel": "krim_gf",
+    "source_url": "https://krim-gf.ru/events/%d1%82%d0%b5%d0%bf%d0%bb%d1%8b%d0%b9-%d0%b2%d0%b5%d1%87%d0%b5%d1%80-%d0%b4%d0%b5%d0%ba%d0%b0%d0%b1%d1%80%d1%8f/",
+    "genre": "фолк",
+    "image": "/images/events/0f5b6e87f6487111ecb6985ba9920650.jpg",
+    "images": [
+      "/images/events/0f5b6e87f6487111ecb6985ba9920650.jpg"
+    ],
+    "image_locked": true,
+    "ticket_url": "https://quicktickets.ru/simferopol-filarmoniya/s3095",
+    "additional_sources": [
+      "https://sevastopol.kassa24.ru/event/teplyj-vecer-dekabra",
+      "https://quicktickets.ru/simferopol-filarmoniya/s3095"
+    ],
+    "source_fetched_at": "2026-12-14T16:50:56.199091+00:00",
+    "editorial_fields": [
+      "artist",
+      "venue",
+      "source_city",
+      "description",
+      "genre",
+      "price",
+      "date",
+      "time"
+    ],
+    "field_sources": {
+      "artist": "https://krim-gf.ru/events/%d1%82%d0%b5%d0%bf%d0%bb%d1%8b%d0%b9-%d0%b2%d0%b5%d1%87%d0%b5%d1%80-%d0%b4%d0%b5%d0%ba%d0%b0%d0%b1%d1%80%d1%8f/",
+      "venue": "https://krim-gf.ru/events/%d1%82%d0%b5%d0%bf%d0%bb%d1%8b%d0%b9-%d0%b2%d0%b5%d1%87%d0%b5%d1%80-%d0%b4%d0%b5%d0%ba%d0%b0%d0%b1%d1%80%d1%8f/",
+      "source_city": "https://krim-gf.ru/events/%d1%82%d0%b5%d0%bf%d0%bb%d1%8b%d0%b9-%d0%b2%d0%b5%d1%87%d0%b5%d1%80-%d0%b4%d0%b5%d0%ba%d0%b0%d0%b1%d1%80%d1%8f/",
+      "description": "https://krim-gf.ru/events/%d1%82%d0%b5%d0%bf%d0%bb%d1%8b%d0%b9-%d0%b2%d0%b5%d1%87%d0%b5%d1%80-%d0%b4%d0%b5%d0%ba%d0%b0%d0%b1%d1%80%d1%8f/",
+      "genre": "https://krim-gf.ru/events/%d1%82%d0%b5%d0%bf%d0%bb%d1%8b%d0%b9-%d0%b2%d0%b5%d1%87%d0%b5%d1%80-%d0%b4%d0%b5%d0%ba%d0%b0%d0%b1%d1%80%d1%8f/",
+      "price": "https://krim-gf.ru/events/%d1%82%d0%b5%d0%bf%d0%bb%d1%8b%d0%b9-%d0%b2%d0%b5%d1%87%d0%b5%d1%80-%d0%b4%d0%b5%d0%ba%d0%b0%d0%b1%d1%80%d1%8f/",
+      "date": "https://krim-gf.ru/events/%d1%82%d0%b5%d0%bf%d0%bb%d1%8b%d0%b9-%d0%b2%d0%b5%d1%87%d0%b5%d1%80-%d0%b4%d0%b5%d0%ba%d0%b0%d0%b1%d1%80%d1%8f/",
+      "time": "https://krim-gf.ru/events/%d1%82%d0%b5%d0%bf%d0%bb%d1%8b%d0%b9-%d0%b2%d0%b5%d1%87%d0%b5%d1%80-%d0%b4%d0%b5%d0%ba%d0%b0%d0%b1%d1%80%d1%8f/",
+      "image": "https://krim-gf.ru/events/%d1%82%d0%b5%d0%bf%d0%bb%d1%8b%d0%b9-%d0%b2%d0%b5%d1%87%d0%b5%d1%80-%d0%b4%d0%b5%d0%ba%d0%b0%d0%b1%d1%80%d1%8f/"
+    },
+    "needs_review": false,
+    "moderation_status": "approved",
+    "moderated_at": "2026-12-14",
+    "review_reasons": [],
+    "id": "2c20073c"
   }
 ]

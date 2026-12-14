@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Дом дворянского собрания — афиша в Симферополе · Местов.Нет</title>
-  <meta name="description" content="Концерты и живая музыка в Дом дворянского собрания, в Симферополе. 1 ближайших событий. Расписание и билеты.">
+  <meta name="description" content="Концерты и живая музыка в Дом дворянского собрания, в Симферополе. 2 ближайших событий. Расписание и билеты.">
   <link rel="canonical" href="https://mestov.net/venues/dom-dvoryanskogo-sobraniya">
   <meta property="og:title" content="Дом дворянского собрания — афиша в Симферополе · Местов.Нет">
-  <meta property="og:description" content="Концерты и живая музыка в Дом дворянского собрания, в Симферополе. 1 ближайших событий. Расписание и билеты.">
+  <meta property="og:description" content="Концерты и живая музыка в Дом дворянского собрания, в Симферополе. 2 ближайших событий. Расписание и билеты.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -35,6 +35,21 @@
         "addressCountry": "RU",
         "streetAddress": "ул. Горького, 10"
       }
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "Камерата Крыма",
+      "startDate": "2026-12-18T18:30:00+03:00",
+      "location": {
+        "@type": "MusicVenue",
+        "name": "Дом дворянского собрания"
+      },
+      "description": "«Музыка небесных сфер» — программа оркестра «Камерата Крыма» под управлением Михаила Сербиненко. Прозвучат произведения И. С. Баха, Г. Ф. Телемана и Ф. Э. Баха. 18 декабря в 18:30, зал Дома дворянского собрания, ул. Горького, 10. 6+.",
+      "performer": {
+        "@type": "MusicGroup",
+        "name": "Камерата Крыма"
+      },
+      "image": "/images/events/7c062df2c683148700ba1eee4a90173e.jpg"
     },
     {
       "@type": "MusicEvent",

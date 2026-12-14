@@ -1784,7 +1784,7 @@ _VALIDATION_LABELS = {
     "unknown_city": "город отсутствует в справочнике",
     "missing_source": "нет ссылки на источник",
     "excluded_venue": "заведение исключено (вне Крыма)",
-    "excluded_source": "анонс исключён (вне Крыма)",
+    "excluded_source": "анонс исключён редакцией",
     "excluded_artist": "артист исключён редакцией",
 }
 

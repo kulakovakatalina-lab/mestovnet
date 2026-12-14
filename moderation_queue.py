@@ -18,6 +18,7 @@ QUEUE = Path("moderation.json")
 DECISIONS_CACHE = Path("moderation_decisions.json")
 # Карточки, снятые с публикации по запросу редакции вне очереди Telegram.
 EDITORIAL_REJECTIONS = {
+    "64fac977": {"status": "rejected", "reasons": ["Реклама новогоднего проживания; отдельный концерт 1 января не подтверждён"], "decided_at": "2026-12-14"},
     "7b34b139": {"status": "rejected", "reasons": ["снято с публикации редакцией"]},
 }
 CITY_RE = re.compile(r"\b(Симферополь|Севастополь|Ялта|Керчь|Феодосия|Судак|Гурзуф)\b", re.I)
