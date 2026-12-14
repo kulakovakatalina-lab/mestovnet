@@ -16,11 +16,11 @@
 <!-- /Yandex.Metrika counter -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>АнимациЯ — концерты в Крыму, Симферополь, Севастополь · Местов.Нет</title>
-  <meta name="description" content="Расписание концертов АнимациЯ в Крыму (Симферополь, Севастополь). 2 ближайших событий.">
+  <title>АнимациЯ — концерты в Крыму, Севастополь, Симферополь · Местов.Нет</title>
+  <meta name="description" content="Расписание концертов АнимациЯ в Крыму (Севастополь, Симферополь). 3 ближайших событий.">
   <link rel="canonical" href="https://mestov.net/artist/animatsiya">
-  <meta property="og:title" content="АнимациЯ — концерты в Крыму, Симферополь, Севастополь · Местов.Нет">
-  <meta property="og:description" content="Расписание концертов АнимациЯ в Крыму (Симферополь, Севастополь). 2 ближайших событий.">
+  <meta property="og:title" content="АнимациЯ — концерты в Крыму, Севастополь, Симферополь · Местов.Нет">
+  <meta property="og:description" content="Расписание концертов АнимациЯ в Крыму (Севастополь, Симферополь). 3 ближайших событий.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -47,8 +47,28 @@
           "addressCountry": "RU"
         }
       },
-      "description": "АнимациЯ в Boombox, Севастополь.",
-      "image": "/images/events/c3f70126fe555850b3cbf337e1df170c.jpg"
+      "description": "АнимациЯ — концерт в Boombox, Севастополь.",
+      "image": "/images/events/3ec81341d1175575122ec6db54bbf9d0.jpg"
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "АнимациЯ",
+      "startDate": "2027-02-19T20:00:00+03:00",
+      "performer": {
+        "@type": "MusicGroup",
+        "name": "АнимациЯ"
+      },
+      "location": {
+        "@type": "MusicVenue",
+        "name": "Бар «Бумбокс»",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Севастополь",
+          "addressCountry": "RU"
+        }
+      },
+      "description": "Костя Кулясов и группа «АнимациЯ» возвращается с большим сольным концертом, где будут песни, которые вы знаете наизусть, и те, что особенно хочется услышать живьём. Программа: «Все хиты». Это будет вечер честных текстов, громких припевов, живых эмоций и той самой атмосферы, ради которой мы снова и снова собираемся вместе. Будем петь, вспоминать, переживать и проживать каждую песню вместе с вами. Если давно собирались попасть на концерт «Анимации» — это отличный повод. Если уже были — знаете, что такие встречи не хочется пропускать. Билеты уже в продаже. Не откладывайте на потом — лучшие места заканчиваются первыми. До встречи на концерте! «Я люблю свою Родину, вроде бы» - фраза из песни группы «АнимациЯ». Костя Кулясов, лидер группы, и тот самый автор, у которого что ни песня, то крылатое выражение. Ты услышишь полтора десятка ломовейших хитов и самые новые песни!",
+      "image": "/images/events/addd6a5b3066c590242ebf6ddfd9d001.jpg"
     },
     {
       "@type": "MusicEvent",
@@ -67,8 +87,8 @@
           "addressCountry": "RU"
         }
       },
-      "description": "АнимациЯ в Депо, Симферополь.",
-      "image": "/images/events/c8b1d3688be4234024eeb65147f42237.jpg"
+      "description": "АнимациЯ — концерт в Депо, Симферополь.",
+      "image": "/images/events/3ec81341d1175575122ec6db54bbf9d0.jpg"
     }
   ]
 }
@@ -1040,7 +1060,7 @@ footer {
     </div>
     <h1 class="genre-hero-title">АнимациЯ</h1>
 <p class="venue-description">Российская рок-группа из Чистополя, лидер и автор песен — Костя Кулясов. Известна хитами «Родина», «Ванька» и «Журавли»; в феврале 2027 года привозит в Крым программу «Электричество» с концертами в Севастополе, Симферополе и Керчи.</p>
-<div class="venue-address-block"><span class="venue-hero-address">Играет: Симферополь, Севастополь</span></div>
+<div class="venue-address-block"><span class="venue-hero-address">Играет: Севастополь, Симферополь</span></div>
   </div>
 <div class="genre-hero-meta" id="upcoming-count"></div>
 </div>
@@ -1060,7 +1080,7 @@ footer {
 </footer>
 
 <script>
-const ARTIST_ALIASES = ["АнимациЯ", "АнимациЯ"];
+const ARTIST_ALIASES = ["АнимациЯ", "группа «АнимациЯ»", "АнимациЯ"];
 const ARTIST_ALIAS_SET = new Set(ARTIST_ALIASES);
 
 const GENRE_MAP = {

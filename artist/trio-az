@@ -16,11 +16,11 @@
 <!-- /Yandex.Metrika counter -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>трио «АЗ» — концерты в Крыму, Севастополь, Ялта · Местов.Нет</title>
-  <meta name="description" content="Расписание концертов трио «АЗ» в Крыму (Севастополь, Ялта). 1 ближайших событий.">
+  <title>трио «АЗ» — концерты в Крыму, Симферополь, Ялта · Местов.Нет</title>
+  <meta name="description" content="Расписание концертов трио «АЗ» в Крыму (Симферополь, Ялта). 1 ближайших событий.">
   <link rel="canonical" href="https://mestov.net/artist/trio-az">
-  <meta property="og:title" content="трио «АЗ» — концерты в Крыму, Севастополь, Ялта · Местов.Нет">
-  <meta property="og:description" content="Расписание концертов трио «АЗ» в Крыму (Севастополь, Ялта). 1 ближайших событий.">
+  <meta property="og:title" content="трио «АЗ» — концерты в Крыму, Симферополь, Ялта · Местов.Нет">
+  <meta property="og:description" content="Расписание концертов трио «АЗ» в Крыму (Симферополь, Ялта). 1 ближайших событий.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -33,7 +33,7 @@
     {
       "@type": "MusicEvent",
       "name": "трио «АЗ»",
-      "startDate": "2026-12-25",
+      "startDate": "2026-12-25T19:30:00+03:00",
       "performer": {
         "@type": "MusicGroup",
         "name": "трио «АЗ»"
@@ -43,12 +43,12 @@
         "name": "джаз-клуб «Ирей»",
         "address": {
           "@type": "PostalAddress",
-          "addressLocality": "Севастополь",
+          "addressLocality": "Симферополь",
           "addressCountry": "RU"
         }
       },
-      "description": "Концерт с участием Анны Шакель и трио «АЗ».",
-      "image": "/images/events/8f17a9c71d2ea7e1534e5a8e8bf7c2f0.jpg"
+      "description": "«Новогодний джазовый экспресс» в клубе «Ирей». Анна Шакель и трио «А3» исполнят рождественские стандарты и «Пять минут» из «Карнавальной ночи» в джазовой аранжировке.",
+      "image": "/images/events/b612a65d2636cf94b6ca5939f0aeecbc.jpg"
     }
   ]
 }
@@ -1020,7 +1020,7 @@ footer {
     </div>
     <h1 class="genre-hero-title">трио «АЗ»</h1>
 
-<div class="venue-address-block"><span class="venue-hero-address">Играет: Севастополь, Ялта</span></div>
+<div class="venue-address-block"><span class="venue-hero-address">Играет: Симферополь, Ялта</span></div>
   </div>
 <div class="genre-hero-meta" id="upcoming-count"></div>
 </div>

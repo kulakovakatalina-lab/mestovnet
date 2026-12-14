@@ -38,18 +38,18 @@
     },
     {
       "@type": "MusicEvent",
-      "name": "АнимациЯ",
+      "name": "АнимациЯ, Костя Кулясов",
       "startDate": "2027-02-20T20:00:00+03:00",
       "location": {
         "@type": "MusicVenue",
         "name": "Депо"
       },
-      "description": "АнимациЯ в Депо, Симферополь.",
+      "description": "АнимациЯ — концерт в Депо, Симферополь.",
       "performer": {
         "@type": "MusicGroup",
-        "name": "АнимациЯ"
+        "name": "АнимациЯ, Костя Кулясов"
       },
-      "image": "/images/events/c8b1d3688be4234024eeb65147f42237.jpg"
+      "image": "/images/events/3ec81341d1175575122ec6db54bbf9d0.jpg"
     }
   ]
 }
