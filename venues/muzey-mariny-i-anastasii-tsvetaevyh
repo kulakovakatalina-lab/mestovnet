@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Музей Марины и Анастасии Цветаевых — афиша в Феодосии · Местов.Нет</title>
-  <meta name="description" content="Концерты и живая музыка в Музей Марины и Анастасии Цветаевых, в Феодосии. 1 ближайших событий. Расписание и билеты.">
+  <meta name="description" content="Концерты и живая музыка в Музей Марины и Анастасии Цветаевых, в Феодосии. 0 ближайших событий. Расписание и билеты.">
   <link rel="canonical" href="https://mestov.net/venues/muzey-mariny-i-anastasii-tsvetaevyh">
   <meta property="og:title" content="Музей Марины и Анастасии Цветаевых — афиша в Феодосии · Местов.Нет">
-  <meta property="og:description" content="Концерты и живая музыка в Музей Марины и Анастасии Цветаевых, в Феодосии. 1 ближайших событий. Расписание и билеты.">
+  <meta property="og:description" content="Концерты и живая музыка в Музей Марины и Анастасии Цветаевых, в Феодосии. 0 ближайших событий. Расписание и билеты.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -34,21 +34,6 @@
         "addressLocality": "Феодосия",
         "addressCountry": "RU"
       }
-    },
-    {
-      "@type": "MusicEvent",
-      "name": "Гоша Солнцев, Анна Степанова",
-      "startDate": "2026-12-13T16:00:00+03:00",
-      "location": {
-        "@type": "MusicVenue",
-        "name": "Музей Марины и Анастасии Цветаевых"
-      },
-      "description": "Концерт «Радиогорки» Гоши Солнцева и Анны Степановой в рамках выставки «12 месяцев» в музее Марины и Анастасии Цветаевых.",
-      "performer": {
-        "@type": "MusicGroup",
-        "name": "Гоша Солнцев, Анна Степанова"
-      },
-      "image": "/images/events/d17357776e87290d65a272fa01f21d32.jpg"
     }
   ]
 }

@@ -32,7 +32,8 @@
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Керчь",
-        "addressCountry": "RU"
+        "addressCountry": "RU",
+        "streetAddress": "ул. Орджоникидзе, 88"
       }
     }
   ]
@@ -1051,8 +1052,8 @@ footer {
       · <a href="/cities/kerch.html">Керчь</a>
     </div>
     <h1 class="genre-hero-title">ДК «Корабел»</h1>
-
-<p class="venue-description">За чуть больше года здесь прошло 10 концертов — это площадка для гастролей больших имён, а не камерных квартирников. Играл Владимир Ждамиров из «Бутырки», приезжали финалисты шоу «ВИА Суперстар» — группа «Лесоповал». Билеты в основном платные.</p>
+<div class="venue-address-block"><a href="#venue-map" class="venue-hero-address venue-hero-address-link">ул. Орджоникидзе, 88, Керчь</a></div>
+<p class="venue-description">За чуть больше года здесь прошло 16 концертов — это площадка для гастролей больших имён, а не камерных квартирников. Играл Владимир Ждамиров из «Бутырки», приезжали финалисты шоу «ВИА Суперстар» — группа «Лесоповал». Билеты в основном платные.</p>
   </div>
 <div class="genre-hero-meta" id="upcoming-count"></div>
 </div>
@@ -1082,7 +1083,7 @@ ymaps.ready(function() {
     });
   }
   var name = "ДК «Корабел»";
-  var addr = "Керчь";
+  var addr = "ул. Орджоникидзе, 88, Керчь";
   var routeUrl = "https://yandex.ru/maps/?rtext=~45.300091,36.427239";
   var el = document.getElementById('venue-map');
   if (!el) return;
@@ -1106,7 +1107,7 @@ ymaps.ready(function() {
 </script>
 
 <script>
-const VENUE_ALIASES = ["ДК «Корабел», Малый зал", "ДК «Корабел», Театральный зал", "КДК «Корабел»", "КДК Корабел", "Корабел", "ДК «Корабел»"];
+const VENUE_ALIASES = ["ДК «Корабел»", "ДК «Корабел», Малый зал", "ДК «Корабел», Театральный зал", "Дом культуры «Корабел»", "КДК «Корабел»", "КДК Корабел", "Керчь, ДК 'Корабел'", "Корабел", "Малый зал ДК «Корабел»", "ДК «Корабел»"];
 
 const GENRE_MAP = {
   'джаз':'jazz','рок':'rock','русский рок':'rock','панк-рок':'rock',
