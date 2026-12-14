@@ -38,6 +38,8 @@ MOSCOW_TZ = ZoneInfo("Europe/Moscow")
 GENERATED_PAGES_MANIFEST = BASE_DIR / ".generated-pages.json"
 # Старые адреса объединённых заведений остаются доступными как переходы.
 VENUE_PAGE_REDIRECTS = {
+    "snezhinka": "art-kafe-snezhinka",
+    "art-kafe-snezhinka-bolshaya-morskaya-19": "art-kafe-snezhinka",
     "muzykalnoe-uchilische-im-p-i-chaykovskogo-simferopol": "muzykalnoe-uchilische-im-p-i-chaykovskogo",
     "muzykalnoe-uchilische-im-chaykovskogo": "muzykalnoe-uchilische-im-p-i-chaykovskogo",
     "muzykalnoe-uchilische-imeni-p-i-chaykovskogo": "muzykalnoe-uchilische-im-p-i-chaykovskogo",

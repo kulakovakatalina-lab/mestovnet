@@ -32,7 +32,8 @@
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Севастополь",
-        "addressCountry": "RU"
+        "addressCountry": "RU",
+        "streetAddress": "ул. Большая Морская, 19"
       }
     },
     {
@@ -1111,8 +1112,8 @@ footer {
       · <a href="/cities/sevastopol.html">Севастополь</a>
     </div>
     <h1 class="genre-hero-title">Арт-кафе «Снежинка»</h1>
-
-<p class="venue-description">В «Снежинке» вечер может начаться с джаза, продолжиться французскими мелодиями или превратиться в музыкальную дуэль двух пианистов. Здесь выступают Rocking Ham, Paranormal Jazz Trio и трио Игоря Лавринского, звучат авторские песни Юлии Бакшинской, романсы и рок-н-ролл. Тематические вечера дополняют танцами и специальным меню.</p>
+<div class="venue-address-block"><a href="#venue-map" class="venue-hero-address venue-hero-address-link">ул. Большая Морская, 19, Севастополь</a></div>
+<p class="venue-description">В «Снежинке» проходят камерные концерты: авторский джаз Paranormal Jazz Trio, вечера голоса и фортепиано, скрипичные программы Матвея Блюмина и классическая музыка в ансамблях. Афишу дополняют литературно-музыкальные композиции, беседы об искусстве и кинопоказы. Арт-кафе находится на Большой Морской, 19 в Севастополе.</p>
   </div>
 <div class="genre-hero-meta" id="upcoming-count"></div>
 </div>
@@ -1142,7 +1143,7 @@ ymaps.ready(function() {
     });
   }
   var name = "Арт-кафе «Снежинка»";
-  var addr = "Севастополь";
+  var addr = "ул. Большая Морская, 19, Севастополь";
   var routeUrl = "https://yandex.ru/maps/?rtext=~44.606638,33.522078";
   var el = document.getElementById('venue-map');
   if (!el) return;
@@ -1166,7 +1167,7 @@ ymaps.ready(function() {
 </script>
 
 <script>
-const VENUE_ALIASES = ["Арт-кафе «Снежинка»", "арт-кафе «Снежинка»", "Арт-кафе «Снежинка»"];
+const VENUE_ALIASES = ["Арт-кафе «Снежинка»", "Арт-кафе «Снежинка», Большая Морская, 19", "Снежинка", "арт-кафе «Снежинка»", "Арт-кафе «Снежинка»"];
 
 const GENRE_MAP = {
   'джаз':'jazz','рок':'rock','русский рок':'rock','панк-рок':'rock',

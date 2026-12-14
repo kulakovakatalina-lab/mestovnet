@@ -237,3 +237,31 @@ class TestBuildArtistsPreservesManualFields:
         assert not lost_description, (
             f"Пересборка build_artists.py стёрла описание у: {lost_description}"
         )
+
+
+def test_snezhinka_rebuild_keeps_one_venue_and_all_old_names(tmp_path):
+    _copy_for_build(tmp_path)
+    variants = ["Арт-кафе «Снежинка»", "Снежинка",
+                "Арт-кафе «Снежинка», Большая Морская, 19"]
+    (tmp_path / "events.json").write_text(json.dumps([
+        {"venue": name, "source_city": "Севастополь"} for name in variants
+    ], ensure_ascii=False))
+    previous = {"slug": "art-kafe-snezhinka", "name": variants[0],
+                "city": "Севастополь", "description": "Проверенное описание",
+                "description_sources": ["https://t.me/artcafesnezhinka/2041"],
+                "description_checked_at": "2026-12-14", "desc_baseline_count": 3,
+                "lat": 44.606638, "lon": 33.522078}
+    (tmp_path / "venues.json").write_text(json.dumps([previous], ensure_ascii=False))
+    _run(tmp_path, "build_venues.py")
+    records = json.loads((tmp_path / "venues.json").read_text())
+    assert len(records) == 1
+    venue = records[0]
+    assert venue["slug"] == "art-kafe-snezhinka"
+    assert set(venue["aliases"]) == set(variants)
+    assert venue["event_count"] == 3
+    assert venue["address"] == "ул. Большая Морская, 19"
+    for key in ("description", "description_sources", "description_checked_at", "lat", "lon"):
+        assert venue[key] == previous[key]
+    snapshot = (tmp_path / "venues.json").read_bytes()
+    _run(tmp_path, "build_venues.py")
+    assert (tmp_path / "venues.json").read_bytes() == snapshot
