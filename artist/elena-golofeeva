@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Елена Голофеева — концерты в Крыму, Севастополь, Ялта, Крым · Местов.Нет</title>
-  <meta name="description" content="Расписание концертов Елена Голофеева в Крыму (Севастополь, Ялта, Крым). 2 ближайших событий.">
+  <meta name="description" content="Расписание концертов Елена Голофеева в Крыму (Севастополь, Ялта, Крым). 4 ближайших событий.">
   <link rel="canonical" href="https://mestov.net/artist/elena-golofeeva">
   <meta property="og:title" content="Елена Голофеева — концерты в Крыму, Севастополь, Ялта, Крым · Местов.Нет">
-  <meta property="og:description" content="Расписание концертов Елена Голофеева в Крыму (Севастополь, Ялта, Крым). 2 ближайших событий.">
+  <meta property="og:description" content="Расписание концертов Елена Голофеева в Крыму (Севастополь, Ялта, Крым). 4 ближайших событий.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -49,6 +49,46 @@
       },
       "description": "Роскошная музыкальная программа в лучших традициях Голливуда: джаз, блюз, свинг, рок-н-ролл, знаменитые мелодии из кинофильмов и любимые новогодние композиции.",
       "image": "/images/events/feb58a56376ab3a7550404da4178d862.jpg"
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "Елена Голофеева",
+      "startDate": "2027-01-04T16:00:00+03:00",
+      "performer": {
+        "@type": "MusicGroup",
+        "name": "Елена Голофеева"
+      },
+      "location": {
+        "@type": "MusicVenue",
+        "name": "Скельская пещера",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Севастополь",
+          "addressCountry": "RU"
+        }
+      },
+      "description": "«Новогоднее настроение. Это будет красивый год» — программа для голоса и фортепиано. Поёт Елена Голофеева, аккомпанирует Максим Перов. Концерт пройдёт в Скельской пещере у села Родникового.",
+      "image": "/images/events/ffdb9b25dbfb58d3774990eb74643e76.jpg"
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "Елена Голофеева",
+      "startDate": "2027-01-06T16:00:00+03:00",
+      "performer": {
+        "@type": "MusicGroup",
+        "name": "Елена Голофеева"
+      },
+      "location": {
+        "@type": "MusicVenue",
+        "name": "Скельская пещера",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Севастополь",
+          "addressCountry": "RU"
+        }
+      },
+      "description": "В программе «Сочельник в пещере» прозвучат рождественские песни, в том числе Jingle Bell Rock. Выступят Иван Сыч (саксофон) и Елена Голофеева (вокал). Концерт пройдёт в Скельской пещере у села Родникового.",
+      "image": "/images/events/70d9e20c481c61d6d66b6986118563e5.jpg"
     },
     {
       "@type": "MusicEvent",
@@ -1100,7 +1140,7 @@ function priceText(p) {
   const amounts = new Set(Array.from(text.matchAll(/(?:^|[^0-9.,:])([0-9]{1,3}(?:[ \u00a0\u202f][0-9]{3})+|[0-9]+)\s*(?:₽|р(?:уб(?:лей|ля|ль)?)?(?![а-яё]))/gi),
     m => Number(m[1].replace(/\s/g, ''))));
   if (!amounts.size && /бесплат|^вход свободный$/i.test(text)) return 'Вход свободный';
-  if (amounts.size < 2 || amounts.has(0) || /бесплат|вход свободный|предоплат|доплат|депозит|скидк|сбор|залог|[$€]|[0-9]\s*[-–—+]\s*[0-9]/i.test(text)) return text;
+  if (amounts.size < 2 || amounts.has(0) || /бесплат|вход свободный|предоплат|доплат|депозит|скидк|сбор|залог|[$€]|[0-9]\s*(?:(?:₽|р(?:уб(?:лей|ля|ль)?)?(?![а-яё]))\.?\s*)?[-–—+]\s*([0-9]{1,3}(?:[ \u00a0\u202f][0-9]{3})+|[0-9]+)\s*(?:₽|р(?:уб(?:лей|ля|ль)?)?(?![а-яё]))/i.test(text)) return text;
   const min = String(Math.min(...amounts)).replace(/\B(?=(\d{3})+(?!\d))/g, '\u202f');
   return 'от ' + min + ' ₽';
 }

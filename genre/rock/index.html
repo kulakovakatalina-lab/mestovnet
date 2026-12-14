@@ -18,10 +18,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Рок в Крыму — концерты и афиша | Местов.Нет</title>
-<meta name="description" content="Афиша концертов в жанре «рок» в Крыму: ближайшие 5 концертов в клубах, барах и на площадках. Обновляется ежедневно.">
+<meta name="description" content="Афиша концертов в жанре «рок» в Крыму: ближайшие 6 концертов в клубах, барах и на площадках. Обновляется ежедневно.">
 <link rel="canonical" href="https://mestov.net/genre/rock/">
 <meta property="og:title" content="Рок в Крыму — концерты и афиша | Местов.Нет">
-<meta property="og:description" content="Афиша концертов в жанре «рок» в Крыму: ближайшие 5 концертов в клубах, барах и на площадках. Обновляется ежедневно.">
+<meta property="og:description" content="Афиша концертов в жанре «рок» в Крыму: ближайшие 6 концертов в клубах, барах и на площадках. Обновляется ежедневно.">
 <link rel="icon" type="image/png" href="/images/fav.png">
 <style>
 :root {
@@ -789,6 +789,32 @@ footer {
         "priceCurrency": "RUB",
         "availability": "https://schema.org/InStock"
       }
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "Игорь Семдянкин",
+      "startDate": "2027-01-02T16:00:00+03:00",
+      "location": {
+        "@type": "MusicVenue",
+        "name": "Скельская пещера",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Севастополь",
+          "addressCountry": "RU"
+        }
+      },
+      "description": "Игорь Семдянкин исполнит под гитару рок- и поп-хиты. В программе «С Новым годом, крошка!» — песни «Жуков», «Мумий Тролля» и «Агаты Кристи». Концерт пройдёт в Скельской пещере у села Родникового.",
+      "performer": {
+        "@type": "MusicGroup",
+        "name": "Игорь Семдянкин"
+      },
+      "image": "/images/events/42be8f002d69e6cc9f9f848b5c99b4b8.jpg",
+      "offers": {
+        "@type": "Offer",
+        "name": "1 500 ₽ для взрослых, 900 ₽ для детей 6–14 лет",
+        "priceCurrency": "RUB",
+        "availability": "https://schema.org/InStock"
+      }
     }
   ]
 }
@@ -947,7 +973,7 @@ function priceText(p) {
   const amounts = new Set(Array.from(text.matchAll(/(?:^|[^0-9.,:])([0-9]{1,3}(?:[ \u00a0\u202f][0-9]{3})+|[0-9]+)\s*(?:₽|р(?:уб(?:лей|ля|ль)?)?(?![а-яё]))/gi),
     m => Number(m[1].replace(/\s/g, ''))));
   if (!amounts.size && /бесплат|^вход свободный$/i.test(text)) return 'Бесплатно';
-  if (amounts.size < 2 || amounts.has(0) || /бесплат|вход свободный|предоплат|доплат|депозит|скидк|сбор|залог|[$€]|[0-9]\s*[-–—+]\s*[0-9]/i.test(text)) return text;
+  if (amounts.size < 2 || amounts.has(0) || /бесплат|вход свободный|предоплат|доплат|депозит|скидк|сбор|залог|[$€]|[0-9]\s*(?:(?:₽|р(?:уб(?:лей|ля|ль)?)?(?![а-яё]))\.?\s*)?[-–—+]\s*([0-9]{1,3}(?:[ \u00a0\u202f][0-9]{3})+|[0-9]+)\s*(?:₽|р(?:уб(?:лей|ля|ль)?)?(?![а-яё]))/i.test(text)) return text;
   const min = String(Math.min(...amounts)).replace(/\B(?=(\d{3})+(?!\d))/g, '\u202f');
   return 'от ' + min + ' ₽';
 }
@@ -1183,6 +1209,9 @@ document.addEventListener('keydown', e => {
 <div class="date-group"><h2>25 декабря, пт</h2>
 <div class="card" onclick="window.open('https://afisha.payberry.ru/rocking_ham_snejinka','_blank')"><div class="card-inner"><div class="card-time">19:00</div><div class="card-body"><div class="card-artist">Rocking Ham</div><div class="card-venue">Арт-кафе «Снежинка»<span class="city">· Севастополь</span></div><div class="card-description">На вечере «Новогодний рок-н-ролл» группа Rocking Ham сыграет рокабилли, джамп-блюз и свинг. В «Снежинке» ждут гостей в нарядной одежде и приглашают танцевать.</div><div class="card-footer"><span class="tag type">концерт</span><span class="tag genre">рок</span><span class="tag price">от 800 ₽</span></div><div class="card-source"><a class="src-link" href="https://afisha.payberry.ru/rocking_ham_snejinka" target="_blank" rel="noopener">@payberry</a></div></div><img class="card-thumb" src="/images/events/27f405e4772f5d6cea741788b99abe23.jpg" alt="Rocking Ham" loading="lazy" onerror="this.remove()"></div></div>
 <div class="card" onclick="window.open('https://sim.afishagoroda.ru/events/simfo-rok-na-skripkah-mirovye-hity-nauchnyj-2026','_blank')"><div class="card-inner"><div class="card-time">19:00</div><div class="card-body"><div class="card-artist">Космос внутри. Симфо-рок на скрипках. Мировые хиты</div><div class="card-venue">Концертный зал КРаО<span class="city">· Научный</span></div><div class="card-description">Приглашаем вас посетить концерт «Космос внутри. Симфо-рок на скрипках. Мировые хиты»! Приходите на мероприятие и получите неповторимые эмоции!</div><div class="card-footer"><span class="tag type">концерт</span><span class="tag genre">рок</span><span class="tag price">1 700–3 000 ₽</span></div><div class="card-source"><a class="src-link" href="https://sim.afishagoroda.ru/events/simfo-rok-na-skripkah-mirovye-hity-nauchnyj-2026" target="_blank" rel="noopener">@afisha_goroda</a></div></div><img class="card-thumb" src="/images/events/cbc3c3360427a191fcae04f0ca663984.png" alt="Космос внутри. Симфо-рок на скрипках. Мировые хиты" loading="lazy" onerror="this.remove()"></div></div>
+</div>
+<div class="date-group"><h2>2 января, сб</h2>
+<div class="card" onclick="window.open('https://t.me/skely_cave/1065','_blank')"><div class="card-inner"><div class="card-time">16:00</div><div class="card-body"><div class="card-artist">Игорь Семдянкин</div><div class="card-venue">Скельская пещера<span class="city">· Севастополь</span></div><div class="card-description">Игорь Семдянкин исполнит под гитару рок- и поп-хиты. В программе «С Новым годом, крошка!» — песни «Жуков», «Мумий Тролля» и «Агаты Кристи». Концерт пройдёт в Скельской пещере у села Родникового.</div><div class="card-footer"><span class="tag type">концерт</span><span class="tag genre">рок</span><span class="tag price">от 900 ₽</span></div><div class="card-source"><a class="src-link" href="https://t.me/skely_cave/1065" target="_blank" rel="noopener">@skely_cave</a></div></div><img class="card-thumb" src="/images/events/42be8f002d69e6cc9f9f848b5c99b4b8.jpg" alt="Игорь Семдянкин" loading="lazy" onerror="this.remove()"></div></div>
 </div>
 <div class="date-group"><h2>22 января, пт</h2>
 <div class="card" onclick="window.open('https://sim.afishagoroda.ru/events/koncert-hity-2000h-karaoke-s-orkestrom-2027','_blank')"><div class="card-inner"><div class="card-time">20:00</div><div class="card-body"><div class="card-artist">Хиты 2000-х. Караоке с оркестром</div><div class="card-venue">Бар «Ribiza»<span class="city">· Симферополь</span></div><div class="card-description">Мы знаем как вы любите петь! Представьте: вы поёте вместе с залом любимые русские хиты, которые знаете наизусть — «Звери», «Кино», «Король и Шут», «Ария», «Сплин» и многие другие. На сцене — живой оркестр, превращающий каждую песню в мощное, захватывающее звучание. Пойте вместе с залом, наслаждайтесь мощным оркестровым звучанием и атмосферой настоящего музыкального праздника. Здесь каждый зритель — часть большого концерта!</div><div class="card-footer"><span class="tag type">концерт</span><span class="tag genre">рок</span><span class="tag price">1 990–3 500 ₽</span></div><div class="card-source"><a class="src-link" href="https://sim.afishagoroda.ru/events/koncert-hity-2000h-karaoke-s-orkestrom-2027" target="_blank" rel="noopener">@afisha_goroda</a></div></div><img class="card-thumb" src="/images/events/ded79da09e3b9d892169bd412338bfa1.jpg" alt="Хиты 2000-х. Караоке с оркестром" loading="lazy" onerror="this.remove()"></div></div>

@@ -15,6 +15,22 @@
       "evidence_url": "https://krim-gf.ru/",
       "checked_at": "2026-12-14",
       "scope": "priority_only"
+    },
+    {
+      "host": "anjimusic.ru",
+      "role": "artist",
+      "title": "Anjelina — официальный тур",
+      "evidence_url": "https://anjimusic.ru/concerts/",
+      "checked_at": "2026-12-14",
+      "scope": "priority_only"
+    },
+    {
+      "host": "xn--e1aaxdjgdz.xn--p1ai",
+      "role": "venue",
+      "title": "Новый Херсонес",
+      "evidence_url": "https://xn--e1aaxdjgdz.xn--p1ai/",
+      "checked_at": "2026-12-14",
+      "scope": "priority_only"
     }
   ]
 }

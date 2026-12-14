@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Donna Cello — концерты в Крыму, Севастополь · Местов.Нет</title>
-  <meta name="description" content="Расписание концертов Donna Cello в Крыму (Севастополь). 0 ближайших событий.">
+  <meta name="description" content="Расписание концертов Donna Cello в Крыму (Севастополь). 1 ближайших событий.">
   <link rel="canonical" href="https://mestov.net/artist/donna-cello">
   <meta property="og:title" content="Donna Cello — концерты в Крыму, Севастополь · Местов.Нет">
-  <meta property="og:description" content="Расписание концертов Donna Cello в Крыму (Севастополь). 0 ближайших событий.">
+  <meta property="og:description" content="Расписание концертов Donna Cello в Крыму (Севастополь). 1 ближайших событий.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -29,6 +29,26 @@
     {
       "@type": "MusicGroup",
       "name": "Donna Cello"
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "Donna Cello",
+      "startDate": "2027-01-03T16:00:00+03:00",
+      "performer": {
+        "@type": "MusicGroup",
+        "name": "Donna Cello"
+      },
+      "location": {
+        "@type": "MusicVenue",
+        "name": "Скельская пещера",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Севастополь",
+          "addressCountry": "RU"
+        }
+      },
+      "description": "«Струны волшебства» — новогодняя программа дуэта виолончелисток Donna Cello. Выступят Любовь Фатеева и Ирина Романова. Концерт пройдёт в Скельской пещере у села Родникового.",
+      "image": "/images/events/69668b82bdda2ae63034fa02eae0a7e9.jpg"
     }
   ]
 }
@@ -1060,7 +1080,7 @@ function priceText(p) {
   const amounts = new Set(Array.from(text.matchAll(/(?:^|[^0-9.,:])([0-9]{1,3}(?:[ \u00a0\u202f][0-9]{3})+|[0-9]+)\s*(?:₽|р(?:уб(?:лей|ля|ль)?)?(?![а-яё]))/gi),
     m => Number(m[1].replace(/\s/g, ''))));
   if (!amounts.size && /бесплат|^вход свободный$/i.test(text)) return 'Вход свободный';
-  if (amounts.size < 2 || amounts.has(0) || /бесплат|вход свободный|предоплат|доплат|депозит|скидк|сбор|залог|[$€]|[0-9]\s*[-–—+]\s*[0-9]/i.test(text)) return text;
+  if (amounts.size < 2 || amounts.has(0) || /бесплат|вход свободный|предоплат|доплат|депозит|скидк|сбор|залог|[$€]|[0-9]\s*(?:(?:₽|р(?:уб(?:лей|ля|ль)?)?(?![а-яё]))\.?\s*)?[-–—+]\s*([0-9]{1,3}(?:[ \u00a0\u202f][0-9]{3})+|[0-9]+)\s*(?:₽|р(?:уб(?:лей|ля|ль)?)?(?![а-яё]))/i.test(text)) return text;
   const min = String(Math.min(...amounts)).replace(/\B(?=(\d{3})+(?!\d))/g, '\u202f');
   return 'от ' + min + ' ₽';
 }

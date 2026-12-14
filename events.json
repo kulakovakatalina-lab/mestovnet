@@ -21752,5 +21752,403 @@
     "moderated_at": "2026-12-14",
     "review_reasons": [],
     "id": "2c20073c"
+  },
+  {
+    "date": "2026-12-26",
+    "time": "16:00",
+    "artist": "Матвей Блюмин",
+    "event_type": "концерт",
+    "genre": "классика",
+    "venue": "Скельская пещера",
+    "source_city": "Севастополь",
+    "price": "1 500 ₽ для взрослых, 900 ₽ для детей 6–14 лет",
+    "description": "«В гостях у скрипки» — новогодняя программа Матвея Блюмина. На скрипке прозвучат классические произведения и хиты XX века. Концерт пройдёт в Скельской пещере у села Родникового.",
+    "source_channel": "skely_cave",
+    "source_url": "https://t.me/skely_cave/1065",
+    "ticket_url": "https://sevastopol.kassa24.ru/event/matvej-blumin-v-skelskoj-pesere",
+    "image": "/images/events/3d963fae797d0568e82c63a90c4ec8a9.jpg",
+    "images": [
+      "/images/events/3d963fae797d0568e82c63a90c4ec8a9.jpg"
+    ],
+    "image_locked": true,
+    "additional_sources": [
+      "https://sevastopol.kassa24.ru/event/matvej-blumin-v-skelskoj-pesere",
+      "https://afisha.payberry.ru/skelskaia_peshera"
+    ],
+    "field_sources": {
+      "date": "https://t.me/skely_cave/1065",
+      "time": "https://t.me/skely_cave/1065",
+      "artist": "https://t.me/skely_cave/1065",
+      "venue": "https://t.me/skely_cave/1065",
+      "source_city": "https://t.me/skely_cave/1065",
+      "price": "https://t.me/skely_cave/1065",
+      "description": "https://t.me/skely_cave/1065",
+      "genre": "https://t.me/skely_cave/1065",
+      "image": "https://kassa24.ru/upload/event/original/0/b/0bae9c903a21a959b1f6a2419e8b2726.jpg"
+    },
+    "editorial_fields": [
+      "date",
+      "time",
+      "artist",
+      "venue",
+      "source_city",
+      "price",
+      "description",
+      "genre"
+    ],
+    "needs_review": false,
+    "moderation_status": "approved",
+    "moderated_at": "2026-12-14",
+    "review_reasons": [],
+    "source_fetched_at": "2026-12-14T17:04:12.174883+00:00",
+    "id": "b5da06d6"
+  },
+  {
+    "date": "2027-01-02",
+    "time": "16:00",
+    "artist": "Игорь Семдянкин",
+    "event_type": "концерт",
+    "genre": "рок",
+    "venue": "Скельская пещера",
+    "source_city": "Севастополь",
+    "price": "1 500 ₽ для взрослых, 900 ₽ для детей 6–14 лет",
+    "description": "Игорь Семдянкин исполнит под гитару рок- и поп-хиты. В программе «С Новым годом, крошка!» — песни «Жуков», «Мумий Тролля» и «Агаты Кристи». Концерт пройдёт в Скельской пещере у села Родникового.",
+    "source_channel": "skely_cave",
+    "source_url": "https://t.me/skely_cave/1065",
+    "ticket_url": "https://sevastopol.kassa24.ru/event/rok-i-pop-drajv-v-skelskoj-pesere",
+    "image": "/images/events/42be8f002d69e6cc9f9f848b5c99b4b8.jpg",
+    "images": [
+      "/images/events/42be8f002d69e6cc9f9f848b5c99b4b8.jpg"
+    ],
+    "image_locked": true,
+    "additional_sources": [
+      "https://sevastopol.kassa24.ru/event/rok-i-pop-drajv-v-skelskoj-pesere",
+      "https://afisha.payberry.ru/skelskaia_peshera"
+    ],
+    "field_sources": {
+      "date": "https://t.me/skely_cave/1065",
+      "time": "https://t.me/skely_cave/1065",
+      "artist": "https://t.me/skely_cave/1065",
+      "venue": "https://t.me/skely_cave/1065",
+      "source_city": "https://t.me/skely_cave/1065",
+      "price": "https://t.me/skely_cave/1065",
+      "description": "https://t.me/skely_cave/1065",
+      "genre": "https://t.me/skely_cave/1065",
+      "image": "https://kassa24.ru/upload/event/original/8/9/8952fab24c7a09ed34367d684ee1bc34.jpg"
+    },
+    "editorial_fields": [
+      "date",
+      "time",
+      "artist",
+      "venue",
+      "source_city",
+      "price",
+      "description",
+      "genre"
+    ],
+    "needs_review": false,
+    "moderation_status": "approved",
+    "moderated_at": "2026-12-14",
+    "review_reasons": [],
+    "source_fetched_at": "2026-12-14T17:04:12.177619+00:00",
+    "id": "1a9c9b13"
+  },
+  {
+    "date": "2027-01-03",
+    "time": "16:00",
+    "artist": "Donna Cello",
+    "event_type": "концерт",
+    "genre": "классика",
+    "venue": "Скельская пещера",
+    "source_city": "Севастополь",
+    "price": "1 500 ₽ для взрослых, 900 ₽ для детей 6–14 лет",
+    "description": "«Струны волшебства» — новогодняя программа дуэта виолончелисток Donna Cello. Выступят Любовь Фатеева и Ирина Романова. Концерт пройдёт в Скельской пещере у села Родникового.",
+    "source_channel": "skely_cave",
+    "source_url": "https://t.me/skely_cave/1065",
+    "ticket_url": "https://sevastopol.kassa24.ru/event/novogodnie-violonceli-v-skelskoj-pesere-0",
+    "image": "/images/events/69668b82bdda2ae63034fa02eae0a7e9.jpg",
+    "images": [
+      "/images/events/69668b82bdda2ae63034fa02eae0a7e9.jpg"
+    ],
+    "image_locked": true,
+    "additional_sources": [
+      "https://sevastopol.kassa24.ru/event/novogodnie-violonceli-v-skelskoj-pesere-0",
+      "https://afisha.payberry.ru/skelskaia_peshera"
+    ],
+    "field_sources": {
+      "date": "https://t.me/skely_cave/1065",
+      "time": "https://t.me/skely_cave/1065",
+      "artist": "https://t.me/skely_cave/1065",
+      "venue": "https://t.me/skely_cave/1065",
+      "source_city": "https://t.me/skely_cave/1065",
+      "price": "https://t.me/skely_cave/1065",
+      "description": "https://t.me/skely_cave/1065",
+      "genre": "https://t.me/skely_cave/1065",
+      "image": "https://kassa24.ru/upload/event/original/e/e/eea3f3a066d14627867cc55782276a34.jpg"
+    },
+    "editorial_fields": [
+      "date",
+      "time",
+      "artist",
+      "venue",
+      "source_city",
+      "price",
+      "description",
+      "genre"
+    ],
+    "needs_review": false,
+    "moderation_status": "approved",
+    "moderated_at": "2026-12-14",
+    "review_reasons": [],
+    "source_fetched_at": "2026-12-14T17:04:12.179735+00:00",
+    "id": "37fc10b2"
+  },
+  {
+    "date": "2027-01-04",
+    "time": "16:00",
+    "artist": "Елена Голофеева, Максим Перов",
+    "event_type": "концерт",
+    "genre": "поп",
+    "venue": "Скельская пещера",
+    "source_city": "Севастополь",
+    "price": "1 500 ₽ для взрослых, 900 ₽ для детей 6–14 лет",
+    "description": "«Новогоднее настроение. Это будет красивый год» — программа для голоса и фортепиано. Поёт Елена Голофеева, аккомпанирует Максим Перов. Концерт пройдёт в Скельской пещере у села Родникового.",
+    "source_channel": "skely_cave",
+    "source_url": "https://t.me/skely_cave/1065",
+    "ticket_url": "https://sevastopol.kassa24.ru/event/skelskaa-pesera-novogodnee-nastroenie-0",
+    "image": "/images/events/ffdb9b25dbfb58d3774990eb74643e76.jpg",
+    "images": [
+      "/images/events/ffdb9b25dbfb58d3774990eb74643e76.jpg"
+    ],
+    "image_locked": true,
+    "additional_sources": [
+      "https://sevastopol.kassa24.ru/event/skelskaa-pesera-novogodnee-nastroenie-0",
+      "https://afisha.payberry.ru/skelskaia_peshera"
+    ],
+    "field_sources": {
+      "date": "https://t.me/skely_cave/1065",
+      "time": "https://t.me/skely_cave/1065",
+      "artist": "https://t.me/skely_cave/1065",
+      "venue": "https://t.me/skely_cave/1065",
+      "source_city": "https://t.me/skely_cave/1065",
+      "price": "https://t.me/skely_cave/1065",
+      "description": "https://t.me/skely_cave/1065",
+      "genre": "https://t.me/skely_cave/1065",
+      "image": "https://kassa24.ru/upload/event/original/1/2/12687cda6c268bd317cbd10bb71cfcc5.jpg"
+    },
+    "editorial_fields": [
+      "date",
+      "time",
+      "artist",
+      "venue",
+      "source_city",
+      "price",
+      "description",
+      "genre"
+    ],
+    "needs_review": false,
+    "moderation_status": "approved",
+    "moderated_at": "2026-12-14",
+    "review_reasons": [],
+    "source_fetched_at": "2026-12-14T17:04:12.182080+00:00",
+    "id": "7df0290f"
+  },
+  {
+    "date": "2027-01-05",
+    "time": "16:00",
+    "artist": "Светлана Рубина",
+    "event_type": "концерт",
+    "genre": "классика",
+    "venue": "Скельская пещера",
+    "source_city": "Севастополь",
+    "price": "1 500 ₽ для взрослых, 900 ₽ для детей 6–14 лет",
+    "description": "В программе «Скрипка новогодних желаний» Светлана Рубина сыграет фрагменты из «Щелкунчика» и мелодии из новогодних фильмов и мультфильмов. Концерт пройдёт в Скельской пещере у села Родникового.",
+    "source_channel": "skely_cave",
+    "source_url": "https://t.me/skely_cave/1065",
+    "ticket_url": "https://sevastopol.kassa24.ru/event/skelskaa-pesera-skripka-novogodnih-zelanij",
+    "image": "/images/events/3c2b450b42135e517c15a0a36ff2252a.jpg",
+    "images": [
+      "/images/events/3c2b450b42135e517c15a0a36ff2252a.jpg"
+    ],
+    "image_locked": true,
+    "additional_sources": [
+      "https://sevastopol.kassa24.ru/event/skelskaa-pesera-skripka-novogodnih-zelanij",
+      "https://afisha.payberry.ru/skelskaia_peshera"
+    ],
+    "field_sources": {
+      "date": "https://t.me/skely_cave/1065",
+      "time": "https://t.me/skely_cave/1065",
+      "artist": "https://t.me/skely_cave/1065",
+      "venue": "https://t.me/skely_cave/1065",
+      "source_city": "https://t.me/skely_cave/1065",
+      "price": "https://t.me/skely_cave/1065",
+      "description": "https://t.me/skely_cave/1065",
+      "genre": "https://t.me/skely_cave/1065",
+      "image": "https://kassa24.ru/upload/event/original/9/5/95a22f5708f858a63179c7191879f818.jpg"
+    },
+    "editorial_fields": [
+      "date",
+      "time",
+      "artist",
+      "venue",
+      "source_city",
+      "price",
+      "description",
+      "genre"
+    ],
+    "needs_review": false,
+    "moderation_status": "approved",
+    "moderated_at": "2026-12-14",
+    "review_reasons": [],
+    "source_fetched_at": "2026-12-14T17:04:12.184202+00:00",
+    "id": "5ac33dc5"
+  },
+  {
+    "date": "2027-01-05",
+    "time": "17:00",
+    "artist": "Джедже, Anjelina, Мали",
+    "event_type": "концерт",
+    "genre": "поп",
+    "venue": "Дворец культуры профсоюзов",
+    "source_city": "Симферополь",
+    "price": "от 2 700 ₽ на Qtickets, 2 000–4 200 ₽ на Касса24",
+    "description": "Anjelina, Мали и Джедже выступят с новогодней программой для детей и родителей во Дворце культуры профсоюзов на улице Киевской, 115. Возрастная отметка — 6+.",
+    "source_channel": "anjimusic",
+    "source_url": "https://anjimusic.ru/concerts/",
+    "ticket_url": "https://simferopol.qtickets.events/259889-kontsert-anjelina-mali-i-dzhedzhe",
+    "image": "/images/events/f11ae23a9e92b80fd538bc3d1dd29b83.webp",
+    "images": [
+      "/images/events/f11ae23a9e92b80fd538bc3d1dd29b83.webp"
+    ],
+    "image_locked": true,
+    "additional_sources": [
+      "https://simferopol.kassa24.ru/event/koncert-anjelina-mali-i-dzedze-6"
+    ],
+    "field_sources": {
+      "date": "https://anjimusic.ru/concerts/",
+      "time": "https://anjimusic.ru/concerts/",
+      "artist": "https://anjimusic.ru/concerts/",
+      "venue": "https://anjimusic.ru/concerts/",
+      "source_city": "https://anjimusic.ru/concerts/",
+      "price": "https://anjimusic.ru/concerts/",
+      "description": "https://anjimusic.ru/concerts/",
+      "genre": "https://anjimusic.ru/concerts/",
+      "image": "https://cdn.qtickets.tech/thumbs/637187_890_0_0_0_restricted_90_cd2a7cfb.webp"
+    },
+    "editorial_fields": [
+      "date",
+      "time",
+      "artist",
+      "venue",
+      "source_city",
+      "price",
+      "description",
+      "genre"
+    ],
+    "needs_review": false,
+    "moderation_status": "approved",
+    "moderated_at": "2026-12-14",
+    "review_reasons": [],
+    "source_fetched_at": "2026-12-14T17:04:12.191435+00:00",
+    "id": "d7dc448b"
+  },
+  {
+    "date": "2027-01-06",
+    "time": "16:00",
+    "artist": "Иван Сыч, Елена Голофеева",
+    "event_type": "концерт",
+    "genre": "поп",
+    "venue": "Скельская пещера",
+    "source_city": "Севастополь",
+    "price": "1 500 ₽ для взрослых, 900 ₽ для детей 6–14 лет",
+    "description": "В программе «Сочельник в пещере» прозвучат рождественские песни, в том числе Jingle Bell Rock. Выступят Иван Сыч (саксофон) и Елена Голофеева (вокал). Концерт пройдёт в Скельской пещере у села Родникового.",
+    "source_channel": "skely_cave",
+    "source_url": "https://t.me/skely_cave/1065",
+    "ticket_url": "https://sevastopol.kassa24.ru/event/socelnik-v-skelskoj-pesere-0",
+    "image": "/images/events/70d9e20c481c61d6d66b6986118563e5.jpg",
+    "images": [
+      "/images/events/70d9e20c481c61d6d66b6986118563e5.jpg"
+    ],
+    "image_locked": true,
+    "additional_sources": [
+      "https://sevastopol.kassa24.ru/event/socelnik-v-skelskoj-pesere-0",
+      "https://afisha.payberry.ru/skelskaia_peshera"
+    ],
+    "field_sources": {
+      "date": "https://t.me/skely_cave/1065",
+      "time": "https://t.me/skely_cave/1065",
+      "artist": "https://t.me/skely_cave/1065",
+      "venue": "https://t.me/skely_cave/1065",
+      "source_city": "https://t.me/skely_cave/1065",
+      "price": "https://t.me/skely_cave/1065",
+      "description": "https://t.me/skely_cave/1065",
+      "genre": "https://t.me/skely_cave/1065",
+      "image": "https://kassa24.ru/upload/event/original/d/2/d25b29df098539cfa662a5adec97291a.jpg"
+    },
+    "editorial_fields": [
+      "date",
+      "time",
+      "artist",
+      "venue",
+      "source_city",
+      "price",
+      "description",
+      "genre"
+    ],
+    "needs_review": false,
+    "moderation_status": "approved",
+    "moderated_at": "2026-12-14",
+    "review_reasons": [],
+    "source_fetched_at": "2026-12-14T17:04:12.193687+00:00",
+    "id": "66eb782c"
+  },
+  {
+    "date": "2027-01-08",
+    "time": "19:00",
+    "artist": "Крымский камерный оркестр «Новая гармония»",
+    "event_type": "концерт",
+    "genre": "классика",
+    "venue": "Новый Херсонес, Музей Христианства",
+    "source_city": "Севастополь",
+    "price": "1 000–1 200 ₽",
+    "description": "«Шедевры классической музыки» — концерт в зале Музея Христианства в Новом Херсонесе. Оркестр под управлением Дениса Карлова исполнит произведения Баха, Генделя и Перселла. 6+.",
+    "source_channel": "new_chersones",
+    "source_url": "https://xn--e1aaxdjgdz.xn--p1ai/#rec6257951301",
+    "ticket_url": "https://sevastopol.kassa24.ru/event/kamernyj-orkestr-novaa-garmonia",
+    "image": "/images/events/016b4dc88b229b13167d4823d32f94ff.jpg",
+    "images": [
+      "/images/events/016b4dc88b229b13167d4823d32f94ff.jpg"
+    ],
+    "image_locked": true,
+    "additional_sources": [
+      "https://sevastopol.kassa24.ru/event/kamernyj-orkestr-novaa-garmonia"
+    ],
+    "field_sources": {
+      "date": "https://xn--e1aaxdjgdz.xn--p1ai/#rec6257951301",
+      "time": "https://xn--e1aaxdjgdz.xn--p1ai/#rec6257951301",
+      "artist": "https://xn--e1aaxdjgdz.xn--p1ai/#rec6257951301",
+      "venue": "https://xn--e1aaxdjgdz.xn--p1ai/#rec6257951301",
+      "source_city": "https://xn--e1aaxdjgdz.xn--p1ai/#rec6257951301",
+      "price": "https://xn--e1aaxdjgdz.xn--p1ai/#rec6257951301",
+      "description": "https://xn--e1aaxdjgdz.xn--p1ai/#rec6257951301",
+      "genre": "https://xn--e1aaxdjgdz.xn--p1ai/#rec6257951301",
+      "image": "https://kassa24.ru/upload/event/original/6/7/67f7b313687c2c34b3f091fb82872963.jpg"
+    },
+    "editorial_fields": [
+      "date",
+      "time",
+      "artist",
+      "venue",
+      "source_city",
+      "price",
+      "description",
+      "genre"
+    ],
+    "needs_review": false,
+    "moderation_status": "approved",
+    "moderated_at": "2026-12-14",
+    "review_reasons": [],
+    "source_fetched_at": "2026-12-14T17:04:12.195503+00:00",
+    "id": "efcea51c"
   }
 ]

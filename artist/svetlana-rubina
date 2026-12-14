@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Светлана Рубина — концерты в Крыму, Севастополь, Крым · Местов.Нет</title>
-  <meta name="description" content="Расписание концертов Светлана Рубина в Крыму (Севастополь, Крым). 0 ближайших событий.">
+  <meta name="description" content="Расписание концертов Светлана Рубина в Крыму (Севастополь, Крым). 1 ближайших событий.">
   <link rel="canonical" href="https://mestov.net/artist/svetlana-rubina">
   <meta property="og:title" content="Светлана Рубина — концерты в Крыму, Севастополь, Крым · Местов.Нет">
-  <meta property="og:description" content="Расписание концертов Светлана Рубина в Крыму (Севастополь, Крым). 0 ближайших событий.">
+  <meta property="og:description" content="Расписание концертов Светлана Рубина в Крыму (Севастополь, Крым). 1 ближайших событий.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -29,6 +29,26 @@
     {
       "@type": "MusicGroup",
       "name": "Светлана Рубина"
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "Светлана Рубина",
+      "startDate": "2027-01-05T16:00:00+03:00",
+      "performer": {
+        "@type": "MusicGroup",
+        "name": "Светлана Рубина"
+      },
+      "location": {
+        "@type": "MusicVenue",
+        "name": "Скельская пещера",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Севастополь",
+          "addressCountry": "RU"
+        }
+      },
+      "description": "В программе «Скрипка новогодних желаний» Светлана Рубина сыграет фрагменты из «Щелкунчика» и мелодии из новогодних фильмов и мультфильмов. Концерт пройдёт в Скельской пещере у села Родникового.",
+      "image": "/images/events/3c2b450b42135e517c15a0a36ff2252a.jpg"
     }
   ]
 }
@@ -999,7 +1019,7 @@ footer {
       · Артист
     </div>
     <h1 class="genre-hero-title">Светлана Рубина</h1>
-
+<p class="venue-description">Светлана Рубина — скрипачка. В программе «Скрипка новогодних желаний» исполняет фрагменты из «Щелкунчика» и мелодии из новогодних фильмов и мультфильмов. Выступает с камерными программами в Скельской пещере.</p>
 <div class="venue-address-block"><span class="venue-hero-address">Играет: Севастополь, Крым</span></div>
   </div>
 <div class="genre-hero-meta" id="upcoming-count"></div>
@@ -1060,7 +1080,7 @@ function priceText(p) {
   const amounts = new Set(Array.from(text.matchAll(/(?:^|[^0-9.,:])([0-9]{1,3}(?:[ \u00a0\u202f][0-9]{3})+|[0-9]+)\s*(?:₽|р(?:уб(?:лей|ля|ль)?)?(?![а-яё]))/gi),
     m => Number(m[1].replace(/\s/g, ''))));
   if (!amounts.size && /бесплат|^вход свободный$/i.test(text)) return 'Вход свободный';
-  if (amounts.size < 2 || amounts.has(0) || /бесплат|вход свободный|предоплат|доплат|депозит|скидк|сбор|залог|[$€]|[0-9]\s*[-–—+]\s*[0-9]/i.test(text)) return text;
+  if (amounts.size < 2 || amounts.has(0) || /бесплат|вход свободный|предоплат|доплат|депозит|скидк|сбор|залог|[$€]|[0-9]\s*(?:(?:₽|р(?:уб(?:лей|ля|ль)?)?(?![а-яё]))\.?\s*)?[-–—+]\s*([0-9]{1,3}(?:[ \u00a0\u202f][0-9]{3})+|[0-9]+)\s*(?:₽|р(?:уб(?:лей|ля|ль)?)?(?![а-яё]))/i.test(text)) return text;
   const min = String(Math.min(...amounts)).replace(/\B(?=(\d{3})+(?!\d))/g, '\u202f');
   return 'от ' + min + ' ₽';
 }

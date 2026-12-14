@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Матвей Блюмин — концерты в Крыму, Севастополь, Научный, Крым · Местов.Нет</title>
-  <meta name="description" content="Расписание концертов Матвей Блюмин в Крыму (Севастополь, Научный, Крым). 2 ближайших событий.">
+  <meta name="description" content="Расписание концертов Матвей Блюмин в Крыму (Севастополь, Научный, Крым). 3 ближайших событий.">
   <link rel="canonical" href="https://mestov.net/artist/matvey-blyumin">
   <meta property="og:title" content="Матвей Блюмин — концерты в Крыму, Севастополь, Научный, Крым · Местов.Нет">
-  <meta property="og:description" content="Расписание концертов Матвей Блюмин в Крыму (Севастополь, Научный, Крым). 2 ближайших событий.">
+  <meta property="og:description" content="Расписание концертов Матвей Блюмин в Крыму (Севастополь, Научный, Крым). 3 ближайших событий.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -49,6 +49,26 @@
       },
       "description": "На концерте «Музыкальное конфетти» Анна Сидоренко исполнит рождественские и новогодние песни. Скрипач Матвей Блюмин сыграет «Зиму» Вивальди и другие классические произведения. 6+.",
       "image": "/images/events/770201af359d8b9a5043d864f9ba2f58.png"
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "Матвей Блюмин",
+      "startDate": "2026-12-26T16:00:00+03:00",
+      "performer": {
+        "@type": "MusicGroup",
+        "name": "Матвей Блюмин"
+      },
+      "location": {
+        "@type": "MusicVenue",
+        "name": "Скельская пещера",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Севастополь",
+          "addressCountry": "RU"
+        }
+      },
+      "description": "«В гостях у скрипки» — новогодняя программа Матвея Блюмина. На скрипке прозвучат классические произведения и хиты XX века. Концерт пройдёт в Скельской пещере у села Родникового.",
+      "image": "/images/events/3d963fae797d0568e82c63a90c4ec8a9.jpg"
     },
     {
       "@type": "MusicEvent",
@@ -1100,7 +1120,7 @@ function priceText(p) {
   const amounts = new Set(Array.from(text.matchAll(/(?:^|[^0-9.,:])([0-9]{1,3}(?:[ \u00a0\u202f][0-9]{3})+|[0-9]+)\s*(?:₽|р(?:уб(?:лей|ля|ль)?)?(?![а-яё]))/gi),
     m => Number(m[1].replace(/\s/g, ''))));
   if (!amounts.size && /бесплат|^вход свободный$/i.test(text)) return 'Вход свободный';
-  if (amounts.size < 2 || amounts.has(0) || /бесплат|вход свободный|предоплат|доплат|депозит|скидк|сбор|залог|[$€]|[0-9]\s*[-–—+]\s*[0-9]/i.test(text)) return text;
+  if (amounts.size < 2 || amounts.has(0) || /бесплат|вход свободный|предоплат|доплат|депозит|скидк|сбор|залог|[$€]|[0-9]\s*(?:(?:₽|р(?:уб(?:лей|ля|ль)?)?(?![а-яё]))\.?\s*)?[-–—+]\s*([0-9]{1,3}(?:[ \u00a0\u202f][0-9]{3})+|[0-9]+)\s*(?:₽|р(?:уб(?:лей|ля|ль)?)?(?![а-яё]))/i.test(text)) return text;
   const min = String(Math.min(...amounts)).replace(/\B(?=(\d{3})+(?!\d))/g, '\u202f');
   return 'от ' + min + ' ₽';
 }

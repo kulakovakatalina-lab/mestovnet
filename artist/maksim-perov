@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Максим Перов — концерты в Крыму, Севастополь, Ялта, Крым · Местов.Нет</title>
-  <meta name="description" content="Расписание концертов Максим Перов в Крыму (Севастополь, Ялта, Крым). 1 ближайших событий.">
+  <meta name="description" content="Расписание концертов Максим Перов в Крыму (Севастополь, Ялта, Крым). 2 ближайших событий.">
   <link rel="canonical" href="https://mestov.net/artist/maksim-perov">
   <meta property="og:title" content="Максим Перов — концерты в Крыму, Севастополь, Ялта, Крым · Местов.Нет">
-  <meta property="og:description" content="Расписание концертов Максим Перов в Крыму (Севастополь, Ялта, Крым). 1 ближайших событий.">
+  <meta property="og:description" content="Расписание концертов Максим Перов в Крыму (Севастополь, Ялта, Крым). 2 ближайших событий.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -49,6 +49,26 @@
       },
       "description": "Ольга Панкратова и Максим Перов представят авторские песни, инструментальную музыку и новогодние хиты. Вечер дополняет праздничный гастросет арт-кафе «Снежинка».",
       "image": "/images/events/72fea16cc2919bd1c9109c273b993c24.jpg"
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "Максим Перов",
+      "startDate": "2027-01-04T16:00:00+03:00",
+      "performer": {
+        "@type": "MusicGroup",
+        "name": "Максим Перов"
+      },
+      "location": {
+        "@type": "MusicVenue",
+        "name": "Скельская пещера",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Севастополь",
+          "addressCountry": "RU"
+        }
+      },
+      "description": "«Новогоднее настроение. Это будет красивый год» — программа для голоса и фортепиано. Поёт Елена Голофеева, аккомпанирует Максим Перов. Концерт пройдёт в Скельской пещере у села Родникового.",
+      "image": "/images/events/ffdb9b25dbfb58d3774990eb74643e76.jpg"
     }
   ]
 }
@@ -1080,7 +1100,7 @@ function priceText(p) {
   const amounts = new Set(Array.from(text.matchAll(/(?:^|[^0-9.,:])([0-9]{1,3}(?:[ \u00a0\u202f][0-9]{3})+|[0-9]+)\s*(?:₽|р(?:уб(?:лей|ля|ль)?)?(?![а-яё]))/gi),
     m => Number(m[1].replace(/\s/g, ''))));
   if (!amounts.size && /бесплат|^вход свободный$/i.test(text)) return 'Вход свободный';
-  if (amounts.size < 2 || amounts.has(0) || /бесплат|вход свободный|предоплат|доплат|депозит|скидк|сбор|залог|[$€]|[0-9]\s*[-–—+]\s*[0-9]/i.test(text)) return text;
+  if (amounts.size < 2 || amounts.has(0) || /бесплат|вход свободный|предоплат|доплат|депозит|скидк|сбор|залог|[$€]|[0-9]\s*(?:(?:₽|р(?:уб(?:лей|ля|ль)?)?(?![а-яё]))\.?\s*)?[-–—+]\s*([0-9]{1,3}(?:[ \u00a0\u202f][0-9]{3})+|[0-9]+)\s*(?:₽|р(?:уб(?:лей|ля|ль)?)?(?![а-яё]))/i.test(text)) return text;
   const min = String(Math.min(...amounts)).replace(/\B(?=(\d{3})+(?!\d))/g, '\u202f');
   return 'от ' + min + ' ₽';
 }

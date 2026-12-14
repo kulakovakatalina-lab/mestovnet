@@ -16,7 +16,7 @@
 <!-- /Yandex.Metrika counter -->
 
 <meta charset="utf-8">
-<meta name="description" content="Афиша концертов и живой музыки в Симферополе: ближайшие 18 событий в клубах, барах и на площадках. Обновляется ежедневно.">
+<meta name="description" content="Афиша концертов и живой музыки в Симферополе: ближайшие 19 событий в клубах, барах и на площадках. Обновляется ежедневно.">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Живая музыка и концерты в Симферополе — Местов.Нет</title>
 <link rel="icon" type="image/png" href="/images/fav.png">
@@ -794,7 +794,7 @@ footer {
 </style>
   <link rel="canonical" href="https://mestov.net/cities/simferopol.html">
 <meta property="og:title" content="Живая музыка и концерты в Симферополе — Местов.Нет">
-  <meta property="og:description" content="Афиша концертов и живой музыки в Симферополе: ближайшие 18 событий в клубах, барах и на площадках. Обновляется ежедневно.">
+  <meta property="og:description" content="Афиша концертов и живой музыки в Симферополе: ближайшие 19 событий в клубах, барах и на площадках. Обновляется ежедневно.">
   <meta property="og:type" content="website">
   
   <script type="application/ld+json">
@@ -1250,6 +1250,32 @@ footer {
         "priceCurrency": "RUB",
         "availability": "https://schema.org/InStock"
       }
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "Джедже, Anjelina, Мали",
+      "startDate": "2027-01-05T17:00:00+03:00",
+      "location": {
+        "@type": "MusicVenue",
+        "name": "Дворец культуры профсоюзов",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Симферополь",
+          "addressCountry": "RU"
+        }
+      },
+      "description": "Anjelina, Мали и Джедже выступят с новогодней программой для детей и родителей во Дворце культуры профсоюзов на улице Киевской, 115. Возрастная отметка — 6+.",
+      "performer": {
+        "@type": "MusicGroup",
+        "name": "Джедже, Anjelina, Мали"
+      },
+      "image": "/images/events/f11ae23a9e92b80fd538bc3d1dd29b83.webp",
+      "offers": {
+        "@type": "Offer",
+        "name": "от 2 700 ₽ на Qtickets, 2 000–4 200 ₽ на Касса24",
+        "priceCurrency": "RUB",
+        "availability": "https://schema.org/InStock"
+      }
     }
   ]
 }
@@ -1445,7 +1471,7 @@ function priceText(p) {
   const amounts = new Set(Array.from(text.matchAll(/(?:^|[^0-9.,:])([0-9]{1,3}(?:[ \u00a0\u202f][0-9]{3})+|[0-9]+)\s*(?:₽|р(?:уб(?:лей|ля|ль)?)?(?![а-яё]))/gi),
     m => Number(m[1].replace(/\s/g, ''))));
   if (!amounts.size && /бесплат|^вход свободный$/i.test(text)) return 'Вход свободный';
-  if (amounts.size < 2 || amounts.has(0) || /бесплат|вход свободный|предоплат|доплат|депозит|скидк|сбор|залог|[$€]|[0-9]\s*[-–—+]\s*[0-9]/i.test(text)) return text;
+  if (amounts.size < 2 || amounts.has(0) || /бесплат|вход свободный|предоплат|доплат|депозит|скидк|сбор|залог|[$€]|[0-9]\s*(?:(?:₽|р(?:уб(?:лей|ля|ль)?)?(?![а-яё]))\.?\s*)?[-–—+]\s*([0-9]{1,3}(?:[ \u00a0\u202f][0-9]{3})+|[0-9]+)\s*(?:₽|р(?:уб(?:лей|ля|ль)?)?(?![а-яё]))/i.test(text)) return text;
   const min = String(Math.min(...amounts)).replace(/\B(?=(\d{3})+(?!\d))/g, '\u202f');
   return 'от ' + min + ' ₽';
 }
@@ -1686,6 +1712,7 @@ load();
 <div class="card" onclick="window.open('https://vk.com/wall-237501275_275','_blank')"><div class="card-inner"><div class="card-time">21:00</div><div class="card-body"><div class="card-artist">Группа «Домино»</div><div class="card-venue">Рок-н-рольщики (Симферополь)<span class="city">· Симферополь</span></div><div class="card-description">Новогодняя музыка и хиты русского поп-рока.</div><div class="card-footer"><span class="tag type">концерт</span><span class="tag genre">поп-рок</span></div><div class="card-source"><a class="src-link" href="https://vk.com/wall-237501275_275" target="_blank" rel="noopener">@rocknroll_82</a></div></div><img class="card-thumb" src="/images/events/b853a18ad51b13496257c1ada7750b43.jpg" alt="Группа «Домино»" loading="lazy" onerror="this.remove()"></div></div>
 </div>
 <div class="date-group"><h2>5 января, вт</h2>
+<div class="card" onclick="window.open('https://anjimusic.ru/concerts/','_blank')"><div class="card-inner"><div class="card-time">17:00</div><div class="card-body"><div class="card-artist">Джедже, Anjelina, Мали</div><div class="card-venue">Дворец культуры профсоюзов<span class="city">· Симферополь</span></div><div class="card-description">Anjelina, Мали и Джедже выступят с новогодней программой для детей и родителей во Дворце культуры профсоюзов на улице Киевской, 115. Возрастная отметка — 6+.</div><div class="card-footer"><span class="tag type">концерт</span><span class="tag genre">поп</span><span class="tag price">от 2 700 ₽ на Qtickets, 2 000–4 200 ₽ на Касса24</span></div><div class="card-source"><a class="src-link" href="https://anjimusic.ru/concerts/" target="_blank" rel="noopener">@anjimusic</a></div></div><img class="card-thumb" src="/images/events/f11ae23a9e92b80fd538bc3d1dd29b83.webp" alt="Джедже, Anjelina, Мали" loading="lazy" onerror="this.remove()"></div></div>
 <div class="card" onclick="window.open('https://sim.afishagoroda.ru/events/koncert-cherez-muzyku-k-svetu-2026','_blank')"><div class="card-inner"><div class="card-time">18:00</div><div class="card-body"><div class="card-artist">Крымский камерный оркестр «Новая гармония»</div><div class="card-venue">Ресторан «Чистые пруды»<span class="city">· Симферополь</span></div><div class="card-description">«Через музыку к свету» — концерт камерного оркестра «Новая гармония» под управлением Дениса Карлова. В программе вечера в «Чистых прудах» на Киевской, 80 — рождественская классика. 0+.</div><div class="card-footer"><span class="tag type">концерт</span><span class="tag genre">классика</span><span class="tag price">900–2 000 ₽</span></div><div class="card-source"><a class="src-link" href="https://sim.afishagoroda.ru/events/koncert-cherez-muzyku-k-svetu-2026" target="_blank" rel="noopener">@afisha_goroda</a></div></div><img class="card-thumb" src="/images/events/1af505103ed570f26651b0d3ca5a1b84.jpg" alt="Крымский камерный оркестр «Новая гармония»" loading="lazy" onerror="this.remove()"></div></div>
 </div>
 <div class="date-group"><h2>6 января, ср</h2>
