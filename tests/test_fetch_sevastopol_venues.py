@@ -18,9 +18,10 @@ def listing(*pages, nxt=None):
         text += f'<a href="{nxt}">Вперед</a>'
     return text
 
-def mkc_card(body, title="Праздничный концерт", tickets=()):
+def mkc_card(body, title="Праздничный концерт", tickets=(), published="13 декабря 2026"):
     links = ''.join(f'<a href="{x}">Купить</a>' for x in tickets)
-    return ('<div class="blog-detail"><h2 class="wt-post-title">' + title +
+    stamp = f'<li class="post-date">{published}</li>' if published else ''
+    return ('<div class="blog-detail">' + stamp + '<h2 class="wt-post-title">' + title +
             '</h2><div class="wt-post-text">' + body + '</div>' + links +
             '<div class="wt-post-media"><img src="/upload/poster.jpg"></div></div>')
 
@@ -83,3 +84,59 @@ def test_failed_fetch_not_reported_as_success(capsys):
     process_sevastopol_venues([], [], stats, lambda _: None, fetch_html=failed, today=TODAY)
     assert not stats
     assert capsys.readouterr().out.count("Ошибка: timeout") == 2
+
+
+def _dated_listing(link, stamp, nxt):
+    return ('<div class="wt-post-info">' + listing(link, nxt=nxt)
+            + f'<li class="post-date"><span>{stamp}</span></li></div>')
+
+
+def test_mkc_reads_page_five_including_cutoff_and_stops_before_old_archive():
+    urls = [MKC] + [MKC + f"?PAGEN_1={i}" for i in range(2, 8)]
+    pages = {FIRST: mkc_card("2 декабря в 18:30 концерт."),
+             NEW_YEAR: mkc_card("25 декабря в 18:30 концерт.")}
+    for i in range(4):
+        pages[urls[i]] = _dated_listing(FIRST, "1 декабря 2026", urls[i + 1])
+    pages[urls[4]] = _dated_listing(NEW_YEAR, "29 октября 2026", urls[5])
+    # Страница 6 и все более ранние публикации вне окна. Карточку
+    # без года из прошлого декабря нельзя принять за предстоящий концерт.
+    pages[urls[5]] = _dated_listing(ALIAS, "4 декабря 2025", urls[6])
+    rows = fetch_venue_events("mkc_sev", today=TODAY, fetch_html=pages.__getitem__, warn=pytest.fail)
+    assert [(e["date"], e["source_url"]) for e, _ in rows] == [("2026-12-25", NEW_YEAR)]
+
+
+def test_mkc_mixed_or_unknown_dates_keep_pagination_and_warn_at_safety_limit():
+    pages = {
+        MKC: _dated_listing(FIRST, "28 октября 2026", NEXT) + listing(ALIAS),
+        NEXT: _dated_listing(NEW_YEAR, "нет даты", MKC + "?PAGEN_1=3"),
+        FIRST: mkc_card("2 декабря в 18:30 концерт."),
+        ALIAS: mkc_card("2 декабря в 18:30 концерт."),
+        NEW_YEAR: mkc_card("25 декабря в 18:30 концерт."),
+    }
+    warnings = []
+    rows = fetch_venue_events("mkc_sev", today=TODAY, fetch_html=pages.__getitem__,
+                              warn=warnings.append, max_pages=2)
+    assert [e["source_url"] for e, _ in rows] == [NEW_YEAR]
+    assert len(warnings) == 1 and "есть продолжение" in warnings[0]
+
+
+def test_mkc_yearless_dates_follow_detail_publication_across_new_year():
+    html = mkc_card("25 декабря в 18:30 концерт, 3 января в 19:00 концерт.")
+    html = html.replace('<div class="blog-detail">',
+                        '<div class="blog-detail"><li class="post-date"><strong>4 декабря 2025</strong></li>')
+    rows = parse_mkc_detail(html, FIRST, TODAY, warn=pytest.fail)
+    assert [row["date"] for row, _ in rows] == ["2025-12-25", "2026-01-03"]
+    pages = {MKC: listing(FIRST), FIRST: html}
+    assert fetch_venue_events("mkc_sev", today=TODAY, fetch_html=pages.__getitem__) == []
+    pages[FIRST] = html.replace("4 декабря 2025", "4 декабря 2026")
+    rows = fetch_venue_events("mkc_sev", today=TODAY, fetch_html=pages.__getitem__)
+    assert [row["date"] for row, _ in rows] == ["2026-12-25", "2027-01-03"]
+
+
+def test_yearless_mkc_date_requires_publication_or_dated_ticket():
+    warnings = []
+    unknown = mkc_card("3 января в 18:30 концерт.", published=None)
+    assert parse_mkc_detail(unknown, FIRST, TODAY, warn=warnings.append) == []
+    assert "нет года" in warnings[0]
+    explicit = mkc_card("3 января 2027 в 18:30 концерт.", published=None)
+    assert parse_mkc_detail(explicit, FIRST, TODAY, warn=pytest.fail)[0][0]["date"] == "2027-01-03"

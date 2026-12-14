@@ -20,3 +20,51 @@ def test_only_single_session_in_requested_city_with_explicit_year():
     assert posts[0]["_prefilled"]["price"] == "от 500 ₽"
     assert parse_apollo_listing(html, "yalta", "Ялта") == []
     assert parse_apollo_listing("<p>legacy</p>", "yalta", "Ялта") is None
+
+
+def test_event_day_is_not_used_as_yandex_publication_time(monkeypatch):
+    from datetime import datetime, timezone
+    import parser
+    import fetch_yandex_afisha
+    post = {"date": "2099-01-05", "_city": "Симферополь", "text": "Концерт",
+            "image": None, "_prefilled": {"date": "2099-01-05", "time": "18:00",
+            "artist": "Оркестр", "venue": "Зал", "event_type": "концерт", "price": "900 ₽",
+            "description": "Программа", "source_url": "https://afisha.yandex.ru/simferopol/concert/test"}}
+    monkeypatch.setattr(fetch_yandex_afisha, 'fetch_all_crimea', lambda: [post])
+    monkeypatch.setattr(parser, 'download_image', lambda _: None)
+    before = datetime.now(timezone.utc)
+    events = []
+    parser.process_yandex_afisha(events)
+    after = datetime.now(timezone.utc)
+    assert events[0]['date'] == '2099-01-05'
+    assert events[0]['post_date'] is None
+    assert before <= datetime.fromisoformat(events[0]['source_fetched_at']) <= after
+
+
+def test_future_event_day_cannot_outrank_fresher_source():
+    from parser import _merge_events
+    legacy = dict(date='2099-01-05', post_date='2099-01-05', time='18:00', price='2000 ₽',
+                  source_channel='yandex_afisha', source_url='https://afisha.yandex.ru/test',
+                  source_last_checked_at='2026-12-12T10:00:00+00:00')
+    fresh = dict(date=legacy['date'], post_date='2026-12-14T10:00:00+00:00', time='19:00',
+                 price='1000 ₽', source_channel='afisha_goroda', source_url='https://sim.afishagoroda.ru/test')
+    row = _merge_events([legacy, fresh])
+    assert row['time'] == '19:00'
+    assert row['price'] == '1000 ₽'
+    assert row['date'] == '2099-01-05'
+    assert row['post_date'] == fresh['post_date']
+    without_check = {k:v for k,v in legacy.items() if k != 'source_last_checked_at'}
+    assert _merge_events([without_check, fresh])['time'] == '19:00'
+
+
+def test_fetched_at_survives_merge_without_inventing_publication_date():
+    from parser import _merge_events
+    current = dict(date='2099-01-05', post_date=None, source_fetched_at='2026-12-14T10:00:00+00:00',
+                   source_channel='yandex_afisha', source_url='https://afisha.yandex.ru/test', time='19:00')
+    old = dict(current, post_date='2099-01-05', source_fetched_at=None,
+               source_last_checked_at='2026-12-12T10:00:00+00:00', time='18:00')
+    merged = _merge_events([old, current])
+    assert merged['time'] == '19:00'
+    assert merged['post_date'] is None
+    assert merged['source_fetched_at'] == current['source_fetched_at']
+    assert _merge_events([merged, old])['time'] == '19:00'

@@ -112,15 +112,33 @@ def _event(title, body, venue, url, slot, image=None, ticket_url=None):
     return event, image
 
 
-def parse_mkc_listing(html, url):
+def _mkc_published(info):
+    stamp = _text(info.select_one(".post-date")) if info else ""
+    try:
+        day, month, year = stamp.casefold().split()
+        return date(int(year), MONTH[month], int(day))
+    except (ValueError, KeyError):
+        return None
+
+
+def parse_mkc_listing(html, url, *, published_since=None):
     soup = BeautifulSoup(html, "html.parser")
-    links = {_same_origin(a["href"], url) for a in soup.select(".wt-post-title a[href]")}
+    anchors = soup.select(".wt-post-title a[href]")
+    links = {_same_origin(a["href"], url) for a in anchors}
     links = sorted(link for link in links if link and urlsplit(link).path.count("/") >= 4
                    and urlsplit(link).path.startswith("/events/"))
     next_link = next((_same_origin(a["href"], url) for a in soup.select('a[href*="PAGEN_1="]')
                       if _text(a).lower() in {"вперед", "вперёд"}), None)
     if not links:
         raise ValueError("список МКЦ не содержит карточек")
+    # Архив идёт от новых публикаций к старым. Смешанную страницу
+    # читаем целиком. Неизвестная дата не доказывает конец окна.
+    if published_since is not None and all(
+        (published := _mkc_published(a.find_parent(class_="wt-post-info"))) is not None and published < published_since
+        for a in anchors
+    ):
+        print(f"  МКЦ: окно публикаций с {published_since}, более ранние анонсы не проверялись")
+        return [], None
     return links, next_link
 
 
@@ -141,7 +159,12 @@ def parse_mkc_detail(html, url, today, warn=print):
     if OTHER.search(title) or not MUSIC.search(f"{title} {body}"):
         return []
     tickets = _ticket_slots(section)
-    slots = _text_sessions(body, today)
+    # За точку отсчёта для дат без года берём публикацию самой карточки.
+    published = _mkc_published(section)
+    if published is None and not tickets and any(not m["year"] for m in STAMP.finditer(body)):
+        warn(f"{url} — нет года концерта и даты публикации для его определения")
+        return []
+    slots = _text_sessions(body, published or today)
     if tickets:
         if slots and not slots <= tickets.keys():
             warn(f"{url} — даты или время в описании и билетах различаются")
@@ -194,11 +217,12 @@ def parse_dkr(html, url, today, warn=print):
 
 def _fetch_mkc(fetch_html, today, warn, max_pages):
     page, seen_pages, seen_cards, found = MKC, set(), set(), []
+    published_since = today - timedelta(days=45)
     while page and len(seen_pages) < max_pages:
         if page in seen_pages:
             raise ValueError("повтор страницы списка МКЦ")
         seen_pages.add(page)
-        links, page = parse_mkc_listing(fetch_html(page), page)
+        links, page = parse_mkc_listing(fetch_html(page), page, published_since=published_since)
         for link in links:
             if link in seen_cards:
                 continue
@@ -212,7 +236,7 @@ def _fetch_mkc(fetch_html, today, warn, max_pages):
     return found
 
 
-def fetch_venue_events(source, *, today=None, days=90, fetch_html=_get, warn=print, max_pages=4):
+def fetch_venue_events(source, *, today=None, days=90, fetch_html=_get, warn=print, max_pages=20):
     today = today or datetime.now(ZoneInfo("Europe/Moscow")).date()
     latest = today + timedelta(days=days)
     if source == "mkc_sev":

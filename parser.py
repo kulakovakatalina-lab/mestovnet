@@ -999,6 +999,7 @@ def process_yandex_afisha(all_events: list, source_stats: dict = None, source_up
     from fetch_yandex_afisha import fetch_all_crimea, CITIES
     print("\nЯндекс.Афиша — крымские города...")
     posts = fetch_all_crimea()
+    fetched_at = datetime.now(timezone.utc).isoformat()
     count = 0
     for post in posts:
         pre = post["_prefilled"]
@@ -1014,7 +1015,9 @@ def process_yandex_afisha(all_events: list, source_stats: dict = None, source_up
             "description": pre["description"],
             "source_channel": "yandex_afisha",
             "source_city": post["_city"],
-            "post_date": post["date"],
+            # В выдаче Яндекс post.date — дата сеанса, не публикации.
+            "post_date": None,
+            "source_fetched_at": fetched_at,
             "image": download_image(post.get("image")),
             "source_url": pre["source_url"],
         }
@@ -1595,8 +1598,19 @@ def _source_rank(event: dict) -> int:
     return 4 if platform == "web" else 5
 
 
+def _legacy_yandex_date_stamp(event: dict) -> bool:
+    return (event.get("source_channel") == "yandex_afisha"
+            and bool(event.get("date")) and event.get("post_date") == event.get("date"))
+
+
+def _source_recency(event: dict) -> str:
+    if _legacy_yandex_date_stamp(event):
+        return event.get("source_fetched_at") or event.get("source_last_checked_at") or ""
+    return event.get("post_date") or event.get("source_fetched_at") or ""
+
+
 def _merge_events(group: list[dict]) -> dict:
-    group_sorted = sorted(group, key=lambda e: e.get("post_date") or "", reverse=True)
+    group_sorted = sorted(group, key=_source_recency, reverse=True)
     most_recent = group_sorted[0]
 
     # Выбираем источник с самой полной информацией
@@ -1663,7 +1677,12 @@ def _merge_events(group: list[dict]) -> dict:
                 merged[key] = locked_image[key]
         merged["field_sources"]["image"] = (locked_image.get("field_sources") or {}).get("image", locked_image.get("source_url"))
 
-    merged["post_date"] = most_recent.get("post_date")
+    legacy_stamp = _legacy_yandex_date_stamp(most_recent)
+    merged["post_date"] = None if legacy_stamp else most_recent.get("post_date")
+    fetched_at = most_recent.get("source_fetched_at") or (
+        most_recent.get("source_last_checked_at") if legacy_stamp else None)
+    if fetched_at:
+        merged["source_fetched_at"] = fetched_at
 
     # Служебные признаки сверки источника не должны пропадать, когда на
     # следующем прогоне свежая карточка склеивается с сохранённой. Иначе

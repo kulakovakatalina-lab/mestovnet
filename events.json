@@ -17798,7 +17798,7 @@
       "/images/events/dcd475a81a82c90d6b369e83597aee71.jpg"
     ],
     "image": "/images/events/e023181f5a19184a5eac1a7e78f28aaf.jpg",
-    "post_date": "2027-01-04",
+    "post_date": null,
     "auto_updated": true,
     "auto_updated_fields": [
       "artist",
@@ -17811,7 +17811,8 @@
     "moderation_status": "approved",
     "moderated_at": "",
     "moderation_decision_reasons": [],
-    "moderation_decision_fingerprint": "bf6ac6f8651f76b68b480970aab2dfe2dd72e02141d1af8f1f2277a6e5a01f8b"
+    "moderation_decision_fingerprint": "bf6ac6f8651f76b68b480970aab2dfe2dd72e02141d1af8f1f2277a6e5a01f8b",
+    "source_fetched_at": "2026-11-08T02:46:58.547445+00:00"
   },
   {
     "id": "f23bef70",
@@ -18862,7 +18863,7 @@
       "/images/events/a240de84d0d323b7780feb41703bdc3a.jpg"
     ],
     "image": "/images/events/c49a832da8b2b4479098ee4a2ac48eca.jpg",
-    "post_date": "2027-02-21",
+    "post_date": null,
     "auto_updated": true,
     "auto_updated_fields": [
       "genre"
@@ -18874,7 +18875,8 @@
     "moderation_status": "approved",
     "moderated_at": "",
     "moderation_decision_reasons": [],
-    "moderation_decision_fingerprint": "d4b201a2ac6766182e2cf9381843317f61289df285965af4de3f86f6304c9b99"
+    "moderation_decision_fingerprint": "d4b201a2ac6766182e2cf9381843317f61289df285965af4de3f86f6304c9b99",
+    "source_fetched_at": "2026-11-25T05:44:16.920787+00:00"
   },
   {
     "date": "2026-11-27",
@@ -19038,7 +19040,7 @@
       "/images/events/3be2b44ac5a1f3a7ffc00a8a9df8d26a.jpg"
     ],
     "image": "/images/events/92d979738e604b67991d9fb9b4f0b603.jpg",
-    "post_date": "2026-12-19",
+    "post_date": null,
     "auto_updated": true,
     "auto_updated_fields": [
       "genre"
@@ -19053,7 +19055,8 @@
     "moderation_status": "approved",
     "moderated_at": "",
     "moderation_decision_reasons": [],
-    "moderation_decision_fingerprint": "76cfe3593073a20d4b50eb67a798aabaa0659b93c373a4ee223fd0fac74dda5d"
+    "moderation_decision_fingerprint": "76cfe3593073a20d4b50eb67a798aabaa0659b93c373a4ee223fd0fac74dda5d",
+    "source_fetched_at": "2026-11-27T05:18:27.301981+00:00"
   },
   {
     "date": "2026-11-27",
@@ -21095,7 +21098,7 @@
       "/images/events/1af505103ed570f26651b0d3ca5a1b84.jpg"
     ],
     "image": "/images/events/1af505103ed570f26651b0d3ca5a1b84.jpg",
-    "post_date": "2027-01-05",
+    "post_date": null,
     "source_status": "active",
     "ticket_url": "https://afisha.yandex.ru/simferopol/concert/cherez-muzyku-k-svetu-2025",
     "image_locked": true,
@@ -21117,7 +21120,8 @@
     ],
     "moderated_at": "",
     "moderation_decision_reasons": [],
-    "moderation_decision_fingerprint": "1c989276519b6fe03dfba4729bb471156bfa403aaf9d583ee8b2b4523ccf427c"
+    "moderation_decision_fingerprint": "1c989276519b6fe03dfba4729bb471156bfa403aaf9d583ee8b2b4523ccf427c",
+    "source_fetched_at": "2026-12-14T08:59:16.825304+00:00"
   },
   {
     "date": "2026-12-18",
@@ -21129,7 +21133,7 @@
     "description": "Оркестр «Атмосфера» представит программу «Великие хиты столетий» в сиянии свечей. В программе — произведения Баха, Ханса Циммера, Queen, Людовико Эйнауди и музыка из кинофильмов.",
     "source_channel": "yandex_afisha",
     "source_city": "Симферополь",
-    "post_date": "2026-12-18",
+    "post_date": null,
     "image": "/images/events/3a8f71e86d05e7111f77643014450e09.jpg",
     "source_url": "https://afisha.yandex.ru/simferopol/concert/atmosfera-shou-estetika-zhivoi-muzyki",
     "id": "d3082b62",
@@ -21159,7 +21163,8 @@
     ],
     "moderated_at": "",
     "moderation_decision_reasons": [],
-    "moderation_decision_fingerprint": "decac9b254f150ddb30328cb89fa327f445fa4dedf21efa455fb3a414f6f96ca"
+    "moderation_decision_fingerprint": "decac9b254f150ddb30328cb89fa327f445fa4dedf21efa455fb3a414f6f96ca",
+    "source_fetched_at": "2026-12-14T08:59:16.825304+00:00"
   },
   {
     "id": "e7dcc715",
@@ -21196,7 +21201,7 @@
       "/images/events/c79fe0dbf63babdd0c304d3ffd8aca5e.jpg"
     ],
     "image": "/images/events/e5329f2992435779103f52791afe8f81.jpg",
-    "post_date": "2026-12-18",
+    "post_date": null,
     "source_status": "active",
     "source_last_checked_at": "2026-12-14T08:59:16.825304+00:00",
     "auto_updated": true,
@@ -21211,7 +21216,8 @@
     "moderation_status": "approved",
     "moderated_at": "",
     "moderation_decision_reasons": [],
-    "moderation_decision_fingerprint": "2603bbeabe5e0605b8225c489ec746ed35f36508d590a762221f3e9b86923b16"
+    "moderation_decision_fingerprint": "2603bbeabe5e0605b8225c489ec746ed35f36508d590a762221f3e9b86923b16",
+    "source_fetched_at": "2026-12-14T08:59:16.825304+00:00"
   },
   {
     "id": "68d8abd9",
@@ -21247,7 +21253,7 @@
       "/images/events/cbc3c3360427a191fcae04f0ca663984.png"
     ],
     "image": "/images/events/cd50c5610b0adeb92155db835a0645ff.jpg",
-    "post_date": "2026-12-25",
+    "post_date": null,
     "auto_updated": true,
     "auto_updated_fields": [
       "artist",
@@ -21269,7 +21275,8 @@
     "moderation_decision_reasons": [
       "город в описании не совпадает с карточкой"
     ],
-    "moderation_decision_fingerprint": "7cac7cebc0342dced76c1bf24e38951e3b9c6b142d390792ff461f3d20a0263c"
+    "moderation_decision_fingerprint": "7cac7cebc0342dced76c1bf24e38951e3b9c6b142d390792ff461f3d20a0263c",
+    "source_fetched_at": "2026-12-14T08:59:16.825304+00:00"
   },
   {
     "id": "c2e7c368",
@@ -21304,7 +21311,7 @@
       "/images/events/ff6ce072abc8f0eb3357c7560c7d6e08.jpg"
     ],
     "image": "/images/events/57c21ca43b0d6ad7cb537b4d14926479.jpg",
-    "post_date": "2027-01-06",
+    "post_date": null,
     "source_status": "active",
     "source_last_checked_at": "2026-12-14T08:59:16.825304+00:00",
     "auto_updated": true,
@@ -21318,7 +21325,8 @@
     "moderation_status": "approved",
     "moderated_at": "",
     "moderation_decision_reasons": [],
-    "moderation_decision_fingerprint": "869aca1dced56c88154b0958b465b5f97447c1bf1ed6e2cdad16494cbc2f1dd0"
+    "moderation_decision_fingerprint": "869aca1dced56c88154b0958b465b5f97447c1bf1ed6e2cdad16494cbc2f1dd0",
+    "source_fetched_at": "2026-12-14T08:59:16.825304+00:00"
   },
   {
     "id": "91602b88",
@@ -21353,7 +21361,7 @@
       "/images/events/e62e5a74d7e2a51dd73f66e615ddce63.jpg"
     ],
     "image": "/images/events/3ec81341d1175575122ec6db54bbf9d0.jpg",
-    "post_date": "2027-02-20",
+    "post_date": null,
     "source_status": "active",
     "source_last_checked_at": "2026-12-14T08:59:16.825304+00:00",
     "auto_updated": true,
@@ -21368,7 +21376,8 @@
     "moderation_status": "approved",
     "moderated_at": "",
     "moderation_decision_reasons": [],
-    "moderation_decision_fingerprint": "62be649d34d330c581e0f08e6a74168ab31c0b2d479b78d13cdb062b37741344"
+    "moderation_decision_fingerprint": "62be649d34d330c581e0f08e6a74168ab31c0b2d479b78d13cdb062b37741344",
+    "source_fetched_at": "2026-12-14T08:59:16.825304+00:00"
   },
   {
     "id": "1b289f8f",
@@ -21403,7 +21412,7 @@
       "/images/events/a7dae963160eeab32017068a34a980ca.jpg"
     ],
     "image": "/images/events/57c21ca43b0d6ad7cb537b4d14926479.jpg",
-    "post_date": "2027-01-05",
+    "post_date": null,
     "source_status": "active",
     "source_last_checked_at": "2026-12-14T08:59:16.825304+00:00",
     "auto_updated": true,
@@ -21418,7 +21427,8 @@
     "moderation_status": "approved",
     "moderated_at": "",
     "moderation_decision_reasons": [],
-    "moderation_decision_fingerprint": "d5982180408e43fd99cc31979ba563d6e04a9b86abfe8e3babe3fe6c5e4be57b"
+    "moderation_decision_fingerprint": "d5982180408e43fd99cc31979ba563d6e04a9b86abfe8e3babe3fe6c5e4be57b",
+    "source_fetched_at": "2026-12-14T08:59:16.825304+00:00"
   },
   {
     "date": "2027-02-19",
@@ -21430,7 +21440,7 @@
     "description": "Концерт группы «АнимациЯ» и Кости Кулясова в баре Boombox. Программа «Все хиты».",
     "source_channel": "yandex_afisha",
     "source_city": "Севастополь",
-    "post_date": "2027-02-19",
+    "post_date": null,
     "image": "/images/events/3ec81341d1175575122ec6db54bbf9d0.jpg",
     "source_url": "https://afisha.yandex.ru/sevastopol/concert/animatsiya-elektrichestvo-tour",
     "id": "3d50442e",
@@ -21460,7 +21470,8 @@
     ],
     "moderated_at": "",
     "moderation_decision_reasons": [],
-    "moderation_decision_fingerprint": "8eb381841d55f7c6c81691da283c948db2c9253a2cba7ca9ff7b8ca811a2e74e"
+    "moderation_decision_fingerprint": "8eb381841d55f7c6c81691da283c948db2c9253a2cba7ca9ff7b8ca811a2e74e",
+    "source_fetched_at": "2026-12-14T08:59:16.825304+00:00"
   },
   {
     "date": "2027-01-29",
