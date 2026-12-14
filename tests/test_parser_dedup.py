@@ -601,3 +601,35 @@ class TestSplitArtistField:
 
     def test_empty(self):
         assert _split_artist_field("") == [""]
+
+
+def test_curated_venue_alias_requires_same_city_lineup_and_session(monkeypatch):
+    from parser import _events_are_duplicates
+    import sys
+
+    first = dict(date="2027-01-04", time="17:00", artist="Джедже, Anjelina, Мали",
+                 venue="Центр культуры и искусства", source_city="Севастополь")
+    other = dict(first, venue="Севастопольский ЦКиИ")
+    assert _events_are_duplicates(first, other)
+    assert _events_are_duplicates(other, first)
+    for change in (dict(time="19:00"), dict(time=None), dict(source_city="Ялта"),
+                   dict(source_city="Крым"), dict(source_city=None), dict(artist="Джедже"),
+                   dict(venue="Севастопольский ЦКиИ, филиал 2")):
+        assert not _events_are_duplicates(first, dict(other, **change))
+    assert not _events_are_duplicates(dict(first, source_city="Ялта"), dict(other, source_city="Ялта"))
+    monkeypatch.setitem(sys.modules, "build_venues", None)
+    assert not _events_are_duplicates(first, other)
+
+
+def test_merged_session_can_be_limited_to_one_time(monkeypatch):
+    import parser
+
+    event = dict(date="2027-01-04", time="17:00", artist="Трио", source_url="https://example.org/program")
+    rule = dict(target="keep", url=event["source_url"], date=event["date"],
+                time=event["time"], artist=event["artist"])
+    monkeypatch.setattr(parser, "MERGED_SESSIONS", [rule])
+    assert parser._merged_session(event)
+    assert not parser._merged_session(dict(event, id="keep"))
+    assert not parser._merged_session(dict(event, time="20:00"))
+    rule.pop("time")
+    assert parser._merged_session(dict(event, time="20:00"))

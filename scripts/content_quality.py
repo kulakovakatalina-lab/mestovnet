@@ -14,7 +14,7 @@ from PIL import Image
 from generate_pages import (build_artist_alias_lookup, build_venue_alias_lookup,
                             resolve_artist_slugs, resolve_venue_slugs)
 from moderation_queue import is_placeholder_title
-from parser import _normalize, _valid_date_or_none, moscow_today
+from parser import _events_are_duplicates, _normalize, _valid_date_or_none, moscow_today
 
 
 def balanced(title):
@@ -66,9 +66,12 @@ def audit(root, *, today=None, days=None, check_site=False):
                              event_url='https://mestov.net/event/' + event['id'],
                              published=not event.get('needs_review'), priority=0 if age <= 3 else 1 if age < 14 else 2,
                              code=code, detail=detail, **extra))
+    by_date = defaultdict(list)
     for e in events:
         if not _valid_date_or_none(e.get('date')):
             add(e, 'invalid_date', 'Нет корректной календарной даты')
+        elif e.get('moderation_status') != 'archived':
+            by_date[e['date']].append(e)
         title = e.get('artist') or ''
         if is_placeholder_title(title) or _normalize(title) in {'новогодний концерт', 'концерт'}:
             add(e, 'generic_title', 'Заголовок не называет исполнителя или конкретную программу')
@@ -113,6 +116,14 @@ def audit(root, *, today=None, days=None, check_site=False):
             add(e, 'broken_image', images[image]['error'])
         else:
             image_groups[images[image]['digest']].append(e)
+    for group in by_date.values():
+        for i, first in enumerate(group):
+            for other in group[i + 1:]:
+                if first['id'] != other['id'] and _events_are_duplicates(first, other):
+                    ids = sorted([first['id'], other['id']])
+                    for item in (first, other):
+                        add(item, 'possible_duplicate', 'Возможный дубль сеанса, проверьте источники',
+                            related_event_ids=ids)
     shared = []
     for group in image_groups.values():
         if len(group) < 2:

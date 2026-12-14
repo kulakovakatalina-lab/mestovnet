@@ -17774,9 +17774,9 @@
     "time": "17:00",
     "artist": "Джедже, Anjelina, Мали",
     "event_type": "концерт",
-    "venue": "Центр культуры и искусства",
-    "price": "от 2700 ₽",
-    "description": "Anjelina, Мали и Джедже — концерт в Центр культуры и искусства, Севастополь.",
+    "venue": "Севастопольский ЦКиИ",
+    "price": "2 700–4 500 ₽",
+    "description": "С концертом выступят любимки детей и молодежи, артисты «Новой песни года» и «ВК Феста», Anjelina, Мали и Джедже. Anjelina — певица, музыкант, автор своих песен, ведущая, участница Премии «Жара Мьюзик Авордс», «ВК Фест», Жара Лайт», «Топ звезды лайка», «Открытие года 2024» музыкальной премии от телеканала СТС кидс, лауреат телефестиваля «Новая песня года 2023». Мали и Джедже — популярный музыкально-танцевальный дуэт, состоящий из двух сестер близняшек, покорившими просторы социальных сетей и задающие популярные танцевальные тренды. Артистки также пишут сами песни, которые быстро набирают популярность. Исполнители песенных хитов «24/7», «В сердце бум», «Красота», «Хранители», «Быть со мной опасно», «Мэн», «Делай как я» и др. с миллионными просмотрами на музыкальных площадках. После концерта артисты бесплатно сфотографируется с каждым слушателем и подарят свой автограф.",
     "source_city": "Севастополь",
     "source_channel": "yandex_afisha",
     "genre": "поп",
@@ -17787,9 +17787,9 @@
       "time": "https://afisha.yandex.ru/sevastopol/concert/anjelina-mali-i-dzhedzhe",
       "artist": "https://afisha.yandex.ru/sevastopol/concert/anjelina-mali-i-dzhedzhe",
       "event_type": "https://afisha.yandex.ru/sevastopol/concert/anjelina-mali-i-dzhedzhe",
-      "venue": "https://afisha.yandex.ru/sevastopol/concert/anjelina-mali-i-dzhedzhe",
-      "price": "https://afisha.yandex.ru/sevastopol/concert/anjelina-mali-i-dzhedzhe",
-      "description": "https://afisha.yandex.ru/sevastopol/concert/anjelina-mali-i-dzhedzhe",
+      "venue": "https://sev.afishagoroda.ru/events/anjelina-mali-i-dzedze-2026",
+      "price": "https://sev.afishagoroda.ru/events/anjelina-mali-i-dzedze-2026",
+      "description": "https://sev.afishagoroda.ru/events/anjelina-mali-i-dzedze-2026",
       "source_city": "https://afisha.yandex.ru/sevastopol/concert/anjelina-mali-i-dzhedzhe",
       "source_channel": "https://afisha.yandex.ru/sevastopol/concert/anjelina-mali-i-dzhedzhe",
       "genre": "https://afisha.yandex.ru/sevastopol/concert/anjelina-mali-i-dzhedzhe?source=selection-events&rubricCode=concert&refererSelection=main_page_landing&refererSurface=selection",
@@ -17797,11 +17797,13 @@
     },
     "additional_sources": [
       "https://afisha.yandex.ru/sevastopol/concert/anjelina-mali-i-dzhedzhe?source=selection-events&rubricCode=concert&refererSelection=main_page_landing&refererSurface=selection",
-      "https://afisha.yandex.ru/sevastopol/concert/anjelina-mali-i-dzhedzhe"
+      "https://afisha.yandex.ru/sevastopol/concert/anjelina-mali-i-dzhedzhe",
+      "https://sev.afishagoroda.ru/events/anjelina-mali-i-dzedze-2026"
     ],
     "images": [
       "/images/events/dcd475a81a82c90d6b369e83597aee71.jpg",
-      "/images/events/e023181f5a19184a5eac1a7e78f28aaf.jpg"
+      "/images/events/e023181f5a19184a5eac1a7e78f28aaf.jpg",
+      "/images/events/0e28a60faa9497a2c5a3719d4269d396.jpg"
     ],
     "image": "/images/events/dcd475a81a82c90d6b369e83597aee71.jpg",
     "post_date": null,
@@ -17815,7 +17817,14 @@
     "source_status": "active",
     "needs_review": false,
     "review_reasons": [],
-    "moderation_status": "approved"
+    "moderation_status": "approved",
+    "merged_ids": [
+      "c2b6dbd8"
+    ],
+    "editorial_fields": [
+      "venue",
+      "description"
+    ]
   },
   {
     "id": "f23bef70",
@@ -21491,32 +21500,6 @@
       "venue",
       "description"
     ]
-  },
-  {
-    "date": "2027-01-04",
-    "time": "17:00",
-    "artist": "Джедже, Anjelina, Мали",
-    "venue": "Севастопольский ЦКиИ",
-    "event_type": "концерт",
-    "price": "2 700–4 500 ₽",
-    "description": "С концертом выступят любимки детей и молодежи, артисты «Новой песни года» и «ВК Феста», Anjelina, Мали и Джедже. Anjelina — певица, музыкант, автор своих песен, ведущая, участница Премии «Жара Мьюзик Авордс», «ВК Фест», Жара Лайт», «Топ звезды лайка», «Открытие года 2024» музыкальной премии от телеканала СТС кидс, лауреат телефестиваля «Новая песня года 2023». Мали и Джедже — популярный музыкально-танцевальный дуэт, состоящий из двух сестер близняшек, покорившими просторы социальных сетей и задающие популярные танцевальные тренды. Артистки также пишут сами песни, которые быстро набирают популярность. Исполнители песенных хитов «24/7», «В сердце бум», «Красота», «Хранители», «Быть со мной опасно», «Мэн», «Делай как я» и др. с миллионными просмотрами на музыкальных площадках. После концерта артисты бесплатно сфотографируется с каждым слушателем и подарят свой автограф.",
-    "source_channel": "afisha_goroda",
-    "source_city": "Севастополь",
-    "post_date": "2026-12-14T11:11:39.330083+00:00",
-    "image": "/images/events/0e28a60faa9497a2c5a3719d4269d396.jpg",
-    "source_url": "https://sev.afishagoroda.ru/events/anjelina-mali-i-dzedze-2026",
-    "id": "c2b6dbd8",
-    "source_status": "active",
-    "source_last_checked_at": "2026-12-14T11:12:43.770987+00:00",
-    "auto_updated": true,
-    "auto_updated_fields": [
-      "artist",
-      "genre"
-    ],
-    "genre": "поп",
-    "needs_review": false,
-    "review_reasons": [],
-    "moderation_status": "approved"
   },
   {
     "date": "2027-01-22",

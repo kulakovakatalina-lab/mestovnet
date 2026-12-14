@@ -60,3 +60,17 @@ def test_invalid_current_date_does_not_crash_audit_and_past_is_skipped(tmp_path)
     assert report['checked_events'] == 1
     assert report['counts']['invalid_date'] == 1
     assert report['findings'][0]['published'] is False
+
+
+def test_audit_reports_both_ids_of_future_duplicate_only(tmp_path):
+    one, two, later = [event(key, time=at) for key, at in
+                       [('one', '17:00'), ('two', '17:00'), ('later', '19:00')]]
+    for item in (one, later):
+        item['venue'] = 'Центр культуры и искусства'
+    two['venue'] = 'Севастопольский ЦКиИ'
+    past = [dict(e, id='old-' + e['id'], date='2026-12-10') for e in (one, two)]
+    root = data(tmp_path, [one, two, later, *past, dict(one, id='cancelled', cancelled=True)])
+    findings = audit(root, today='2026-12-14')['findings']
+    duplicates = [f for f in findings if f['code'] == 'possible_duplicate']
+    assert [f['event_id'] for f in duplicates] == ['one', 'two']
+    assert all(f['related_event_ids'] == ['one', 'two'] for f in duplicates)

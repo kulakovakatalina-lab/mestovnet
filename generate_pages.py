@@ -353,6 +353,36 @@ def fmt_date_short(ds: str) -> str:
 def city_slug(city: str) -> str:
     return CITY_SLUGS.get(city, city.lower().replace(" ", "-"))
 
+# Одинаковые выражения для пререндера и браузера. Только явно указанные
+# рублёвые суммы, без дат, возраста и отдельных чисел из описания тарифа.
+_RUB_AMOUNT = r"(?:^|[^0-9.,:])([0-9]{1,3}(?:[ \u00a0\u202f][0-9]{3})+|[0-9]+)\s*(?:₽|р(?:уб(?:лей|ля|ль)?)?(?![а-яё]))"
+_MIXED_PRICE = r"бесплат|вход свободный|предоплат|доплат|депозит|скидк|сбор|залог|[$€]|[0-9]\s*[-–—+]\s*[0-9]"
+
+
+def preview_price(text: str) -> str:
+    """Сокращаем только разные тарифы. Полная цена остаётся в событии и JSON-LD."""
+    if re.search(_MIXED_PRICE, text, re.I):
+        return text
+    amounts = {int(re.sub(r"\s", "", value))
+               for value in re.findall(_RUB_AMOUNT, text, re.I)}
+    if len(amounts) < 2 or 0 in amounts:
+        return text
+    return "от " + f"{min(amounts):,}".replace(",", "\u202f") + " ₽"
+
+
+def preview_price_js(free_label: str = "Вход свободный") -> str:
+    return rf"""function priceText(p) {{
+  if (!p) return 'Цена не указана';
+  const text = String(p);
+  const amounts = new Set(Array.from(text.matchAll(/{_RUB_AMOUNT}/gi),
+    m => Number(m[1].replace(/\s/g, ''))));
+  if (!amounts.size && /бесплат|^вход свободный$/i.test(text)) return '{free_label}';
+  if (amounts.size < 2 || amounts.has(0) || /{_MIXED_PRICE}/i.test(text)) return text;
+  const min = String(Math.min(...amounts)).replace(/\B(?=(\d{{3}})+(?!\d))/g, '\u202f');
+  return 'от ' + min + ' ₽';
+}}"""
+
+
 def price_fmt(price) -> tuple[str, str]:
     """Возвращает (текст, css-класс) для тега цены."""
     if not price or str(price) == "null":
@@ -437,7 +467,7 @@ def render_card(e: dict) -> str:
         tags += f'<span class="tag genre">{esc(genre)}</span>'
     price_text, price_cls = price_fmt(e.get("price"))
     if price_text:
-        tags += f'<span class="tag {price_cls}">{esc(price_text)}</span>'
+        tags += f'<span class="tag {price_cls}">{esc(preview_price(price_text))}</span>'
 
     time_cls = "card-time" if time_ else "card-time no-time"
     time_disp = esc(time_) if time_ else "—"
@@ -1448,11 +1478,7 @@ function parseDateTime(e) {{
 function formatDate(d) {{
   return {{ day: String(d.getDate()).padStart(2,'0'), month: MONTHS_GEN[d.getMonth()], dow: DOW[d.getDay()] }};
 }}
-function priceText(p) {{
-  if (!p) return 'Цена не указана';
-  const low = p.toLowerCase();
-  return (low.includes('бесплат') || low === 'вход свободный') ? 'Вход свободный' : p;
-}}
+{preview_price_js()}
 
 function publishedEvents(data) {{
   return data.map((e, i) => {{
@@ -1897,11 +1923,7 @@ function parseDateTime(e) {{
 function formatDate(d) {{
   return {{ day: String(d.getDate()).padStart(2,'0'), month: MONTHS_GEN[d.getMonth()], dow: DOW[d.getDay()] }};
 }}
-function priceText(p) {{
-  if (!p) return 'Цена не указана';
-  const low = p.toLowerCase();
-  return (low.includes('бесплат') || low === 'вход свободный') ? 'Вход свободный' : p;
-}}
+{preview_price_js()}
 
 // Разбивает поле artist так же, как build_artists.py: запятые верхнего
 // уровня (не внутри скобок/«»), затем и/&/+/feat./ft./при участии/с участием.

@@ -2016,6 +2016,23 @@ def _times_are_compatible(left: str, right: str) -> bool:
     return not left or not right or left == right
 
 
+def _same_curated_venue(a: dict, b: dict) -> bool:
+    """Только явные варианты одной площадки в подтверждённом городе."""
+    try:
+        from build_venues import MERGE_MAP, MERGE_META, norm_key
+    except ModuleNotFoundError as error:
+        if error.name != "build_venues":
+            raise
+        return False
+    # Не отбрасываем адрес, зал или филиал, которых нет в карте вариантов.
+    left, right = norm_key(a["venue"]), norm_key(b["venue"])
+    key = MERGE_MAP.get(left)
+    if not key or key != MERGE_MAP.get(right) or re.search(r"\b(?:зал|сцена)\b", left + " " + right):
+        return False
+    city = _canon_city(a.get("source_city"))
+    return bool(city and city != "Крым" and city == _canon_city(b.get("source_city")) == MERGE_META[key][1])
+
+
 def _events_are_duplicates(a: dict, b: dict) -> bool:
     """Единый критерий содержательного дубля для парсера и проверок данных."""
     if not a.get("date") or a.get("date") != b.get("date"):
@@ -2026,6 +2043,12 @@ def _events_are_duplicates(a: dict, b: dict) -> bool:
     ti, tj = a.get("time") or "", b.get("time") or ""
     same_artist = bool(ai and aj and ai & aj)
     same_venue = bool(vi and vj and _venue_match(vi, vj))
+    # Не расширяем нечёткие правила ниже: для нового совпадения по
+    # справочнику нужны точное время и одинаковый состав.
+    if (vi and vj and not same_venue and ti and ti == tj and ai and ai == aj
+            and not is_generic_artist(a) and not is_generic_artist(b)
+            and _same_curated_venue(a, b)):
+        return True
     times_compatible = _times_are_compatible(ti, tj)
     same_source = bool(a.get("source_url") and a.get("source_url") == b.get("source_url"))
 
@@ -2177,6 +2200,7 @@ def _merged_session(event: dict) -> bool:
     url = (event.get("source_url") or "").split("?")[0].rstrip("/").replace("https://vk.ru/", "https://vk.com/")
     return any(event.get("id") != rule["target"] and url == rule["url"]
                and event.get("date") == rule["date"]
+               and (not rule.get("time") or event.get("time") == rule["time"])
                and event.get("artist") == rule["artist"] for rule in MERGED_SESSIONS)
 
 
