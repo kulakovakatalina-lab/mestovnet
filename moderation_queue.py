@@ -322,7 +322,7 @@ def main() -> None:
             bool(event.get("auto_updated"))
             or (bool(issues) and set(issues).issubset(OPTIONAL_ISSUES))
         )
-        event["needs_review"] = bool(issues) and not approved and not rejected and (seo_collision or not archived) and not auto_approved
+        event["needs_review"] = bool(issues) and not approved and not rejected and (seo_collision or bool(event.get("editorial_review")) or not archived) and not auto_approved
         event["review_reasons"] = issues
         if approved or rejected:
             event["moderation_status"] = status

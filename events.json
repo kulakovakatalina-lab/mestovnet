@@ -18951,11 +18951,11 @@
     "id": "fb500890",
     "date": "2026-12-19",
     "time": "18:00",
-    "artist": "Космос в музыке",
+    "artist": "Солисты Крымского камерного оркестра «Новая гармония»",
     "event_type": "концерт",
-    "venue": "Астрофизическая обсерватория РАН",
+    "venue": "Круглый зал гостиницы Крымской астрофизической обсерватории",
     "price": "1 700–3 000 ₽",
-    "description": "Концерт солистов камерного оркестра «Новая гармония».",
+    "description": "«Космос в музыке» — концерт солистов камерного оркестра «Новая гармония» под художественным руководством Дениса Карлова. Место проведения — Круглый зал гостиницы Крымской астрофизической обсерватории в Научном, ул. Научная, 56.",
     "source_city": "Научный",
     "source_channel": "afisha_goroda",
     "genre": "классика",
@@ -18964,25 +18964,25 @@
       "id": "https://afisha.yandex.ru/simferopol/concert/kosmos-v-muzyke-2024",
       "date": "https://sim.afishagoroda.ru/events/koncert-kosmos-v-muzyke-nauchnyj-2026",
       "time": "https://sim.afishagoroda.ru/events/koncert-kosmos-v-muzyke-nauchnyj-2026",
-      "artist": "https://sim.afishagoroda.ru/events/koncert-kosmos-v-muzyke-nauchnyj-2026",
+      "artist": "https://denyskarlov.com/#rec565363425",
       "event_type": "https://sim.afishagoroda.ru/events/koncert-kosmos-v-muzyke-nauchnyj-2026",
-      "venue": "https://sim.afishagoroda.ru/events/koncert-kosmos-v-muzyke-nauchnyj-2026",
+      "venue": "https://denyskarlov.com/#rec565363425",
       "price": "https://sim.afishagoroda.ru/events/koncert-kosmos-v-muzyke-nauchnyj-2026",
-      "description": "https://sim.afishagoroda.ru/events/koncert-kosmos-v-muzyke-nauchnyj-2026",
-      "source_city": "https://afisha.yandex.ru/simferopol/concert/kosmos-v-muzyke-2024",
+      "description": "https://denyskarlov.com/#rec565363425",
+      "source_city": "https://denyskarlov.com/#rec565363425",
       "source_channel": "https://sim.afishagoroda.ru/events/koncert-kosmos-v-muzyke-nauchnyj-2026",
-      "genre": "https://afisha.yandex.ru/simferopol/concert/kosmos-v-muzyke-2024",
-      "image": "https://sim.afishagoroda.ru/events/koncert-kosmos-v-muzyke-nauchnyj-2026"
+      "genre": "https://denyskarlov.com/#rec565363425",
+      "image": "https://denyskarlov.com/#rec565363425"
     },
     "additional_sources": [
       "https://afisha.yandex.ru/simferopol/concert/kosmos-v-muzyke-2024",
-      "https://sim.afishagoroda.ru/events/koncert-kosmos-v-muzyke-nauchnyj-2026"
+      "https://sim.afishagoroda.ru/events/koncert-kosmos-v-muzyke-nauchnyj-2026",
+      "https://denyskarlov.com/#rec565363425"
     ],
     "images": [
-      "/images/events/3be2b44ac5a1f3a7ffc00a8a9df8d26a.jpg",
-      "/images/events/92d979738e604b67991d9fb9b4f0b603.jpg"
+      "/images/events/fd04855b7162e9dc7cef91557507354f.jpg"
     ],
-    "image": "/images/events/3be2b44ac5a1f3a7ffc00a8a9df8d26a.jpg",
+    "image": "/images/events/fd04855b7162e9dc7cef91557507354f.jpg",
     "post_date": "2026-12-14T11:11:36.494813+00:00",
     "auto_updated": true,
     "auto_updated_fields": [
@@ -18991,11 +18991,17 @@
     "source_last_checked_at": "2026-11-27T05:18:27.301981+00:00",
     "source_status": "active",
     "editorial_fields": [
-      "source_city"
+      "source_city",
+      "artist",
+      "venue",
+      "description",
+      "genre"
     ],
     "needs_review": false,
     "review_reasons": [],
-    "moderation_status": "approved"
+    "moderation_status": "approved",
+    "image_locked": true,
+    "ticket_url": "https://afisha.yandex.ru/simferopol/concert/kosmos-v-muzyke-2024"
   },
   {
     "date": "2026-11-27",
@@ -20518,7 +20524,7 @@
     "id": "3b8939f4",
     "date": "2026-12-19",
     "time": "16:00",
-    "artist": "падения души», «Чехов в музыке»: «Чайка. Полёты",
+    "artist": "«Чехов в музыке»: «Чайка. Полёты и падения души»",
     "venue": "Дом-музей А. П. Чехова",
     "event_type": "концерт",
     "genre": "классика",
@@ -20538,7 +20544,10 @@
     "ticket_url": "https://yalta.kassa24.ru/event/ci-kl-cehov-v-muzyke",
     "editorial_fields": [
       "artist"
-    ]
+    ],
+    "field_sources": {
+      "artist": "https://t.me/koncertykrym/2445"
+    }
   },
   {
     "id": "5f2e49c9",
@@ -20839,7 +20848,7 @@
     "source_channel": "denyskarlov",
     "source_url": "https://denyskarlov.com/#rec2304845741",
     "ticket_url": "https://widget.afisha.yandex.ru/w/sessions/ticketsteam-4003@63920100?clientKey=45083ce9-3169-4d59-92e2-5174798e4fb8&regionId=27509",
-    "source_city": "Симферополь",
+    "source_city": "Мраморное",
     "price": "2 500–3 500 ₽",
     "description": "«Звуковой сплав. Новогодний» — концерт оркестра «Новая гармония» под управлением Дениса Карлова в Мраморной пещере. В программе — музыка Моцарта, Чайковского и Штрауса. 6+.",
     "image": "/images/events/8018b6ee367c9f4d031ca7fa7da5421e.jpg",
@@ -20848,7 +20857,13 @@
     ],
     "image_locked": true,
     "needs_review": false,
-    "review_reasons": []
+    "review_reasons": [],
+    "field_sources": {
+      "source_city": "https://sim.afishagoroda.ru/places/peshera-mramornaya"
+    },
+    "editorial_fields": [
+      "source_city"
+    ]
   },
   {
     "id": "3a07ac0e",
@@ -20861,7 +20876,7 @@
     "source_channel": "denyskarlov",
     "source_url": "https://denyskarlov.com/#rec565390870",
     "ticket_url": "https://widget.afisha.yandex.ru/w/sessions/ticketsteam-4003@63920930?clientKey=45083ce9-3169-4d59-92e2-5174798e4fb8&regionId=27509",
-    "source_city": "Симферополь",
+    "source_city": "Мраморное",
     "price": "2 000–3 500 ₽",
     "description": "«Звуковой сплав. Новогодний» — концерт оркестра «Новая гармония» под управлением Дениса Карлова в Мраморной пещере. В программе — музыка Моцарта, Чайковского и Штрауса. 6+.",
     "image": "/images/events/9b21d21dc278cc2f0e8e99a4e9f275a7.jpg",
@@ -20870,7 +20885,13 @@
     ],
     "image_locked": true,
     "needs_review": false,
-    "review_reasons": []
+    "review_reasons": [],
+    "field_sources": {
+      "source_city": "https://sim.afishagoroda.ru/places/peshera-mramornaya"
+    },
+    "editorial_fields": [
+      "source_city"
+    ]
   },
   {
     "id": "481da8da",
@@ -21179,7 +21200,7 @@
     "event_type": "концерт",
     "venue": "Центр культуры и искусства",
     "price": "от 1690 ₽",
-    "description": "Аура шоу. Новогодняя сказка — концерт в Центр культуры и искусства, Севастополь.",
+    "description": "Только этой зимой оркестр Aura Show зажжёт тысячу свечей, чтобы вернуть вам ощущение настоящей новогодней сказки. Мы собрали всё, от чего у вас до сих пор мурашки в предпраздничные вечера: от волшебной «Hedwig’s Theme» из «Гарри Поттера» до озорного «Jingle Bell Rock» из «Один дома» и эпичной «The Call» из «Хроник Нарнии». Здесь встретятся новогодняя классика Disney и «Happy New Year» от ABBA, «Щелкунчик» Чайковского и «Пять минут» из «Карнавальной ночи», голливудские рождественские хиты и любимые советские мелодии. Это ваш личный новогодний вечер, где каждая нота — это ощущение праздника и ваших воспоминаний. Оркестр сыграет вживую музыку, которая заставляет верить в чудо, в атмосфере тысячи свечей.",
     "source_city": "Севастополь",
     "source_channel": "yandex_afisha",
     "genre": "поп",
@@ -21395,7 +21416,7 @@
   {
     "date": "2026-12-23",
     "time": "18:00",
-    "artist": "Саундтреки волшебных миров», Концерт «Симфония Гарри Поттера",
+    "artist": "Концерт «Симфония Гарри Поттера и Саундтреки волшебных миров»",
     "venue": "Севастопольский ЦКиИ",
     "event_type": "концерт",
     "price": "1 990–3 490 ₽",
@@ -21431,11 +21452,11 @@
   {
     "date": "2026-12-26",
     "time": "17:00",
-    "artist": "Новогодний концерт",
-    "venue": "Театр юного зрителя",
+    "artist": "Новогодний круиз",
+    "venue": "СевТЮЗ (Основная сцена)",
     "event_type": "концерт",
     "price": "600–1 000 ₽",
-    "description": "В праздничные дни приглашает зрителей на борт круизного лайнера, для того чтобы совершить путешествие по всему миру и встретить Новый Год под лучами северного сияния! Василиса влюблена, а её жених - полярник и не может приехать к ней на праздник… Но любовь не остановить! Василиса решает сама отправиться к своему Василию, однако, она не знает, какие трудности готовит для неё это путешествие. Справятся ли наши герои с вызовами судьбы и со своими собственными чувствами? Ведь из путешествия никогда не возвращаешься прежним… Узнаем вместе на Новогоднем Круизе! Праздничное настроение - гарантируем! Режиссёр: Фёдор Парасюк. Художник-постановщик: Татьяна Карасёва. Музыкальное оформление: Ирина Кузнецова. Хореограф: Виктория Сивачёва, Лина Ясайте.",
+    "description": "Спектакль-концерт «Новогодний круиз»: история Василия и Василисы с новогодним путешествием на круизном лайнере. Представление СевТЮЗа проходит на Основной сцене, проспект Гагарина, 16. Возрастное ограничение — 12+.",
     "source_channel": "afisha_goroda",
     "source_city": "Севастополь",
     "post_date": "2026-12-14T11:11:39.330004+00:00",
@@ -21451,7 +21472,20 @@
     "genre": "поп",
     "needs_review": false,
     "review_reasons": [],
-    "moderation_status": "approved"
+    "moderation_status": "approved",
+    "additional_sources": [
+      "https://sevtyuz.ru/section-media/news/novogodnij-kruiz-hit-sevtyuza-vozvrashaetsya-na-scenu/"
+    ],
+    "field_sources": {
+      "artist": "https://sevtyuz.ru/section-media/news/novogodnij-kruiz-hit-sevtyuza-vozvrashaetsya-na-scenu/",
+      "venue": "https://sevtyuz.ru/section-media/news/novogodnij-kruiz-hit-sevtyuza-vozvrashaetsya-na-scenu/",
+      "description": "https://sevtyuz.ru/section-media/news/novogodnij-kruiz-hit-sevtyuza-vozvrashaetsya-na-scenu/"
+    },
+    "editorial_fields": [
+      "artist",
+      "venue",
+      "description"
+    ]
   },
   {
     "date": "2027-01-04",
@@ -21556,44 +21590,6 @@
     "needs_review": false,
     "review_reasons": [],
     "moderation_status": "approved"
-  },
-  {
-    "id": "405e3f21",
-    "date": "2027-01-05",
-    "time": "18:00",
-    "artist": "Аура Шоу. Новогодняя сказка. Оркестр при свечах",
-    "event_type": "концерт",
-    "venue": "Севастопольский ЦКиИ",
-    "price": "1 690–4 390 ₽",
-    "description": "Только этой зимой оркестр Aura Show зажжёт тысячу свечей, чтобы вернуть вам ощущение настоящей новогодней сказки. Мы собрали всё, от чего у вас до сих пор мурашки в предпраздничные вечера: от волшебной «Hedwig’s Theme» из «Гарри Поттера» до озорного «Jingle Bell Rock» из «Один дома» и эпичной «The Call» из «Хроник Нарнии». Здесь встретятся новогодняя классика Disney и «Happy New Year» от ABBA, «Щелкунчик» Чайковского и «Пять минут» из «Карнавальной ночи», голливудские рождественские хиты и любимые советские мелодии. Это ваш личный новогодний вечер, где каждая нота — это ощущение праздника и ваших воспоминаний. Оркестр сыграет вживую музыку, которая заставляет верить в чудо, в атмосфере тысячи свечей.",
-    "source_city": "Севастополь",
-    "source_channel": "afisha_goroda",
-    "genre": "поп",
-    "source_url": "https://sev.afishagoroda.ru/events/aura-shou-novogodnyaya-skazka-orkestr-pri-svechah-2027",
-    "field_sources": {
-      "date": "https://sev.afishagoroda.ru/events/aura-shou-novogodnyaya-skazka-orkestr-pri-svechah-2027",
-      "time": "https://sev.afishagoroda.ru/events/aura-shou-novogodnyaya-skazka-orkestr-pri-svechah-2027",
-      "artist": "https://sev.afishagoroda.ru/events/aura-shou-novogodnyaya-skazka-orkestr-pri-svechah-2027",
-      "event_type": "https://sev.afishagoroda.ru/events/aura-shou-novogodnyaya-skazka-orkestr-pri-svechah-2027",
-      "venue": "https://sev.afishagoroda.ru/events/aura-shou-novogodnyaya-skazka-orkestr-pri-svechah-2027",
-      "price": "https://sev.afishagoroda.ru/events/aura-shou-novogodnyaya-skazka-orkestr-pri-svechah-2027",
-      "description": "https://sev.afishagoroda.ru/events/aura-shou-novogodnyaya-skazka-orkestr-pri-svechah-2027",
-      "source_city": "https://sev.afishagoroda.ru/events/aura-shou-novogodnyaya-skazka-orkestr-pri-svechah-2027",
-      "source_channel": "https://sev.afishagoroda.ru/events/aura-shou-novogodnyaya-skazka-orkestr-pri-svechah-2027",
-      "image": "https://sev.afishagoroda.ru/events/aura-shou-novogodnyaya-skazka-orkestr-pri-svechah-2027"
-    },
-    "additional_sources": [
-      "https://afisha.yandex.ru/sevastopol/concert/aura-shou-novogodniaia-skazka"
-    ],
-    "images": [
-      "/images/events/a7dae963160eeab32017068a34a980ca.jpg",
-      "/images/events/94c04b748434997c112994a05148094e.jpg"
-    ],
-    "image": "/images/events/a7dae963160eeab32017068a34a980ca.jpg",
-    "post_date": "2026-12-14T11:11:39.330166+00:00",
-    "source_status": "active",
-    "needs_review": false,
-    "review_reasons": []
   },
   {
     "date": "2026-08-11",

@@ -50,3 +50,28 @@ def test_site_cover_keeps_label_and_original_programme_during_merge():
     row = _merge_events([cover, dict(source_url="https://example.com", image="/random.jpg")])
     assert (row["image"], row["image_origin"], row["original_poster"]) == (
         "/cover.jpg", "mestov_cover", "/programme.jpg")
+
+
+def test_verified_artist_website_precedes_venue_and_aggregator():
+    from parser import _source_rank
+    artist = dict(source_url='https://denyskarlov.com/#rec565390870', source_channel='manual',
+                  artist='Камерный оркестр', description='Программа артиста', image='/artist.jpg')
+    venue = dict(source_url='https://t.me/rocknroll_92/8100', source_channel='rocknroll_92',
+                 artist='Программа площадки', description='Площадка', image='/venue.jpg', post_date='2099-12-31')
+    aggregator = dict(source_url='https://afisha.yandex.ru/simferopol/concert/test',
+                      source_channel='denyskarlov', description='Короткая карточка', image='/ticket.jpg')
+    row = _merge_events([venue, aggregator, artist])
+    assert row['source_url'] == artist['source_url']
+    assert row['description'] == artist['description']
+    assert row['image'] == artist['image']
+    assert _source_rank(aggregator) > _source_rank(artist)
+    assert _source_rank(dict(artist, source_url='https://www.denyskarlov.com/')) == 0
+
+
+def test_artist_role_requires_exact_verified_https_host():
+    from parser import _source_rank
+    for url in ['https://denyskarlov.com.evil.example/',
+                'https://denyskarlov.com@afishagoroda.ru/',
+                'https://example.com/?site=denyskarlov.com',
+                'http://denyskarlov.com/', 'https://denyskarlov.com:444/']:
+        assert _source_rank(dict(source_url=url, source_channel='denyskarlov')) != 0

@@ -16,11 +16,11 @@
 <!-- /Yandex.Metrika counter -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Мраморная пещера — афиша в Симферополе · Местов.Нет</title>
-  <meta name="description" content="Концерты и живая музыка в Мраморная пещера, в Симферополе. 0 ближайших событий. Расписание и билеты.">
+  <title>Мраморная пещера — афиша в Мраморном · Местов.Нет</title>
+  <meta name="description" content="Концерты и живая музыка в Мраморная пещера, в Мраморном. 2 ближайших событий. Расписание и билеты.">
   <link rel="canonical" href="https://mestov.net/venues/mramornaya-peschera">
-  <meta property="og:title" content="Мраморная пещера — афиша в Симферополе · Местов.Нет">
-  <meta property="og:description" content="Концерты и живая музыка в Мраморная пещера, в Симферополе. 0 ближайших событий. Расписание и билеты.">
+  <meta property="og:title" content="Мраморная пещера — афиша в Мраморном · Местов.Нет">
+  <meta property="og:description" content="Концерты и живая музыка в Мраморная пещера, в Мраморном. 2 ближайших событий. Расписание и билеты.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -31,15 +31,46 @@
       "name": "Мраморная пещера",
       "address": {
         "@type": "PostalAddress",
-        "addressLocality": "Симферополь",
-        "addressCountry": "RU"
+        "addressLocality": "Мраморное",
+        "addressCountry": "RU",
+        "streetAddress": "Нижнее плато Чатыр-Дага, в 8 км от села Мраморное, Симферопольский район"
       }
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "Крымский камерный оркестр «Новая гармония»",
+      "startDate": "2026-12-26T16:00:00+03:00",
+      "location": {
+        "@type": "MusicVenue",
+        "name": "Мраморная пещера"
+      },
+      "description": "«Звуковой сплав. Новогодний» — концерт оркестра «Новая гармония» под управлением Дениса Карлова в Мраморной пещере. В программе — музыка Моцарта, Чайковского и Штрауса. 6+.",
+      "performer": {
+        "@type": "MusicGroup",
+        "name": "Крымский камерный оркестр «Новая гармония»"
+      },
+      "image": "/images/events/8018b6ee367c9f4d031ca7fa7da5421e.jpg"
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "Крымский камерный оркестр «Новая гармония»",
+      "startDate": "2026-12-27T16:00:00+03:00",
+      "location": {
+        "@type": "MusicVenue",
+        "name": "Мраморная пещера"
+      },
+      "description": "«Звуковой сплав. Новогодний» — концерт оркестра «Новая гармония» под управлением Дениса Карлова в Мраморной пещере. В программе — музыка Моцарта, Чайковского и Штрауса. 6+.",
+      "performer": {
+        "@type": "MusicGroup",
+        "name": "Крымский камерный оркестр «Новая гармония»"
+      },
+      "image": "/images/events/9b21d21dc278cc2f0e8e99a4e9f275a7.jpg"
     }
   ]
 }
 </script>
   <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Местов.Нет", "item": "https://mestov.net/"}, {"@type": "ListItem", "position": 2, "name": "Симферополь", "item": "https://mestov.net/cities/simferopol.html"}, {"@type": "ListItem", "position": 3, "name": "Мраморная пещера"}]}
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Местов.Нет", "item": "https://mestov.net/"}, {"@type": "ListItem", "position": 2, "name": "Мраморное", "item": "https://mestov.net/cities/mramornoe.html"}, {"@type": "ListItem", "position": 3, "name": "Мраморная пещера"}]}
 </script>
   <style>
 
@@ -1048,11 +1079,11 @@ footer {
   <div class="genre-hero-info">
     <div class="genre-hero-eyebrow">
       <a href="/">Местов.Нет</a>
-      · <a href="/cities/simferopol.html">Симферополь</a>
+      · <a href="/cities/mramornoe.html">Мраморное</a>
     </div>
     <h1 class="genre-hero-title">Мраморная пещера</h1>
-
-<p class="venue-description">Пещера на плато Чатыр-Даг — необычное место для встречи с музыкой: здесь слушают концерты под землёй, среди природных сводов и каменных галерей. Крымский академический симфонический оркестр и камерная «Новая Гармония» привозят классику, неоклассику и мелодии кино. Здесь же проходят концерты-погружения Андрея Ясинского «Космос внутри» и вечера фортепианного дуэта Алины Аухадиевой и Олега Никулина.</p>
+<div class="venue-address-block"><a href="#venue-map" class="venue-hero-address venue-hero-address-link">Нижнее плато Чатыр-Дага, в 8 км от села Мраморное, Симферопольский район, Мраморное</a></div>
+<p class="venue-description">Мраморная пещера находится на нижнем плато Чатыр-Дага. Подъём к ней начинается из села Мраморное; от села до пещеры около 8 км по горной дороге. Подземные своды служат пространством камерных концертов: здесь выступает оркестр «Новая гармония» под управлением Дениса Карлова, в том числе с программой «Звуковой сплав».</p>
   </div>
 <div class="genre-hero-meta" id="upcoming-count"></div>
 </div>
@@ -1082,7 +1113,7 @@ ymaps.ready(function() {
     });
   }
   var name = "Мраморная пещера";
-  var addr = "Симферополь";
+  var addr = "Нижнее плато Чатыр-Дага, в 8 км от села Мраморное, Симферопольский район, Мраморное";
   var routeUrl = "https://yandex.ru/maps/?rtext=~44.797184,34.279458";
   var el = document.getElementById('venue-map');
   if (!el) return;
@@ -1106,7 +1137,7 @@ ymaps.ready(function() {
 </script>
 
 <script>
-const VENUE_ALIASES = ["Мраморная пещера", "Пещера «Мраморная»", "Пещера Мраморная", "пещера «Мраморная»", "Мраморная пещера"];
+const VENUE_ALIASES = ["Мраморная пещера", "Пещера «Мраморная»", "Пещера «Мраморная» (Мраморное)", "Пещера Мраморная", "пещера «Мраморная»", "Мраморная пещера"];
 
 const GENRE_MAP = {
   'джаз':'jazz','рок':'rock','русский рок':'rock','панк-рок':'rock',

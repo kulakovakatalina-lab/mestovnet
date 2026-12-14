@@ -297,3 +297,33 @@ def test_programme_title_is_not_split_into_fictional_artists(tmp_path):
     _run(tmp_path, "build_artists.py")
     artists = json.loads((tmp_path / "artists.json").read_text())
     assert [a["name"] for a in artists] == ["Анна Сингаевская"]
+
+
+def test_marble_cave_aliases_share_one_location_after_rebuild(tmp_path):
+    _copy_for_build(tmp_path)
+    variants = ['Мраморная пещера', 'Пещера «Мраморная» (Мраморное)']
+    (tmp_path / 'events.json').write_text(json.dumps([
+        dict(venue=name, source_city='Симферополь') for name in variants
+    ], ensure_ascii=False))
+    _run(tmp_path, 'build_venues.py')
+    venues = json.loads((tmp_path / 'venues.json').read_text())
+    assert len(venues) == 1
+    assert venues[0]['slug'] == 'mramornaya-peschera'
+    assert venues[0]['city'] == 'Мраморное'
+    assert '8 км' in venues[0]['address']
+    assert set(venues[0]['aliases']) == set(variants)
+    assert venues[0]['event_count'] == 2
+
+
+def test_orchestra_soloists_link_to_parent_without_changing_event_title(tmp_path):
+    _copy_for_build(tmp_path)
+    names = ['Крымский камерный оркестр «Новая гармония»',
+             'Солисты Крымского камерного оркестра «Новая гармония»']
+    events = [dict(artist=name, date='2026-12-19') for name in names]
+    (tmp_path / 'events.json').write_text(json.dumps(events, ensure_ascii=False))
+    _run(tmp_path, 'build_artists.py')
+    artists = json.loads((tmp_path / 'artists.json').read_text())
+    assert len(artists) == 1
+    assert artists[0]['slug'] == 'krymskiy-kamernyy-orkestr-novaya-garmoniya'
+    assert set(artists[0]['aliases']) == set(names)
+    assert json.loads((tmp_path / 'events.json').read_text()) == events

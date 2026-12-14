@@ -124,6 +124,14 @@ jobs:
         run: |
           python generate_pages.py
           python source_health.py --log parser_output.log
+          python scripts/content_quality.py --output .cache/content_quality_report.json --markdown .cache/content_quality_report.md
+
+      - name: Сохранить конкретные дефекты карточек
+        uses: actions/upload-artifact@v4
+        with:
+          name: content-quality
+          path: .cache/content_quality_report.*
+          retention-days: 30
 
       - name: Установить браузер для Playwright
         run: playwright install --with-deps chromium

@@ -1503,7 +1503,21 @@ def _artist_parts(name: str) -> list[str]:
         return [name.strip()]
     # Режем по « и », « & », « + », «feat.», «ft.», «при участии», «с участием».
     # Запятую НЕ трогаем — она может быть частью названия или перечисления инструментов.
-    result = _ARTIST_JOIN_RE.split(name)
+    # Как и для запятых, разделители внутри «названия» или (состава)
+    # относятся к одному целому. Внешние союзы по-прежнему делят дуэты.
+    result = []
+    start = cursor = depth = 0
+    for match in _ARTIST_JOIN_RE.finditer(name):
+        for ch in name[cursor:match.start()]:
+            if ch in "(«":
+                depth += 1
+            elif ch in ")»":
+                depth = max(0, depth - 1)
+        cursor = match.end()
+        if depth == 0:
+            result.append(name[start:match.start()])
+            start = cursor
+    result.append(name[start:])
     return [p.strip() for p in result
             if p.strip() and p.strip().lower() not in _ARTIST_JOIN_WORDS]
 
@@ -1580,6 +1594,10 @@ def _configured_source_roles() -> dict:
         for channel in data.get(kind, []):
             label = str(channel.get("username") or channel.get("domain") or channel.get("chat_id") or "")
             roles[(platform, label.casefold())] = channel.get("type")
+    web_roles = path.with_name("source_roles.json")
+    if web_roles.exists():
+        for entry in json.loads(web_roles.read_text(encoding="utf-8")).get("web", []):
+            roles[("web_host", entry["host"].casefold())] = entry["role"]
     return roles
 
 
@@ -1588,7 +1606,16 @@ def _source_rank(event: dict) -> int:
     platform = ("telegram" if url.startswith("https://t.me/") else
                 "vk" if url.startswith(("https://vk.com/", "https://vk.ru/")) else
                 "instagram" if "instagram.com/" in url else "web")
-    role = _configured_source_roles().get((platform, str(event.get("source_channel") or "").casefold()))
+    roles = _configured_source_roles()
+    role = roles.get((platform, str(event.get("source_channel") or "").casefold()))
+    if platform == "web":
+        # Роль сайта определяется точным HTTPS-хостом, а не меткой импортёра.
+        try:
+            parsed = urlsplit(url)
+            if parsed.scheme == "https" and parsed.port in (None, 443):
+                role = roles.get(("web_host", (parsed.hostname or "").removeprefix("www.")))
+        except ValueError:
+            role = None
     if role in {"artist", "organizer"}:
         return 0 if role == "artist" else 1
     if role == "venue":
@@ -1596,6 +1623,21 @@ def _source_rank(event: dict) -> int:
     if event.get("source_channel") in {"sckii", "mkc_sev", "sev_dkr"}:
         return 3
     return 4 if platform == "web" else 5
+
+
+def apply_verified_venue_city(event: dict) -> None:
+    """Исправляет известную городскую витрину по подтверждённой площадке."""
+    from build_venues import MERGE_MAP, norm_key, strip_address
+    raw_city = event.get("source_city")
+    if raw_city and (not isinstance(raw_city, str) or _canon_city(raw_city) is None):
+        return
+    city = _canon_city(raw_city)
+    if city not in (None, "Крым", "Симферополь", "Мраморное"):
+        return
+    name = norm_key(strip_address(event.get("venue") or "")[0])
+    if MERGE_MAP.get(name) == "mramornaya-peschera":
+        event["source_city"] = "Мраморное"
+        event.setdefault("field_sources", {})["source_city"] = "https://sim.afishagoroda.ru/places/peshera-mramornaya"
 
 
 def _legacy_yandex_date_stamp(event: dict) -> bool:
@@ -3184,6 +3226,9 @@ def main(days_back: int = DAYS_BACK, dry_run: bool = False):
 
     process_afisha_ru(all_events, source_stats, source_updates)
     process_afisha_goroda(all_events, source_stats, source_updates)
+
+    for event in all_events:
+        apply_verified_venue_city(event)
 
     invalid_dates = _sanitize_event_dates(all_events)
     if invalid_dates:

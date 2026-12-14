@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Камелот — афиша в Керчи · Местов.Нет</title>
-  <meta name="description" content="Концерты и живая музыка в Камелот, в Керчи. 0 ближайших событий. Расписание и билеты.">
+  <meta name="description" content="Концерты и живая музыка в Камелот, в Керчи. 1 ближайших событий. Расписание и билеты.">
   <link rel="canonical" href="https://mestov.net/venues/kamelot">
   <meta property="og:title" content="Камелот — афиша в Керчи · Местов.Нет">
-  <meta property="og:description" content="Концерты и живая музыка в Камелот, в Керчи. 0 ближайших событий. Расписание и билеты.">
+  <meta property="og:description" content="Концерты и живая музыка в Камелот, в Керчи. 1 ближайших событий. Расписание и билеты.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -35,6 +35,21 @@
         "addressCountry": "RU",
         "streetAddress": "ул. Свердлова, 7"
       }
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "Костя Кулясов (АнимациЯ)",
+      "startDate": "2027-02-21T20:00:00+03:00",
+      "location": {
+        "@type": "MusicVenue",
+        "name": "Камелот"
+      },
+      "description": "Душевная акустика Кости Кулясова - лидера группы «АнимациЯ»! Прозвучат и любимые всеми хиты, и совершенно новые песни! Драйв и энергия, откровения и удалое веселье, мощнейшая музыка и интеллектуальные тексты - это главный рецепт всегда успешного и захватывающего концерта Кости. «Я люблю свою Родину, вроде бы» - фраза из песни группы «АнимациЯ». Костя Кулясов, лидер группы, и тот самый автор, у которого что ни песня, то крылатое выражение. Ты услышишь полтора десятка ломовейших хитов и самые новые песни!",
+      "performer": {
+        "@type": "MusicGroup",
+        "name": "Костя Кулясов (АнимациЯ)"
+      },
+      "image": "/images/events/20e5909fa35dc214df582fe58340aa8a.jpg"
     }
   ]
 }
@@ -1107,7 +1122,7 @@ ymaps.ready(function() {
 </script>
 
 <script>
-const VENUE_ALIASES = ["Камелот", "Камелот"];
+const VENUE_ALIASES = ["Камелот", "Клуб «Камелот»", "Камелот"];
 
 const GENRE_MAP = {
   'джаз':'jazz','рок':'rock','русский рок':'rock','панк-рок':'rock',

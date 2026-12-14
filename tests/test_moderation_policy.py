@@ -122,3 +122,22 @@ def test_editorial_source_review_survives_reparse_and_blocks_auto_approval(tmp_p
     assert saved["needs_review"] is True
     assert event["editorial_review"] in saved["review_reasons"]
     assert [e["id"] for e in json.loads(queue_path.read_text())] == ["hotel"]
+
+
+def test_unconfirmed_editorial_card_does_not_become_public_after_date_passes(tmp_path, monkeypatch):
+    from generate_pages import published_events
+    event = {"id": "unconfirmed", "date": "2020-01-01", "artist": "Музыкальная программа",
+             "venue": "Отель", "auto_updated": True,
+             "editorial_review": "Отдельный концерт в эту дату не подтверждён"}
+    events_path = tmp_path / "events.json"
+    queue_path = tmp_path / "moderation.json"
+    events_path.write_text(json.dumps([event]))
+    monkeypatch.setattr(moderation_queue, "EVENTS", events_path)
+    monkeypatch.setattr(moderation_queue, "QUEUE", queue_path)
+    monkeypatch.setattr(moderation_queue, "DECISIONS_CACHE", tmp_path / "decisions.json")
+    monkeypatch.setattr(moderation_queue, "load_decisions", lambda: [])
+    moderation_queue.main()
+    saved = json.loads(events_path.read_text())
+    assert saved[0]["needs_review"] is True
+    assert published_events(saved) == []
+    assert json.loads(queue_path.read_text()) == []

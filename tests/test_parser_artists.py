@@ -16,6 +16,23 @@ def test_tribute_title_keeps_both_honorees_in_source_order():
     ]
 
 
+@pytest.mark.parametrize("title", [
+    "«Чехов в музыке»: «Чайка. Полёты и падения души»",
+    "Концерт «Симфония Гарри Поттера и Саундтреки волшебных миров»",
+])
+def test_program_title_survives_repeated_artist_cleanup(title):
+    for _ in range(2):
+        parts = _artist_parts(title)
+        assert parts == [title]
+        title = ", ".join(parts)
+
+
+def test_artist_join_only_at_top_level():
+    assert _artist_parts("«Рок и джаз» и Дуэт (Анна и Иван) feat. «Soul & Blues»") == [
+        "«Рок и джаз»", "Дуэт (Анна и Иван)", "«Soul & Blues»"
+    ]
+
+
 class TestExtractArtistFromDescription:
     def test_vystuplenie_pattern(self):
         desc = "Выступление Сплин в клубе"

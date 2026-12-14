@@ -79,3 +79,19 @@ def test_moscow_venues_are_excluded_on_new_posts(venue):
         'source_url': 'https://t.me/tavrida_art/99999',
     }
     assert validate_events([event])[1] == {'excluded_venue': 1}
+
+
+def test_verified_marble_cave_location_overrides_catalogue_city_only():
+    from parser import apply_verified_venue_city, _canon_city, _detect_city
+    assert _canon_city('Мраморное') == 'Мраморное'
+    assert _detect_city('Мраморный зал в Ялте') == 'Ялта'
+    for name in ['Пещера «Мраморная»', 'Пещера «Мраморная» (Мраморное)']:
+        event = dict(venue=name, source_city='Симферополь')
+        apply_verified_venue_city(event)
+        assert event['source_city'] == 'Мраморное'
+    other = dict(venue='Скельская пещера', source_city='Севастополь')
+    apply_verified_venue_city(other)
+    assert other['source_city'] == 'Севастополь'
+    external = dict(venue='Мраморная пещера', source_city='Новороссийск')
+    apply_verified_venue_city(external)
+    assert external['source_city'] == 'Новороссийск'
