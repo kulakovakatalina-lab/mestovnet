@@ -75,11 +75,32 @@ jobs:
           path: /tmp/before/
           retention-days: 1
 
+      - name: Восстановить ответы модели
+        id: llm-cache
+        uses: actions/cache/restore@v5
+        continue-on-error: true
+        with:
+          path: .cache/llm
+          key: llm-v1-${{ hashFiles('parser.py', 'live_music.py', 'channels.json') }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            llm-v1-${{ hashFiles('parser.py', 'live_music.py', 'channels.json') }}-
+
       - name: Запустить парсер
         run: |
           set -euo pipefail
           DAYS="${{ github.event.inputs.days || 14 }}"
           python -u parser.py --days "$DAYS" 2>&1 | tee parser_output.log
+
+      - name: Сохранить ответы модели после успешного сбора
+        if: steps.llm-cache.outputs.cache-primary-key != '' && steps.llm-cache.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v5
+        continue-on-error: true
+        with:
+          path: .cache/llm
+          key: ${{ steps.llm-cache.outputs.cache-primary-key }}
+
+      - name: Проверить события и обновить модерацию
+        run: |
           python repair_event_data.py
           python moderation_queue.py
 

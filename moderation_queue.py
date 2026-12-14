@@ -146,6 +146,8 @@ def save_cached_decisions(decisions: list[dict]) -> bool:
 
 def reasons(event: dict) -> list[str]:
     result = []
+    if event.get("editorial_review"):
+        result.append(event["editorial_review"])
     if is_placeholder_title(event.get("artist")):
         result.append("нет названия")
     for field, label in (("time", "нет времени"), ("venue", "нет площадки"),
@@ -316,7 +318,7 @@ def main() -> None:
         # Однозначно сверенные изменения существующей карточки применяются
         # автоматически: это не новый LLM-кандидат, а обновление того же
         # первоисточника с сохранённым event_id.
-        auto_approved = not event.get("source_conflicts") and not seo_collision and not schedule_conflict and "нет названия" not in issues and (
+        auto_approved = not event.get("editorial_review") and not event.get("source_conflicts") and not seo_collision and not schedule_conflict and "нет названия" not in issues and (
             bool(event.get("auto_updated"))
             or (bool(issues) and set(issues).issubset(OPTIONAL_ISSUES))
         )

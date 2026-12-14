@@ -981,7 +981,7 @@ a { color: inherit; text-decoration: none; }
           "addressCountry": "RU"
         }
       },
-      "description": "АнимациЯ — концерт в Boombox, Севастополь.",
+      "description": "Концерт группы «АнимациЯ» и Кости Кулясова в баре Boombox. Программа «Все хиты».",
       "performer": {
         "@type": "MusicGroup",
         "name": "АнимациЯ"
@@ -989,7 +989,7 @@ a { color: inherit; text-decoration: none; }
       "image": "/images/events/3ec81341d1175575122ec6db54bbf9d0.jpg",
       "offers": {
         "@type": "Offer",
-        "name": "от 2200 ₽",
+        "name": "2 200–4 000 ₽",
         "priceCurrency": "RUB",
         "availability": "https://schema.org/InStock"
       }

@@ -63,7 +63,7 @@ MERGE_GROUPS: list[tuple[str, str, list[str]]] = [
     # «А3»: Jazz Trio / джаз-трио / Трио — один и тот же севастопольский
     # коллектив (Снежинка, Payberry, Массандра, лабиринт Краснолесья).
     ("dzhaz-trio-a3", "Джаз-трио «А3»",
-     ["джазтрио а3", "трио а3", "jazz trio а3", "джазовое трио а3"]),
+     ["джазтрио а3", "трио а3", "jazz trio а3", "джазовое трио а3", "трио аз", "джазтрио аз"]),
     # «главный дирижёр — Денис Карлов» — роль в афише, а не второй артист.
     ("dirizher-denis-karlov", "дирижер Денис Карлов",
      ["дирижер денис карлов", "главный дирижёр денис карлов", "главный дирижер денис карлов"]),
@@ -89,6 +89,7 @@ MERGE_GROUPS: list[tuple[str, str, list[str]]] = [
 # текста из source-постов, не совпадающие точно со списком плейсхолдеров
 # _GENERIC_ARTIST_LITERALS в parser.py («DJ-сет» с дефисом vs «DJ сет» без).
 EXCLUDE_ARTISTS: set[str] = {
+    'чехов в музыке чайка полёты и падения души',
     "dj сет", "dj set",
     "дегустация настоек",
     # Общие обозначения и названия программ: карточка артиста не создаётся.
@@ -210,7 +211,7 @@ def main():
     skipped_generic = 0
     skipped_generic_fragments = 0
     for i, e in enumerate(events):
-        if parser_mod.is_generic_artist(e):
+        if parser_mod.is_generic_artist(e) or norm_key(e.get("artist") or "") in EXCLUDE_ARTISTS:
             skipped_generic += 1
             continue
         artist = (e.get("artist") or "").strip()

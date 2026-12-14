@@ -283,3 +283,17 @@ def test_nauchny_hotel_hall_canonical_name_does_not_create_second_venue(tmp_path
     assert hall[0]["address"] == "ул. Научная, 56"
     assert set(hall[0]["aliases"]) == set(variants)
     assert next(v for v in venues if v["slug"] == "nauchnyy")["city"] == "Научный"
+
+
+def test_programme_title_is_not_split_into_fictional_artists(tmp_path):
+    _copy_for_build(tmp_path)
+    programme = "«Чехов в музыке»: «Чайка. Полёты и падения души»"
+    (tmp_path / "events.json").write_text(json.dumps([
+        {"artist": programme, "date": "2026-12-19"},
+        {"artist": programme, "date": "2027-01-19"},
+        {"artist": "Анна Сингаевская", "date": "2026-12-16"},
+        {"artist": "Анна Сингаевская", "date": "2027-01-16"},
+    ], ensure_ascii=False))
+    _run(tmp_path, "build_artists.py")
+    artists = json.loads((tmp_path / "artists.json").read_text())
+    assert [a["name"] for a in artists] == ["Анна Сингаевская"]

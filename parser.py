@@ -11,6 +11,7 @@ import time
 from collections import Counter
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
+from urllib.parse import urljoin, urlsplit
 from zoneinfo import ZoneInfo
 
 import httpx
@@ -251,24 +252,23 @@ def _cache_key(text: str) -> str:
     return hashlib.sha256(text.encode("utf-8")).hexdigest()[:16]
 
 
-def _cache_read(text: str):
-    key = _cache_key(text)
-    path = os.path.join(CACHE_DIR, f"{key}.json")
-    if os.path.exists(path):
+def _cache_read(text: str, *, llm: bool = True):
+    filename = f"{_cache_key(text)}.json"
+    root = Path(CACHE_DIR)
+    # Старые ответы лежали в корне вместе с локальным OCR и отчётами.
+    for directory in ((root / "llm", root) if llm else (root,)):
         try:
-            with open(path, encoding="utf-8") as f:
-                return json.load(f)
-        except (json.JSONDecodeError, OSError):
-            pass
+            return json.loads((directory / filename).read_text(encoding="utf-8"))
+        except (ValueError, OSError):
+            continue
     return None
 
 
-def _cache_write(text: str, data):
-    os.makedirs(CACHE_DIR, exist_ok=True)
-    key = _cache_key(text)
-    path = os.path.join(CACHE_DIR, f"{key}.json")
-    with open(path, "w", encoding="utf-8") as f:
-        json.dump(data, f, ensure_ascii=False)
+def _cache_write(text: str, data, *, llm: bool = True):
+    directory = Path(CACHE_DIR) / "llm" if llm else Path(CACHE_DIR)
+    directory.mkdir(parents=True, exist_ok=True)
+    path = directory / f"{_cache_key(text)}.json"
+    path.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
 
 
 def load_channels():
@@ -290,63 +290,122 @@ def load_channels():
     return groups
 
 
+# Защита от неполного или зацикленного листинга при изменении разметки.
+_MAX_TELEGRAM_FEED_PAGES = 64
+_TELEGRAM_FEED_HANDLE = re.compile(r"[A-Za-z0-9_]{3,}")
+_TELEGRAM_FEED_CURSOR = re.compile(r"before=([1-9][0-9]{0,15})")
+
+
+def _telegram_before(anchor, base_url: str):
+    try:
+        parts = urlsplit(urljoin(base_url, anchor.get("href", "")))
+    except ValueError:
+        return None
+    own_path = urlsplit(base_url).path.casefold()
+    if (parts.scheme != "https" or parts.netloc.casefold() != "t.me"
+            or parts.path.rstrip("/").casefold() != own_path or parts.fragment):
+        return None
+    match = _TELEGRAM_FEED_CURSOR.fullmatch(parts.query)
+    if not match or anchor.get("data-before", match[1]) != match[1]:
+        return None
+    return int(match[1])
+
+
 def fetch_posts(username: str, days_back: int) -> list[dict]:
-    url = f"https://t.me/s/{username}"
+    """Читает все доступные страницы публичной ленты в заданном окне."""
+    if not _TELEGRAM_FEED_HANDLE.fullmatch(username):
+        raise ValueError(f"некорректное имя Telegram-канала {username!r}")
+    base_url = f"https://t.me/s/{username}"
     headers = {"User-Agent": "Mozilla/5.0"}
     cutoff = datetime.now(timezone.utc) - timedelta(days=days_back)
+    posts = {}
+    before = None
 
-    response = httpx.get(url, headers=headers, follow_redirects=True, timeout=15)
-    response.raise_for_status()
+    for _ in range(_MAX_TELEGRAM_FEED_PAGES):
+        url = f"{base_url}?before={before}" if before is not None else base_url
+        response = httpx.get(url, headers=headers, follow_redirects=before is None, timeout=15)
+        response.raise_for_status()
+        soup = BeautifulSoup(response.text, "html.parser")
+        newest_on_page = None
 
-    soup = BeautifulSoup(response.text, "html.parser")
-    posts = []
+        for msg in soup.select(".tgme_widget_message[data-post]"):
+            data_post = msg["data-post"]
+            handle, _, raw_id = data_post.partition("/")
+            if handle.casefold() != username.casefold() or not re.fullmatch(r"[1-9][0-9]{0,15}", raw_id):
+                continue
+            post_id = int(raw_id)
+            # У видео дата находится внутри отдельного блока ссылки на пост.
+            time_tag = msg.select_one(".tgme_widget_message_date time[datetime]") or msg.select_one("time[datetime]")
+            if not time_tag:
+                continue
+            try:
+                post_dt = datetime.fromisoformat(time_tag["datetime"])
+            except (TypeError, ValueError):
+                continue
+            if post_dt.tzinfo is None:
+                continue
+            if newest_on_page is None or post_dt > newest_on_page:
+                newest_on_page = post_dt
+            if post_dt < cutoff:
+                continue
+            text_tag = msg.select_one(".tgme_widget_message_text")
+            text = text_tag.get_text(separator="\n").strip() if text_tag else ""
+            image_urls = []
+            thumbnail_url = None
 
-    for msg in soup.select(".tgme_widget_message"):
-        # Ищем тег с datetime — для видео-постов он вложен в .tgme_widget_message_date
-        time_tag = msg.select_one(".tgme_widget_message_date time[datetime]") or msg.select_one("time[datetime]")
-        text_tag = msg.select_one(".tgme_widget_message_text")
+            # Извлекаем ВСЕ картинки из поста (альбомы/карусели)
+            for image_tag in msg.select(".tgme_widget_message_photo_wrap"):
+                if image_tag and image_tag.get("style"):
+                    style = image_tag["style"]
+                    if "url(" in style:
+                        img_url = style.split("url('")[-1].split("')")[0]
+                        if img_url and img_url not in image_urls:
+                            image_urls.append(img_url)
 
-        if not time_tag:
-            continue
-
-        post_dt = datetime.fromisoformat(time_tag["datetime"])
-        if post_dt < cutoff:
-            continue
-
-        image_urls = []
-        thumbnail_url = None
-
-        # Извлекаем ВСЕ картинки из поста (альбомы/карусели)
-        for image_tag in msg.select(".tgme_widget_message_photo_wrap"):
-            if image_tag and image_tag.get("style"):
-                style = image_tag["style"]
+            video_tag = msg.select_one(".tgme_widget_message_video_thumb")
+            if video_tag and video_tag.get("style"):
+                style = video_tag["style"]
                 if "url(" in style:
-                    img_url = style.split("url('")[-1].split("')")[0]
-                    if img_url and img_url not in image_urls:
-                        image_urls.append(img_url)
+                    thumbnail_url = style.split("url('")[-1].split("')")[0]
 
-        video_tag = msg.select_one(".tgme_widget_message_video_thumb")
-        if video_tag and video_tag.get("style"):
-            style = video_tag["style"]
-            if "url(" in style:
-                thumbnail_url = style.split("url('")[-1].split("')")[0]
+            post_url = f"https://t.me/{data_post}"
+            if post_id in posts:
+                # Страницы могут пересечь один альбом. Не теряем подпись и фото.
+                post = posts[post_id]
+                image_urls = list(dict.fromkeys([*(post["images"] or []), *image_urls]))
+                text = post["text"] or text
+                thumbnail_url = post["thumbnail"] or thumbnail_url
+                post_url = post["url"]
+            posts[post_id] = {
+                "date": post_dt.isoformat(),
+                "text": text,
+                "image": image_urls[0] if image_urls else None,
+                "images": image_urls,
+                "thumbnail": thumbnail_url,
+                "url": post_url,
+            }
 
-        data_post = msg.get("data-post")  # "channel_name/123"
-        post_url = f"https://t.me/{data_post}" if data_post else None
+        # Закреплённое старое сообщение само по себе не означает конец окна.
+        if newest_on_page is not None and newest_on_page < cutoff:
+            break
+        next_page = soup.select_one("a.tme_messages_more[data-before], a.tme_messages_more[href*='?before=']")
+        if next_page is None:
+            break
+        cursor = _telegram_before(next_page, base_url)
+        if cursor is None or (before is not None and cursor >= before):
+            raise ValueError(f"{username}: некорректная ссылка на старые посты Telegram")
+        before = cursor
+    else:
+        raise ValueError(f"{username}: достигнут лимит {_MAX_TELEGRAM_FEED_PAGES} страниц Telegram")
 
-        text = text_tag.get_text(separator="\n").strip() if text_tag else ""
-        if not text and (not post_url or len(image_urls) != 1):
+    result = []
+    for _, post in sorted(posts.items()):
+        images = post["images"]
+        if not post["text"] and len(images) != 1:
             continue
-        posts.append({
-            "date": post_dt.isoformat(),
-            "text": text,
-            "image": image_urls[0] if image_urls else None,
-            "images": image_urls if len(image_urls) > 1 else None,
-            "thumbnail": thumbnail_url,
-            "url": post_url,
-        })
-
-    return posts
+        post["images"] = images if len(images) > 1 else None
+        result.append(post)
+    return result
 
 
 _TELEGRAM_POST_URL_RE = re.compile(r"^https://t\.me/([A-Za-z0-9_]{3,})/(\d+)(?:[/?#].*)?$")
@@ -1115,7 +1174,11 @@ def detect_genre(event: dict) -> "str | None":
     ])).lower()
 
     for keywords, genre in _GENRE_RULES:
-        if any(kw in text for kw in keywords):
+        if genre == "панк-рок":
+            # Фамилия Панкратова не является названием музыкального жанра.
+            if re.search(r"\b(?:панк|панкрок|постпанк|punk|punkrock|postpunk)\b", text):
+                return genre
+        elif any(kw in text for kw in keywords):
             return genre
 
     # 3. Фолбэк по event_type
@@ -1374,6 +1437,7 @@ def _normalize_venue(text: str) -> str:
     text = text.lower()
     text = re.sub(r"[«»\"'']", "", text)
     text = re.sub(r"[^\w\s]", "", text, flags=re.UNICODE)
+    text = {"boombox": "бумбокс", "бар бумбокс": "бумбокс"}.get(text.strip(), text)
     stops = {"отель", "resort", "spa", "palace", "дворец", "гостиница", "inn", "hotel", "club", "дк", "кдк", "дк ", "кдк ", "дом культуры", "дворец культуры", "театральный", "зал"}
     words = [w for w in text.split() if w not in stops]
     return " ".join(words).strip()
@@ -1975,6 +2039,9 @@ def _events_are_duplicates(a: dict, b: dict) -> bool:
 
 def _preserve_editorial_fields(result: dict, group: list[dict]) -> None:
     """Сохраняет подтверждённые поля, источники и историю склейки при повторном сборе."""
+    review = next((row["editorial_review"] for row in group if row.get("editorial_review")), None)
+    if review:
+        result["editorial_review"] = review
     for key in ("additional_sources", "merged_ids"):
         values = [value for row in [result, *group] for value in (row.get(key) or []) if isinstance(value, str)]
         if values:
@@ -2459,11 +2526,11 @@ def _poster_announcement(post: dict, image_path: str) -> dict | None:
     except OSError:
         return None
     key = json.dumps(["poster-v1", url, digest, text])
-    ocr = _cache_read(key)
+    ocr = _cache_read(key, llm=False)
     if not isinstance(ocr, str):
         ocr = _ocr_image_text(image_path).strip()[:3000]
         if ocr:
-            _cache_write(key, ocr)
+            _cache_write(key, ocr, llm=False)
     if not ocr or _is_cancellation_text(ocr):
         return None
     days = _poster_dates(ocr)

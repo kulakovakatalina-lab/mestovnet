@@ -160,6 +160,38 @@ class TestCacheKey:
 
 
 class TestCacheReadWrite:
+    def test_restored_llm_cache_skips_model_and_excludes_local_data(self, tmp_path, monkeypatch):
+        import shutil
+        import parser
+
+        first, second = tmp_path / "first", tmp_path / "second"
+        monkeypatch.setattr(parser, "CACHE_DIR", first)
+        post = {"url": "https://t.me/club/1", "date": "2026-12-14", "text": "Концерт"}
+        channel = {"title": "Клуб", "city": "Ялта"}
+        events = [{"artist": "Дуэт"}]
+        monkeypatch.setattr(parser, "_call_llm", lambda _: json.dumps(events))
+        assert parser.extract_events_single(post, channel, "") == events
+        _cache_write("poster", "OCR", llm=False)
+        (first / "live_music_report.json").write_text("{}")
+        shutil.copytree(first / "llm", second / "llm")
+        assert len(list((second / "llm").iterdir())) == 1
+
+        monkeypatch.setattr(parser, "CACHE_DIR", second)
+        monkeypatch.setattr(parser, "_call_llm", lambda _: pytest.fail("unexpected model call"))
+        assert parser.extract_events_single(post, channel, "") == events
+        assert _cache_read("poster", llm=False) is None
+
+    def test_legacy_cache_is_read_only_fallback(self, tmp_path, monkeypatch):
+        import parser
+
+        monkeypatch.setattr(parser, "CACHE_DIR", tmp_path)
+        path = tmp_path / f"{_cache_key('post')}.json"
+        path.write_text('[{"artist":"old"}]')
+        assert _cache_read("post") == [{"artist": "old"}]
+        _cache_write("post", [])
+        assert _cache_read("post") == []
+        assert json.loads(path.read_text()) == [{"artist": "old"}]
+
     def test_roundtrip(self):
         with tempfile.TemporaryDirectory() as tmpdir:
             import parser

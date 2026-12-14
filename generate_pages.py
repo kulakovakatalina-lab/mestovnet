@@ -38,6 +38,9 @@ MOSCOW_TZ = ZoneInfo("Europe/Moscow")
 GENERATED_PAGES_MANIFEST = BASE_DIR / ".generated-pages.json"
 # Старые адреса объединённых заведений остаются доступными как переходы.
 VENUE_PAGE_REDIRECTS = {
+    "bar-bumboks": "boombox",
+    "bar-ribiza": "ribiza",
+    "astrofizicheskaya-observatoriya-ran": "krymskaya-astrofizicheskaya-observatoriya",
     "snezhinka": "art-kafe-snezhinka",
     "art-kafe-snezhinka-bolshaya-morskaya-19": "art-kafe-snezhinka",
     "muzykalnoe-uchilische-im-p-i-chaykovskogo-simferopol": "muzykalnoe-uchilische-im-p-i-chaykovskogo",
@@ -66,6 +69,7 @@ VENUE_PAGE_REDIRECTS = {
     "resto-bar-u-chernogo-morya": "restoran-u-chernogo-morya",
 }
 ARTIST_PAGE_REDIRECTS = {
+    "trio-az": "dzhaz-trio-a3",
     "enver-karimov": "enway",
     "trio-a3": "dzhaz-trio-a3",
     "jazz-trio-a3": "dzhaz-trio-a3",

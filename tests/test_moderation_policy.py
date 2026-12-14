@@ -99,3 +99,26 @@ def test_hidden_event_page_is_removed_from_public_output(tmp_path):
     assert cleanup_unpublished_event_pages(events_dir, {"cafebabe"}) == 1
     assert not stale.exists()
     assert current.exists()
+
+
+def test_editorial_source_review_survives_reparse_and_blocks_auto_approval(tmp_path, monkeypatch):
+    from parser import _merge_group
+    event = {"id": "hotel", "date": "2999-01-01", "artist": "Музыкальная программа",
+             "venue": "Отель", "time": "19:00", "price": "1000 ₽", "image": "/poster.jpg",
+             "auto_updated": True, "moderation_status": "approved",
+             "editorial_review": "Отдельный концерт в эту дату не подтверждён"}
+    merged = _merge_group([event, {"date": event["date"], "artist": event["artist"],
+                                 "venue": event["venue"], "auto_updated": True}])
+    assert merged["editorial_review"] == event["editorial_review"]
+    events_path = tmp_path / "events.json"
+    queue_path = tmp_path / "moderation.json"
+    events_path.write_text(json.dumps([merged]))
+    monkeypatch.setattr(moderation_queue, "EVENTS", events_path)
+    monkeypatch.setattr(moderation_queue, "QUEUE", queue_path)
+    monkeypatch.setattr(moderation_queue, "DECISIONS_CACHE", tmp_path / "decisions.json")
+    monkeypatch.setattr(moderation_queue, "load_decisions", lambda: [])
+    moderation_queue.main()
+    saved = json.loads(events_path.read_text())[0]
+    assert saved["needs_review"] is True
+    assert event["editorial_review"] in saved["review_reasons"]
+    assert [e["id"] for e in json.loads(queue_path.read_text())] == ["hotel"]

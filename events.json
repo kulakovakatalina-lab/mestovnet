@@ -12641,12 +12641,13 @@
     ],
     "source_last_checked_at": "2026-09-18T05:48:06.922153+00:00",
     "source_status": "active",
-    "needs_review": false,
+    "needs_review": true,
     "review_reasons": [
+      "Источник рекламирует встречу Нового года и бронирование номера; отдельный концерт 1 января не подтверждён.",
       "нет времени",
       "нет цены"
     ],
-    "moderation_status": "approved"
+    "editorial_review": "Источник рекламирует встречу Нового года и бронирование номера; отдельный концерт 1 января не подтверждён."
   },
   {
     "date": "2026-09-18",
@@ -16859,7 +16860,8 @@
     ],
     "moderation_status": "archived",
     "merged_ids": [
-      "5e3be212"
+      "5e3be212",
+      "0e3c71f6"
     ],
     "additional_sources": [
       "https://vk.com/wall-214055536_2413",
@@ -17806,7 +17808,10 @@
     "source_status": "active",
     "needs_review": false,
     "review_reasons": [],
-    "moderation_status": "approved"
+    "moderation_status": "approved",
+    "moderated_at": "",
+    "moderation_decision_reasons": [],
+    "moderation_decision_fingerprint": "bf6ac6f8651f76b68b480970aab2dfe2dd72e02141d1af8f1f2277a6e5a01f8b"
   },
   {
     "id": "f23bef70",
@@ -18866,7 +18871,10 @@
     "source_status": "active",
     "needs_review": false,
     "review_reasons": [],
-    "moderation_status": "approved"
+    "moderation_status": "approved",
+    "moderated_at": "",
+    "moderation_decision_reasons": [],
+    "moderation_decision_fingerprint": "d4b201a2ac6766182e2cf9381843317f61289df285965af4de3f86f6304c9b99"
   },
   {
     "date": "2026-11-27",
@@ -18905,7 +18913,7 @@
     "event_type": "концерт",
     "venue": "Арт-кафе «Снежинка»",
     "price": null,
-    "description": "Первый новогодний концерт с участием заслуженной артистки России Ольги Панкратовой и маэстро Максима Перова. В программе — авторские песни Ольги Панкратовой и авторская музыка Максима Перова в новом прочтении и любимые новогодние хиты.",
+    "description": "Ольга Панкратова и Максим Перов представят авторские песни, инструментальную музыку и новогодние хиты. Вечер дополняет праздничный гастросет арт-кафе «Снежинка».",
     "image": "/images/events/72fea16cc2919bd1c9109c273b993c24.jpg",
     "images": null,
     "source_channel": "artcafesnezhinka",
@@ -18920,12 +18928,21 @@
       "description",
       "genre"
     ],
-    "genre": "панк-рок",
+    "genre": "авторская",
     "needs_review": false,
     "review_reasons": [
       "нет цены"
     ],
-    "moderation_status": "approved"
+    "moderation_status": "approved",
+    "editorial_fields": [
+      "genre",
+      "description"
+    ],
+    "moderated_at": "",
+    "moderation_decision_reasons": [
+      "нет цены"
+    ],
+    "moderation_decision_fingerprint": "9a78b44ea8a4b796db3af5f012a9fe0b89162c3a257f5b47d96268cce407168f"
   },
   {
     "id": "c037a582",
@@ -19033,7 +19050,10 @@
     ],
     "needs_review": false,
     "review_reasons": [],
-    "moderation_status": "approved"
+    "moderation_status": "approved",
+    "moderated_at": "",
+    "moderation_decision_reasons": [],
+    "moderation_decision_fingerprint": "76cfe3593073a20d4b50eb67a798aabaa0659b93c373a4ee223fd0fac74dda5d"
   },
   {
     "date": "2026-11-27",
@@ -19132,7 +19152,10 @@
     "source_status": "active",
     "needs_review": false,
     "review_reasons": [],
-    "moderation_status": "approved"
+    "moderation_status": "approved",
+    "moderated_at": "",
+    "moderation_decision_reasons": [],
+    "moderation_decision_fingerprint": "269e416a576ed6e40d6785913de076786743cb19d2016ed9b078d0a5d896e1c9"
   },
   {
     "date": "2026-11-29",
@@ -19398,7 +19421,12 @@
     "review_reasons": [
       "нет цены"
     ],
-    "moderation_status": "approved"
+    "moderation_status": "approved",
+    "moderated_at": "",
+    "moderation_decision_reasons": [
+      "нет цены"
+    ],
+    "moderation_decision_fingerprint": "2ba1f8ae9a1b59e68c4a8ae092815fa3c6c062dc14da3877c0ff7edff6e3821b"
   },
   {
     "id": "3c5b14d1",
@@ -19430,7 +19458,12 @@
     "original_poster": "/images/events/143de3741f4dc4e2763e988adfa337d4.jpg",
     "additional_sources": [
       "https://t.me/rocknroll_82/1225"
-    ]
+    ],
+    "moderated_at": "",
+    "moderation_decision_reasons": [
+      "нет цены"
+    ],
+    "moderation_decision_fingerprint": "626bd893bee99fade399ad5f85998fe0aaca8a85beccd5100fd67f8a76345e5a"
   },
   {
     "id": "79525d14",
@@ -19475,7 +19508,12 @@
     "review_reasons": [
       "нет цены"
     ],
-    "moderation_status": "approved"
+    "moderation_status": "approved",
+    "moderated_at": "",
+    "moderation_decision_reasons": [
+      "нет цены"
+    ],
+    "moderation_decision_fingerprint": "cd53c8e9347425ea00bdeda2fe13bc50b426acd817cf7664d0ea43f57fe19a50"
   },
   {
     "date": "2026-12-31",
@@ -19515,7 +19553,12 @@
     ],
     "additional_sources": [
       "https://t.me/hispaniola_yalta/1588"
-    ]
+    ],
+    "moderated_at": "",
+    "moderation_decision_reasons": [
+      "нет цены"
+    ],
+    "moderation_decision_fingerprint": "dad41cec36d4582e1d1757ee69fff0359970c27ecc219459800f6953083753ae"
   },
   {
     "date": "2026-12-04",
@@ -19837,7 +19880,10 @@
     ],
     "needs_review": false,
     "review_reasons": [],
-    "moderation_status": "approved"
+    "moderation_status": "approved",
+    "moderated_at": "",
+    "moderation_decision_reasons": [],
+    "moderation_decision_fingerprint": "902e28c9050afffe4cabed28c793d04f35ee8c2d9e212317372d9f854a28b559"
   },
   {
     "date": "2026-12-13",
@@ -20048,7 +20094,10 @@
     "source_status": "active",
     "needs_review": false,
     "review_reasons": [],
-    "moderation_status": "approved"
+    "moderation_status": "approved",
+    "moderated_at": "",
+    "moderation_decision_reasons": [],
+    "moderation_decision_fingerprint": "cbb98fff9c193d8c95581f4cc827e86308b201e4fc5a36a9bf96171a570ad94e"
   },
   {
     "date": "2026-12-10",
@@ -20326,7 +20375,12 @@
     "review_reasons": [
       "нет цены"
     ],
-    "moderation_status": "approved"
+    "moderation_status": "approved",
+    "moderated_at": "",
+    "moderation_decision_reasons": [
+      "нет цены"
+    ],
+    "moderation_decision_fingerprint": "9ff8ea8d0434c1a579e794d51525cbfe47d431de70570d72e517d05329993a8e"
   },
   {
     "id": "3ead6621",
@@ -20557,7 +20611,7 @@
     "id": "3b8939f4",
     "date": "2026-12-19",
     "time": "16:00",
-    "artist": "Крымское киноконцертное объединение",
+    "artist": "«Чехов в музыке»: «Чайка. Полёты и падения души»",
     "venue": "Дом-музей А. П. Чехова",
     "event_type": "концерт",
     "genre": "классика",
@@ -20574,7 +20628,10 @@
     "needs_review": false,
     "review_reasons": [],
     "post_date": "2026-12-11T15:42:07+00:00",
-    "ticket_url": "https://yalta.kassa24.ru/event/ci-kl-cehov-v-muzyke"
+    "ticket_url": "https://yalta.kassa24.ru/event/ci-kl-cehov-v-muzyke",
+    "editorial_fields": [
+      "artist"
+    ]
   },
   {
     "id": "5f2e49c9",
@@ -20624,7 +20681,12 @@
       "нет цены"
     ],
     "genre": "джаз",
-    "moderation_status": "approved"
+    "moderation_status": "approved",
+    "moderated_at": "",
+    "moderation_decision_reasons": [
+      "нет цены"
+    ],
+    "moderation_decision_fingerprint": "6ee2d1327f1bb4cc62e983eb64d466c53121b2c587aee32162f884aa70b658d3"
   },
   {
     "date": "2026-12-25",
@@ -20652,7 +20714,12 @@
       "нет цены"
     ],
     "genre": "поп",
-    "moderation_status": "approved"
+    "moderation_status": "approved",
+    "moderated_at": "",
+    "moderation_decision_reasons": [
+      "нет цены"
+    ],
+    "moderation_decision_fingerprint": "a2d41727718c272db269361aa1c429c3169681b0637688e3f3ff8463352251c7"
   },
   {
     "id": "a11aa55e",
@@ -20952,7 +21019,7 @@
   {
     "date": "2026-12-25",
     "time": "19:30",
-    "artist": "трио «АЗ», Анна Шакель",
+    "artist": "Анна Шакель, джаз-трио «А3»",
     "event_type": "концерт",
     "venue": "джаз-клуб «Ирей»",
     "price": "от 1 000 ₽",
@@ -20977,7 +21044,8 @@
       "price",
       "description",
       "genre",
-      "time"
+      "time",
+      "artist"
     ],
     "image_locked": true,
     "id": "182c7ffd",
@@ -20989,20 +21057,23 @@
     ],
     "needs_review": false,
     "review_reasons": [],
-    "moderation_status": "approved"
+    "moderation_status": "approved",
+    "moderated_at": "",
+    "moderation_decision_reasons": [],
+    "moderation_decision_fingerprint": "e0d55d5abd3ce28791b08ebe1b1f5eedee8f6486a9aaff7b17d8b3989c7263d7"
   },
   {
     "id": "474a2926",
     "date": "2027-01-05",
     "time": "18:00",
-    "artist": "Через музыку к свету",
+    "artist": "Крымский камерный оркестр «Новая гармония»",
     "event_type": "концерт",
     "venue": "Чистые пруды",
     "price": "от 900 ₽",
-    "description": "Через музыку к свету — концерт в Чистые пруды, Симферополь.",
+    "description": "«Через музыку к свету» — концерт камерного оркестра «Новая гармония» под управлением Дениса Карлова. В программе вечера в «Чистых прудах» на Киевской, 80 — рождественская классика. 0+.",
     "source_city": "Симферополь",
     "source_channel": "yandex_afisha",
-    "genre": "поп",
+    "genre": "классика",
     "source_url": "https://afisha.yandex.ru/simferopol/concert/cherez-muzyku-k-svetu-2025",
     "field_sources": {
       "date": "https://afisha.yandex.ru/simferopol/concert/cherez-muzyku-k-svetu-2025",
@@ -21017,7 +21088,8 @@
       "image": "https://afisha.yandex.ru/simferopol/concert/cherez-muzyku-k-svetu-2025"
     },
     "additional_sources": [
-      "https://sim.afishagoroda.ru/events/koncert-cherez-muzyku-k-svetu-2026"
+      "https://sim.afishagoroda.ru/events/koncert-cherez-muzyku-k-svetu-2026",
+      "https://denyskarlov.com/"
     ],
     "images": [
       "/images/events/1af505103ed570f26651b0d3ca5a1b84.jpg"
@@ -21037,7 +21109,15 @@
     ],
     "needs_review": false,
     "review_reasons": [],
-    "moderation_status": "approved"
+    "moderation_status": "approved",
+    "editorial_fields": [
+      "artist",
+      "description",
+      "genre"
+    ],
+    "moderated_at": "",
+    "moderation_decision_reasons": [],
+    "moderation_decision_fingerprint": "1c989276519b6fe03dfba4729bb471156bfa403aaf9d583ee8b2b4523ccf427c"
   },
   {
     "date": "2026-12-18",
@@ -21045,8 +21125,8 @@
     "artist": "Оркестр в сиянии свечей «Атмосфера»",
     "venue": "Дворец культуры профсоюзов",
     "event_type": "концерт",
-    "price": "от 4200 ₽",
-    "description": "Оркестр в сиянии свечей «Атмосфера» — концерт в Дворец культуры профсоюзов, Симферополь.",
+    "price": "1 500–4 200 ₽",
+    "description": "Оркестр «Атмосфера» представит программу «Великие хиты столетий» в сиянии свечей. В программе — произведения Баха, Ханса Циммера, Queen, Людовико Эйнауди и музыка из кинофильмов.",
     "source_channel": "yandex_afisha",
     "source_city": "Симферополь",
     "post_date": "2026-12-18",
@@ -21062,10 +21142,24 @@
       "genre"
     ],
     "genre": "поп",
-    "needs_review": true,
-    "review_reasons": [
-      "разные исполнители на одной площадке в одно время: «Атмосфера»: великие хиты столетий. Оркестр в сиянии свечей (id 5b62f6cb)"
-    ]
+    "needs_review": false,
+    "review_reasons": [],
+    "merged_ids": [
+      "5b62f6cb"
+    ],
+    "additional_sources": [
+      "https://sim.afishagoroda.ru/events/atmosfera-velikie-hity-stoletij-orkestr-v-siyanii-svechej-2026"
+    ],
+    "moderation_status": "approved",
+    "field_sources": {
+      "price": "https://sim.afishagoroda.ru/events/atmosfera-velikie-hity-stoletij-orkestr-v-siyanii-svechej-2026"
+    },
+    "editorial_fields": [
+      "description"
+    ],
+    "moderated_at": "",
+    "moderation_decision_reasons": [],
+    "moderation_decision_fingerprint": "decac9b254f150ddb30328cb89fa327f445fa4dedf21efa455fb3a414f6f96ca"
   },
   {
     "id": "e7dcc715",
@@ -21114,7 +21208,10 @@
     ],
     "needs_review": false,
     "review_reasons": [],
-    "moderation_status": "approved"
+    "moderation_status": "approved",
+    "moderated_at": "",
+    "moderation_decision_reasons": [],
+    "moderation_decision_fingerprint": "2603bbeabe5e0605b8225c489ec746ed35f36508d590a762221f3e9b86923b16"
   },
   {
     "id": "68d8abd9",
@@ -21167,7 +21264,12 @@
     "review_reasons": [
       "город в описании не совпадает с карточкой"
     ],
-    "moderation_status": "approved"
+    "moderation_status": "approved",
+    "moderated_at": "",
+    "moderation_decision_reasons": [
+      "город в описании не совпадает с карточкой"
+    ],
+    "moderation_decision_fingerprint": "7cac7cebc0342dced76c1bf24e38951e3b9c6b142d390792ff461f3d20a0263c"
   },
   {
     "id": "c2e7c368",
@@ -21213,7 +21315,10 @@
     ],
     "needs_review": false,
     "review_reasons": [],
-    "moderation_status": "approved"
+    "moderation_status": "approved",
+    "moderated_at": "",
+    "moderation_decision_reasons": [],
+    "moderation_decision_fingerprint": "869aca1dced56c88154b0958b465b5f97447c1bf1ed6e2cdad16494cbc2f1dd0"
   },
   {
     "id": "91602b88",
@@ -21260,7 +21365,10 @@
     ],
     "needs_review": false,
     "review_reasons": [],
-    "moderation_status": "approved"
+    "moderation_status": "approved",
+    "moderated_at": "",
+    "moderation_decision_reasons": [],
+    "moderation_decision_fingerprint": "62be649d34d330c581e0f08e6a74168ab31c0b2d479b78d13cdb062b37741344"
   },
   {
     "id": "1b289f8f",
@@ -21307,7 +21415,10 @@
     ],
     "needs_review": false,
     "review_reasons": [],
-    "moderation_status": "approved"
+    "moderation_status": "approved",
+    "moderated_at": "",
+    "moderation_decision_reasons": [],
+    "moderation_decision_fingerprint": "d5982180408e43fd99cc31979ba563d6e04a9b86abfe8e3babe3fe6c5e4be57b"
   },
   {
     "date": "2027-02-19",
@@ -21315,8 +21426,8 @@
     "artist": "АнимациЯ",
     "venue": "Boombox",
     "event_type": "концерт",
-    "price": "от 2200 ₽",
-    "description": "АнимациЯ — концерт в Boombox, Севастополь.",
+    "price": "2 200–4 000 ₽",
+    "description": "Концерт группы «АнимациЯ» и Кости Кулясова в баре Boombox. Программа «Все хиты».",
     "source_channel": "yandex_afisha",
     "source_city": "Севастополь",
     "post_date": "2027-02-19",
@@ -21334,7 +21445,22 @@
     "genre": "поп",
     "needs_review": false,
     "review_reasons": [],
-    "moderation_status": "approved"
+    "moderation_status": "approved",
+    "merged_ids": [
+      "d0d52f36"
+    ],
+    "additional_sources": [
+      "https://sev.afishagoroda.ru/events/animaciia"
+    ],
+    "field_sources": {
+      "price": "https://sev.afishagoroda.ru/events/animaciia"
+    },
+    "editorial_fields": [
+      "description"
+    ],
+    "moderated_at": "",
+    "moderation_decision_reasons": [],
+    "moderation_decision_fingerprint": "8eb381841d55f7c6c81691da283c948db2c9253a2cba7ca9ff7b8ca811a2e74e"
   },
   {
     "date": "2027-01-29",
@@ -21365,12 +21491,15 @@
     "genre": "классика",
     "needs_review": false,
     "review_reasons": [],
-    "moderation_status": "approved"
+    "moderation_status": "approved",
+    "moderated_at": "",
+    "moderation_decision_reasons": [],
+    "moderation_decision_fingerprint": "548cfd57217b89021d04c2f9bbb8355dc2648fd564ad11b8acf444459d901400"
   },
   {
     "date": "2026-12-23",
     "time": "18:00",
-    "artist": "Саундтреки волшебных миров», Концерт «Симфония Гарри Поттера",
+    "artist": "Концерт «Симфония Гарри Поттера и Саундтреки волшебных миров»",
     "venue": "Севастопольский ЦКиИ",
     "event_type": "концерт",
     "price": "1 990–3 490 ₽",
@@ -21396,7 +21525,13 @@
     "genre": "классика",
     "needs_review": false,
     "review_reasons": [],
-    "moderation_status": "approved"
+    "moderation_status": "approved",
+    "editorial_fields": [
+      "artist"
+    ],
+    "moderated_at": "",
+    "moderation_decision_reasons": [],
+    "moderation_decision_fingerprint": "e596dffa0debed6535519192840f79f3b470981b35955442c0e23b093401b2dc"
   },
   {
     "date": "2027-01-22",
@@ -21427,27 +21562,10 @@
     "genre": "другое",
     "needs_review": false,
     "review_reasons": [],
-    "moderation_status": "approved"
-  },
-  {
-    "date": "2026-12-18",
-    "time": "19:00",
-    "artist": "«Атмосфера»: великие хиты столетий. Оркестр в сиянии свечей",
-    "venue": "Дворец культуры профсоюзов",
-    "event_type": "концерт",
-    "price": "1 500–4 200 ₽",
-    "description": "Эстетика живой музыки: оркестр «Атмосфера» впервые представит эксклюзивную программу в сиянии 3000 свечей. На одной сцене в рамках мирового гастрольного тура по Европе прозвучат произведения Баха, Ханса Циммера, Queen, Эйнауди, а также культовые саундтреки и всемирно известные музыкальные хиты, покорившие миллионы слушателей. Мы живем во времена, когда впечатления стали бесконечными, а счастливые воспоминания — редкостью. «Атмосфера» родилась для того, чтобы это исправить. «Атмосфера» — это не академический концерт в привычном понимании. Это красивое шоу, в котором музыка становится частью особенного момента. Пространство зала преображает теплый блеск свечей, создавая эффект полного погружения, а знаменитые композиции звучат так, словно их представляют сами авторы. Это и не удивительно, ведь за инструментами — настоящие маэстро, солисты оркестра, чье мастерство позволяет услышать знакомые ноты во всей их красоте и эмоциональной глубине. Главная особенность проекта — его способность говорить со зрителем любого возраста на понятном языке музыки. Чтобы получить удовольствие от концерта, не нужно разбираться в жанрах или знать биографии великих композиторов. В программе собраны произведения, которые давно стали частью нашей культурной ДНК: мелодии из любимых фильмов и сериалов, мировая классика, легендарные хиты, узнаваемые с первых нот. Именно поэтому между сценой и зрительным залом почти не остается дистанции. «Атмосфера» становится идеальным поводом для красивого выхода в свет. Это готовый сценарий вечера для свидания, романтического сюрприза, подарка близкому человеку или встречи с друзьями. Многие зрители выбирают «Атмосферу» как возможность нарядиться в свой эффектный образ, провести время вне повседневной рутины и разделить впечатления, которых так не хватает в обычных буднях: вдохновения, легкого волнения и ощущения праздника. Мы обращаемся к культурным событиям по тем же причинам, по которым когда-то отправлялись в путешествия: чтобы увидеть мир под другим ракурсом. В «Атмосфере» эту задачу решают без сложных концепций — живой оркестр, тысячи свечей и музыка, которая сопровождает человечество на протяжении веков. Все это превращает обычный вечер в вашу собственную историю, которая больше напоминает сюжет киноленты, чем повседневность. Читать полностью",
-    "source_channel": "afisha_goroda",
-    "source_city": "Симферополь",
-    "post_date": "2026-12-14T08:57:58.282986+00:00",
-    "image": "/images/events/1d3479834d8f362c2fda81c003759377.jpg",
-    "source_url": "https://sim.afishagoroda.ru/events/atmosfera-velikie-hity-stoletij-orkestr-v-siyanii-svechej-2026",
-    "id": "5b62f6cb",
-    "genre": "другое",
-    "needs_review": true,
-    "review_reasons": [
-      "разные исполнители на одной площадке в одно время: Оркестр в сиянии свечей «Атмосфера» (id d3082b62)"
-    ]
+    "moderation_status": "approved",
+    "moderated_at": "",
+    "moderation_decision_reasons": [],
+    "moderation_decision_fingerprint": "cb1e2fd08dac2e08428491507c230e75711d2d039391111c9a04448f60277625"
   },
   {
     "date": "2026-12-26",
@@ -21481,24 +21599,6 @@
     "image": "/images/events/0e28a60faa9497a2c5a3719d4269d396.jpg",
     "source_url": "https://sev.afishagoroda.ru/events/anjelina-mali-i-dzedze-2026",
     "id": "c2b6dbd8",
-    "genre": "поп",
-    "needs_review": false,
-    "review_reasons": []
-  },
-  {
-    "date": "2027-02-19",
-    "time": "20:00",
-    "artist": "группа «АнимациЯ», Костя Кулясов",
-    "venue": "Бар «Бумбокс»",
-    "event_type": "концерт",
-    "price": "2 200–4 000 ₽",
-    "description": "Костя Кулясов и группа «АнимациЯ» возвращается с большим сольным концертом, где будут песни, которые вы знаете наизусть, и те, что особенно хочется услышать живьём. Программа: «Все хиты». Это будет вечер честных текстов, громких припевов, живых эмоций и той самой атмосферы, ради которой мы снова и снова собираемся вместе. Будем петь, вспоминать, переживать и проживать каждую песню вместе с вами. Если давно собирались попасть на концерт «Анимации» — это отличный повод. Если уже были — знаете, что такие встречи не хочется пропускать. Билеты уже в продаже. Не откладывайте на потом — лучшие места заканчиваются первыми. До встречи на концерте! «Я люблю свою Родину, вроде бы» - фраза из песни группы «АнимациЯ». Костя Кулясов, лидер группы, и тот самый автор, у которого что ни песня, то крылатое выражение. Ты услышишь полтора десятка ломовейших хитов и самые новые песни!",
-    "source_channel": "afisha_goroda",
-    "source_city": "Севастополь",
-    "post_date": "2026-12-14T08:58:15.965988+00:00",
-    "image": "/images/events/addd6a5b3066c590242ebf6ddfd9d001.jpg",
-    "source_url": "https://sev.afishagoroda.ru/events/animaciia",
-    "id": "d0d52f36",
     "genre": "поп",
     "needs_review": false,
     "review_reasons": []

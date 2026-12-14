@@ -32,7 +32,8 @@
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Севастополь",
-        "addressCountry": "RU"
+        "addressCountry": "RU",
+        "streetAddress": "ул. Одесская, 27Б"
       }
     },
     {
@@ -43,7 +44,7 @@
         "@type": "MusicVenue",
         "name": "Boombox"
       },
-      "description": "АнимациЯ — концерт в Boombox, Севастополь.",
+      "description": "Концерт группы «АнимациЯ» и Кости Кулясова в баре Boombox. Программа «Все хиты».",
       "performer": {
         "@type": "MusicGroup",
         "name": "АнимациЯ"
@@ -1066,7 +1067,7 @@ footer {
       · <a href="/cities/sevastopol.html">Севастополь</a>
     </div>
     <h1 class="genre-hero-title">Boombox</h1>
-
+<div class="venue-address-block"><a href="#venue-map" class="venue-hero-address venue-hero-address-link">ул. Одесская, 27Б, Севастополь</a></div>
 <p class="venue-description">Boombox — диско-бар и концертная площадка в Севастополе с живыми концертами и тематическими вечеринками. Среди гостей — Игорь Растеряев, панк-рок-группа «Йорш» и Helvegen, соединяющие фольклор с тяжёлым современным звучанием.</p>
   </div>
 <div class="genre-hero-meta" id="upcoming-count"></div>
@@ -1097,7 +1098,7 @@ ymaps.ready(function() {
     });
   }
   var name = "Boombox";
-  var addr = "Севастополь";
+  var addr = "ул. Одесская, 27Б, Севастополь";
   var routeUrl = "https://yandex.ru/maps/?rtext=~44.606507,33.520673";
   var el = document.getElementById('venue-map');
   if (!el) return;

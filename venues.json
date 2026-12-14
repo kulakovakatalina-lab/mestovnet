@@ -201,21 +201,6 @@
     "lon": 34.178866
   },
   {
-    "slug": "dvorets-kultury-profsoyuzov",
-    "name": "Дворец культуры профсоюзов",
-    "city": "Симферополь",
-    "address": "",
-    "event_count": 15,
-    "aliases": [
-      "ДК профсоюзов",
-      "Дворец культуры профсоюзов"
-    ],
-    "description": "На этой сцене встречаются шансон, хоровая музыка и оркестровые шоу. Здесь выступают Владимир Ждамиров, хор Сретенского монастыря и Jawa с песнями «Сектора Газа». А на «Симфонии оживших картин» музыка оркестра сопровождает мировую живопись в свете свечей.",
-    "desc_baseline_count": 10,
-    "lat": 44.964773,
-    "lon": 34.106607
-  },
-  {
     "slug": "sevastopol",
     "name": "Севастополь",
     "city": "Севастополь",
@@ -232,12 +217,28 @@
     "lon": null
   },
   {
+    "slug": "dvorets-kultury-profsoyuzov",
+    "name": "Дворец культуры профсоюзов",
+    "city": "Симферополь",
+    "address": "",
+    "event_count": 14,
+    "aliases": [
+      "ДК профсоюзов",
+      "Дворец культуры профсоюзов"
+    ],
+    "description": "На этой сцене встречаются шансон, хоровая музыка и оркестровые шоу. Здесь выступают Владимир Ждамиров, хор Сретенского монастыря и Jawa с песнями «Сектора Газа». А на «Симфонии оживших картин» музыка оркестра сопровождает мировую живопись в свете свечей.",
+    "desc_baseline_count": 10,
+    "lat": 44.964773,
+    "lon": 34.106607
+  },
+  {
     "slug": "krymskaya-astrofizicheskaya-observatoriya",
     "name": "Крымская астрофизическая обсерватория",
     "city": "Научный",
     "address": "ул. Научная, 46, п. Научный, Бахчисарайский р-н",
-    "event_count": 13,
+    "event_count": 14,
     "aliases": [
+      "Астрофизическая обсерватория РАН",
       "Астрофизическая обсерватория РАН (Научный)",
       "Крымская астрофизическая обсерватория",
       "Научный, ул Научная, 46",
@@ -658,7 +659,7 @@
     "slug": "boombox",
     "name": "Boombox",
     "city": "Севастополь",
-    "address": "",
+    "address": "ул. Одесская, 27Б",
     "event_count": 4,
     "aliases": [
       "Boombox"
@@ -1159,6 +1160,21 @@
     "lon": 34.398636
   },
   {
+    "slug": "ribiza",
+    "name": "Ribiza",
+    "city": "Симферополь",
+    "address": "",
+    "event_count": 2,
+    "aliases": [
+      "Ribiza",
+      "Бар «Ribiza»"
+    ],
+    "description": "Ribiza — рестоклуб в Симферополе с рестораном, бассейном и открытой площадкой.",
+    "desc_baseline_count": 1,
+    "lat": 44.969842,
+    "lon": 34.100402
+  },
+  {
     "slug": "molodost",
     "name": "Молодость",
     "city": "Севастополь",
@@ -1456,20 +1472,6 @@
     "desc_baseline_count": 0,
     "lat": null,
     "lon": null
-  },
-  {
-    "slug": "ribiza",
-    "name": "Ribiza",
-    "city": "Симферополь",
-    "address": "",
-    "event_count": 1,
-    "aliases": [
-      "Ribiza"
-    ],
-    "description": "Ribiza — рестоклуб в Симферополе с рестораном, бассейном и открытой площадкой.",
-    "desc_baseline_count": 1,
-    "lat": 44.969842,
-    "lon": 34.100402
   },
   {
     "slug": "balagan-38",
@@ -2732,20 +2734,6 @@
     "lon": null
   },
   {
-    "slug": "bar-ribiza",
-    "name": "Бар «Ribiza»",
-    "city": "Симферополь",
-    "address": "",
-    "event_count": 1,
-    "aliases": [
-      "Бар «Ribiza»"
-    ],
-    "description": null,
-    "desc_baseline_count": 0,
-    "lat": null,
-    "lon": null
-  },
-  {
     "slug": "g-simferopol-ul-aleksandra-nevskogo-16-13",
     "name": "г. Симферополь ул. Александра Невского, 16/13",
     "city": "Симферополь",
@@ -2917,20 +2905,6 @@
     "lon": null
   },
   {
-    "slug": "astrofizicheskaya-observatoriya-ran",
-    "name": "Астрофизическая обсерватория РАН",
-    "city": "Научный",
-    "address": "",
-    "event_count": 1,
-    "aliases": [
-      "Астрофизическая обсерватория РАН"
-    ],
-    "description": null,
-    "desc_baseline_count": 0,
-    "lat": null,
-    "lon": null
-  },
-  {
     "slug": "kontsertnyy-zal-krao-nauchnyy",
     "name": "Концертный зал КРаО (Научный)",
     "city": "Научный",
@@ -2945,20 +2919,6 @@
       "https://afisha.yandex.ru/simferopol/concert/kosmos-vnutri-simfo-rok-na-skripkakh-mirovye-khity"
     ],
     "description_checked_at": "2026-12-13",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "slug": "bar-bumboks",
-    "name": "Бар «Бумбокс»",
-    "city": "Севастополь",
-    "address": "",
-    "event_count": 1,
-    "aliases": [
-      "Бар «Бумбокс»"
-    ],
-    "description": null,
-    "desc_baseline_count": 0,
     "lat": null,
     "lon": null
   }

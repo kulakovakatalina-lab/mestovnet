@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ribiza — афиша в Симферополе · Местов.Нет</title>
-  <meta name="description" content="Концерты и живая музыка в Ribiza, в Симферополе. 0 ближайших событий. Расписание и билеты.">
+  <meta name="description" content="Концерты и живая музыка в Ribiza, в Симферополе. 1 ближайших событий. Расписание и билеты.">
   <link rel="canonical" href="https://mestov.net/venues/ribiza">
   <meta property="og:title" content="Ribiza — афиша в Симферополе · Местов.Нет">
-  <meta property="og:description" content="Концерты и живая музыка в Ribiza, в Симферополе. 0 ближайших событий. Расписание и билеты.">
+  <meta property="og:description" content="Концерты и живая музыка в Ribiza, в Симферополе. 1 ближайших событий. Расписание и билеты.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -34,6 +34,21 @@
         "addressLocality": "Симферополь",
         "addressCountry": "RU"
       }
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "Хиты 2000-х. Караоке с оркестром",
+      "startDate": "2027-01-22T20:00:00+03:00",
+      "location": {
+        "@type": "MusicVenue",
+        "name": "Ribiza"
+      },
+      "description": "Мы знаем как вы любите петь! Представьте: вы поёте вместе с залом любимые русские хиты, которые знаете наизусть — «Звери», «Кино», «Король и Шут», «Ария», «Сплин» и многие другие. На сцене — живой оркестр, превращающий каждую песню в мощное, захватывающее звучание. Пойте вместе с залом, наслаждайтесь мощным оркестровым звучанием и атмосферой настоящего музыкального праздника. Здесь каждый зритель — часть большого концерта!",
+      "performer": {
+        "@type": "MusicGroup",
+        "name": "Хиты 2000-х. Караоке с оркестром"
+      },
+      "image": "/images/events/ded79da09e3b9d892169bd412338bfa1.jpg"
     }
   ]
 }
@@ -1106,7 +1121,7 @@ ymaps.ready(function() {
 </script>
 
 <script>
-const VENUE_ALIASES = ["Ribiza", "Ribiza"];
+const VENUE_ALIASES = ["Ribiza", "Бар «Ribiza»", "Ribiza"];
 
 const GENRE_MAP = {
   'джаз':'jazz','рок':'rock','русский рок':'rock','панк-рок':'rock',
