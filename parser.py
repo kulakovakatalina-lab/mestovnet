@@ -734,6 +734,10 @@ _SOURCE_CORRECTIONS = {
 
 
 def apply_source_corrections(event: dict) -> None:
+    if (event.get("source_url") == "https://t.me/rocknroll_92/7052"
+            and event.get("date") == "2026-08-07"):
+        event.update(artist="Максим Шеремет", venue="Рок-н-рольщики (Севастополь)",
+                     source_city="Севастополь")
     if (event.get("source_url") == "https://t.me/rocknroll_92/8048"
             and event.get("date") == "2026-12-13" and "домино" in (event.get("artist") or "").lower()):
         event.update(date="2026-12-12", time="21:00")
