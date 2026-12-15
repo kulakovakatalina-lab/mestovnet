@@ -19,6 +19,8 @@ from bs4 import BeautifulSoup
 from dotenv import load_dotenv
 from live_music import POLICY_VERSION, classify_event
 from source_health import source_key
+from fetch_krim_gf import process_krim_gf
+from fetch_denys_karlov import process_denys_karlov
 from fetch_sckii import process_sckii
 from fetch_sevastopol_venues import process_sevastopol_venues
 
@@ -1620,7 +1622,7 @@ def _source_rank(event: dict) -> int:
         return 0 if role == "artist" else 1
     if role == "venue":
         return 2
-    if event.get("source_channel") in {"sckii", "mkc_sev", "sev_dkr"}:
+    if event.get("source_channel") in {"sckii", "mkc_sev", "sev_dkr", "krim_gf"}:
         return 3
     return 4 if platform == "web" else 5
 
@@ -3275,6 +3277,8 @@ def main(days_back: int = DAYS_BACK, dry_run: bool = False):
         except (json.JSONDecodeError, OSError):
             existing = []
     existing_before_cleanup = [dict(e) for e in existing]
+    process_denys_karlov(existing, source_stats)
+    process_krim_gf(existing, all_events, source_stats, same_event=_events_are_duplicates)
     process_sckii(existing, all_events, source_stats, source_updates, download_image)
     process_sevastopol_venues(existing, all_events, source_stats, download_image,
                               same_event=_events_are_duplicates)

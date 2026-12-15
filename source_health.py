@@ -136,6 +136,14 @@ def configured_sources(channels_path: Path) -> dict[str, dict]:
         "title": "Афиша Города", "kind": "web", "city": "Крым", "type": "afisha",
         "url": "https://afishagoroda.ru/",
     })
+    sources["denys_karlov"] = {
+        "title": "Денис Карлов — проверка известных сеансов", "kind": "web", "city": "Крым",
+        "type": "artist", "url": "https://denyskarlov.com/", "mode": "monitor_only",
+    }
+    sources["krim_gf"] = {
+        "title": "Крымская государственная филармония", "kind": "web", "city": "Крым",
+        "type": "organizer", "url": "https://krim-gf.ru/",
+    }
     sources["sckii"] = {
         "title": "Севастопольский ЦКиИ", "kind": "web", "city": "Севастополь",
         "type": "venue", "url": "https://xn--h1aduu.xn--p1ai/afishes_cat/koncerty/",
@@ -252,7 +260,7 @@ def build_snapshot(configured: dict[str, dict], stats: dict[str, dict], errors: 
             # Пустую ленту не считаем сбоем извлечения. Предупреждаем
             # только при пересечении порога, не повторяем каждый день.
             zero_runs = 0
-            if label not in {"sckii", "mkc_sev", "sev_dkr"} and result["posts"] > 0 and result["extracted"] == 0:
+            if label not in {"sckii", "mkc_sev", "sev_dkr", "krim_gf", "denys_karlov"} and result["posts"] > 0 and result["extracted"] == 0:
                 prior = old.get("consecutive_zero_extractions", 0) if old.get("posts", 1) else 0
                 zero_runs = int(prior) + 1
             result["consecutive_zero_extractions"] = zero_runs
@@ -333,7 +341,7 @@ def main() -> int:
         })
     if args.log and args.log.exists():
         for line in args.log.read_text(encoding="utf-8", errors="replace").splitlines():
-            match = re.match(r"Проверить источник (sckii|mkc_sev|sev_dkr|afisha_goroda): (.+)", line.strip())
+            match = re.match(r"Проверить источник (sckii|mkc_sev|sev_dkr|afisha_goroda|krim_gf|denys_karlov): (.+)", line.strip())
             if match:
                 snapshot["alerts"].append({
                     "level": "warning", "source": match[1], "message": match[2],
