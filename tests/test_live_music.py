@@ -116,6 +116,7 @@ def configure_run(tmp_path, monkeypatch, fresh, refreshed=()):
     monkeypatch.setattr(parser, "process_afisha_ru", lambda *a: None)
     monkeypatch.setattr(parser, "process_afisha_goroda", lambda *a: None)
     monkeypatch.setattr(parser, "process_krim_gf", lambda *a, **k: None)
+    monkeypatch.setattr(parser, "process_kassa24", lambda *a, **k: None)
     monkeypatch.setattr(parser, "process_denys_karlov", lambda *a, **k: None)
     monkeypatch.setattr(parser, "process_sckii", lambda *a: None)
     monkeypatch.setattr(parser, "process_sevastopol_venues", lambda *a, **k: None)

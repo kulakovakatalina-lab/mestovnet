@@ -20,6 +20,7 @@ from dotenv import load_dotenv
 from live_music import POLICY_VERSION, classify_event
 from source_health import source_key
 from fetch_krim_gf import process_krim_gf
+from fetch_kassa24 import process_kassa24
 from fetch_denys_karlov import process_denys_karlov
 from fetch_sckii import process_sckii
 from fetch_sevastopol_venues import process_sevastopol_venues
@@ -3282,6 +3283,8 @@ def main(days_back: int = DAYS_BACK, dry_run: bool = False):
     process_sckii(existing, all_events, source_stats, source_updates, download_image)
     process_sevastopol_venues(existing, all_events, source_stats, download_image,
                               same_event=_events_are_duplicates)
+    process_kassa24(existing, all_events, source_stats, same_event=_events_are_duplicates,
+                    same_venue=_same_curated_venue)
     all_events, music_held = filter_new_live_music(all_events, existing_before_cleanup)
     before = len(all_events)
     all_events = deduplicate_events(all_events)
