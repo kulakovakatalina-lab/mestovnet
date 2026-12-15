@@ -46,7 +46,28 @@ globalThis.fetch = async url => {
   return {json: async () => events};
 };
 assert.deepEqual((await fetchEvents()).map(e => e.id), ['visible']);
-assert.deepEqual(requests, [EVENTS_URL]);
+assert.deepEqual(requests, [EVENTS_URL, SETTINGS_URL]);
+
+const rows = [...events, {id:"hidden",date:"2999-01-01"}, {id:"legacy_cancelled",date:"2999-01-01"},
+              {id:"past",date:"2000-01-01"}, {id:"undated"}]
+  .map(e => ({...e, source_url: "https://example.test/" + e.id}));
+const settings = {hidden:[rows[5].source_url], cancelled:[rows[6].source_url]};
+for (const [field, value] of Object.entries({
+  names:"Дуэт", times:"17:30", prices:"600 ₽", cities:"Ялта", venues:"Сцена", genres:"рок",
+})) {
+  settings[field] = Object.fromEntries(rows.map(e => [e.source_url, value]));
+}
+globalThis.fetch = async url => Response.json(url === EVENTS_URL ? rows : settings);
+const result = await fetchEvents();
+assert.deepEqual(result.map(e => e.id), ["visible"]);
+const item = result[0];
+assert.deepEqual([item.artist,item.time,item.price,item.sourceCity,item.city,item.venue,item.genre],
+                 ["Дуэт","17:30","600 ₽","Ялта","yalta","Сцена","rock"]);
+globalThis.fetch = async url => {
+  if (url === SETTINGS_URL) throw new Error("unavailable");
+  return Response.json(rows.slice(0,5));
+};
+assert.deepEqual((await fetchEvents()).map(e => e.artist), ["Группа"]);
 """ + "\n".join(checks)
     subprocess.run([node, "--input-type=module"], input=script, text=True, check=True,
                    capture_output=True, timeout=10)

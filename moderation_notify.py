@@ -32,14 +32,16 @@ def main() -> None:
         "(совпадают title и description). До решения они не публикуются."
         if seo_collisions else ""
     )
+    tasks = {item.get("group_id") or item["id"] for item in queue}
+    urgent = {item.get("group_id") or item["id"] for item in queue if item.get("priority") == 0}
     payload = {
         "chat_id": chat_id,
         "parse_mode": "HTML",
         "text": (
             "🔎 <b>Очередь модерации</b>\n\n"
-            f"После ночного парсинга ждут решения: <b>{len(queue)}</b>.\n"
-            "Открой карточки и одобряй или отклоняй их по одной. "
-            "Одобренные события попадут в следующую ночную публикацию."
+            f"Задач — <b>{len(tasks)}</b>, из них на ближайшие 72 часа — <b>{len(urgent)}</b>. Карточек — <b>{len(queue)}</b>.\n"
+            "Решение принимается отдельно по каждому анонсу. "
+            "После решения бот запускает публикацию. Если запуск недоступен, решение применится при следующем сборе."
             f"{seo_note}\n\n<a href=\"{CURRENT_EVENTS_URL}\">Вся актуальная афиша</a>"
         ),
         "reply_markup": {"inline_keyboard": [[{

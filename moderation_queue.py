@@ -6,7 +6,8 @@ import os
 import re
 import urllib.error
 import urllib.request
-from datetime import date
+from datetime import date, datetime, timedelta
+from zoneinfo import ZoneInfo
 from pathlib import Path
 from typing import Optional
 
@@ -41,7 +42,7 @@ def _schedule_venue(value: str, city: str) -> str:
 
 def schedule_conflicts(events: list[dict], rejected_ids=()) -> dict[str, list[dict]]:
     """Сравнивает будущие сеансы; не выбирает победителя."""
-    today = date.today().isoformat()
+    today = datetime.now(ZoneInfo("Europe/Moscow")).date().isoformat()
     venue_aliases = {}
     for venue in load_venues():
         city = _schedule_name(venue.get("city") or "")
@@ -224,7 +225,10 @@ def enrich_remote_decisions(
         event_id = decision.get("event_id")
         previous = cached_by_id.get(event_id)
         current = events_by_id.get(event_id)
-        if previous and _decision_signature(previous) == _decision_signature(decision):
+        if decision.get("fingerprint"):
+            # Новый Worker передаёт версию, которую действительно видел администратор.
+            fingerprint = decision["fingerprint"]
+        elif previous and _decision_signature(previous) == _decision_signature(decision):
             fingerprint = previous.get("fingerprint")
         else:
             issues = (event_issues or {}).get(str(event_id), reasons(current)) if current else []
@@ -254,10 +258,55 @@ def decision_embedded_in_event(event: dict) -> Optional[dict]:
     }
 
 
+def prepare_tasks(queue, events, conflicts, now):
+    """Формат остаётся списком карточек. Соседи вне очереди доступны только для сверки."""
+    by_id = {str(e["id"]): e for e in events if e.get("id")}
+    groups = {}
+    for key in conflicts:
+        if key in groups:
+            continue
+        members, pending = set(), [key]
+        while pending:
+            current = pending.pop()
+            if current not in members:
+                members.add(current)
+                pending.extend(str(e["id"]) for e in conflicts.get(current, []))
+        for member in members:
+            groups[member] = sorted(members)
+
+    def priority(item):
+        try:
+            day = date.fromisoformat(item.get("date") or "")
+            if day < now.date():
+                return 2
+            try:
+                clock = datetime.strptime((item.get("time") or "").replace(".", ":"), "%H:%M").time()
+            except ValueError:
+                clock = datetime.min.time()
+            start = datetime.combine(day, clock, tzinfo=now.tzinfo)
+            return 0 if start <= now + timedelta(hours=72) else 1
+        except ValueError:
+            return 1
+
+    for item in queue:
+        members = groups.get(str(item["id"]))
+        if members:
+            item["group_id"] = "schedule:" + ",".join(members)
+            fields = ("id", "artist", "source_city", "venue", "date", "time", "price", "genre", "event_type",
+                      "source_url", "additional_sources", "description")
+            item["conflict_cards"] = [{k: by_id[m].get(k) for k in fields}
+                                      for m in members if m != str(item["id"])]
+        # Привязываем кнопку к показанной версии, включая соседние анонсы.
+        raw = json.dumps(item, sort_keys=True, ensure_ascii=False)
+        item["revision"] = hashlib.sha256(raw.encode()).hexdigest()[:16]
+        item["priority"] = priority(item)
+    queue.sort(key=lambda e: (e["priority"], e.get("date") or "", e.get("time") or ""))
+
+
 def main() -> None:
     events = json.loads(EVENTS.read_text(encoding="utf-8"))
     collision_ids = seo_collision_ids(events)
-    today = date.today().isoformat()
+    today = datetime.now(ZoneInfo("Europe/Moscow")).date().isoformat()
     remote_decisions = load_decisions()
     cached_decisions = load_cached_decisions()
     sync_failed = remote_decisions is None
@@ -363,7 +412,11 @@ def main() -> None:
                 "image": event.get("image"),
                 "source_url": event.get("source_url"),
                 "reasons": issues,
+                "fingerprint": fingerprint,
+                "additional_sources": event.get("additional_sources") or [],
+                "source_conflicts": event.get("source_conflicts") or [],
             })
+    prepare_tasks(queue, events, conflicts, datetime.now(ZoneInfo("Europe/Moscow")))
     EVENTS.write_text(json.dumps(events, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     QUEUE.write_text(json.dumps(queue, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Очередь модерации: {len(queue)} событий")

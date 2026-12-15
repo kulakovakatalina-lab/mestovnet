@@ -6,7 +6,8 @@ import moderation_notify
 def test_notification_mentions_meta_tag_duplicates(tmp_path, monkeypatch):
     queue_path = tmp_path / "moderation.json"
     queue_path.write_text(json.dumps([
-        {"id": "duplicate", "reasons": ["дубли мета-тегов: совпадают title и description"]},
+        {"id": "peer", "group_id": "schedule:peer,duplicate", "priority": 0},
+        {"id": "duplicate", "group_id": "schedule:peer,duplicate", "priority": 0, "reasons": ["дубли мета-тегов: совпадают title и description"]},
     ]), encoding="utf-8")
     captured = {}
 
@@ -25,3 +26,6 @@ def test_notification_mentions_meta_tag_duplicates(tmp_path, monkeypatch):
     monkeypatch.setenv("TELEGRAM_CHAT_ID", "chat")
     moderation_notify.main()
     assert "дубли мета-тегов" in captured["text"]
+    assert "Задач — <b>1</b>" in captured["text"]
+    assert "Карточек — <b>2</b>" in captured["text"]
+    assert "72 часа — <b>1</b>" in captured["text"]

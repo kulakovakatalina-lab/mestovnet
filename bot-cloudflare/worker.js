@@ -13,6 +13,7 @@
 
 const SITE = "https://mestov.net";
 const EVENTS_URL = `${SITE}/events.json`;
+const SETTINGS_URL = `${SITE}/settings.json`;
 const MODERATION_URL = `${SITE}/moderation.json`;
 const EVENTS_API_PATH = "/api/events";
 const CATALOG_SYNC_PATH = "/internal/catalog-sync";
@@ -452,20 +453,29 @@ async function getCounter(env, name) {
 // События
 // ---------------------------------------------------------------------------
 async function fetchEvents() {
-  const evResp = await fetch(EVENTS_URL);
+  const [evResp, setResp] = await Promise.all([fetch(EVENTS_URL), fetch(SETTINGS_URL).catch(() => null)]);
   const data = await evResp.json();
+  let settings = {};
+  if (setResp && setResp.ok) settings = await setResp.json().catch(() => ({}));
+  const hidden = new Set(settings.hidden || []);
+  const cancelled = new Set(settings.cancelled || []);
+  const ov = (k) => settings[k] || {};
+  const ovNames = ov("names"), ovTimes = ov("times"), ovPrices = ov("prices");
+  const ovCities = ov("cities"), ovVenues = ov("venues"), ovGenres = ov("genres");
   const today = crimeaParts().iso;
   const out = [];
   for (const e of data) {
+    const url = e.source_url || "";
     if (e.needs_review || e.moderation_status === "rejected" || e.cancelled || e.source_status === "cancelled" || !e.date || e.date < today) continue;
-    const rawGenre = e.genre;
-    const rawCity = e.source_city;
+    if (hidden.has(url) || cancelled.has(url)) continue;
+    const rawGenre = ovGenres[url] ?? e.genre;
+    const rawCity = ovCities[url] ?? e.source_city;
     out.push({
       id: e.id, date: e.date,
-      time: e.time ?? "",
-      artist: e.artist ?? "Концерт",
-      venue: e.venue ?? "",
-      price: e.price ?? "",
+      time: ovTimes[url] ?? e.time ?? "",
+      artist: ovNames[url] ?? e.artist ?? "Концерт",
+      venue: ovVenues[url] ?? e.venue ?? "",
+      price: ovPrices[url] ?? e.price ?? "",
       sourceCity: rawCity || "",
       genre: mapGenre(rawGenre), city: mapCity(rawCity),
       updatedAt: e.updated_at || "",
@@ -590,9 +600,9 @@ const cancelEventKb = (eventId) => ({ inline_keyboard: [[btn("❌ Отменит
 
 const moderationStartKb = () => ({ inline_keyboard: [[btn("Разобрать события ▶", "mod:next:0")]] });
 
-function moderationCard(event, position, total) {
+function moderationCard(event, position, total, header = null) {
   const details = [
-    `🔎 <b>Модерация ${position + 1} из ${total}</b>`,
+    header || `🔎 <b>Модерация ${position + 1} из ${total}</b>`,
     "",
     `<b>${esc(event.artist || "Без названия")}</b>`,
     `📅 ${esc(event.date || "дата не указана")}${event.time ? ` · ${esc(event.time)}` : ""}`,
@@ -609,8 +619,13 @@ function moderationFooter(event) {
   if (event.reasons && event.reasons.length) {
     lines.push(`⚠️ ${event.reasons.map(esc).join(", ")}`);
   }
-  if (event.source_url) {
-    lines.push(`🔗 <a href="${esc(event.source_url)}">Открыть первоисточник</a>`);
+  const alternatives = (event.source_conflicts || []).flatMap(conflict =>
+    Object.values(conflict.values || {}).flat());
+  for (const url of new Set([event.source_url, ...(event.additional_sources || []), ...alternatives])) {
+    if (typeof url === "string" && /^https?:\/\//i.test(url)) {
+      const safe = esc(url).replace(/"/g, "&quot;");
+      lines.push(`🔗 <a href="${safe}">${url === event.source_url ? "Первоисточник" : "Дополнительный источник"}</a>`);
+    }
   }
   return lines.join("\n");
 }
@@ -627,9 +642,32 @@ function splitForTelegram(text, limit = 4000) {
   return chunks;
 }
 
-function moderationCardKb(eventId, nextPosition) {
+function moderationTasks(queue) {
+  const groups = new Map();
+  for (const event of queue) {
+    const key = event.group_id || event.id;
+    if (!groups.has(key)) groups.set(key, []);
+    groups.get(key).push(event);
+  }
+  return [...groups.values()];
+}
+
+async function alreadyModerated(env, event) {
+  const saved = await getModerationDecision(env, event.id);
+  if (!saved) return false;
+  if (!event.fingerprint || saved.status === "rejected") return true;
+  return saved.status === "approved" && saved.fingerprint === event.fingerprint;
+}
+
+function decisionButtons(event, nextPosition, label = "") {
+  const token = event.revision ? ":" + event.revision : "";
+  const data = (choice) => `mod:${choice}:${event.id}:${nextPosition}${token}`;
+  return [btn(`✅ ${label}Одобрить`, data("a")), btn(`❌ ${label}Отклонить`, data("r"))];
+}
+
+function moderationCardKb(event, nextPosition) {
   return { inline_keyboard: [
-    [btn("✅ Одобрить", `mod:a:${eventId}:${nextPosition}`), btn("❌ Отклонить", `mod:r:${eventId}:${nextPosition}`)],
+    decisionButtons(event, nextPosition),
     [btn("Пропустить ›", `mod:next:${nextPosition}`)],
   ]};
 }
@@ -799,44 +837,72 @@ async function handleEventStart(env, chatId, eventId) {
   await send(env, chatId, text, cancelEventKb(eventId));
 }
 
+function conflictKeyboard(pending, nextPosition) {
+  const rows = pending.map(event => decisionButtons(event, nextPosition, event.id + " · "));
+  rows.push([btn("Пропустить задачу ›", `mod:next:${nextPosition}`)]);
+  return { inline_keyboard: rows };
+}
+
 async function showModerationCard(env, chatId, msgId, position) {
-  const queue = await fetchModeration();
-  while (position < queue.length) {
-    const event = queue[position];
-    const decision = await getModerationDecision(env, event.id);
-    if (!decision) {
-      const image = event.image && (event.image.startsWith("http") ? event.image : `${SITE}${event.image}`);
-      if (image) {
-        const poster = await sendPhoto(env, chatId, image, "🎨 <b>Постер события</b>");
-        if (!poster || !poster.ok) console.log("moderation poster failed", event.id);
+  const tasks = moderationTasks(await fetchModeration());
+  while (position < tasks.length) {
+    const group = tasks[position];
+    const pending = [];
+    for (const item of group) {
+      if (!await alreadyModerated(env, item)) pending.push(item);
+    }
+    if (!pending.length) { position++; continue; }
+    const event = pending[0];
+    if (event.group_id) {
+      const cards = new Map(group.map(e => [e.id, e]));
+      for (const peer of event.conflict_cards || []) {
+        if (!cards.has(peer.id)) cards.set(peer.id, peer);
       }
-      await send(env, chatId, moderationCard(event, position, queue.length));
-      if (event.description) {
-        for (const part of splitForTelegram(event.description)) {
-          await send(env, chatId, `📝 <b>Описание</b>\n${esc(part)}`);
+      const urgent = event.priority === 0 ? " · ближайшие 72 часа" : "";
+      await send(env, chatId, `⚠️ <b>Конфликт расписания ${position + 1} из ${tasks.length}</b>${urgent}`);
+      for (const card of cards.values()) {
+        const label = pending.includes(card) ? "" : " · для сравнения";
+        const text = moderationCard(card, position, tasks.length, `<b>${esc(card.id)}${label}</b>`);
+        await send(env, chatId, `${text}\n${moderationFooter(card)}`);
+        for (const part of splitForTelegram(card.description || "")) {
+          await send(env, chatId, esc(part));
         }
       }
-      await send(env, chatId, moderationFooter(event) || "Проверьте карточку и примите решение.",
-        moderationCardKb(event.id, position + 1));
+      await send(env, chatId, "Сверьте источники. Каждая кнопка относится только к указанному ID.",
+        conflictKeyboard(pending, position + 1));
       return;
     }
-    position++;
+    const image = event.image && (event.image.startsWith("http") ? event.image : `${SITE}${event.image}`);
+    if (image) {
+      const poster = await sendPhoto(env, chatId, image, "🎨 <b>Постер события</b>");
+      if (!poster || !poster.ok) console.log("moderation poster failed", event.id);
+    }
+    await send(env, chatId, moderationCard(event, position, tasks.length));
+    for (const part of splitForTelegram(event.description || "")) {
+      await send(env, chatId, `📝 <b>Описание</b>\n${esc(part)}`);
+    }
+    await send(env, chatId, moderationFooter(event) || "Проверьте карточку и примите решение.",
+      moderationCardKb(event, position + 1));
+    return;
   }
   await send(env, chatId,
     "✅ В очереди больше нет неразобранных карточек. Одобренные события публикуются автоматически.",
     null, false);
 }
 
-async function moderateEvent(env, cb, status, eventId, nextPosition) {
-  const queue = await fetchModeration();
-  const event = queue.find((item) => item.id === eventId);
-  if (!event) {
-    await answerCb(env, cb.id, "Карточка уже исчезла из очереди. Откройте следующую.", true);
-    await showModerationCard(env, cb.message.chat.id, cb.message.message_id, nextPosition);
+async function moderateEvent(env, cb, status, eventId, nextPosition, revision) {
+  const tasks = moderationTasks(await fetchModeration());
+  const position = tasks.findIndex(group => group.some(item => item.id === eventId));
+  const group = tasks[position] || [];
+  const event = group.find(item => item.id === eventId);
+  if (!event || event.revision !== revision || await alreadyModerated(env, event)) {
+    await answerCb(env, cb.id, "Карточка изменилась или уже решена. Откройте актуальную очередь.", true);
     return;
   }
+  nextPosition = position + 1;
   await setModerationDecision(env, eventId, {
     event_id: eventId,
+    fingerprint: event.fingerprint,
     source_url: event.source_url || "",
     reasons: event.reasons || [],
     status,
@@ -844,6 +910,16 @@ async function moderateEvent(env, cb, status, eventId, nextPosition) {
   });
   const publishStarted = await triggerModerationPublish(env);
   await answerCb(env, cb.id, status === "approved" ? "Одобрено" : "Отклонено");
+  if (event.group_id) {
+    const pending = [];
+    for (const other of group) {
+      if (other.id !== event.id && !await alreadyModerated(env, other)) pending.push(other);
+    }
+    if (pending.length) {
+      await editMarkup(env, cb.message.chat.id, cb.message.message_id, conflictKeyboard(pending, nextPosition));
+      return;
+    }
+  }
   await editText(env, cb.message.chat.id, cb.message.message_id,
     status === "approved"
       ? (publishStarted ? "✅ Событие одобрено. Публикую на сайте…" : "✅ Событие одобрено.")
@@ -919,9 +995,9 @@ async function onCallback(env, cb) {
       await showModerationCard(env, chatId, msgId, Number(data.slice("mod:next:".length)) || 0);
       return;
     }
-    const match = /^mod:([ar]):([^:]+):(\d+)$/.exec(data);
+    const match = /^mod:([ar]):([^:]+):(\d+)(?::([a-f0-9]{16}))?$/.exec(data);
     if (match) {
-      await moderateEvent(env, cb, match[1] === "a" ? "approved" : "rejected", match[2], Number(match[3]));
+      await moderateEvent(env, cb, match[1] === "a" ? "approved" : "rejected", match[2], Number(match[3]), match[4]);
       return;
     }
     return;
