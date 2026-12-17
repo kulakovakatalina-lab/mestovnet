@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Театр имени А. С. Пушкина — афиша в Евпатории · Местов.Нет</title>
-  <meta name="description" content="Концерты и живая музыка в Театр имени А. С. Пушкина, в Евпатории. 0 ближайших событий. Расписание и билеты.">
+  <meta name="description" content="Концерты и живая музыка в Театр имени А. С. Пушкина, в Евпатории. 1 ближайших событий. Расписание и билеты.">
   <link rel="canonical" href="https://mestov.net/venues/teatr-imeni-a-s-pushkina">
   <meta property="og:title" content="Театр имени А. С. Пушкина — афиша в Евпатории · Местов.Нет">
-  <meta property="og:description" content="Концерты и живая музыка в Театр имени А. С. Пушкина, в Евпатории. 0 ближайших событий. Расписание и билеты.">
+  <meta property="og:description" content="Концерты и живая музыка в Театр имени А. С. Пушкина, в Евпатории. 1 ближайших событий. Расписание и билеты.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -33,6 +33,20 @@
         "@type": "PostalAddress",
         "addressLocality": "Евпатория",
         "addressCountry": "RU"
+      }
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "Время чудес",
+      "startDate": "2026-12-19T17:00:00+03:00",
+      "location": {
+        "@type": "MusicVenue",
+        "name": "Театр имени А. С. Пушкина"
+      },
+      "description": "Камерный оркестр «Камерата Крыма» исполнит новогоднюю программу «Время чудес»: фрагменты «Щелкунчика» П. И. Чайковского, праздничную классику и музыку из кинофильмов. 19 декабря в 17:00, Театр имени А. С. Пушкина, Евпатория. 6+.",
+      "performer": {
+        "@type": "MusicGroup",
+        "name": "Время чудес"
       }
     }
   ]
