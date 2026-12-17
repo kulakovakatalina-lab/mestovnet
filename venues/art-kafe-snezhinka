@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Арт-кафе «Снежинка» — афиша в Севастополе · Местов.Нет</title>
-  <meta name="description" content="Концерты и живая музыка в Арт-кафе «Снежинка», в Севастополе. 4 ближайших событий. Расписание и билеты.">
+  <meta name="description" content="Концерты и живая музыка в Арт-кафе «Снежинка», в Севастополе. 5 ближайших событий. Расписание и билеты.">
   <link rel="canonical" href="https://mestov.net/venues/art-kafe-snezhinka">
   <meta property="og:title" content="Арт-кафе «Снежинка» — афиша в Севастополе · Местов.Нет">
-  <meta property="og:description" content="Концерты и живая музыка в Арт-кафе «Снежинка», в Севастополе. 4 ближайших событий. Расписание и билеты.">
+  <meta property="og:description" content="Концерты и живая музыка в Арт-кафе «Снежинка», в Севастополе. 5 ближайших событий. Расписание и билеты.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -38,16 +38,16 @@
     },
     {
       "@type": "MusicEvent",
-      "name": "Матвей Блюмин, Анна Сидоренко",
+      "name": "Матвей Блюмин, Анна Сидоренко, МУЗЫКАЛЬНОЕ КОНФЕТТИ",
       "startDate": "2026-12-18T19:00:00+03:00",
       "location": {
         "@type": "MusicVenue",
         "name": "Арт-кафе «Снежинка»"
       },
-      "description": "На концерте «Музыкальное конфетти» Анна Сидоренко исполнит рождественские и новогодние песни. Скрипач Матвей Блюмин сыграет «Зиму» Вивальди и другие классические произведения. 6+.",
+      "description": "Праздничный концерт",
       "performer": {
         "@type": "MusicGroup",
-        "name": "Матвей Блюмин, Анна Сидоренко"
+        "name": "Матвей Блюмин, Анна Сидоренко, МУЗЫКАЛЬНОЕ КОНФЕТТИ"
       },
       "image": "/images/events/770201af359d8b9a5043d864f9ba2f58.png"
     },
@@ -65,6 +65,20 @@
         "name": "Ольга Панкратова, Максим Перов"
       },
       "image": "/images/events/72fea16cc2919bd1c9109c273b993c24.jpg"
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "КОНЦЕРТ-ВЕЧЕРИНКА «СНЕЖИНКА»",
+      "startDate": "2026-12-20T19:00:00+03:00",
+      "location": {
+        "@type": "MusicVenue",
+        "name": "Арт-кафе «Снежинка»"
+      },
+      "description": "Концерт-вечеринка",
+      "performer": {
+        "@type": "MusicGroup",
+        "name": "КОНЦЕРТ-ВЕЧЕРИНКА «СНЕЖИНКА»"
+      }
     },
     {
       "@type": "MusicEvent",

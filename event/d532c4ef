@@ -16,9 +16,9 @@
 <!-- /Yandex.Metrika counter -->
 
 <meta charset="utf-8">
-<meta name="description" content="Аура шоу. Новогодняя сказка, Музыкальное училище им. П.И. Чайковского, в Симферополе, 6 января, ср. Билеты и подробности на Местов.Нет.">
+<meta name="description" content="Проект С, Рок-н-рольщики (Севастополь), в Севастополе, 18 декабря, пт. Билеты и подробности на Местов.Нет.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Аура шоу. Новогодняя сказка — Музыкальное училище им. П.И. Чайковского, Симферополь, 6 января · Местов.Нет</title>
+<title>Проект С — Рок-н-рольщики (Севастополь), 18 декабря · Местов.Нет</title>
 <link rel="icon" type="image/png" href="/images/fav.png">
 <style>
 :root {
@@ -959,46 +959,38 @@ a { color: inherit; text-decoration: none; }
   color: var(--muted);
 }
 </style>
-<link rel="canonical" href="https://mestov.net/event/c2e7c368">
-<meta property="og:title" content="Аура шоу. Новогодняя сказка — Музыкальное училище им. П.И. Чайковского, Симферополь, 6 января · Местов.Нет">
-<meta property="og:description" content="Аура шоу. Новогодняя сказка, Музыкальное училище им. П.И. Чайковского, в Симферополе, 6 января, ср. Билеты и подробности на Местов.Нет.">
+<link rel="canonical" href="https://mestov.net/event/d532c4ef">
+<meta property="og:title" content="Проект С — Рок-н-рольщики (Севастополь), 18 декабря · Местов.Нет">
+<meta property="og:description" content="Проект С, Рок-н-рольщики (Севастополь), в Севастополе, 18 декабря, пт. Билеты и подробности на Местов.Нет.">
 <meta property="og:type" content="article">
-<meta property="og:image" content="https://mestov.net/images/events/ff6ce072abc8f0eb3357c7560c7d6e08.jpg">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "MusicEvent",
-      "name": "Аура шоу. Новогодняя сказка",
-      "startDate": "2027-01-06T18:00:00+03:00",
+      "name": "Проект С",
+      "startDate": "2026-12-18T21:00:00+03:00",
       "location": {
         "@type": "MusicVenue",
-        "name": "Музыкальное училище им. П.И. Чайковского",
+        "name": "Рок-н-рольщики (Севастополь)",
         "address": {
           "@type": "PostalAddress",
-          "addressLocality": "Симферополь",
+          "addressLocality": "Севастополь",
           "addressCountry": "RU"
         }
       },
-      "description": "Только этой зимой оркестр Aura Show зажжёт тысячу свечей, чтобы вернуть вам ощущение настоящей новогодней сказки. Мы собрали всё, от чего у вас до сих пор мурашки в предпраздничные вечера: от волшебной Hedwig’s Theme из «Гарри Поттера» до озорного Jingle Bell Rock из «Один дома» и эпичной The Call из «Хроник Нарнии». Здесь встретятся новогодняя классика Disney и Happy New Year от ABBA, «Щелкунчик» Чайковского и «Пять минут» из «Карнавальной ночи», голливудские рождественские хиты и любимые советские мелодии. Это ваш личный новогодний вечер, где каждая нота — это ощущение праздника и ваших воспоминаний. Оркестр сыграет вживую музыку, которая заставляет верить в чудо, в атмосфере тысячи свечей.",
+      "description": "Главные хиты мирового рок-н-ролла и танцевальную музыку сыграет группа «Проект С». Музыканты специально приедут из Симферополя, чтобы отыграть для нас предпраздничный концерт.",
       "performer": {
         "@type": "MusicGroup",
-        "name": "Аура шоу. Новогодняя сказка"
-      },
-      "image": "/images/events/ff6ce072abc8f0eb3357c7560c7d6e08.jpg",
-      "offers": {
-        "@type": "Offer",
-        "name": "1 590–3 950 ₽",
-        "priceCurrency": "RUB",
-        "availability": "https://schema.org/InStock"
+        "name": "Проект С"
       }
     }
   ]
 }
 </script>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Местов.Нет", "item": "https://mestov.net/"}, {"@type": "ListItem", "position": 2, "name": "Симферополь", "item": "https://mestov.net/cities/simferopol.html"}, {"@type": "ListItem", "position": 3, "name": "Аура шоу. Новогодняя сказка"}]}
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Местов.Нет", "item": "https://mestov.net/"}, {"@type": "ListItem", "position": 2, "name": "Севастополь", "item": "https://mestov.net/cities/sevastopol.html"}, {"@type": "ListItem", "position": 3, "name": "Проект С"}]}
 </script>
 </head>
 <body>
