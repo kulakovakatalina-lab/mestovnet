@@ -21744,40 +21744,55 @@
     "moderation_status": "approved"
   },
   {
+    "id": "68d8abd9",
     "date": "2026-12-25",
     "time": "19:00",
     "artist": "Концерт «Космос внутри. Симфо-рок на скрипках. Мировые хиты»",
-    "venue": "Концертный зал КРаО",
     "event_type": "концерт",
+    "venue": "Концертный зал КРаО (Научный)",
     "price": "1 700–3 000 ₽",
-    "description": "Приглашаем вас посетить концерт «Космос внутри. Симфо-рок на скрипках. Мировые хиты»! Приходите на мероприятие и получите неповторимые эмоции!",
-    "source_channel": "afisha_goroda",
+    "description": "Группа Two Violins исполнит мировые рок- и поп-хиты на скрипках в концертном зале Крымской астрофизической обсерватории. 25 декабря в 19:00, концертный зал КРаО, посёлок Научный. 6+.",
     "source_city": "Научный",
-    "post_date": "2026-12-17T06:05:17.067854+00:00",
-    "image": "/images/events/cbc3c3360427a191fcae04f0ca663984.png",
+    "source_channel": "afisha_goroda",
+    "genre": "рок",
     "source_url": "https://sim.afishagoroda.ru/events/simfo-rok-na-skripkah-mirovye-hity-nauchnyj-2026",
+    "field_sources": {
+      "id": "https://sim.afishagoroda.ru/events/simfo-rok-na-skripkah-mirovye-hity-nauchnyj-2026",
+      "date": "https://sim.afishagoroda.ru/events/simfo-rok-na-skripkah-mirovye-hity-nauchnyj-2026",
+      "time": "https://sim.afishagoroda.ru/events/simfo-rok-na-skripkah-mirovye-hity-nauchnyj-2026",
+      "artist": "https://sim.afishagoroda.ru/events/simfo-rok-na-skripkah-mirovye-hity-nauchnyj-2026",
+      "event_type": "https://sim.afishagoroda.ru/events/simfo-rok-na-skripkah-mirovye-hity-nauchnyj-2026",
+      "venue": "https://sim.afishagoroda.ru/events/simfo-rok-na-skripkah-mirovye-hity-nauchnyj-2026",
+      "price": "https://sim.afishagoroda.ru/events/simfo-rok-na-skripkah-mirovye-hity-nauchnyj-2026",
+      "description": "https://afisha.yandex.ru/simferopol/concert/kosmos-vnutri-simfo-rok-na-skripkakh-mirovye-khity",
+      "source_city": "https://afisha.yandex.ru/simferopol/concert/kosmos-vnutri-simfo-rok-na-skripkakh-mirovye-khity",
+      "source_channel": "https://sim.afishagoroda.ru/events/simfo-rok-na-skripkah-mirovye-hity-nauchnyj-2026",
+      "genre": "https://sim.afishagoroda.ru/events/simfo-rok-na-skripkah-mirovye-hity-nauchnyj-2026",
+      "image": "https://sim.afishagoroda.ru/events/simfo-rok-na-skripkah-mirovye-hity-nauchnyj-2026"
+    },
     "additional_sources": [
       "https://afisha.yandex.ru/simferopol/concert/kosmos-vnutri-simfo-rok-na-skripkakh-mirovye-khity",
       "https://sim.afishagoroda.ru/events/simfo-rok-na-skripkah-mirovye-hity-nauchnyj-2026"
     ],
-    "field_sources": {
-      "source_city": "https://afisha.yandex.ru/simferopol/concert/kosmos-vnutri-simfo-rok-na-skripkakh-mirovye-khity"
-    },
-    "editorial_fields": [
-      "source_city"
+    "images": [
+      "/images/events/cbc3c3360427a191fcae04f0ca663984.png",
+      "/images/events/cd50c5610b0adeb92155db835a0645ff.jpg"
     ],
-    "id": "68d8abd9",
-    "source_status": "active",
-    "source_last_checked_at": "2026-12-17T06:08:23.061059+00:00",
+    "image": "/images/events/cbc3c3360427a191fcae04f0ca663984.png",
+    "post_date": "2026-12-17T06:05:17.067854+00:00",
     "auto_updated": true,
     "auto_updated_fields": [
       "artist",
       "genre"
     ],
-    "genre": "рок",
-    "needs_review": false,
-    "review_reasons": [],
-    "moderation_status": "approved"
+    "source_last_checked_at": "2026-12-17T06:08:23.061059+00:00",
+    "source_status": "active",
+    "editorial_fields": [
+      "source_city",
+      "description",
+      "artist",
+      "venue"
+    ]
   },
   {
     "date": "2027-01-06",
@@ -22280,25 +22295,6 @@
     "image": "/images/events/d731174bd055a56365969a2140a37773.jpg",
     "post_date": "2026-12-17T06:05:18.143967+00:00",
     "source_status": "active",
-    "needs_review": false,
-    "review_reasons": []
-  },
-  {
-    "date": "2026-12-25",
-    "time": "19:00",
-    "artist": "Космос внутри. Симфо-рок на скрипках. Мировые хиты",
-    "venue": "Концертный зал КРаО (Научный)",
-    "event_type": "концерт",
-    "price": "от 1700 ₽",
-    "description": "Космос внутри. Симфо-рок на скрипках. Мировые хиты — концерт в Концертный зал КРаО (Научный), Симферополь.",
-    "source_channel": "yandex_afisha",
-    "source_city": "Симферополь",
-    "post_date": null,
-    "source_fetched_at": "2026-12-17T06:03:13.493572+00:00",
-    "image": "/images/events/cd50c5610b0adeb92155db835a0645ff.jpg",
-    "source_url": "https://afisha.yandex.ru/simferopol/concert/kosmos-vnutri-simfo-rok-na-skripkakh-mirovye-khity",
-    "id": "2fa200ef",
-    "genre": "рок",
     "needs_review": false,
     "review_reasons": []
   },

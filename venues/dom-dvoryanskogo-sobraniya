@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Дом дворянского собрания — афиша в Симферополе · Местов.Нет</title>
-  <meta name="description" content="Концерты и живая музыка в Дом дворянского собрания, в Симферополе. 1 ближайших событий. Расписание и билеты.">
+  <meta name="description" content="Концерты и живая музыка в Дом дворянского собрания, в Симферополе. 2 ближайших событий. Расписание и билеты.">
   <link rel="canonical" href="https://mestov.net/venues/dom-dvoryanskogo-sobraniya">
   <meta property="og:title" content="Дом дворянского собрания — афиша в Симферополе · Местов.Нет">
-  <meta property="og:description" content="Концерты и живая музыка в Дом дворянского собрания, в Симферополе. 1 ближайших событий. Расписание и билеты.">
+  <meta property="og:description" content="Концерты и живая музыка в Дом дворянского собрания, в Симферополе. 2 ближайших событий. Расписание и билеты.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -50,6 +50,21 @@
         "name": "Камерата Крыма"
       },
       "image": "/images/events/7c062df2c683148700ba1eee4a90173e.jpg"
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "Крымский академический симфонический оркестр",
+      "startDate": "2026-12-25T19:00:00+03:00",
+      "location": {
+        "@type": "MusicVenue",
+        "name": "Дом дворянского собрания"
+      },
+      "description": "Главные произведения мировой классики прозвучат в исполнении камерного состава Крымского академического симфонического оркестра — главного оркестра Крыма.",
+      "performer": {
+        "@type": "MusicGroup",
+        "name": "Крымский академический симфонический оркестр"
+      },
+      "image": "/images/events/dc11056e4de4e15d4e56995ddada3d29.jpg"
     }
   ]
 }
@@ -1092,7 +1107,7 @@ footer {
 
 
 <script>
-const VENUE_ALIASES = ["Дом дворянского собрания", "Дом дворянского собрания"];
+const VENUE_ALIASES = ["Дом дворянского собрания", "Симферополь, ул. Горького, 10, Дом дворянского собрания", "Дом дворянского собрания"];
 
 const GENRE_MAP = {
   'джаз':'jazz','рок':'rock','русский рок':'rock','панк-рок':'rock',

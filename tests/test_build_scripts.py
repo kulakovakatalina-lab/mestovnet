@@ -327,3 +327,18 @@ def test_orchestra_soloists_link_to_parent_without_changing_event_title(tmp_path
     assert artists[0]['slug'] == 'krymskiy-kamernyy-orkestr-novaya-garmoniya'
     assert set(artists[0]['aliases']) == set(names)
     assert json.loads((tmp_path / 'events.json').read_text()) == events
+
+
+def test_full_venue_name_with_leading_city_keeps_canonical_hall(tmp_path):
+    _copy_for_build(tmp_path)
+    rows = [dict(id="one", venue="Симферополь, ул. Горького, 10, Дом дворянского собрания",
+                 source_city="Симферополь"),
+            dict(id="two", venue="Дом дворянского собрания", source_city="Симферополь")]
+    (tmp_path / 'events.json').write_text(json.dumps(rows, ensure_ascii=False))
+    _run(tmp_path, 'build_venues.py')
+    venues = json.loads((tmp_path / 'venues.json').read_text())
+    assert len(venues) == 1
+    assert venues[0]['slug'] == 'dom-dvoryanskogo-sobraniya'
+    assert venues[0]['description']
+    assert venues[0]['address'] == 'ул. Горького, 10'
+    assert rows[0]['venue'] in venues[0]['aliases']

@@ -556,21 +556,6 @@
     "lon": 34.100806
   },
   {
-    "slug": "simferopol",
-    "name": "Симферополь",
-    "city": "Симферополь",
-    "address": "ул. Горького, 10, Дом дворянского собрания",
-    "event_count": 5,
-    "aliases": [
-      "Симферополь",
-      "Симферополь, ул. Горького, 10, Дом дворянского собрания"
-    ],
-    "description": null,
-    "desc_baseline_count": 0,
-    "lat": null,
-    "lon": null
-  },
-  {
     "slug": "yaltinskiy-teatr-imeni-a-p-chehova",
     "name": "Ялтинский театр имени А. П. Чехова",
     "city": "Ялта",
@@ -665,6 +650,20 @@
     "desc_baseline_count": 4,
     "lat": 44.399691,
     "lon": 33.944698
+  },
+  {
+    "slug": "simferopol",
+    "name": "Симферополь",
+    "city": "Симферополь",
+    "address": "",
+    "event_count": 4,
+    "aliases": [
+      "Симферополь"
+    ],
+    "description": null,
+    "desc_baseline_count": 0,
+    "lat": null,
+    "lon": null
   },
   {
     "slug": "musson",
@@ -1464,6 +1463,25 @@
     "lon": null
   },
   {
+    "slug": "dom-dvoryanskogo-sobraniya",
+    "name": "Дом дворянского собрания",
+    "city": "Симферополь",
+    "address": "ул. Горького, 10",
+    "event_count": 2,
+    "aliases": [
+      "Дом дворянского собрания",
+      "Симферополь, ул. Горького, 10, Дом дворянского собрания"
+    ],
+    "description": "Зал в Симферополе на улице Горького, 10. Здесь Крымский академический симфонический оркестр исполняет программу «Музыка и свечи». Во время концерта у сцены используют безопасные свечи с искусственным пламенем.",
+    "desc_baseline_count": 1,
+    "description_sources": [
+      "https://simferopol.kassa24.ru/event/muzyka-i-sveci-3"
+    ],
+    "description_checked_at": "2026-12-13",
+    "lat": null,
+    "lon": null
+  },
+  {
     "slug": "art-prostranstvo-uyutkompaniya",
     "name": "Арт-пространство «УютКомпаниЯ»",
     "city": "Симферополь",
@@ -1479,25 +1497,6 @@
       "https://simferopol.kassa24.ru/object/muzykalnaa-studia-uutkompania",
       "https://afisha.payberry.ru/liubimie_novogodnie_pesni",
       "https://travelcrimea.com/novosti/20260911/4220108.html"
-    ],
-    "description_checked_at": "2026-12-13",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "slug": "kontsertnyy-zal-krao-nauchnyy",
-    "name": "Концертный зал КРаО (Научный)",
-    "city": "Научный",
-    "address": "",
-    "event_count": 2,
-    "aliases": [
-      "Концертный зал КРаО",
-      "Концертный зал КРаО (Научный)"
-    ],
-    "description": "Концертная площадка Крымской астрофизической обсерватории в посёлке Научный. В афише встречаются камерные программы солистов «Новой гармонии» и симфо-рок на скрипках. Для конкретного концерта стоит сверить зал с анонсом организатора.",
-    "desc_baseline_count": 1,
-    "description_sources": [
-      "https://afisha.yandex.ru/simferopol/concert/kosmos-vnutri-simfo-rok-na-skripkakh-mirovye-khity"
     ],
     "description_checked_at": "2026-12-13",
     "lat": null,
@@ -2951,18 +2950,18 @@
     "lon": null
   },
   {
-    "slug": "dom-dvoryanskogo-sobraniya",
-    "name": "Дом дворянского собрания",
-    "city": "Симферополь",
-    "address": "ул. Горького, 10",
+    "slug": "kontsertnyy-zal-krao-nauchnyy",
+    "name": "Концертный зал КРаО (Научный)",
+    "city": "Научный",
+    "address": "",
     "event_count": 1,
     "aliases": [
-      "Дом дворянского собрания"
+      "Концертный зал КРаО (Научный)"
     ],
-    "description": "Зал в Симферополе на улице Горького, 10. Здесь Крымский академический симфонический оркестр исполняет программу «Музыка и свечи». Во время концерта у сцены используют безопасные свечи с искусственным пламенем.",
+    "description": "Концертная площадка Крымской астрофизической обсерватории в посёлке Научный. В афише встречаются камерные программы солистов «Новой гармонии» и симфо-рок на скрипках. Для конкретного концерта стоит сверить зал с анонсом организатора.",
     "desc_baseline_count": 1,
     "description_sources": [
-      "https://simferopol.kassa24.ru/event/muzyka-i-sveci-3"
+      "https://afisha.yandex.ru/simferopol/concert/kosmos-vnutri-simfo-rok-na-skripkakh-mirovye-khity"
     ],
     "description_checked_at": "2026-12-13",
     "lat": null,

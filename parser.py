@@ -1017,7 +1017,8 @@ def process_yandex_afisha(all_events: list, source_stats: dict = None, source_up
             "price": pre["price"],
             "description": pre["description"],
             "source_channel": "yandex_afisha",
-            "source_city": post["_city"],
+            # Город каталога — регион выдачи, не обязательно место события.
+            "source_city": _detect_city(pre["venue"]) or post["_city"],
             # В выдаче Яндекс post.date — дата сеанса, не публикации.
             "post_date": None,
             "source_fetched_at": fetched_at,

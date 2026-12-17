@@ -68,3 +68,45 @@ def test_fetched_at_survives_merge_without_inventing_publication_date():
     assert merged['post_date'] is None
     assert merged['source_fetched_at'] == current['source_fetched_at']
     assert _merge_events([merged, old])['time'] == '19:00'
+
+
+def test_venue_locality_overrides_yandex_catalog_city(monkeypatch):
+    import parser
+    import fetch_yandex_afisha
+    post = {"_city": "Симферополь", "text": "Концерт", "image": None,
+            "_prefilled": {"date": "2026-12-25", "time": "19:00", "artist": "Two Violins",
+            "venue": "Концертный зал КРаО (Научный)", "event_type": "концерт", "price": None,
+            "description": "Программа", "source_url": "https://afisha.yandex.ru/simferopol/concert/test"}}
+    monkeypatch.setattr(fetch_yandex_afisha, 'fetch_all_crimea', lambda: [post])
+    monkeypatch.setattr(parser, 'download_image', lambda _: None)
+    events = []
+    parser.process_yandex_afisha(events)
+    assert events[0]['source_city'] == 'Научный'
+    assert events[0]['source_url'] == post['_prefilled']['source_url']
+
+
+def test_verified_yandex_city_survives_reparse():
+    from parser import _preserve_editorial_fields
+    old = dict(id='2fa200ef', source_city='Научный', description='Проверенная программа',
+               editorial_fields=['source_city', 'description'])
+    incoming = dict(source_city='Симферополь', description='Старая сводка каталога')
+    result = dict(incoming)
+    _preserve_editorial_fields(result, [old, incoming])
+    assert result['source_city'] == 'Научный'
+    assert result['description'] == old['description']
+
+
+def test_merged_krao_show_does_not_return_from_yandex():
+    from parser import deduplicate_events
+    canonical = dict(id='68d8abd9', date='2026-12-25', time='19:00', source_city='Научный',
+                     artist='Концерт «Космос внутри. Симфо-рок на скрипках. Мировые хиты»',
+                     venue='Концертный зал КРаО (Научный)',
+                     source_url='https://sim.afishagoroda.ru/events/simfo-rok-na-skripkah-mirovye-hity-nauchnyj-2026')
+    incoming = dict(date='2026-12-25', time='19:00', source_city='Научный',
+                    artist='Космос внутри. Симфо-рок на скрипках. Мировые хиты',
+                    venue='Концертный зал КРаО (Научный)',
+                    source_url='https://afisha.yandex.ru/simferopol/concert/kosmos-vnutri-simfo-rok-na-skripkakh-mirovye-khity')
+    assert [row['id'] for row in deduplicate_events([canonical, incoming])] == ['68d8abd9']
+    # Другой сеанс того же тура не подпадает под точечное объединение.
+    incoming['date'] = '2027-01-25'
+    assert len(deduplicate_events([canonical, incoming])) == 2
