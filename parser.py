@@ -1928,6 +1928,25 @@ def _event_validation_reason(event: dict) -> "str | None":
     return None
 
 
+def prepare_descriptions(events: list[dict]) -> None:
+    """Сохраняем неполные карточки для ручной проверки в moderation_queue."""
+    reason = "Нет описания в источнике — проверьте краткую сводку"
+    for event in events:
+        previous = event.pop("description_summary", None)
+        if previous and event.get("editorial_review") == reason:
+            event.pop("editorial_review")
+        description = event.get("description")
+        if (description or "").strip() and description != previous:
+            continue
+        summary = " · ".join(str(event[key]).strip() for key in
+                             ("artist", "venue", "source_city", "date", "time")
+                             if event.get(key))
+        event["description"] = event["description_summary"] = summary
+        event["editorial_review"] = event.get("editorial_review") or reason
+        event["needs_review"] = True
+        print(f"На проверку без описания: {event.get('id')} — {summary}")
+
+
 def validate_events(events: list[dict]) -> tuple[list[dict], Counter]:
     """Единый шлюз перед записью events.json."""
     accepted: list[dict] = []
@@ -3462,6 +3481,7 @@ def main(days_back: int = DAYS_BACK, dry_run: bool = False):
     )
 
     _print_validation_report(before_validation, accepted_count, rejected, restored_count)
+    prepare_descriptions(merged)
     _print_source_report(source_stats, validation_candidates, merged)
 
     if dry_run:

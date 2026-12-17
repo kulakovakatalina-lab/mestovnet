@@ -239,3 +239,26 @@ def test_cache_write_failure_does_not_cancel_current_remote_decision(tmp_path, m
     assert saved["moderation_decision_fingerprint"] == moderation_queue.event_fingerprint(
         event, moderation_queue.reasons(event)
     )
+
+
+def test_missing_description_requires_review(tmp_path, monkeypatch):
+    from parser import prepare_descriptions
+    from generate_pages import published_events
+
+    for attr in ("EVENTS", "QUEUE", "DECISIONS_CACHE"):
+        monkeypatch.setattr(moderation_queue, attr, tmp_path / attr)
+    monkeypatch.setattr(moderation_queue, "load_decisions", lambda: [])
+    event = {"id": "a7d2ce06", "artist": "Группа", "venue": "Клуб",
+             "date": "2099-01-01", "description": "  ", "auto_updated": True}
+    for _ in range(2):
+        prepare_descriptions([event])
+        moderation_queue.EVENTS.write_text(json.dumps([event]))
+        moderation_queue.main()
+        event, = json.loads(moderation_queue.EVENTS.read_text())
+        assert event["description"] == "Группа · Клуб · 2099-01-01"
+        assert not published_events([event])
+        assert json.loads(moderation_queue.QUEUE.read_text())[0]["id"] == event["id"]
+    event["description"] = "Настоящее описание"
+    prepare_descriptions([event])
+    assert "editorial_review" not in event
+    assert event["description"] == "Настоящее описание"
