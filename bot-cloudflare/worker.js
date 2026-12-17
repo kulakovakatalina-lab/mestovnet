@@ -92,6 +92,8 @@ function catalogEvents(events, searchParams, now = crimeaParts().iso) {
   return events
     .filter((event) => {
       if (!event || typeof event !== "object" || !isoDate(event.date)) return false;
+      if (event.needs_review || event.moderation_status === "rejected" ||
+          event.cancelled || event.source_status === "cancelled") return false;
       if (!includePast && event.date < now) return false;
       if (venue && String(event.venue || "").trim().toLocaleLowerCase("ru-RU") !== venue) return false;
       if (city && String(event.source_city || "").trim().toLocaleLowerCase("ru-RU") !== city) return false;

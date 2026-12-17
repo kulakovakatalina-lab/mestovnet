@@ -1,0 +1,38 @@
+{
+  "name": "mestov-bot",
+  "account_id": "d75f5d6a732bee35cc9f37ad32b7ebc2",
+  "main": "worker.js",
+  "compatibility_date": "2026-06-29",
+  "compatibility_flags": [],
+  "keep_vars": true,
+  "kv_namespaces": [
+    {
+      "binding": "KV",
+      "id": "23c2332292d8453bbfaa6faec6d3b270"
+    }
+  ],
+  "triggers": {
+    "crons": [
+      "20 13 * * *"
+    ]
+  },
+  "workers_dev": true,
+  "observability": {
+    "enabled": true,
+    "head_sampling_rate": 1,
+    "redact_query_string": false,
+    "logs": {
+      "enabled": true,
+      "head_sampling_rate": 1,
+      "persist": true,
+      "invocation_logs": true
+    },
+    "traces": {
+      "enabled": false,
+      "persist": true,
+      "head_sampling_rate": 1
+    }
+  },
+  "logpush": false,
+  "preview_urls": false
+}
