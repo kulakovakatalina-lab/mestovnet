@@ -61,7 +61,7 @@ jobs:
       - name: Установить распознавание текста афиш
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y --no-install-recommends tesseract-ocr tesseract-ocr-rus tesseract-ocr-eng
+          sudo apt-get install -y --no-install-recommends tesseract-ocr tesseract-ocr-rus tesseract-ocr-eng fonts-liberation2
 
       - name: Снимок реестров «до»
         run: |

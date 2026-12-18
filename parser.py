@@ -15,6 +15,7 @@ from urllib.parse import urljoin, urlsplit
 from zoneinfo import ZoneInfo
 
 import httpx
+from scripts import make_event_cover as event_posters
 from bs4 import BeautifulSoup
 from dotenv import load_dotenv
 from live_music import POLICY_VERSION, classify_event
@@ -3297,6 +3298,8 @@ def main(days_back: int = DAYS_BACK, dry_run: bool = False):
                 existing = json.load(f)
         except (json.JSONDecodeError, OSError):
             existing = []
+    if not dry_run:
+        event_posters.clear_generated(existing, moscow_today(), IMAGES_DIR)
     existing_before_cleanup = [dict(e) for e in existing]
     process_denys_karlov(existing, source_stats)
     process_krim_gf(existing, all_events, source_stats, same_event=_events_are_duplicates)
@@ -3490,6 +3493,7 @@ def main(days_back: int = DAYS_BACK, dry_run: bool = False):
         PERSIST_IMAGES = previous_persist_images
         return merged
 
+    event_posters.fill_missing(merged, moscow_today(), IMAGES_DIR)
     with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
         json.dump(merged, f, ensure_ascii=False, indent=2)
 
@@ -3507,6 +3511,7 @@ if __name__ == "__main__":
     if args.validate_existing:
         with open(OUTPUT_FILE, encoding="utf-8") as f:
             current = json.load(f)
+        event_posters.clear_generated(current, moscow_today(), IMAGES_DIR)
         _sanitize_event_dates(current)
         _sanitize_event_times(current)
         missing_posters = _drop_unpublished_image_links(current)
@@ -3520,6 +3525,7 @@ if __name__ == "__main__":
 
         _print_validation_report(len(current), len(valid), rejected)
         valid = finalize_event_ids(valid, existing=current, stage="validate-existing")
+        event_posters.fill_missing(valid, moscow_today(), IMAGES_DIR)
         with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
             json.dump(valid, f, ensure_ascii=False, indent=2)
         raise SystemExit(0)

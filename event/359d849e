@@ -963,6 +963,7 @@ a { color: inherit; text-decoration: none; }
 <meta property="og:title" content="Джазовый оркестр City Big Band. Новогодний концерт — Новый Херсонес, Музей Христианства, Севастополь, 9 января · Местов.Нет">
 <meta property="og:description" content="Джазовый оркестр City Big Band. Новогодний концерт, Новый Херсонес, Музей Христианства, в Севастополе, 9 января, сб. Билеты и подробности на Местов.Нет.">
 <meta property="og:type" content="article">
+<meta property="og:image" content="https://mestov.net/images/events/auto-b28879067ff0baa78558d52766b56fd3.jpg">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -984,7 +985,8 @@ a { color: inherit; text-decoration: none; }
       "performer": {
         "@type": "MusicGroup",
         "name": "Джазовый оркестр City Big Band. Новогодний концерт"
-      }
+      },
+      "image": "/images/events/auto-b28879067ff0baa78558d52766b56fd3.jpg"
     }
   ]
 }

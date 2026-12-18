@@ -963,6 +963,7 @@ a { color: inherit; text-decoration: none; }
 <meta property="og:title" content="Новогодняя дуэль — Музыкальное училище им. П.И. Чайковского, Симферополь, 30 декабря · Местов.Нет">
 <meta property="og:description" content="Новогодняя дуэль, Музыкальное училище им. П.И. Чайковского, в Симферополе, 30 декабря, ср. Билеты и подробности на Местов.Нет.">
 <meta property="og:type" content="article">
+<meta property="og:image" content="https://mestov.net/images/events/auto-6d08188f486a74322140c4382ab72865.jpg">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -985,6 +986,7 @@ a { color: inherit; text-decoration: none; }
         "@type": "MusicGroup",
         "name": "Новогодняя дуэль"
       },
+      "image": "/images/events/auto-6d08188f486a74322140c4382ab72865.jpg",
       "offers": {
         "@type": "Offer",
         "name": "600–1000 ₽",

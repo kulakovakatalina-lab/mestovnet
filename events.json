@@ -21745,13 +21745,12 @@
     },
     "additional_sources": [],
     "images": null,
-    "image": null,
+    "image": "/images/events/auto-b5b079712d37d1cf360d468c802d9ce0.jpg",
     "post_date": "2026-12-16T07:32:54+00:00",
     "source_status": "active",
     "needs_review": false,
     "review_reasons": [
-      "нет цены",
-      "нет постера"
+      "нет цены"
     ],
     "moderation_status": "approved"
   },
@@ -21782,13 +21781,12 @@
     },
     "additional_sources": [],
     "images": null,
-    "image": null,
+    "image": "/images/events/auto-4ae69477cae0b19ccdb5584ac23ccb89.jpg",
     "post_date": "2026-12-15T16:23:11+00:00",
     "source_status": "active",
     "needs_review": false,
     "review_reasons": [
-      "нет цены",
-      "нет постера"
+      "нет цены"
     ],
     "moderation_status": "approved"
   },
@@ -21984,13 +21982,12 @@
     "source_channel": "afisha_goroda",
     "source_city": "Севастополь",
     "post_date": "2026-12-17T06:05:23.718713+00:00",
-    "image": null,
+    "image": "/images/events/auto-169160856a6d28d21da91204afbc82e2.jpg",
     "source_url": "https://sev.afishagoroda.ru/events/koncert-muzyka-lyubvi-orkestr-pri-svechah-2026",
     "id": "cfb1074b",
     "genre": "поп",
     "needs_review": true,
     "review_reasons": [
-      "нет постера",
       "разные исполнители на одной площадке в одно время: Оркестр при свечах - Аура Шоу. Музыка любви (id 74de39d5); Аура Шоу. Музыка любви (id 799c2e33)"
     ]
   },
@@ -22012,9 +22009,7 @@
     ],
     "id": "6eacb296",
     "genre": "классика",
-    "review_reasons": [
-      "нет постера"
-    ],
+    "review_reasons": [],
     "editorial_fields": [
       "artist",
       "venue",
@@ -22024,7 +22019,8 @@
       "genre",
       "price"
     ],
-    "moderation_status": "approved"
+    "moderation_status": "approved",
+    "image": "/images/events/auto-bbbe88ea4a47c05b1cfa5130d9f9dc73.jpg"
   },
   {
     "source_url": "https://krim-gf.ru/events/%d0%bd%d0%be%d0%b2%d0%be%d0%b3%d0%be%d0%b4%d0%bd%d1%8f%d1%8f-%d0%b4%d1%83%d1%8d%d0%bb%d1%8c-2/",
@@ -22044,9 +22040,7 @@
     ],
     "id": "1a1c09f0",
     "genre": "классика",
-    "review_reasons": [
-      "нет постера"
-    ],
+    "review_reasons": [],
     "editorial_fields": [
       "artist",
       "venue",
@@ -22056,7 +22050,8 @@
       "genre",
       "price"
     ],
-    "moderation_status": "approved"
+    "moderation_status": "approved",
+    "image": "/images/events/auto-6d08188f486a74322140c4382ab72865.jpg"
   },
   {
     "source_url": "https://krim-gf.ru/events/%d0%bc%d1%83%d0%b7%d1%8b%d0%ba%d0%b0%d0%bb%d1%8c%d0%bd%d1%8b%d0%b5-%d0%b8%d0%bb%d0%bb%d1%8e%d1%81%d1%82%d1%80%d0%b0%d1%86%d0%b8%d0%b8-%d0%b3-%d1%81%d0%b2%d0%b8%d1%80%d0%b8%d0%b4%d0%be%d0%b2%d0%b0-5/",
@@ -22075,12 +22070,12 @@
     "id": "d5e685ec",
     "genre": "фолк",
     "review_reasons": [
-      "проверить новый сеанс Крымской филармонии",
-      "нет постера"
+      "проверить новый сеанс Крымской филармонии"
     ],
     "additional_sources": [
       "https://simferopol.kassa24.ru/event/metel-3"
-    ]
+    ],
+    "image": "/images/events/auto-91af366dd2e52665b55550359b0dbe42.jpg"
   },
   {
     "source_url": "https://krim-gf.ru/events/%d0%b7%d0%b8%d0%bc%d0%b0-%d0%bf%d0%be%d1%80%d0%b0-%d1%87%d1%83%d0%b4%d0%b5%d1%81-2/",
@@ -22100,9 +22095,7 @@
     ],
     "id": "44b884e6",
     "genre": "фолк",
-    "review_reasons": [
-      "нет постера"
-    ],
+    "review_reasons": [],
     "editorial_fields": [
       "artist",
       "venue",
@@ -22112,7 +22105,8 @@
       "genre",
       "price"
     ],
-    "moderation_status": "approved"
+    "moderation_status": "approved",
+    "image": "/images/events/auto-6ab5987414f32a65f2a13920c26722a2.jpg"
   },
   {
     "source_url": "https://krim-gf.ru/events/%d0%b8%d1%81%d1%82%d0%be%d1%80%d0%b8%d0%b8-%d0%bb%d1%8e%d0%b1%d0%b2%d0%b8-5/",
@@ -22131,12 +22125,12 @@
     "id": "c8d48eb2",
     "genre": "поп",
     "review_reasons": [
-      "проверить новый сеанс Крымской филармонии",
-      "нет постера"
+      "проверить новый сеанс Крымской филармонии"
     ],
     "additional_sources": [
       "https://sevastopol.kassa24.ru/event/istorii-lubvi-4"
-    ]
+    ],
+    "image": "/images/events/auto-5fee6ce7f629870e88cbc2ca629e0032.jpg"
   },
   {
     "source_url": "https://krim-gf.ru/events/%d0%b2%d1%80%d0%b5%d0%bc%d1%8f-%d1%87%d1%83%d0%b4%d0%b5%d1%81-2/",
@@ -22156,9 +22150,7 @@
     ],
     "id": "df9d55ef",
     "genre": "классика",
-    "review_reasons": [
-      "нет постера"
-    ],
+    "review_reasons": [],
     "editorial_fields": [
       "artist",
       "venue",
@@ -22167,7 +22159,8 @@
       "description",
       "price"
     ],
-    "moderation_status": "approved"
+    "moderation_status": "approved",
+    "image": "/images/events/auto-4fb3de630b1da0de451e535ccc3fd81d.jpg"
   },
   {
     "source_url": "https://krim-gf.ru/events/%d0%bc%d1%83%d0%b7%d1%8b%d0%ba%d0%b0%d0%bb%d1%8c%d0%bd%d1%8b%d0%b5-%d0%b8%d0%bb%d0%bb%d1%8e%d1%81%d1%82%d1%80%d0%b0%d1%86%d0%b8%d0%b8-%d0%b3-%d1%81%d0%b2%d0%b8%d1%80%d0%b8%d0%b4%d0%be%d0%b2%d0%b0-6/",
@@ -22186,9 +22179,9 @@
     "id": "73756709",
     "genre": "фолк",
     "review_reasons": [
-      "проверить новый сеанс Крымской филармонии",
-      "нет постера"
-    ]
+      "проверить новый сеанс Крымской филармонии"
+    ],
+    "image": "/images/events/auto-cb5246712fea82505f93840d9fb1d001.jpg"
   },
   {
     "source_url": "https://krim-gf.ru/events/%d1%82%d1%80%d0%b8-%d0%b3%d0%be%d0%bb%d0%be%d1%81%d0%b0-%d1%80%d1%83%d1%81%d1%81%d0%ba%d0%be%d0%b9-%d0%bc%d1%83%d0%b7%d1%8b%d0%ba%d0%b8/",
@@ -22207,9 +22200,9 @@
     "id": "405f6afb",
     "genre": "фолк",
     "review_reasons": [
-      "проверить новый сеанс Крымской филармонии",
-      "нет постера"
-    ]
+      "проверить новый сеанс Крымской филармонии"
+    ],
+    "image": "/images/events/auto-1ba71f52e1df055c6cf72f696c16de88.jpg"
   },
   {
     "source_url": "https://krim-gf.ru/events/%d1%82%d1%80%d0%b8-%d0%b3%d0%be%d0%bb%d0%be%d1%81%d0%b0-%d1%80%d1%83%d1%81%d1%81%d0%ba%d0%be%d0%b9-%d0%bc%d1%83%d0%b7%d1%8b%d0%ba%d0%b8-2/",
@@ -22228,9 +22221,9 @@
     "id": "a39af15d",
     "genre": "фолк",
     "review_reasons": [
-      "проверить новый сеанс Крымской филармонии",
-      "нет постера"
-    ]
+      "проверить новый сеанс Крымской филармонии"
+    ],
+    "image": "/images/events/auto-f9ef35fa42fadac4f1efb071b43c9753.jpg"
   },
   {
     "source_url": "https://simferopol.kassa24.ru/event/hellou-dolli",
@@ -22249,9 +22242,9 @@
     "id": "4b7f37cc",
     "genre": "джаз",
     "review_reasons": [
-      "Касса24: подтвердить программу и сеанс по первоисточнику",
-      "нет постера"
-    ]
+      "Касса24: подтвердить программу и сеанс по первоисточнику"
+    ],
+    "image": "/images/events/auto-abcfc8cd5fa3ed9a378cd9e976b42c38.jpg"
   },
   {
     "source_url": "https://sevastopol.kassa24.ru/event/vrema-cudes-6",
@@ -22270,9 +22263,9 @@
     "id": "1ca24134",
     "genre": "классика",
     "review_reasons": [
-      "Касса24: подтвердить программу и сеанс по первоисточнику",
-      "нет постера"
-    ]
+      "Касса24: подтвердить программу и сеанс по первоисточнику"
+    ],
+    "image": "/images/events/auto-f4ab8ee12b3a27e2f9342e63b7e55206.jpg"
   },
   {
     "source_url": "https://sevastopol.kassa24.ru/event/novogodnij-koncert-2",
@@ -22290,8 +22283,7 @@
     "id": "e58aa802",
     "genre": "джаз",
     "review_reasons": [
-      "нет цены",
-      "нет постера"
+      "нет цены"
     ],
     "additional_sources": [
       "https://xn--e1aaxdjgdz.xn--p1ai/"
@@ -22304,7 +22296,8 @@
       "description",
       "genre"
     ],
-    "moderation_status": "approved"
+    "moderation_status": "approved",
+    "image": "/images/events/auto-2bdf5fe0ce75631ea12a068d1b474742.jpg"
   },
   {
     "source_url": "https://sevastopol.kassa24.ru/event/novogodnij-koncert-2",
@@ -22322,8 +22315,7 @@
     "id": "359d849e",
     "genre": "джаз",
     "review_reasons": [
-      "нет цены",
-      "нет постера"
+      "нет цены"
     ],
     "additional_sources": [
       "https://xn--e1aaxdjgdz.xn--p1ai/"
@@ -22336,7 +22328,8 @@
       "description",
       "genre"
     ],
-    "moderation_status": "approved"
+    "moderation_status": "approved",
+    "image": "/images/events/auto-b28879067ff0baa78558d52766b56fd3.jpg"
   },
   {
     "source_url": "https://simferopol.kassa24.ru/event/opera-i-volsebnaa-flejta-v-mramornoj-pesere",
@@ -22355,9 +22348,9 @@
     "id": "4470f191",
     "genre": "классика",
     "review_reasons": [
-      "Касса24: подтвердить программу и сеанс по первоисточнику",
-      "нет постера"
-    ]
+      "Касса24: подтвердить программу и сеанс по первоисточнику"
+    ],
+    "image": "/images/events/auto-b4dd07c59a34e950d5c2df3ffcf57e46.jpg"
   },
   {
     "source_url": "https://sevastopol.kassa24.ru/event/orkestr-pri-svecah-aura-sou-novogodnaa-skazka",
@@ -22378,9 +22371,9 @@
     "review_reasons": [
       "Касса24: подтвердить программу и сеанс по первоисточнику",
       "нет цены",
-      "нет постера",
       "разные исполнители на одной площадке в одно время: Аура Шоу. Новогодняя сказка. Оркестр при свечах (id 77fbb2f4)"
-    ]
+    ],
+    "image": "/images/events/auto-904a60fd4af0a6b865e2c1cef623ead2.jpg"
   },
   {
     "source_url": "https://sevastopol.kassa24.ru/event/rozdestvenskij-koncert-arhierejskogo-hora-svato-vladimirskogo-hersonesskogo-monastyra-0",
@@ -22399,9 +22392,9 @@
     "id": "fa3ef10e",
     "genre": "фолк",
     "review_reasons": [
-      "Касса24: подтвердить программу и сеанс по первоисточнику",
-      "нет постера"
-    ]
+      "Касса24: подтвердить программу и сеанс по первоисточнику"
+    ],
+    "image": "/images/events/auto-328e9f4b8551646c91b543aca45f7ec8.jpg"
   },
   {
     "source_url": "https://feodosiya.kassa24.ru/event/koncert-rozdestvenskaa-magia-bolsogo-kino",
@@ -22420,9 +22413,9 @@
     "id": "0bfd894d",
     "genre": "поп",
     "review_reasons": [
-      "Касса24: подтвердить программу и сеанс по первоисточнику",
-      "нет постера"
-    ]
+      "Касса24: подтвердить программу и сеанс по первоисточнику"
+    ],
+    "image": "/images/events/auto-2e1e2c8854cce72739ba6922d70f0bc9.jpg"
   },
   {
     "source_url": "https://simferopol.kassa24.ru/event/rok-hity-poem-s-orkestrom-20-0",
@@ -22441,9 +22434,9 @@
     "id": "332d7a6d",
     "genre": "русский рок",
     "review_reasons": [
-      "Касса24: подтвердить программу и сеанс по первоисточнику",
-      "нет постера"
-    ]
+      "Касса24: подтвердить программу и сеанс по первоисточнику"
+    ],
+    "image": "/images/events/auto-2e7cb36065fb37a86758915504ad670b.jpg"
   },
   {
     "source_url": "https://sevastopol.kassa24.ru/event/orkestr2027-0",
@@ -22462,9 +22455,9 @@
     "id": "cade0b2a",
     "genre": "классика",
     "review_reasons": [
-      "Касса24: подтвердить программу и сеанс по первоисточнику",
-      "нет постера"
-    ]
+      "Касса24: подтвердить программу и сеанс по первоисточнику"
+    ],
+    "image": "/images/events/auto-79dfa7c0692b3e6cc07570aa2c2f22e6.jpg"
   },
   {
     "source_url": "https://yalta.kassa24.ru/event/koncert-po-volnam-nasej-pamati-novogodnij-vypusk-gruppy-muzik-eks",
@@ -22483,9 +22476,9 @@
     "id": "167c46a0",
     "genre": "поп",
     "review_reasons": [
-      "Касса24: подтвердить программу и сеанс по первоисточнику",
-      "нет постера"
-    ]
+      "Касса24: подтвердить программу и сеанс по первоисточнику"
+    ],
+    "image": "/images/events/auto-aa63a808636e8b00e4d8d04c2ff605ac.jpg"
   },
   {
     "source_url": "https://yalta.kassa24.ru/event/orkestr2027",
@@ -22504,9 +22497,9 @@
     "id": "b13208ff",
     "genre": "классика",
     "review_reasons": [
-      "Касса24: подтвердить программу и сеанс по первоисточнику",
-      "нет постера"
-    ]
+      "Касса24: подтвердить программу и сеанс по первоисточнику"
+    ],
+    "image": "/images/events/auto-b0bc960192611d5434a6333628659d9b.jpg"
   },
   {
     "source_url": "https://simferopol.kassa24.ru/event/orkestr2027-1",
@@ -22525,9 +22518,9 @@
     "id": "7b9ffd33",
     "genre": "классика",
     "review_reasons": [
-      "Касса24: подтвердить программу и сеанс по первоисточнику",
-      "нет постера"
-    ]
+      "Касса24: подтвердить программу и сеанс по первоисточнику"
+    ],
+    "image": "/images/events/auto-7c623ac220067feb1658f88ada0aa9ee.jpg"
   },
   {
     "source_url": "https://yalta.kassa24.ru/event/puskin-metel",
@@ -22546,9 +22539,9 @@
     "id": "c461617e",
     "genre": "классика",
     "review_reasons": [
-      "Касса24: подтвердить программу и сеанс по первоисточнику",
-      "нет постера"
-    ]
+      "Касса24: подтвердить программу и сеанс по первоисточнику"
+    ],
+    "image": "/images/events/auto-e40161824376aec18bf5763791f80507.jpg"
   },
   {
     "source_url": "https://sevastopol.kassa24.ru/event/puskin-metel-0",
@@ -22567,9 +22560,9 @@
     "id": "20a15892",
     "genre": "классика",
     "review_reasons": [
-      "Касса24: подтвердить программу и сеанс по первоисточнику",
-      "нет постера"
-    ]
+      "Касса24: подтвердить программу и сеанс по первоисточнику"
+    ],
+    "image": "/images/events/auto-af3d1c1e39cda25d34304999a3da12e1.jpg"
   },
   {
     "source_url": "https://simferopol.kassa24.ru/event/puskin-metel-1",
@@ -22588,9 +22581,9 @@
     "id": "d992c3b5",
     "genre": "классика",
     "review_reasons": [
-      "Касса24: подтвердить программу и сеанс по первоисточнику",
-      "нет постера"
-    ]
+      "Касса24: подтвердить программу и сеанс по первоисточнику"
+    ],
+    "image": "/images/events/auto-200b8521801a1facb79aee2f04a6150c.jpg"
   },
   {
     "source_url": "https://yalta.kassa24.ru/event/skazki-s-orkestrom-kot-v-sapogah",
@@ -22609,9 +22602,9 @@
     "id": "a685cad4",
     "genre": "классика",
     "review_reasons": [
-      "Касса24: подтвердить программу и сеанс по первоисточнику",
-      "нет постера"
-    ]
+      "Касса24: подтвердить программу и сеанс по первоисточнику"
+    ],
+    "image": "/images/events/auto-d759a3ecc30f2b90466fbdcc18792b77.jpg"
   },
   {
     "source_url": "https://sevastopol.kassa24.ru/event/skazki-s-orkestrom-kot-v-sapogah-0",
@@ -22630,9 +22623,9 @@
     "id": "3ce07ce7",
     "genre": "классика",
     "review_reasons": [
-      "Касса24: подтвердить программу и сеанс по первоисточнику",
-      "нет постера"
-    ]
+      "Касса24: подтвердить программу и сеанс по первоисточнику"
+    ],
+    "image": "/images/events/auto-1497a2f70016e8f33c282960e56d73dd.jpg"
   },
   {
     "source_url": "https://simferopol.kassa24.ru/event/skazki-s-orkestrom-kot-v-sapogah-1",
@@ -22651,9 +22644,9 @@
     "id": "1b007385",
     "genre": "классика",
     "review_reasons": [
-      "Касса24: подтвердить программу и сеанс по первоисточнику",
-      "нет постера"
-    ]
+      "Касса24: подтвердить программу и сеанс по первоисточнику"
+    ],
+    "image": "/images/events/auto-b1e658383ef74a4b924538e2706bca3c.jpg"
   },
   {
     "date": "2026-12-25",
@@ -23468,9 +23461,9 @@
     "id": "9255dea7",
     "genre": "классика",
     "review_reasons": [
-      "Касса24: подтвердить программу и сеанс по первоисточнику",
-      "нет постера"
-    ]
+      "Касса24: подтвердить программу и сеанс по первоисточнику"
+    ],
+    "image": "/images/events/auto-6ea0c5a0bf5e07c3ba12b06312756cd5.jpg"
   },
   {
     "source_url": "https://sevastopol.kassa24.ru/event/cetvertyj-koncert-abonementa-vivat-virtuozy-3",
@@ -23489,9 +23482,9 @@
     "id": "249c7e61",
     "genre": "классика",
     "review_reasons": [
-      "Касса24: подтвердить программу и сеанс по первоисточнику",
-      "нет постера"
-    ]
+      "Касса24: подтвердить программу и сеанс по первоисточнику"
+    ],
+    "image": "/images/events/auto-4fe8ac8e240482f5bb919a50a7013a2d.jpg"
   },
   {
     "source_url": "https://simferopol.kassa24.ru/event/cetvertyj-koncert-abonementa-vivat-virtuozy-4",
@@ -23510,9 +23503,9 @@
     "id": "b50115cb",
     "genre": "классика",
     "review_reasons": [
-      "Касса24: подтвердить программу и сеанс по первоисточнику",
-      "нет постера"
-    ]
+      "Касса24: подтвердить программу и сеанс по первоисточнику"
+    ],
+    "image": "/images/events/auto-f0906a0d4381081a4e6d6e97bf0fbcae.jpg"
   },
   {
     "date": "2026-08-11",
