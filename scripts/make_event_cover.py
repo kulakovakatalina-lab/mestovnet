@@ -87,10 +87,10 @@ def _coast():
     return scene.resize((900, 400), Image.Resampling.LANCZOS)
 
 
-def _render(title, day, details, city, venue, address):
+def _render(title, day, details, city, venue, address, *, square=False):
     font_path = next((p for p in FONT_CANDIDATES if Path(p).is_file()), "DejaVuSans-Bold.ttf")
-    poster = Image.new("RGB", (900, 1200), PAPER)
-    poster.paste(_coast(), (0, 834))
+    poster = Image.new("RGB", (900, 900 if square else 1200), PAPER)
+    poster.paste(_coast(), (0, 554 if square else 834))
     draw = ImageDraw.Draw(poster)
 
     def face(size):
@@ -137,6 +137,9 @@ def _render(title, day, details, city, venue, address):
         clock_font = next((face(size) for size in range(49, 11, -1)
                           if face(size).getlength(clock) <= 182), face(12))
         draw.text((737, 235), clock, font=clock_font, fill="white", anchor="mm")
+    if square:
+        block(title, 437, 146, 242, INK)
+        return poster
     block(title, 464, 154, 304, INK)
     draw.line((58, 645, 842, 645), INK, 3)
     block(city, 695, 42, 48, BLUE)
@@ -164,6 +167,10 @@ def make_cover(event, output_dir, prefix=""):
     if not path.is_file():
         path.parent.mkdir(parents=True, exist_ok=True)
         _render(*fields).save(path, quality=94, optimize=True)
+    if prefix == "auto-":
+        thumbnail = path.with_suffix(".square.jpg")
+        if not thumbnail.exists():
+            _render(*fields, square=True).save(thumbnail, quality=94, optimize=True)
     return path
 
 

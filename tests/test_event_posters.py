@@ -85,3 +85,13 @@ def test_coast_template_with_time_range(tmp_path, monkeypatch):
         assert poster.getpixel((20, 1190))[0] < 60
     monkeypatch.setattr(covers, "TEMPLATE_VERSION", "next")
     assert covers.make_cover(event, tmp_path) != first
+
+
+def test_square_cover_for_homepage(tmp_path, monkeypatch):
+    monkeypatch.chdir(tmp_path)
+    event = dict(date="2027-01-01", artist="Группа «Грань»", time="21:00")
+    fill_missing([event], event["date"], "images/events")
+    poster = Path(event["image"].lstrip("/"))
+    with Image.open(poster.with_suffix(".square.jpg")) as thumbnail:
+        assert thumbnail.size == (900, 900)
+    assert "images" not in event

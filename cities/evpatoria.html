@@ -792,6 +792,10 @@ footer {
   pointer-events: none;
 }
 </style>
+<style id="home-covers">
+.featured-poster.auto-cover { height: auto; aspect-ratio: 1; }
+.featured-poster.auto-cover::after { display: none; }
+</style>
   <link rel="canonical" href="https://mestov.net/cities/evpatoria.html">
 <meta property="og:title" content="Живая музыка и концерты в Евпатории — Местов.Нет">
   <meta property="og:description" content="Афиша концертов и живой музыки в Евпатории: ближайшие 1 событий в клубах, барах и на площадках. Обновляется ежедневно.">
@@ -1099,15 +1103,19 @@ function renderAll() {
   updateLoadMoreBtn();
 }
 
+function cardCover(image) {
+  return image?.replace(/^(\/images\/events\/auto-[a-f0-9]{32})\.jpg$/, '$1.square.jpg');
+}
+
 function renderFeatured(ev) {
   if (!ev) { document.getElementById('featured').innerHTML = ''; return; }
   const imgHtml = ev.image
-    ? `<img src="${safeUrl(ev.image)}" alt="${escapeHtml(ev.artist)}" onerror="this.style.display='none'">`
+    ? `<img src="${safeUrl(cardCover(ev.image))}" alt="${escapeHtml(ev.artist)}" onerror="this.style.display='none'">`
     : `<div class="featured-poster-bg">${starIcon}</div>`;
 
   document.getElementById('featured').innerHTML = `
     <a href="/event/${escapeHtml(ev.id)}" class="featured-link">
-      <div class="featured-poster">${imgHtml}</div>
+      <div class="featured-poster${cardCover(ev.image) !== ev.image ? ' auto-cover' : ''}">${imgHtml}</div>
       <div class="featured-body">
         <p class="featured-label">Ближайшее событие</p>
         ${ev.cancelled ? '<span class="cancelled-badge">Отменено</span>' : `<span class="featured-genre">${GENRE_LABELS[ev.genre]}</span>`}
@@ -1145,7 +1153,7 @@ function renderEvents(events) {
   grid.innerHTML = events.map((ev, i) => {
 
     const imgHtml = ev.image
-      ? `<img src="${safeUrl(ev.image)}" alt="${escapeHtml(ev.artist)}" loading="lazy" onerror="this.style.display='none';this.parentElement.classList.add('bg-default')">`
+      ? `<img src="${safeUrl(cardCover(ev.image))}" alt="${escapeHtml(ev.artist)}" loading="lazy" onerror="this.style.display='none';this.parentElement.classList.add('bg-default')">`
       : `<div class="bg-default" style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;">${starIcon}</div>`;
 
     return `<a href="/event/${escapeHtml(ev.id)}" class="event-card${ev.cancelled ? ' cancelled' : ''}" data-city="${escapeHtml(ev.city)}">
