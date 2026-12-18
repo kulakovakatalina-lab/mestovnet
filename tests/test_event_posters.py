@@ -73,3 +73,15 @@ def test_parser_publishes_cover_for_new_event(tmp_path, monkeypatch):
     parser.main()
     updated, = json.loads(Path("events.json").read_text())
     assert updated["image"] == event["image"]
+
+
+def test_coast_template_with_time_range(tmp_path, monkeypatch):
+    from scripts import make_event_cover as covers
+
+    event = dict(date="2027-01-01", artist="Оркестр при свечах", time="18:00–22:00")
+    first = covers.make_cover(event, tmp_path)
+    with Image.open(first) as poster:
+        assert poster.getpixel((20, 20))[0] > 240
+        assert poster.getpixel((20, 1190))[0] < 60
+    monkeypatch.setattr(covers, "TEMPLATE_VERSION", "next")
+    assert covers.make_cover(event, tmp_path) != first
