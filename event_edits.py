@@ -156,3 +156,22 @@ def apply_overrides(events, ledger=None, redirects=None):
         event.update(deepcopy(fields)); event['id'] = key
         event['editorial_fields'] = list(dict.fromkeys([*event.get('editorial_fields', []), *fields]))
     return events
+
+
+def publication_decision(decision, event, issues, fingerprint, ledger):
+    """Only a successfully applied, exact edit can approve the edited version."""
+    if not decision or not decision.get('edit'):
+        return decision
+    edit = decision['edit']
+    operation = next((row for row in ledger['operations']
+                      if isinstance(edit, dict) and row['operation_id'] == edit.get('operation_id')), None)
+    valid = (decision.get('status') == 'approved' and operation
+             and operation['event_id'] == event.get('id')
+             and operation['source_url'] == decision.get('source_url') == event.get('source_url')
+             and operation['base_revision'] == edit.get('base_revision')
+             and operation['before'] == edit.get('before')
+             and operation['changes'] == edit.get('changes')
+             and operation['revision'] == revision(event))
+    if not valid:
+        return {**decision, 'status':None}
+    return {**decision, 'reasons':list(issues), 'fingerprint':fingerprint}

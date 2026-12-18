@@ -116,3 +116,26 @@ def test_invalid_fresh_identity_does_not_match_an_edited_session():
     original=event(); _,ledger=apply(original, {'price':None})
     incoming={**original,'id':None,'artist':['Квартет']}
     assert apply_overrides([deepcopy(incoming)],ledger)==[incoming]
+
+
+def test_approval_is_rebased_only_for_exact_applied_edit():
+    from event_edits import publication_decision
+    from moderation_queue import event_fingerprint
+    original=event(); request=decision(original, {'price':'700 ₽'})
+    empty={'version':1,'operations':[]}
+    assert publication_decision(request, original, [], 'old', empty)['status'] is None
+    rows,ledger,_=apply_decisions([original],[request],empty)
+    edited=rows[0]; issues=['нет постера']; fp=event_fingerprint(edited,issues)
+    approved=publication_decision(request,edited,issues,fp,ledger)
+    assert approved['status']=='approved' and approved['fingerprint']==fp
+    assert approved['reasons']==issues
+    assert publication_decision(request,{**edited,'time':'20:00'},issues,fp,ledger)['status'] is None
+    tampered=deepcopy(request);tampered['edit']['changes']['price']='800 ₽'
+    assert publication_decision(tampered,edited,issues,fp,ledger)['status'] is None
+
+
+def test_title_fingerprint_preserves_legacy_cards_but_tracks_new_heading():
+    from moderation_queue import event_fingerprint
+    original=event(); fp=event_fingerprint(original,[])
+    assert event_fingerprint({**original,'title':None},[])==fp
+    assert event_fingerprint({**original,'title':'Новая программа'},[])!=fp

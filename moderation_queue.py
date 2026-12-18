@@ -1,6 +1,7 @@
 """Формирует очередь ручной проверки и применяет решения из Telegram."""
 
 import hashlib
+from event_edits import load_ledger, publication_decision
 import json
 import os
 import re
@@ -199,6 +200,8 @@ def event_fingerprint(event: dict, issues: list[str]) -> str:
         "price", "description", "event_type", "genre",
     )
     payload = {field: event.get(field) for field in fields}
+    if event.get("title"):
+        payload["title"] = event["title"]
     payload["reasons"] = issues
     raw = json.dumps(payload, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
     return hashlib.sha256(raw.encode("utf-8")).hexdigest()
@@ -345,6 +348,7 @@ def main() -> None:
         and event_url_counts.get(d["source_url"]) == 1
     }
     queue = []
+    edit_ledger = load_ledger()
     for event in events:
         issues = list(event_issues[str(event.get("id"))])
         schedule_conflict = str(event.get("id")) in conflicts
@@ -354,8 +358,9 @@ def main() -> None:
         decision = EDITORIAL_REJECTIONS.get(event.get("id")) or decision_for(event, by_id, legacy_by_source)
         if decision is None and sync_failed:
             decision = decision_embedded_in_event(event)
-        status = (decision or {}).get("status")
         fingerprint = event_fingerprint(event, issues)
+        decision = publication_decision(decision, event, issues, fingerprint, edit_ledger)
+        status = (decision or {}).get("status")
 
         # Одобрение действует на конкретную версию карточки. У старых данных
         # без fingerprint допускаем разовую миграцию только в офлайн-режиме.
