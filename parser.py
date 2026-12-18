@@ -1631,7 +1631,7 @@ def _source_rank(event: dict) -> int:
 
 def apply_verified_venue_city(event: dict) -> None:
     """Исправляет известную городскую витрину по подтверждённой площадке."""
-    from build_venues import MERGE_MAP, norm_key, strip_address
+    from build_venues import MERGE_MAP, VERIFIED_CITY_BY_SLUG, norm_key, slugify, strip_address
     raw_city = event.get("source_city")
     if raw_city and (not isinstance(raw_city, str) or _canon_city(raw_city) is None):
         return
@@ -1639,6 +1639,11 @@ def apply_verified_venue_city(event: dict) -> None:
     if city not in (None, "Крым", "Симферополь", "Мраморное"):
         return
     name = norm_key(strip_address(event.get("venue") or "")[0])
+    if city in (None, "Крым"):
+        verified = VERIFIED_CITY_BY_SLUG.get(slugify(name))
+        if verified and _canon_city(verified):
+            event["source_city"] = verified
+            return
     if MERGE_MAP.get(name) == "mramornaya-peschera":
         event["source_city"] = "Мраморное"
         event.setdefault("field_sources", {})["source_city"] = "https://sim.afishagoroda.ru/places/peshera-mramornaya"

@@ -95,3 +95,14 @@ def test_verified_marble_cave_location_overrides_catalogue_city_only():
     external = dict(venue='Мраморная пещера', source_city='Новороссийск')
     apply_verified_venue_city(external)
     assert external['source_city'] == 'Новороссийск'
+
+
+def test_regional_channel_uses_verified_venue_city():
+    from parser import apply_verified_venue_city
+
+    event = {"source_city": "Крым", "venue": "МОА РЕСТ, ул. Большевистская, 28"}
+    apply_verified_venue_city(event)
+    assert event["source_city"] == "Симферополь"
+    event["source_city"] = "Керчь"
+    apply_verified_venue_city(event)
+    assert event["source_city"] == "Керчь"
