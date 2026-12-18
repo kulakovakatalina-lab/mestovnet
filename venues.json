@@ -4,7 +4,7 @@
     "name": "Арт-кафе «Снежинка»",
     "city": "Севастополь",
     "address": "ул. Большая Морская, 19",
-    "event_count": 66,
+    "event_count": 65,
     "aliases": [
       "Арт-кафе «Снежинка»",
       "Арт-кафе «Снежинка», Большая Морская, 19",
@@ -26,7 +26,7 @@
     "name": "Jam Club",
     "city": "Симферополь",
     "address": "",
-    "event_count": 60,
+    "event_count": 61,
     "aliases": [
       "Jam Club"
     ],
@@ -68,7 +68,7 @@
     "name": "Севастопольский ЦКиИ",
     "city": "Севастополь",
     "address": "ул. Ленина, 25",
-    "event_count": 27,
+    "event_count": 30,
     "aliases": [
       "СЦКИ",
       "СЦКИ, ул Ленина, 25, Севастополь",
@@ -98,6 +98,29 @@
     "lon": 33.525136
   },
   {
+    "slug": "muzykalnoe-uchilische-im-p-i-chaykovskogo",
+    "name": "Музыкальное училище им. П.И. Чайковского",
+    "city": "Симферополь",
+    "address": "ул. Набережная имени 60-летия СССР, 31",
+    "event_count": 20,
+    "aliases": [
+      "Музыкальное училище им. П. И. Чайковского",
+      "Музыкальное училище им. П.И. Чайковского",
+      "Музыкальное училище им. П.И. Чайковского, ул. Набережная имени 60-летия СССР, 31, Симферополь",
+      "Музыкальное училище им. Чайковского",
+      "музыкальное училище имени П. И. Чайковского"
+    ],
+    "description": "Концертный зал Симферопольского музыкального училища имени П. И. Чайковского вмещает 628 зрителей. Здесь выступает Академический симфонический оркестр Крымской филармонии и проходит конкурс молодых пианистов имени Алемдара Караманова. В концертном фойе ещё 168 мест.",
+    "desc_baseline_count": 12,
+    "description_sources": [
+      "https://www.culture.ru/institutes/37892/simferopolskoe-muzykalnoe-uchilishe-im-p-i-chaikovskogo",
+      "https://sim.afishagoroda.ru/events/aura-sou-novogodniaia-skazka-2027"
+    ],
+    "description_checked_at": "2026-12-13",
+    "lat": 44.959953,
+    "lon": 34.097093
+  },
+  {
     "slug": "mramornaya-peschera",
     "name": "Мраморная пещера",
     "city": "Мраморное",
@@ -115,29 +138,6 @@
     "description_checked_at": "2026-12-14",
     "lat": 44.797184,
     "lon": 34.279458
-  },
-  {
-    "slug": "muzykalnoe-uchilische-im-p-i-chaykovskogo",
-    "name": "Музыкальное училище им. П.И. Чайковского",
-    "city": "Симферополь",
-    "address": "ул. Набережная имени 60-летия СССР, 31",
-    "event_count": 19,
-    "aliases": [
-      "Музыкальное училище им. П. И. Чайковского",
-      "Музыкальное училище им. П.И. Чайковского",
-      "Музыкальное училище им. П.И. Чайковского, ул. Набережная имени 60-летия СССР, 31, Симферополь",
-      "Музыкальное училище им. Чайковского",
-      "музыкальное училище имени П. И. Чайковского"
-    ],
-    "description": "Концертный зал Симферопольского музыкального училища имени П. И. Чайковского вмещает 628 зрителей. Здесь выступает Академический симфонический оркестр Крымской филармонии и проходит конкурс молодых пианистов имени Алемдара Караманова. В концертном фойе ещё 168 мест.",
-    "desc_baseline_count": 12,
-    "description_sources": [
-      "https://www.culture.ru/institutes/37892/simferopolskoe-muzykalnoe-uchilishe-im-p-i-chaikovskogo",
-      "https://sim.afishagoroda.ru/events/aura-sou-novogodniaia-skazka-2027"
-    ],
-    "description_checked_at": "2026-12-13",
-    "lat": 44.959953,
-    "lon": 34.097093
   },
   {
     "slug": "tavrida-art",
@@ -170,6 +170,21 @@
     "desc_baseline_count": 16,
     "lat": 44.9474,
     "lon": 34.1258
+  },
+  {
+    "slug": "dvorets-kultury-profsoyuzov",
+    "name": "Дворец культуры профсоюзов",
+    "city": "Симферополь",
+    "address": "",
+    "event_count": 16,
+    "aliases": [
+      "ДК профсоюзов",
+      "Дворец культуры профсоюзов"
+    ],
+    "description": "На этой сцене встречаются шансон, хоровая музыка и оркестровые шоу. Здесь выступают Владимир Ждамиров, хор Сретенского монастыря и Jawa с песнями «Сектора Газа». А на «Симфонии оживших картин» музыка оркестра сопровождает мировую живопись в свете свечей.",
+    "desc_baseline_count": 10,
+    "lat": 44.964773,
+    "lon": 34.106607
   },
   {
     "slug": "kontsertnyy-zal-yubileynyy",
@@ -226,21 +241,6 @@
     "desc_baseline_count": 16,
     "lat": 44.498096,
     "lon": 34.178866
-  },
-  {
-    "slug": "dvorets-kultury-profsoyuzov",
-    "name": "Дворец культуры профсоюзов",
-    "city": "Симферополь",
-    "address": "",
-    "event_count": 15,
-    "aliases": [
-      "ДК профсоюзов",
-      "Дворец культуры профсоюзов"
-    ],
-    "description": "На этой сцене встречаются шансон, хоровая музыка и оркестровые шоу. Здесь выступают Владимир Ждамиров, хор Сретенского монастыря и Jawa с песнями «Сектора Газа». А на «Симфонии оживших картин» музыка оркестра сопровождает мировую живопись в свете свечей.",
-    "desc_baseline_count": 10,
-    "lat": 44.964773,
-    "lon": 34.106607
   },
   {
     "slug": "sevastopol",
@@ -509,24 +509,6 @@
     "lon": 34.190144
   },
   {
-    "slug": "egorovskiy-zal-tsentra-vinodeliya-massandra",
-    "name": "Егоровский зал Центра виноделия «Массандра»",
-    "city": "Ялта",
-    "address": "ул. Винодела Егорова, 9",
-    "event_count": 6,
-    "aliases": [
-      "Егоровский зал Центра виноделия «Массандра»",
-      "Егоровский зал в Массандре",
-      "Егоровский зал винзавода Массандра",
-      "Егоровский зал винодельни «Массандра»",
-      "Центр виноделия «Массандра», Егоровский зал"
-    ],
-    "description": "Свечи, живая сцена и «Ритм & Грув» — в Егоровском зале Анна Шакель и джаз-трио «А3» представляют новую программу.",
-    "desc_baseline_count": 1,
-    "lat": 44.51786,
-    "lon": 34.186504
-  },
-  {
     "slug": "organnom-zale-livadia",
     "name": "Органном зале \"LIVADIA\"",
     "city": "Ялта",
@@ -539,6 +521,20 @@
     "desc_baseline_count": 6,
     "lat": 44.475488,
     "lon": 34.143145
+  },
+  {
+    "slug": "nauchnyy",
+    "name": "Научный",
+    "city": "Научный",
+    "address": "",
+    "event_count": 6,
+    "aliases": [
+      "Научный"
+    ],
+    "description": null,
+    "desc_baseline_count": 0,
+    "lat": null,
+    "lon": null
   },
   {
     "slug": "krymskiy-muzykalnyy-teatr",
@@ -602,6 +598,38 @@
     "lon": 33.520121
   },
   {
+    "slug": "egorovskiy-zal-tsentra-vinodeliya-massandra",
+    "name": "Егоровский зал Центра виноделия «Массандра»",
+    "city": "Ялта",
+    "address": "ул. Винодела Егорова, 9",
+    "event_count": 5,
+    "aliases": [
+      "Егоровский зал Центра виноделия «Массандра»",
+      "Егоровский зал в Массандре",
+      "Егоровский зал винзавода Массандра",
+      "Егоровский зал винодельни «Массандра»",
+      "Центр виноделия «Массандра», Егоровский зал"
+    ],
+    "description": "Свечи, живая сцена и «Ритм & Грув» — в Егоровском зале Анна Шакель и джаз-трио «А3» представляют новую программу.",
+    "desc_baseline_count": 1,
+    "lat": 44.51786,
+    "lon": 34.186504
+  },
+  {
+    "slug": "bahchisarayskiy-rayonnyy-dom-kultury",
+    "name": "Бахчисарайский районный дом культуры",
+    "city": "Бахчисарай",
+    "address": "ул. Симферопольская, 15",
+    "event_count": 5,
+    "aliases": [
+      "Бахчисарайский районный дом культуры"
+    ],
+    "description": "Здесь собираются на вокальные концерты и вечера памяти любимых артистов. Ансамбль «Русская песня» участвует в фестивале «От сердца к сердцу», а на концерте памяти Марка Бернеса песни перемежаются историями из его жизни.",
+    "desc_baseline_count": 2,
+    "lat": 44.755291,
+    "lon": 33.857871
+  },
+  {
     "slug": "chistye-prudy",
     "name": "Чистые пруды",
     "city": "Симферополь",
@@ -618,6 +646,20 @@
       "https://denyskarlov.com/"
     ],
     "description_checked_at": "2026-12-13",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "slug": "yaltinskiy-teatr-imeni-a-p-chehova-yalta",
+    "name": "Ялтинский театр имени А.П. Чехова",
+    "city": "Ялта",
+    "address": "",
+    "event_count": 5,
+    "aliases": [
+      "Ялтинский театр имени А.П. Чехова"
+    ],
+    "description": null,
+    "desc_baseline_count": 0,
     "lat": null,
     "lon": null
   },
@@ -810,20 +852,6 @@
     "lon": 34.141539
   },
   {
-    "slug": "bahchisarayskiy-rayonnyy-dom-kultury",
-    "name": "Бахчисарайский районный дом культуры",
-    "city": "Бахчисарай",
-    "address": "ул. Симферопольская, 15",
-    "event_count": 4,
-    "aliases": [
-      "Бахчисарайский районный дом культуры"
-    ],
-    "description": "Здесь собираются на вокальные концерты и вечера памяти любимых артистов. Ансамбль «Русская песня» участвует в фестивале «От сердца к сердцу», а на концерте памяти Марка Бернеса песни перемежаются историями из его жизни.",
-    "desc_baseline_count": 2,
-    "lat": 44.755291,
-    "lon": 33.857871
-  },
-  {
     "slug": "galereya-im-ayvazovskogo",
     "name": "Галерея им. Айвазовского",
     "city": "Феодосия",
@@ -891,20 +919,6 @@
       "https://sevastopol.kassa24.ru/event/kamernyj-orkestr-novaa-garmonia"
     ],
     "description_checked_at": "2026-12-14",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "slug": "yaltinskiy-teatr-imeni-a-p-chehova-yalta",
-    "name": "Ялтинский театр имени А.П. Чехова",
-    "city": "Ялта",
-    "address": "",
-    "event_count": 4,
-    "aliases": [
-      "Ялтинский театр имени А.П. Чехова"
-    ],
-    "description": null,
-    "desc_baseline_count": 0,
     "lat": null,
     "lon": null
   },
@@ -1067,20 +1081,6 @@
     "desc_baseline_count": 3,
     "lat": 44.497569,
     "lon": 34.17698
-  },
-  {
-    "slug": "nauchnyy",
-    "name": "Научный",
-    "city": "Научный",
-    "address": "",
-    "event_count": 3,
-    "aliases": [
-      "Научный"
-    ],
-    "description": null,
-    "desc_baseline_count": 0,
-    "lat": null,
-    "lon": null
   },
   {
     "slug": "kvartal-kultur-mira",
@@ -1463,25 +1463,6 @@
     "lon": null
   },
   {
-    "slug": "dom-dvoryanskogo-sobraniya",
-    "name": "Дом дворянского собрания",
-    "city": "Симферополь",
-    "address": "ул. Горького, 10",
-    "event_count": 2,
-    "aliases": [
-      "Дом дворянского собрания",
-      "Симферополь, ул. Горького, 10, Дом дворянского собрания"
-    ],
-    "description": "Зал в Симферополе на улице Горького, 10. Здесь Крымский академический симфонический оркестр исполняет программу «Музыка и свечи». Во время концерта у сцены используют безопасные свечи с искусственным пламенем.",
-    "desc_baseline_count": 1,
-    "description_sources": [
-      "https://simferopol.kassa24.ru/event/muzyka-i-sveci-3"
-    ],
-    "description_checked_at": "2026-12-13",
-    "lat": null,
-    "lon": null
-  },
-  {
     "slug": "art-prostranstvo-uyutkompaniya",
     "name": "Арт-пространство «УютКомпаниЯ»",
     "city": "Симферополь",
@@ -1497,6 +1478,25 @@
       "https://simferopol.kassa24.ru/object/muzykalnaa-studia-uutkompania",
       "https://afisha.payberry.ru/liubimie_novogodnie_pesni",
       "https://travelcrimea.com/novosti/20260911/4220108.html"
+    ],
+    "description_checked_at": "2026-12-13",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "slug": "dom-dvoryanskogo-sobraniya",
+    "name": "Дом дворянского собрания",
+    "city": "Симферополь",
+    "address": "ул. Горького, 10",
+    "event_count": 2,
+    "aliases": [
+      "Дом дворянского собрания",
+      "Симферополь, ул. Горького, 10, Дом дворянского собрания"
+    ],
+    "description": "Зал в Симферополе на улице Горького, 10. Здесь Крымский академический симфонический оркестр исполняет программу «Музыка и свечи». Во время концерта у сцены используют безопасные свечи с искусственным пламенем.",
+    "desc_baseline_count": 1,
+    "description_sources": [
+      "https://simferopol.kassa24.ru/event/muzyka-i-sveci-3"
     ],
     "description_checked_at": "2026-12-13",
     "lat": null,
@@ -2931,6 +2931,34 @@
     "lon": null
   },
   {
+    "slug": "sevastopol-art-kafe-snezhinka",
+    "name": "Севастополь, арт-кафе «Снежинка»",
+    "city": "Севастополь",
+    "address": "",
+    "event_count": 1,
+    "aliases": [
+      "Севастополь, арт-кафе «Снежинка»"
+    ],
+    "description": null,
+    "desc_baseline_count": 0,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "slug": "massandra-egorovskiy-zal",
+    "name": "Массандра, Егоровский зал",
+    "city": "Ялта",
+    "address": "",
+    "event_count": 1,
+    "aliases": [
+      "Массандра, Егоровский зал"
+    ],
+    "description": null,
+    "desc_baseline_count": 0,
+    "lat": null,
+    "lon": null
+  },
+  {
     "slug": "botanicheskiy-sad-kfu-rozovaya-gostinaya",
     "name": "Ботанический сад КФУ (розовая гостиная)",
     "city": "Симферополь",
@@ -2946,57 +2974,6 @@
       "https://quicktickets.ru/simferopol-filarmoniya/s3105"
     ],
     "description_checked_at": "2026-12-14",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "slug": "kontsertnyy-zal-krao-nauchnyy",
-    "name": "Концертный зал КРаО (Научный)",
-    "city": "Научный",
-    "address": "",
-    "event_count": 1,
-    "aliases": [
-      "Концертный зал КРаО (Научный)"
-    ],
-    "description": "Концертная площадка Крымской астрофизической обсерватории в посёлке Научный. В афише встречаются камерные программы солистов «Новой гармонии» и симфо-рок на скрипках. Для конкретного концерта стоит сверить зал с анонсом организатора.",
-    "desc_baseline_count": 1,
-    "description_sources": [
-      "https://afisha.yandex.ru/simferopol/concert/kosmos-vnutri-simfo-rok-na-skripkakh-mirovye-khity"
-    ],
-    "description_checked_at": "2026-12-13",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "slug": "sevtyuz-osnovnaya-stsena",
-    "name": "СевТЮЗ (Основная сцена)",
-    "city": "Севастополь",
-    "address": "просп. Гагарина, 16",
-    "event_count": 1,
-    "aliases": [
-      "СевТЮЗ (Основная сцена)"
-    ],
-    "description": "Основная сцена Севастопольского театра юного зрителя находится на проспекте Гагарина, 16. Здесь показывают спектакли и музыкальные постановки, в том числе спектакль-концерт «Новогодний круиз».",
-    "desc_baseline_count": 1,
-    "description_sources": [
-      "https://sevtyuz.ru/contacts/",
-      "https://sevtyuz.ru/section-media/news/novogodnij-kruiz-hit-sevtyuza-vozvrashaetsya-na-scenu/"
-    ],
-    "description_checked_at": "2026-12-14",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "slug": "karaoke-klub-soho",
-    "name": "Караоке-клуб «СОХО»",
-    "city": "Севастополь",
-    "address": "",
-    "event_count": 1,
-    "aliases": [
-      "Караоке-клуб «СОХО»"
-    ],
-    "description": null,
-    "desc_baseline_count": 0,
     "lat": null,
     "lon": null
   },
@@ -3064,6 +3041,99 @@
     "event_count": 1,
     "aliases": [
       "Театр им. Горького"
+    ],
+    "description": null,
+    "desc_baseline_count": 0,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "slug": "karaoke-klub-soho",
+    "name": "Караоке-клуб «СОХО»",
+    "city": "Севастополь",
+    "address": "",
+    "event_count": 1,
+    "aliases": [
+      "Караоке-клуб «СОХО»"
+    ],
+    "description": null,
+    "desc_baseline_count": 0,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "slug": "kontsertnyy-zal-krao-nauchnyy",
+    "name": "Концертный зал КРаО (Научный)",
+    "city": "Научный",
+    "address": "",
+    "event_count": 1,
+    "aliases": [
+      "Концертный зал КРаО (Научный)"
+    ],
+    "description": "Концертная площадка Крымской астрофизической обсерватории в посёлке Научный. В афише встречаются камерные программы солистов «Новой гармонии» и симфо-рок на скрипках. Для конкретного концерта стоит сверить зал с анонсом организатора.",
+    "desc_baseline_count": 1,
+    "description_sources": [
+      "https://afisha.yandex.ru/simferopol/concert/kosmos-vnutri-simfo-rok-na-skripkakh-mirovye-khity"
+    ],
+    "description_checked_at": "2026-12-13",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "slug": "sevtyuz-osnovnaya-stsena",
+    "name": "СевТЮЗ (Основная сцена)",
+    "city": "Севастополь",
+    "address": "просп. Гагарина, 16",
+    "event_count": 1,
+    "aliases": [
+      "СевТЮЗ (Основная сцена)"
+    ],
+    "description": "Основная сцена Севастопольского театра юного зрителя находится на проспекте Гагарина, 16. Здесь показывают спектакли и музыкальные постановки, в том числе спектакль-концерт «Новогодний круиз».",
+    "desc_baseline_count": 1,
+    "description_sources": [
+      "https://sevtyuz.ru/contacts/",
+      "https://sevtyuz.ru/section-media/news/novogodnij-kruiz-hit-sevtyuza-vozvrashaetsya-na-scenu/"
+    ],
+    "description_checked_at": "2026-12-14",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "slug": "moa-rest",
+    "name": "МОА РЕСТ",
+    "city": "Крым",
+    "address": "ул. Большевистская, 28",
+    "event_count": 1,
+    "aliases": [
+      "МОА РЕСТ, ул. Большевистская, 28"
+    ],
+    "description": null,
+    "desc_baseline_count": 0,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "slug": "sevastopol-stski",
+    "name": "Севастополь, СЦКИ",
+    "city": "Севастополь",
+    "address": "",
+    "event_count": 1,
+    "aliases": [
+      "Севастополь, СЦКИ"
+    ],
+    "description": null,
+    "desc_baseline_count": 0,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "slug": "simferopol-dzhaz-klub-irey",
+    "name": "Симферополь, джаз-клуб «Ирей»",
+    "city": "Симферополь",
+    "address": "",
+    "event_count": 1,
+    "aliases": [
+      "Симферополь, джаз-клуб «Ирей»"
     ],
     "description": null,
     "desc_baseline_count": 0,

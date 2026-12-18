@@ -16,11 +16,11 @@
 <!-- /Yandex.Metrika counter -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Rocking Ham — концерты в Крыму, Севастополь · Местов.Нет</title>
-  <meta name="description" content="Расписание концертов Rocking Ham в Крыму (Севастополь). 1 ближайших событий.">
+  <title>Rocking Ham — концерты в Крыму, Севастополь, Научный · Местов.Нет</title>
+  <meta name="description" content="Расписание концертов Rocking Ham в Крыму (Севастополь, Научный). 1 ближайших событий.">
   <link rel="canonical" href="https://mestov.net/artist/rocking-ham">
-  <meta property="og:title" content="Rocking Ham — концерты в Крыму, Севастополь · Местов.Нет">
-  <meta property="og:description" content="Расписание концертов Rocking Ham в Крыму (Севастополь). 1 ближайших событий.">
+  <meta property="og:title" content="Rocking Ham — концерты в Крыму, Севастополь, Научный · Местов.Нет">
+  <meta property="og:description" content="Расписание концертов Rocking Ham в Крыму (Севастополь, Научный). 1 ближайших событий.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -40,14 +40,14 @@
       },
       "location": {
         "@type": "MusicVenue",
-        "name": "Арт-кафе «Снежинка»",
+        "name": "Севастополь, арт-кафе «Снежинка»",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Севастополь",
           "addressCountry": "RU"
         }
       },
-      "description": "На вечере «Новогодний рок-н-ролл» группа Rocking Ham сыграет рокабилли, джамп-блюз и свинг. В «Снежинке» ждут гостей в нарядной одежде и приглашают танцевать.",
+      "description": "«Рок-н-ролл под Новый год»",
       "image": "/images/events/27f405e4772f5d6cea741788b99abe23.jpg"
     }
   ]
@@ -1020,7 +1020,7 @@ footer {
     </div>
     <h1 class="genre-hero-title">Rocking Ham</h1>
 <p class="venue-description">Коллектив с рокабилли, буги, джамп-блюзом и свингом. Играет музыку 1930–1950-х годов; среди площадок — севастопольская «Снежинка».</p>
-<div class="venue-address-block"><span class="venue-hero-address">Играет: Севастополь</span></div>
+<div class="venue-address-block"><span class="venue-hero-address">Играет: Севастополь, Научный</span></div>
   </div>
 <div class="genre-hero-meta" id="upcoming-count"></div>
 </div>
@@ -1040,7 +1040,7 @@ footer {
 </footer>
 
 <script>
-const ARTIST_ALIASES = ["Rocking Ham", "Rocking Ham"];
+const ARTIST_ALIASES = ["Rocking Ham", "Группа «Rocking Ham»", "Rocking Ham"];
 const ARTIST_ALIAS_SET = new Set(ARTIST_ALIASES);
 
 const GENRE_MAP = {
