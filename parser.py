@@ -15,7 +15,6 @@ from urllib.parse import urljoin, urlsplit
 from zoneinfo import ZoneInfo
 
 import httpx
-from scripts import make_event_cover as event_posters
 from bs4 import BeautifulSoup
 from dotenv import load_dotenv
 from live_music import POLICY_VERSION, classify_event
@@ -3228,6 +3227,7 @@ def _write_live_music_report(held: list[dict], dry_run: bool) -> None:
 
 
 def main(days_back: int = DAYS_BACK, dry_run: bool = False):
+    from scripts import make_event_cover as event_posters
     global PERSIST_IMAGES
     previous_persist_images = PERSIST_IMAGES
     PERSIST_IMAGES = not dry_run
@@ -3502,6 +3502,7 @@ def main(days_back: int = DAYS_BACK, dry_run: bool = False):
 
 
 if __name__ == "__main__":
+    from scripts import make_event_cover as event_posters
     parser = argparse.ArgumentParser()
     parser.add_argument("--days", type=int, default=None, help="Глубина парсинга в днях (по умолчанию: DAYS_BACK)")
     parser.add_argument("--dry-run", action="store_true", help="Показать diff, не записывая events.json")

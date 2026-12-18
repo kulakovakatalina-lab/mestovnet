@@ -47,6 +47,10 @@ def test_parser_publishes_cover_for_new_event(tmp_path, monkeypatch):
 
     monkeypatch.chdir(tmp_path)
     monkeypatch.setattr(parser, "load_channels", lambda: ([], [], [], []))
+    for source in ("process_denys_karlov", "process_krim_gf", "process_sckii",
+                   "process_sevastopol_venues", "process_kassa24"):
+        monkeypatch.setattr(parser, source, lambda *args, **kwargs: None)
+    monkeypatch.setattr(parser, "recheck_published_telegram_sources", lambda *_: [])
     monkeypatch.setattr(parser, "process_afisha_ru", lambda *args: None)
     monkeypatch.setattr(parser, "process_afisha_goroda", lambda *args: None)
     monkeypatch.setattr(parser, "_redistribute_images", lambda events: 0)
