@@ -23,6 +23,30 @@
     "priority": 0
   },
   {
+    "id": "2f6bc008",
+    "date": "2026-12-19",
+    "time": null,
+    "artist": "NIRVANA TRIBUTE by Paper Plain, Creak",
+    "venue": "Jam Club",
+    "source_city": "Симферополь",
+    "price": "бесплатно",
+    "genre": "рок",
+    "event_type": "концерт",
+    "description": "Аутентичная гранж команда Creak разогревает перед NIRVANA TRIBUTE.",
+    "image": "/images/events/624ae1c8c04f9736af321b89c4b4ef21.jpg",
+    "source_url": "https://t.me/clubjam/1222",
+    "reasons": [
+      "нет времени"
+    ],
+    "fingerprint": "72f5812fa73786c3509991038dbc519abcfa3d2f895a5025fa840afb320d2596",
+    "additional_sources": [
+      "https://t.me/clubjam/1221"
+    ],
+    "source_conflicts": [],
+    "revision": "d26909a7f05410b6",
+    "priority": 0
+  },
+  {
     "id": "a7d2ce06",
     "date": "2026-12-25",
     "time": null,
@@ -47,6 +71,29 @@
     "priority": 1
   },
   {
+    "id": "4c36f870",
+    "date": "2026-12-27",
+    "time": null,
+    "artist": "Анна Шакель, джаз-трио «А3»",
+    "venue": "Научный",
+    "source_city": "Научный",
+    "price": null,
+    "genre": "джаз",
+    "event_type": "концерт",
+    "description": "«Новогодний джаз при свечах»",
+    "image": "/images/events/4821a63a2ed6311038db81618a98413d.jpg",
+    "source_url": "https://vk.com/wall-214055536_2513",
+    "reasons": [
+      "нет времени",
+      "нет цены"
+    ],
+    "fingerprint": "de442f63a87d529132636017d35cdc4fa4306446a372ec23210ff69a25cf6f94",
+    "additional_sources": [],
+    "source_conflicts": [],
+    "revision": "5a19383e4f248957",
+    "priority": 1
+  },
+  {
     "id": "1ca24134",
     "date": "2026-12-27",
     "time": "16:00",
@@ -67,6 +114,52 @@
     "additional_sources": [],
     "source_conflicts": [],
     "revision": "b4bbc92249817ae3",
+    "priority": 1
+  },
+  {
+    "id": "38ad7bad",
+    "date": "2027-01-02",
+    "time": null,
+    "artist": "Группа «Rocking Ham»",
+    "venue": "Научный",
+    "source_city": "Научный",
+    "price": null,
+    "genre": "поп",
+    "event_type": "концерт",
+    "description": "«Рок-н-ролл при свечах»",
+    "image": "/images/events/4821a63a2ed6311038db81618a98413d.jpg",
+    "source_url": "https://vk.com/wall-214055536_2513",
+    "reasons": [
+      "нет времени",
+      "нет цены"
+    ],
+    "fingerprint": "e38c8481c192bc722d9e22c248e318befc39b17bc1d75f1e54badf70955768f3",
+    "additional_sources": [],
+    "source_conflicts": [],
+    "revision": "7871d92d7ee4bb3b",
+    "priority": 1
+  },
+  {
+    "id": "afda2d65",
+    "date": "2027-01-03",
+    "time": null,
+    "artist": "джаз-трио «А3», Анна Шакель, ENWAY, Алим Куртмеметов",
+    "venue": "Севастополь, СЦКИ",
+    "source_city": "Севастополь",
+    "price": null,
+    "genre": "джаз",
+    "event_type": "концерт",
+    "description": "«Новогодний джазовый экспресс»",
+    "image": "/images/events/4821a63a2ed6311038db81618a98413d.jpg",
+    "source_url": "https://vk.com/wall-214055536_2513",
+    "reasons": [
+      "нет времени",
+      "нет цены"
+    ],
+    "fingerprint": "c0a39f2980f21a9b5a168e2e0761bdc1f66286fa27a461535be245967c0230b9",
+    "additional_sources": [],
+    "source_conflicts": [],
+    "revision": "999c2916c7447c27",
     "priority": 1
   },
   {
@@ -129,11 +222,11 @@
         "genre": "классика",
         "event_type": "концерт",
         "source_url": "https://sim.afishagoroda.ru/events/koncert-cherez-muzyku-k-svetu-2026",
-        "additional_sources": null,
+        "additional_sources": [],
         "description": "Впервые новый проект Дениса Карлова — Музыкальные вечера в «Чистых прудах». Концерт камерного оркестра «Новая гармония» с программой «Через музыку к свету». Концерт камерного оркестра «Новая гармония» под руководством стипендиата Правительства России, лауреата Государственной премии, Заслуженного деятеля Республики Крым — Дениса Карлова."
       }
     ],
-    "revision": "57c635f82b54407e",
+    "revision": "e742af76ab7a046c",
     "priority": 1
   },
   {
@@ -181,25 +274,48 @@
     "priority": 1
   },
   {
+    "id": "9742a1ab",
+    "date": "2027-01-06",
+    "time": null,
+    "artist": "джаз-трио «А3», ENWAY (Энвер Каримов)",
+    "venue": "Научный",
+    "source_city": "Научный",
+    "price": null,
+    "genre": "джаз",
+    "event_type": "концерт",
+    "description": "«Джаз при свечах»",
+    "image": "/images/events/4821a63a2ed6311038db81618a98413d.jpg",
+    "source_url": "https://vk.com/wall-214055536_2513",
+    "reasons": [
+      "нет времени",
+      "нет цены"
+    ],
+    "fingerprint": "60c580f2448dbec9dd6abe6c82439b17e9d14b81f1c1d23501ac79be831d6467",
+    "additional_sources": [],
+    "source_conflicts": [],
+    "revision": "29e47f8d0442c40f",
+    "priority": 1
+  },
+  {
     "id": "c2e7c368",
     "date": "2027-01-06",
     "time": "18:00",
-    "artist": "Аура шоу. Новогодняя сказка",
+    "artist": "Аура Шоу. Новогодняя сказка. Оркестр при свечах",
     "venue": "Музыкальное училище им. П.И. Чайковского",
     "source_city": "Симферополь",
-    "price": "1 590–3 950 ₽",
+    "price": "1 690–4 390 ₽",
     "genre": "рок",
     "event_type": "концерт",
-    "description": "Только этой зимой оркестр Aura Show зажжёт тысячу свечей, чтобы вернуть вам ощущение настоящей новогодней сказки. Мы собрали всё, от чего у вас до сих пор мурашки в предпраздничные вечера: от волшебной Hedwig’s Theme из «Гарри Поттера» до озорного Jingle Bell Rock из «Один дома» и эпичной The Call из «Хроник Нарнии». Здесь встретятся новогодняя классика Disney и Happy New Year от ABBA, «Щелкунчик» Чайковского и «Пять минут» из «Карнавальной ночи», голливудские рождественские хиты и любимые советские мелодии. Это ваш личный новогодний вечер, где каждая нота — это ощущение праздника и ваших воспоминаний. Оркестр сыграет вживую музыку, которая заставляет верить в чудо, в атмосфере тысячи свечей.",
-    "image": "/images/events/ff6ce072abc8f0eb3357c7560c7d6e08.jpg",
-    "source_url": "https://sim.afishagoroda.ru/events/aura-sou-novogodniaia-skazka-2027",
+    "description": "Только этой зимой оркестр Aura Show зажжёт тысячу свечей, чтобы вернуть вам ощущение настоящей новогодней сказки. Мы собрали всё, от чего у вас до сих пор мурашки в предпраздничные вечера: от волшебной «Hedwig’s Theme» из «Гарри Поттера» до озорного «Jingle Bell Rock» из «Один дома» и эпичной «The Call» из «Хроник Нарнии». Здесь встретятся новогодняя классика Disney и «Happy New Year» от ABBA, «Щелкунчик» Чайковского и «Пять минут» из «Карнавальной ночи», голливудские рождественские хиты и любимые советские мелодии. Это ваш личный новогодний вечер, где каждая нота — это ощущение праздника и ваших воспоминаний. Оркестр сыграет вживую музыку, которая заставляет верить в чудо, в атмосфере тысячи свечей.",
+    "image": "/images/events/411725fccd7c94116d6b16d36554934f.jpg",
+    "source_url": "https://sim.afishagoroda.ru/events/aura-shou-novogodnyaya-skazka-orkestr-pri-svechah-2027",
     "reasons": [
       "разные исполнители на одной площадке в одно время: Аура шоу. Оркестр при свечах. Новогодняя сказка (id ebb8fef8)"
     ],
-    "fingerprint": "6d21cfc90f4e5eb2a3e530f2e49942d944fffbf750c24a4287a20f2737cd7683",
+    "fingerprint": "14db436e8700706f0af5a19bbf24e498eebc85cbb6aca8b418273d5987f49277",
     "additional_sources": [
-      "https://afisha.yandex.ru/simferopol/concert/aura-shou-novogodniaia-skazka",
-      "https://sim.afishagoroda.ru/events/aura-sou-novogodniaia-skazka-2027"
+      "https://sim.afishagoroda.ru/events/aura-sou-novogodniaia-skazka-2027",
+      "https://afisha.yandex.ru/simferopol/concert/aura-shou-novogodniaia-skazka"
     ],
     "source_conflicts": [],
     "group_id": "schedule:c2e7c368,ebb8fef8",
@@ -219,7 +335,7 @@
         "description": "Аура шоу. Оркестр при свечах. Новогодняя сказка — концерт в Музыкальное училище им. Чайковского, Симферополь."
       }
     ],
-    "revision": "bdb14b2a8538cef7",
+    "revision": "797f76539765fb90",
     "priority": 1
   },
   {
@@ -236,32 +352,32 @@
     "image": "/images/events/94c04b748434997c112994a05148094e.jpg",
     "source_url": "https://afisha.yandex.ru/simferopol/concert/aura-shou-orkestr-pri-svechakh-novogodniaia-skazka",
     "reasons": [
-      "разные исполнители на одной площадке в одно время: Аура шоу. Новогодняя сказка (id c2e7c368)"
+      "разные исполнители на одной площадке в одно время: Аура Шоу. Новогодняя сказка. Оркестр при свечах (id c2e7c368)"
     ],
-    "fingerprint": "2df7957f0d08a91bbe9c1c365ed9d922440771f525172afed93c2c43d5293a29",
+    "fingerprint": "33a804244bc5001124a3295f98efd9a01f11851b0a62a454c76c936187ba8e32",
     "additional_sources": [],
     "source_conflicts": [],
     "group_id": "schedule:c2e7c368,ebb8fef8",
     "conflict_cards": [
       {
         "id": "c2e7c368",
-        "artist": "Аура шоу. Новогодняя сказка",
+        "artist": "Аура Шоу. Новогодняя сказка. Оркестр при свечах",
         "source_city": "Симферополь",
         "venue": "Музыкальное училище им. П.И. Чайковского",
         "date": "2027-01-06",
         "time": "18:00",
-        "price": "1 590–3 950 ₽",
+        "price": "1 690–4 390 ₽",
         "genre": "рок",
         "event_type": "концерт",
-        "source_url": "https://sim.afishagoroda.ru/events/aura-sou-novogodniaia-skazka-2027",
+        "source_url": "https://sim.afishagoroda.ru/events/aura-shou-novogodnyaya-skazka-orkestr-pri-svechah-2027",
         "additional_sources": [
-          "https://afisha.yandex.ru/simferopol/concert/aura-shou-novogodniaia-skazka",
-          "https://sim.afishagoroda.ru/events/aura-sou-novogodniaia-skazka-2027"
+          "https://sim.afishagoroda.ru/events/aura-sou-novogodniaia-skazka-2027",
+          "https://afisha.yandex.ru/simferopol/concert/aura-shou-novogodniaia-skazka"
         ],
-        "description": "Только этой зимой оркестр Aura Show зажжёт тысячу свечей, чтобы вернуть вам ощущение настоящей новогодней сказки. Мы собрали всё, от чего у вас до сих пор мурашки в предпраздничные вечера: от волшебной Hedwig’s Theme из «Гарри Поттера» до озорного Jingle Bell Rock из «Один дома» и эпичной The Call из «Хроник Нарнии». Здесь встретятся новогодняя классика Disney и Happy New Year от ABBA, «Щелкунчик» Чайковского и «Пять минут» из «Карнавальной ночи», голливудские рождественские хиты и любимые советские мелодии. Это ваш личный новогодний вечер, где каждая нота — это ощущение праздника и ваших воспоминаний. Оркестр сыграет вживую музыку, которая заставляет верить в чудо, в атмосфере тысячи свечей."
+        "description": "Только этой зимой оркестр Aura Show зажжёт тысячу свечей, чтобы вернуть вам ощущение настоящей новогодней сказки. Мы собрали всё, от чего у вас до сих пор мурашки в предпраздничные вечера: от волшебной «Hedwig’s Theme» из «Гарри Поттера» до озорного «Jingle Bell Rock» из «Один дома» и эпичной «The Call» из «Хроник Нарнии». Здесь встретятся новогодняя классика Disney и «Happy New Year» от ABBA, «Щелкунчик» Чайковского и «Пять минут» из «Карнавальной ночи», голливудские рождественские хиты и любимые советские мелодии. Это ваш личный новогодний вечер, где каждая нота — это ощущение праздника и ваших воспоминаний. Оркестр сыграет вживую музыку, которая заставляет верить в чудо, в атмосфере тысячи свечей."
       }
     ],
-    "revision": "03990f34b98ec754",
+    "revision": "24bca35677d6c2b8",
     "priority": 1
   },
   {
@@ -311,6 +427,29 @@
     "priority": 1
   },
   {
+    "id": "44109e81",
+    "date": "2027-01-08",
+    "time": null,
+    "artist": "Анна Шакель, джаз-трио «А3»",
+    "venue": "Симферополь, джаз-клуб «Ирей»",
+    "source_city": "Симферополь",
+    "price": null,
+    "genre": "джаз",
+    "event_type": "концерт",
+    "description": "«Новогодний джазовый экспресс»",
+    "image": "/images/events/4821a63a2ed6311038db81618a98413d.jpg",
+    "source_url": "https://vk.com/wall-214055536_2513",
+    "reasons": [
+      "нет времени",
+      "нет цены"
+    ],
+    "fingerprint": "0b89ef31669e680958ec36fd4b8f0ced96d1665f694959fd2bdc3a32ba04dc32",
+    "additional_sources": [],
+    "source_conflicts": [],
+    "revision": "56485d5b942d92a2",
+    "priority": 1
+  },
+  {
     "id": "400ea1f7",
     "date": "2027-01-08",
     "time": "18:00",
@@ -326,12 +465,69 @@
     "reasons": [
       "Касса24: подтвердить программу и сеанс по первоисточнику",
       "нет цены",
-      "нет постера"
+      "нет постера",
+      "разные исполнители на одной площадке в одно время: Аура Шоу. Новогодняя сказка. Оркестр при свечах (id 77fbb2f4)"
     ],
-    "fingerprint": "3715073446ab16a14a40c06835228a64429a1ec45700268f8df7cf920370bcd3",
+    "fingerprint": "c01b03457ca875157a73ac285242bdd342d108e600dba3e31cc8f80a9b4a7fbb",
     "additional_sources": [],
     "source_conflicts": [],
-    "revision": "c0b4565d3e06f67d",
+    "group_id": "schedule:400ea1f7,77fbb2f4",
+    "conflict_cards": [
+      {
+        "id": "77fbb2f4",
+        "artist": "Аура Шоу. Новогодняя сказка. Оркестр при свечах",
+        "source_city": "Севастополь",
+        "venue": "Севастопольский ЦКиИ",
+        "date": "2027-01-08",
+        "time": "18:00",
+        "price": "1 690–4 390 ₽",
+        "genre": "поп",
+        "event_type": "концерт",
+        "source_url": "https://sev.afishagoroda.ru/events/aura-shou-novogodnyaya-skazka-orkestr-pri-svechah-2027",
+        "additional_sources": null,
+        "description": "Только этой зимой оркестр Aura Show зажжёт тысячу свечей, чтобы вернуть вам ощущение настоящей новогодней сказки. Мы собрали всё, от чего у вас до сих пор мурашки в предпраздничные вечера: от волшебной «Hedwig’s Theme» из «Гарри Поттера» до озорного «Jingle Bell Rock» из «Один дома» и эпичной «The Call» из «Хроник Нарнии». Здесь встретятся новогодняя классика Disney и «Happy New Year» от ABBA, «Щелкунчик» Чайковского и «Пять минут» из «Карнавальной ночи», голливудские рождественские хиты и любимые советские мелодии. Это ваш личный новогодний вечер, где каждая нота — это ощущение праздника и ваших воспоминаний. Оркестр сыграет вживую музыку, которая заставляет верить в чудо, в атмосфере тысячи свечей."
+      }
+    ],
+    "revision": "3451a9651bc5034c",
+    "priority": 1
+  },
+  {
+    "id": "77fbb2f4",
+    "date": "2027-01-08",
+    "time": "18:00",
+    "artist": "Аура Шоу. Новогодняя сказка. Оркестр при свечах",
+    "venue": "Севастопольский ЦКиИ",
+    "source_city": "Севастополь",
+    "price": "1 690–4 390 ₽",
+    "genre": "поп",
+    "event_type": "концерт",
+    "description": "Только этой зимой оркестр Aura Show зажжёт тысячу свечей, чтобы вернуть вам ощущение настоящей новогодней сказки. Мы собрали всё, от чего у вас до сих пор мурашки в предпраздничные вечера: от волшебной «Hedwig’s Theme» из «Гарри Поттера» до озорного «Jingle Bell Rock» из «Один дома» и эпичной «The Call» из «Хроник Нарнии». Здесь встретятся новогодняя классика Disney и «Happy New Year» от ABBA, «Щелкунчик» Чайковского и «Пять минут» из «Карнавальной ночи», голливудские рождественские хиты и любимые советские мелодии. Это ваш личный новогодний вечер, где каждая нота — это ощущение праздника и ваших воспоминаний. Оркестр сыграет вживую музыку, которая заставляет верить в чудо, в атмосфере тысячи свечей.",
+    "image": "/images/events/d4e949055e8f1be51a7fc6b4cae1afb7.jpg",
+    "source_url": "https://sev.afishagoroda.ru/events/aura-shou-novogodnyaya-skazka-orkestr-pri-svechah-2027",
+    "reasons": [
+      "разные исполнители на одной площадке в одно время: Оркестр при свечах - Аура Шоу. Новогодняя сказка (id 400ea1f7)"
+    ],
+    "fingerprint": "f314658165925285682c05726be06abf25f972016e428ada59b6edf530498533",
+    "additional_sources": [],
+    "source_conflicts": [],
+    "group_id": "schedule:400ea1f7,77fbb2f4",
+    "conflict_cards": [
+      {
+        "id": "400ea1f7",
+        "artist": "Оркестр при свечах - Аура Шоу. Новогодняя сказка",
+        "source_city": "Севастополь",
+        "venue": "СЦКИ",
+        "date": "2027-01-08",
+        "time": "18:00",
+        "price": null,
+        "genre": "поп",
+        "event_type": "концерт",
+        "source_url": "https://sevastopol.kassa24.ru/event/orkestr-pri-svecah-aura-sou-novogodnaa-skazka",
+        "additional_sources": null,
+        "description": "Только этой зимой оркестр Aura Show зажжёт тысячу свечей, чтобы вернуть вам ощущение настоящей новогодней сказки.Мы собрали всё, от чего у вас до сих пор мурашки в предпраздничные вечера: от волшебной «Hedwig’s Theme» из «Гарри Поттера» до озорного «Jingle Bell Rock» из «Один дома» и эпичной «The Call» из «Хроник Нарнии». Здесь встретятся новогодняя классика Disney и «Happy New Year» от ABBA, «Щелкунчик» Чайковского и «Пять минут» из «Карнавальной ночи», голливудские рождественские хиты и любимые советские мелодии.Это ваш личный новогодний вечер, где каждая нота — это ощущение праздника и ваших воспоминаний. Оркестр сыграет вживую музыку, которая заставляет верить в чудо, в атмосфере тысячи свечей."
+      }
+    ],
+    "revision": "cb755b9573ab87c1",
     "priority": 1
   },
   {
@@ -490,9 +686,34 @@
       "нет постера"
     ],
     "fingerprint": "501efd4f2a68d666b943a2466ddd328b4ce36e9fe7613df54b6afc5bdd5536b1",
+    "additional_sources": [
+      "https://sevastopol.kassa24.ru/event/istorii-lubvi-4"
+    ],
+    "source_conflicts": [],
+    "revision": "afe0af9811bbaef7",
+    "priority": 1
+  },
+  {
+    "id": "9255dea7",
+    "date": "2027-01-23",
+    "time": "17:00",
+    "artist": "Четвертый концерт абонемента \"ВИВАТ ВИРТУОЗЫ!\"",
+    "venue": "Ялтинский театр имени А.П. Чехова",
+    "source_city": "Ялта",
+    "price": "500-1000 ₽",
+    "genre": "классика",
+    "event_type": "концерт",
+    "description": "Четвертый концерт абонемента \"ВИВАТ ВИРТУОЗЫ!\". Крымский академический симфонический оркестр",
+    "image": null,
+    "source_url": "https://yalta.kassa24.ru/event/cetvertyj-koncert-abonementa-vivat-virtuozy-2",
+    "reasons": [
+      "Касса24: подтвердить программу и сеанс по первоисточнику",
+      "нет постера"
+    ],
+    "fingerprint": "3da54265049626754c579425afda3cb5971bedfb31732de6347e6efe0a6afe69",
     "additional_sources": [],
     "source_conflicts": [],
-    "revision": "b5f626b74a5f929d",
+    "revision": "818c14576bb1ac6a",
     "priority": 1
   },
   {
@@ -513,9 +734,11 @@
       "нет постера"
     ],
     "fingerprint": "eb4c15ab30a75a51313fa2ba5f6808dae2294820342de01561a13b40dad0aaea",
-    "additional_sources": [],
+    "additional_sources": [
+      "https://simferopol.kassa24.ru/event/metel-3"
+    ],
     "source_conflicts": [],
-    "revision": "5a07f5c0d8f2b202",
+    "revision": "b91b9987b329a916",
     "priority": 1
   },
   {
@@ -539,6 +762,29 @@
     "additional_sources": [],
     "source_conflicts": [],
     "revision": "564706d16978133a",
+    "priority": 1
+  },
+  {
+    "id": "249c7e61",
+    "date": "2027-01-24",
+    "time": "17:00",
+    "artist": "Четвертый концерт абонемента \"ВИВАТ ВИРТУОЗЫ!\"",
+    "venue": "СЦКИ",
+    "source_city": "Севастополь",
+    "price": "500-900 ₽",
+    "genre": "классика",
+    "event_type": "концерт",
+    "description": "Четвертый концерт абонемента \"ВИВАТ ВИРТУОЗЫ!\". Крымский академический симфонический оркестр",
+    "image": null,
+    "source_url": "https://sevastopol.kassa24.ru/event/cetvertyj-koncert-abonementa-vivat-virtuozy-3",
+    "reasons": [
+      "Касса24: подтвердить программу и сеанс по первоисточнику",
+      "нет постера"
+    ],
+    "fingerprint": "c6fb8fb9efbe1253c1931e50e730ab96da3c9cebcf8e03b0a24c070729e528d3",
+    "additional_sources": [],
+    "source_conflicts": [],
+    "revision": "e8d5122637a084ae",
     "priority": 1
   },
   {
@@ -588,42 +834,26 @@
     "priority": 1
   },
   {
-    "id": "799c2e33",
-    "date": "2027-02-13",
-    "time": "18:00",
-    "artist": "Аура Шоу. Музыка любви",
-    "venue": "Центр культуры и искусства",
-    "source_city": "Севастополь",
-    "price": "от 1690 ₽",
-    "genre": "поп",
+    "id": "b50115cb",
+    "date": "2027-01-31",
+    "time": "15:30",
+    "artist": "Четвертый концерт абонемента \"ВИВАТ ВИРТУОЗЫ!\"",
+    "venue": "Музыкальное училище им. П.И. Чайковского",
+    "source_city": "Симферополь",
+    "price": "500-800 ₽",
+    "genre": "классика",
     "event_type": "концерт",
-    "description": "Аура Шоу. Музыка любви — концерт в Центр культуры и искусства, Севастополь.",
-    "image": "/images/events/ba7622f02ace118fb0ee8cf117ee8e35.png",
-    "source_url": "https://afisha.yandex.ru/sevastopol/concert/orkestr-pri-svechakh-aura-show-muzyka-liubvi",
+    "description": "Четвертый концерт абонемента \"ВИВАТ ВИРТУОЗЫ!\". Крымский академический симфонический оркестр",
+    "image": null,
+    "source_url": "https://simferopol.kassa24.ru/event/cetvertyj-koncert-abonementa-vivat-virtuozy-4",
     "reasons": [
-      "разные исполнители на одной площадке в одно время: Концерт «Музыка Любви. Оркестр при свечах» (id cfb1074b)"
+      "Касса24: подтвердить программу и сеанс по первоисточнику",
+      "нет постера"
     ],
-    "fingerprint": "6ac81c1b8d9adba8d8703eefd79368a0af5281ba7061708f49030cf3ae2e678e",
+    "fingerprint": "ffff1729e6b8b4234e8207ce6364bd4e2f08d6c6b1f4b97f03435787a996761e",
     "additional_sources": [],
     "source_conflicts": [],
-    "group_id": "schedule:799c2e33,cfb1074b",
-    "conflict_cards": [
-      {
-        "id": "cfb1074b",
-        "artist": "Концерт «Музыка Любви. Оркестр при свечах»",
-        "source_city": "Севастополь",
-        "venue": "Севастопольский ЦКиИ",
-        "date": "2027-02-13",
-        "time": "18:00",
-        "price": "1 690–4 390 ₽",
-        "genre": "поп",
-        "event_type": "концерт",
-        "source_url": "https://sev.afishagoroda.ru/events/koncert-muzyka-lyubvi-orkestr-pri-svechah-2026",
-        "additional_sources": null,
-        "description": "Приглашаем вас посетить концерт «Музыка Любви. Оркестр при свечах»! Приходите на мероприятие и получите неповторимые эмоции!"
-      }
-    ],
-    "revision": "d95aeff0dea9eddb",
+    "revision": "01bbd6cff978e43d",
     "priority": 1
   },
   {
@@ -641,13 +871,27 @@
     "source_url": "https://sev.afishagoroda.ru/events/koncert-muzyka-lyubvi-orkestr-pri-svechah-2026",
     "reasons": [
       "нет постера",
-      "разные исполнители на одной площадке в одно время: Аура Шоу. Музыка любви (id 799c2e33)"
+      "разные исполнители на одной площадке в одно время: Оркестр при свечах - Аура Шоу. Музыка любви (id 74de39d5); Аура Шоу. Музыка любви (id 799c2e33)"
     ],
-    "fingerprint": "90f2f1fdfaa17bb006ff5896092f1304c03670cf280066b06e3fccb86ac0504c",
+    "fingerprint": "5cf4e7237b8baa8a94bac30f9bb3a60af96c1df30dcc5a31b0b28f88bd97c532",
     "additional_sources": [],
     "source_conflicts": [],
-    "group_id": "schedule:799c2e33,cfb1074b",
+    "group_id": "schedule:74de39d5,799c2e33,cfb1074b",
     "conflict_cards": [
+      {
+        "id": "74de39d5",
+        "artist": "Оркестр при свечах - Аура Шоу. Музыка любви",
+        "source_city": "Севастополь",
+        "venue": "Севастопольский ЦКиИ",
+        "date": "2027-02-13",
+        "time": "18:00",
+        "price": "1 690–4 390 ₽",
+        "genre": "поп",
+        "event_type": "концерт",
+        "source_url": "https://sev.afishagoroda.ru/events/orkestr-pri-svechah-aura-shou-muzyka-lyubvi-2027",
+        "additional_sources": null,
+        "description": "Оркестр при свечах Аура Шоу приглашает вас на самую тёплую и интимную программу сезона, написанную специально ко дню всех влюблённых. «Музыка Любви» — это путешествие по всем оттенкам страсти. От трагедии «Титаника» до комедии «Красотки». От классики Рахманинова до пронзительных хитов Adele и Lady Gaga. Мы соединили мощь вечной классики, магию мирового кино и огонь современных хитов. Это не академический концерт, а эмоциональное погружение. Здесь можно плакать, держась за руку любимого, и шептать «Это моя песня» подруге. Это пространство, где оживают ваши воспоминания. Где каждая нота — отсылка к любимой сцене, сериалу или моменту из жизни. Приготовьтесь чувствовать всё. Программа: The Verve Bitter Sweet Symphony (фильм «Жестокие игры») Roy Orbison Oh, Pretty Woman (фильм «Красотка») Elton John Can You Feel the Love Tonight (фильм «Король Лев») Elvis Presley Can’t Help Falling in Love Ed Sheeran Perfect (мультфильм «Вверх») Lady Gaga Shallow (фильм «Звезда родилась») Enya Only Time (фильм «Сладкий ноябрь») Adele When We Were Young Lana Del Rey Young and Beautiful (фильм «Великий Гэтсби») Sting Shape of my heart (фильм «Леон») Rachmaninoff Rhapsody on a Theme of Paganini, Op. 43 — Var. 18 Ludovico Einaudi I Giorni (фильм \" 1+1«) Ludovico Einaudi Experience Yiruma River Flows In You Анна Герман Город влюблённых Hans Zimmer Cornfield Chase (by Interstellar) Hans Zimmer Now We Are Free (фильм «Гладиатор») Max Richter On The Nature Of Daylight James Horner My Heart Will Go On (фильм «Титаник») Queen Bohemian Rhapsody 21 Aerosmith I Don’t Want to Miss a Thing The Irrepressibles In This Shirt (фильм «Три метра над уровнем неба») Мачете Нежность"
+      },
       {
         "id": "799c2e33",
         "artist": "Аура Шоу. Музыка любви",
@@ -663,7 +907,113 @@
         "description": "Аура Шоу. Музыка любви — концерт в Центр культуры и искусства, Севастополь."
       }
     ],
-    "revision": "5fc7587d12a54534",
+    "revision": "0a0536d969c713e2",
+    "priority": 1
+  },
+  {
+    "id": "799c2e33",
+    "date": "2027-02-13",
+    "time": "18:00",
+    "artist": "Аура Шоу. Музыка любви",
+    "venue": "Центр культуры и искусства",
+    "source_city": "Севастополь",
+    "price": "от 1690 ₽",
+    "genre": "поп",
+    "event_type": "концерт",
+    "description": "Аура Шоу. Музыка любви — концерт в Центр культуры и искусства, Севастополь.",
+    "image": "/images/events/ba7622f02ace118fb0ee8cf117ee8e35.png",
+    "source_url": "https://afisha.yandex.ru/sevastopol/concert/orkestr-pri-svechakh-aura-show-muzyka-liubvi",
+    "reasons": [
+      "разные исполнители на одной площадке в одно время: Оркестр при свечах - Аура Шоу. Музыка любви (id 74de39d5); Концерт «Музыка Любви. Оркестр при свечах» (id cfb1074b)"
+    ],
+    "fingerprint": "ba498a020cac09750d620e61e0992ce77739c7f3cb1a5d4f169f69ebade54c5c",
+    "additional_sources": [],
+    "source_conflicts": [],
+    "group_id": "schedule:74de39d5,799c2e33,cfb1074b",
+    "conflict_cards": [
+      {
+        "id": "74de39d5",
+        "artist": "Оркестр при свечах - Аура Шоу. Музыка любви",
+        "source_city": "Севастополь",
+        "venue": "Севастопольский ЦКиИ",
+        "date": "2027-02-13",
+        "time": "18:00",
+        "price": "1 690–4 390 ₽",
+        "genre": "поп",
+        "event_type": "концерт",
+        "source_url": "https://sev.afishagoroda.ru/events/orkestr-pri-svechah-aura-shou-muzyka-lyubvi-2027",
+        "additional_sources": null,
+        "description": "Оркестр при свечах Аура Шоу приглашает вас на самую тёплую и интимную программу сезона, написанную специально ко дню всех влюблённых. «Музыка Любви» — это путешествие по всем оттенкам страсти. От трагедии «Титаника» до комедии «Красотки». От классики Рахманинова до пронзительных хитов Adele и Lady Gaga. Мы соединили мощь вечной классики, магию мирового кино и огонь современных хитов. Это не академический концерт, а эмоциональное погружение. Здесь можно плакать, держась за руку любимого, и шептать «Это моя песня» подруге. Это пространство, где оживают ваши воспоминания. Где каждая нота — отсылка к любимой сцене, сериалу или моменту из жизни. Приготовьтесь чувствовать всё. Программа: The Verve Bitter Sweet Symphony (фильм «Жестокие игры») Roy Orbison Oh, Pretty Woman (фильм «Красотка») Elton John Can You Feel the Love Tonight (фильм «Король Лев») Elvis Presley Can’t Help Falling in Love Ed Sheeran Perfect (мультфильм «Вверх») Lady Gaga Shallow (фильм «Звезда родилась») Enya Only Time (фильм «Сладкий ноябрь») Adele When We Were Young Lana Del Rey Young and Beautiful (фильм «Великий Гэтсби») Sting Shape of my heart (фильм «Леон») Rachmaninoff Rhapsody on a Theme of Paganini, Op. 43 — Var. 18 Ludovico Einaudi I Giorni (фильм \" 1+1«) Ludovico Einaudi Experience Yiruma River Flows In You Анна Герман Город влюблённых Hans Zimmer Cornfield Chase (by Interstellar) Hans Zimmer Now We Are Free (фильм «Гладиатор») Max Richter On The Nature Of Daylight James Horner My Heart Will Go On (фильм «Титаник») Queen Bohemian Rhapsody 21 Aerosmith I Don’t Want to Miss a Thing The Irrepressibles In This Shirt (фильм «Три метра над уровнем неба») Мачете Нежность"
+      },
+      {
+        "id": "cfb1074b",
+        "artist": "Концерт «Музыка Любви. Оркестр при свечах»",
+        "source_city": "Севастополь",
+        "venue": "Севастопольский ЦКиИ",
+        "date": "2027-02-13",
+        "time": "18:00",
+        "price": "1 690–4 390 ₽",
+        "genre": "поп",
+        "event_type": "концерт",
+        "source_url": "https://sev.afishagoroda.ru/events/koncert-muzyka-lyubvi-orkestr-pri-svechah-2026",
+        "additional_sources": null,
+        "description": "Приглашаем вас посетить концерт «Музыка Любви. Оркестр при свечах»! Приходите на мероприятие и получите неповторимые эмоции!"
+      }
+    ],
+    "revision": "241c2d58715fc8f0",
+    "priority": 1
+  },
+  {
+    "id": "74de39d5",
+    "date": "2027-02-13",
+    "time": "18:00",
+    "artist": "Оркестр при свечах - Аура Шоу. Музыка любви",
+    "venue": "Севастопольский ЦКиИ",
+    "source_city": "Севастополь",
+    "price": "1 690–4 390 ₽",
+    "genre": "поп",
+    "event_type": "концерт",
+    "description": "Оркестр при свечах Аура Шоу приглашает вас на самую тёплую и интимную программу сезона, написанную специально ко дню всех влюблённых. «Музыка Любви» — это путешествие по всем оттенкам страсти. От трагедии «Титаника» до комедии «Красотки». От классики Рахманинова до пронзительных хитов Adele и Lady Gaga. Мы соединили мощь вечной классики, магию мирового кино и огонь современных хитов. Это не академический концерт, а эмоциональное погружение. Здесь можно плакать, держась за руку любимого, и шептать «Это моя песня» подруге. Это пространство, где оживают ваши воспоминания. Где каждая нота — отсылка к любимой сцене, сериалу или моменту из жизни. Приготовьтесь чувствовать всё. Программа: The Verve Bitter Sweet Symphony (фильм «Жестокие игры») Roy Orbison Oh, Pretty Woman (фильм «Красотка») Elton John Can You Feel the Love Tonight (фильм «Король Лев») Elvis Presley Can’t Help Falling in Love Ed Sheeran Perfect (мультфильм «Вверх») Lady Gaga Shallow (фильм «Звезда родилась») Enya Only Time (фильм «Сладкий ноябрь») Adele When We Were Young Lana Del Rey Young and Beautiful (фильм «Великий Гэтсби») Sting Shape of my heart (фильм «Леон») Rachmaninoff Rhapsody on a Theme of Paganini, Op. 43 — Var. 18 Ludovico Einaudi I Giorni (фильм \" 1+1«) Ludovico Einaudi Experience Yiruma River Flows In You Анна Герман Город влюблённых Hans Zimmer Cornfield Chase (by Interstellar) Hans Zimmer Now We Are Free (фильм «Гладиатор») Max Richter On The Nature Of Daylight James Horner My Heart Will Go On (фильм «Титаник») Queen Bohemian Rhapsody 21 Aerosmith I Don’t Want to Miss a Thing The Irrepressibles In This Shirt (фильм «Три метра над уровнем неба») Мачете Нежность",
+    "image": "/images/events/fa54845952444daf862bb0e4a0225fc8.jpg",
+    "source_url": "https://sev.afishagoroda.ru/events/orkestr-pri-svechah-aura-shou-muzyka-lyubvi-2027",
+    "reasons": [
+      "разные исполнители на одной площадке в одно время: Аура Шоу. Музыка любви (id 799c2e33); Концерт «Музыка Любви. Оркестр при свечах» (id cfb1074b)"
+    ],
+    "fingerprint": "a4be8e92342d25f3bfed394ed2f8bb8e8cf7a86f83b2a68c998c5eb73d8e04d6",
+    "additional_sources": [],
+    "source_conflicts": [],
+    "group_id": "schedule:74de39d5,799c2e33,cfb1074b",
+    "conflict_cards": [
+      {
+        "id": "799c2e33",
+        "artist": "Аура Шоу. Музыка любви",
+        "source_city": "Севастополь",
+        "venue": "Центр культуры и искусства",
+        "date": "2027-02-13",
+        "time": "18:00",
+        "price": "от 1690 ₽",
+        "genre": "поп",
+        "event_type": "концерт",
+        "source_url": "https://afisha.yandex.ru/sevastopol/concert/orkestr-pri-svechakh-aura-show-muzyka-liubvi",
+        "additional_sources": null,
+        "description": "Аура Шоу. Музыка любви — концерт в Центр культуры и искусства, Севастополь."
+      },
+      {
+        "id": "cfb1074b",
+        "artist": "Концерт «Музыка Любви. Оркестр при свечах»",
+        "source_city": "Севастополь",
+        "venue": "Севастопольский ЦКиИ",
+        "date": "2027-02-13",
+        "time": "18:00",
+        "price": "1 690–4 390 ₽",
+        "genre": "поп",
+        "event_type": "концерт",
+        "source_url": "https://sev.afishagoroda.ru/events/koncert-muzyka-lyubvi-orkestr-pri-svechah-2026",
+        "additional_sources": null,
+        "description": "Приглашаем вас посетить концерт «Музыка Любви. Оркестр при свечах»! Приходите на мероприятие и получите неповторимые эмоции!"
+      }
+    ],
+    "revision": "555b6ff57d197aaf",
     "priority": 1
   },
   {
