@@ -963,6 +963,7 @@ a { color: inherit; text-decoration: none; }
 <meta property="og:title" content="КОНЦЕРТ-ВЕЧЕРИНКА «СНЕЖИНКА» — Арт-кафе «Снежинка», Севастополь, 20 декабря · Местов.Нет">
 <meta property="og:description" content="КОНЦЕРТ-ВЕЧЕРИНКА «СНЕЖИНКА», Арт-кафе «Снежинка», в Севастополе, 20 декабря, вс. Билеты и подробности на Местов.Нет.">
 <meta property="og:type" content="article">
+<meta property="og:image" content="https://mestov.net/images/events/auto-769d35a8eb9d1c1484d9235a83a2ca2a.jpg">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -984,7 +985,8 @@ a { color: inherit; text-decoration: none; }
       "performer": {
         "@type": "MusicGroup",
         "name": "КОНЦЕРТ-ВЕЧЕРИНКА «СНЕЖИНКА»"
-      }
+      },
+      "image": "/images/events/auto-769d35a8eb9d1c1484d9235a83a2ca2a.jpg"
     }
   ]
 }

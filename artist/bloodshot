@@ -1020,7 +1020,7 @@ footer {
 </footer>
 
 <script>
-const ARTIST_ALIASES = ["Bloodshot", "Bloodshot"];
+const ARTIST_ALIASES = ["BLOODSHOT", "Bloodshot", "Bloodshot"];
 const ARTIST_ALIAS_SET = new Set(ARTIST_ALIASES);
 
 const GENRE_MAP = {

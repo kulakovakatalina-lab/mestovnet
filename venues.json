@@ -54,7 +54,7 @@
     "name": "Рок-н-рольщики (Симферополь)",
     "city": "Симферополь",
     "address": "",
-    "event_count": 49,
+    "event_count": 50,
     "aliases": [
       "Рок-н-рольщики (Симферополь)"
     ],
@@ -68,7 +68,7 @@
     "name": "Севастопольский ЦКиИ",
     "city": "Севастополь",
     "address": "ул. Ленина, 25",
-    "event_count": 30,
+    "event_count": 31,
     "aliases": [
       "СЦКИ",
       "СЦКИ, ул Ленина, 25, Севастополь",
@@ -140,6 +140,24 @@
     "lon": 34.279458
   },
   {
+    "slug": "depo",
+    "name": "Депо",
+    "city": "Симферополь",
+    "address": "ул. Киевская, д. 4н",
+    "event_count": 18,
+    "aliases": [
+      "ДЕПО",
+      "Депо",
+      "Клуб «Депо»",
+      "Клуб ДЕПО",
+      "Клуб ДЕПО, ул. Киевская, д. 4н"
+    ],
+    "description": "В «Депо» разброс широкий: сольники армянской эстрады соседствуют с рэпом, панк-роком и песнями под гармонь. Здесь выступали Ваграм Вазян и Авет Маркарян, проходил Крымский Рэп Фестиваль с Казяном. К концертной программе добавились Павел Пламенев, «Йорш», Scally Milano, Игорь Растеряев и «Рок-хиты. Поём с оркестром».",
+    "desc_baseline_count": 16,
+    "lat": 44.9474,
+    "lon": 34.1258
+  },
+  {
     "slug": "tavrida-art",
     "name": "ТАВРИДА.АРТ",
     "city": "Судак",
@@ -154,29 +172,11 @@
     "lon": 35.016803
   },
   {
-    "slug": "depo",
-    "name": "Депо",
-    "city": "Симферополь",
-    "address": "ул. Киевская, д. 4н",
-    "event_count": 17,
-    "aliases": [
-      "ДЕПО",
-      "Депо",
-      "Клуб «Депо»",
-      "Клуб ДЕПО",
-      "Клуб ДЕПО, ул. Киевская, д. 4н"
-    ],
-    "description": "В «Депо» разброс широкий: сольники армянской эстрады соседствуют с рэпом, панк-роком и песнями под гармонь. Здесь выступали Ваграм Вазян и Авет Маркарян, проходил Крымский Рэп Фестиваль с Казяном. К концертной программе добавились Павел Пламенев, «Йорш», Scally Milano, Игорь Растеряев и «Рок-хиты. Поём с оркестром».",
-    "desc_baseline_count": 16,
-    "lat": 44.9474,
-    "lon": 34.1258
-  },
-  {
     "slug": "dvorets-kultury-profsoyuzov",
     "name": "Дворец культуры профсоюзов",
     "city": "Симферополь",
     "address": "",
-    "event_count": 16,
+    "event_count": 17,
     "aliases": [
       "ДК профсоюзов",
       "Дворец культуры профсоюзов"
@@ -461,6 +461,20 @@
     "lon": 34.141469
   },
   {
+    "slug": "yaltinskiy-teatr-imeni-a-p-chehova",
+    "name": "Ялтинский театр имени А. П. Чехова",
+    "city": "Ялта",
+    "address": "ул. Екатерининская, 13",
+    "event_count": 6,
+    "aliases": [
+      "Ялтинский театр имени А. П. Чехова"
+    ],
+    "description": "Оперные дуэты и бельканто, музыка Рахманинова и сказка «Чиполлино» с симфоническим оркестром — у театра есть программы для разных слушателей. Здесь проходят концерты абонементов «Сказки с оркестром» и «Виват виртуозы!».",
+    "desc_baseline_count": 5,
+    "lat": 44.492566,
+    "lon": 34.162337
+  },
+  {
     "slug": "eko-prostranstvo-ali-bair",
     "name": "Эко-пространство «Али-Баир»",
     "city": "Севастополь",
@@ -552,20 +566,6 @@
     "lon": 34.100806
   },
   {
-    "slug": "yaltinskiy-teatr-imeni-a-p-chehova",
-    "name": "Ялтинский театр имени А. П. Чехова",
-    "city": "Ялта",
-    "address": "ул. Екатерининская, 13",
-    "event_count": 5,
-    "aliases": [
-      "Ялтинский театр имени А. П. Чехова"
-    ],
-    "description": "Оперные дуэты и бельканто, музыка Рахманинова и сказка «Чиполлино» с симфоническим оркестром — у театра есть программы для разных слушателей. Здесь проходят концерты абонементов «Сказки с оркестром» и «Виват виртуозы!».",
-    "desc_baseline_count": 5,
-    "lat": 44.492566,
-    "lon": 34.162337
-  },
-  {
     "slug": "dvorets-dyulber",
     "name": "Дворец «Дюльбер»",
     "city": "Ялта",
@@ -646,20 +646,6 @@
       "https://denyskarlov.com/"
     ],
     "description_checked_at": "2026-12-13",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "slug": "yaltinskiy-teatr-imeni-a-p-chehova-yalta",
-    "name": "Ялтинский театр имени А.П. Чехова",
-    "city": "Ялта",
-    "address": "",
-    "event_count": 5,
-    "aliases": [
-      "Ялтинский театр имени А.П. Чехова"
-    ],
-    "description": null,
-    "desc_baseline_count": 0,
     "lat": null,
     "lon": null
   },
@@ -919,6 +905,20 @@
       "https://sevastopol.kassa24.ru/event/kamernyj-orkestr-novaa-garmonia"
     ],
     "description_checked_at": "2026-12-14",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "slug": "yaltinskiy-teatr-imeni-a-p-chehova-yalta",
+    "name": "Ялтинский театр имени А.П. Чехова",
+    "city": "Ялта",
+    "address": "",
+    "event_count": 4,
+    "aliases": [
+      "Ялтинский театр имени А.П. Чехова"
+    ],
+    "description": null,
+    "desc_baseline_count": 0,
     "lat": null,
     "lon": null
   },
@@ -1193,6 +1193,20 @@
       "https://sevjazz.ru/"
     ],
     "description_checked_at": "2026-12-13",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "slug": "zal-hrustalnyy",
+    "name": "Зал «Хрустальный»",
+    "city": "Ялта",
+    "address": "",
+    "event_count": 3,
+    "aliases": [
+      "Зал «Хрустальный»"
+    ],
+    "description": null,
+    "desc_baseline_count": 0,
     "lat": null,
     "lon": null
   },
@@ -1490,13 +1504,31 @@
     "address": "ул. Горького, 10",
     "event_count": 2,
     "aliases": [
-      "Дом дворянского собрания",
-      "Симферополь, ул. Горького, 10, Дом дворянского собрания"
+      "Дом дворянского собрания"
     ],
     "description": "Зал в Симферополе на улице Горького, 10. Здесь Крымский академический симфонический оркестр исполняет программу «Музыка и свечи». Во время концерта у сцены используют безопасные свечи с искусственным пламенем.",
     "desc_baseline_count": 1,
     "description_sources": [
       "https://simferopol.kassa24.ru/event/muzyka-i-sveci-3"
+    ],
+    "description_checked_at": "2026-12-13",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "slug": "kontsertnyy-zal-krao-nauchnyy",
+    "name": "Концертный зал КРаО (Научный)",
+    "city": "Научный",
+    "address": "",
+    "event_count": 2,
+    "aliases": [
+      "Концертный зал КРаО",
+      "Концертный зал КРаО (Научный)"
+    ],
+    "description": "Концертная площадка Крымской астрофизической обсерватории в посёлке Научный. В афише встречаются камерные программы солистов «Новой гармонии» и симфо-рок на скрипках. Для конкретного концерта стоит сверить зал с анонсом организатора.",
+    "desc_baseline_count": 1,
+    "description_sources": [
+      "https://afisha.yandex.ru/simferopol/concert/kosmos-vnutri-simfo-rok-na-skripkakh-mirovye-khity"
     ],
     "description_checked_at": "2026-12-13",
     "lat": null,
@@ -3048,6 +3080,48 @@
     "lon": null
   },
   {
+    "slug": "sevastopol-stski",
+    "name": "Севастополь, СЦКИ",
+    "city": "Севастополь",
+    "address": "",
+    "event_count": 1,
+    "aliases": [
+      "Севастополь, СЦКИ"
+    ],
+    "description": null,
+    "desc_baseline_count": 0,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "slug": "simferopol-dzhaz-klub-irey",
+    "name": "Симферополь, джаз-клуб «Ирей»",
+    "city": "Симферополь",
+    "address": "",
+    "event_count": 1,
+    "aliases": [
+      "Симферополь, джаз-клуб «Ирей»"
+    ],
+    "description": null,
+    "desc_baseline_count": 0,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "slug": "moa-rest",
+    "name": "МОА РЕСТ",
+    "city": "Симферополь",
+    "address": "ул. Большевистская, 28",
+    "event_count": 1,
+    "aliases": [
+      "МОА РЕСТ, ул. Большевистская, 28"
+    ],
+    "description": null,
+    "desc_baseline_count": 0,
+    "lat": null,
+    "lon": null
+  },
+  {
     "slug": "karaoke-klub-soho",
     "name": "Караоке-клуб «СОХО»",
     "city": "Севастополь",
@@ -3058,24 +3132,6 @@
     ],
     "description": null,
     "desc_baseline_count": 0,
-    "lat": null,
-    "lon": null
-  },
-  {
-    "slug": "kontsertnyy-zal-krao-nauchnyy",
-    "name": "Концертный зал КРаО (Научный)",
-    "city": "Научный",
-    "address": "",
-    "event_count": 1,
-    "aliases": [
-      "Концертный зал КРаО (Научный)"
-    ],
-    "description": "Концертная площадка Крымской астрофизической обсерватории в посёлке Научный. В афише встречаются камерные программы солистов «Новой гармонии» и симфо-рок на скрипках. Для конкретного концерта стоит сверить зал с анонсом организатора.",
-    "desc_baseline_count": 1,
-    "description_sources": [
-      "https://afisha.yandex.ru/simferopol/concert/kosmos-vnutri-simfo-rok-na-skripkakh-mirovye-khity"
-    ],
-    "description_checked_at": "2026-12-13",
     "lat": null,
     "lon": null
   },
@@ -3099,41 +3155,13 @@
     "lon": null
   },
   {
-    "slug": "moa-rest",
-    "name": "МОА РЕСТ",
-    "city": "Крым",
-    "address": "ул. Большевистская, 28",
-    "event_count": 1,
-    "aliases": [
-      "МОА РЕСТ, ул. Большевистская, 28"
-    ],
-    "description": null,
-    "desc_baseline_count": 0,
-    "lat": null,
-    "lon": null
-  },
-  {
-    "slug": "sevastopol-stski",
-    "name": "Севастополь, СЦКИ",
-    "city": "Севастополь",
+    "slug": "stantsiya-kurskaya",
+    "name": "станция «Курская»",
+    "city": "Судак",
     "address": "",
     "event_count": 1,
     "aliases": [
-      "Севастополь, СЦКИ"
-    ],
-    "description": null,
-    "desc_baseline_count": 0,
-    "lat": null,
-    "lon": null
-  },
-  {
-    "slug": "simferopol-dzhaz-klub-irey",
-    "name": "Симферополь, джаз-клуб «Ирей»",
-    "city": "Симферополь",
-    "address": "",
-    "event_count": 1,
-    "aliases": [
-      "Симферополь, джаз-клуб «Ирей»"
+      "станция «Курская»"
     ],
     "description": null,
     "desc_baseline_count": 0,

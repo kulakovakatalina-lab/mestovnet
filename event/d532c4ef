@@ -963,6 +963,7 @@ a { color: inherit; text-decoration: none; }
 <meta property="og:title" content="Проект С — Рок-н-рольщики (Севастополь), 18 декабря · Местов.Нет">
 <meta property="og:description" content="Проект С, Рок-н-рольщики (Севастополь), в Севастополе, 18 декабря, пт. Билеты и подробности на Местов.Нет.">
 <meta property="og:type" content="article">
+<meta property="og:image" content="https://mestov.net/images/events/auto-95c98fd8c48dcd611dde3d6680a87bf8.jpg">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -984,7 +985,8 @@ a { color: inherit; text-decoration: none; }
       "performer": {
         "@type": "MusicGroup",
         "name": "Проект С"
-      }
+      },
+      "image": "/images/events/auto-95c98fd8c48dcd611dde3d6680a87bf8.jpg"
     }
   ]
 }

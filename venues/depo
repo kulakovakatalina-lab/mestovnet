@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Депо — афиша в Симферополе · Местов.Нет</title>
-  <meta name="description" content="Концерты и живая музыка в Депо, в Симферополе. 1 ближайших событий. Расписание и билеты.">
+  <meta name="description" content="Концерты и живая музыка в Депо, в Симферополе. 2 ближайших событий. Расписание и билеты.">
   <link rel="canonical" href="https://mestov.net/venues/depo">
   <meta property="og:title" content="Депо — афиша в Симферополе · Местов.Нет">
-  <meta property="og:description" content="Концерты и живая музыка в Депо, в Симферополе. 1 ближайших событий. Расписание и билеты.">
+  <meta property="og:description" content="Концерты и живая музыка в Депо, в Симферополе. 2 ближайших событий. Расписание и билеты.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -50,6 +50,21 @@
         "name": "АнимациЯ, Костя Кулясов"
       },
       "image": "/images/events/e62e5a74d7e2a51dd73f66e615ddce63.jpg"
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "Neverlove Unluvd",
+      "startDate": "2027-03-19T19:00:00+03:00",
+      "location": {
+        "@type": "MusicVenue",
+        "name": "Депо"
+      },
+      "description": "Концерт в рамках тура «Новая эра 2027»! Границы между лирикой и рёвом гитар, романтикой и провокацией стёрты. Neverlove и Unluvd объединились, чтобы дарить драйв вне рамок метала и поп-музыки. Новая эра — это свобода в каждой секунде. Раздели её с нами!",
+      "performer": {
+        "@type": "MusicGroup",
+        "name": "Neverlove Unluvd"
+      },
+      "image": "/images/events/068f377b4d739256901ca3677b542fb0.jpg"
     }
   ]
 }

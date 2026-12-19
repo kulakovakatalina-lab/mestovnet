@@ -137,8 +137,10 @@ def test_full_run_keeps_legacy_and_blocks_new_from_all_sources(tmp_path, monkeyp
     (tmp_path / "events.json").write_text(json.dumps([legacy, generic_legacy]))
     parser.main()
     saved = json.loads((tmp_path / "events.json").read_text())
-    assert next(e for e in saved if e["id"] == "old") == legacy
-    assert next(e for e in saved if e["id"] == "generic") == generic_legacy
+    for original in (legacy, generic_legacy):
+        current = next(e for e in saved if e["id"] == original["id"])
+        assert current["image"].startswith("/images/events/auto-")
+        assert current == {**original, "image": current["image"]}
     assert len(saved) == 3
     assert {e["artist"] for e in saved} == {"Ольга Воронина", "Группа Канальи", "Живая музыка"}
     report = json.loads((tmp_path / ".cache/live_music_report.json").read_text())

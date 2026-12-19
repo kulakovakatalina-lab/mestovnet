@@ -214,6 +214,7 @@ for cid, nm, ct, keys in MERGE_GROUPS:
 # Исправления городов, проверенные по адресам площадок. source_city у части
 # событий указывает город канала, а не место проведения.
 VERIFIED_CITY_BY_SLUG = {
+    "moa-rest": "Симферополь",
     "nauchnyy": "Научный",
     "dvorets-dyulber": "Ялта",
     "restoran-motivy": "Симферополь",
