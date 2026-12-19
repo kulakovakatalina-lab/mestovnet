@@ -46,3 +46,20 @@ def test_live_verification_requires_exact_release_revision_and_public_card():
         assert verified_results([operation],records,actual,sha)[0]['status']=='rejected'
     assert verified_results([operation],[row],None,None)[0]['status']=='rejected'
     assert operation['status']=='applied'  # The workflow artifact remains immutable.
+
+
+def test_offline_fallback_is_explicit_and_never_claims_new_operations(tmp_path, monkeypatch):
+    import sys
+    import pytest
+    import moderation_queue
+    import apply_event_edits
+    setup(tmp_path)
+    monkeypatch.setattr(moderation_queue,'load_decisions',lambda:None)
+    monkeypatch.setattr(moderation_queue,'load_cached_decisions',lambda:[])
+    args=['apply_event_edits.py','--root',str(tmp_path),'--results',str(tmp_path/'result.json')]
+    monkeypatch.setattr(sys,'argv',args)
+    with pytest.raises(SystemExit,match='Cannot read'):
+        apply_event_edits.main()
+    monkeypatch.setattr(sys,'argv',args+['--allow-offline'])
+    apply_event_edits.main()
+    assert json.loads((tmp_path/'result.json').read_text())==[]

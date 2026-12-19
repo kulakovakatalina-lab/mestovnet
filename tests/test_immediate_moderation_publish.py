@@ -37,3 +37,12 @@ def test_immediate_workflow_syncs_decisions_and_generates_the_site():
     assert 'events.json event_edits.json' in WORKFLOW
     assert 'notify_event_edits import deliver' in WORKFLOW
     assert WORKFLOW.index('apply_event_edits.py --results') < WORKFLOW.index('python moderation_queue.py')
+
+
+def test_nightly_fallback_applies_edits_after_collection_before_moderation():
+    nightly=(ROOT/'.github/workflows/parser-daily.yml').read_text()
+    assert nightly.index('python -u parser.py') < nightly.index('apply_event_edits.py --allow-offline')
+    assert nightly.index('apply_event_edits.py --allow-offline') < nightly.index('python moderation_queue.py')
+    assert 'events.json event_edits.json' in nightly
+    assert "needs.parse-and-deploy.outputs.has_edits == 'true'" in nightly
+    assert "from notify_event_edits import deliver" in nightly

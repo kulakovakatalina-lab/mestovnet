@@ -53,9 +53,12 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--root', type=Path, default=Path(__file__).resolve().parent)
     parser.add_argument('--results', type=Path, required=True)
+    parser.add_argument('--allow-offline', action='store_true', help='Use last synced decisions if Worker is unavailable')
     args = parser.parse_args()
-    from moderation_queue import load_decisions
+    from moderation_queue import load_decisions, load_cached_decisions
     decisions = load_decisions()
+    if decisions is None and args.allow_offline:
+        decisions = load_cached_decisions()
     if decisions is None:
         raise SystemExit('Cannot read editor operations from Worker; no changes applied')
     results = run(args.root, decisions, args.results)
