@@ -64,53 +64,6 @@
     "priority": 0
   },
   {
-    "id": "a7d2ce06",
-    "date": "2026-12-25",
-    "time": null,
-    "artist": "трио «АЗ», Анна Шакель",
-    "venue": "Джаз-клуб «Ирей»",
-    "source_city": "Севастополь",
-    "price": null,
-    "genre": "поп",
-    "event_type": "концерт",
-    "description": "трио «АЗ», Анна Шакель · Джаз-клуб «Ирей» · Севастополь · 2026-12-25",
-    "image": "/images/events/220f08bc036a3de5ed7249405cda5617.jpg",
-    "source_url": "https://vk.com/wall-214055536_2501",
-    "reasons": [
-      "Нет описания в источнике — проверьте краткую сводку",
-      "нет времени",
-      "нет цены"
-    ],
-    "fingerprint": "3480fc4b1d180990e49ac872fe3341f044826cbf86db9683c3ba02e6394cdcb4",
-    "additional_sources": [],
-    "source_conflicts": [],
-    "revision": "b74ff052d051472a",
-    "priority": 1
-  },
-  {
-    "id": "4c36f870",
-    "date": "2026-12-27",
-    "time": null,
-    "artist": "Анна Шакель, джаз-трио «А3»",
-    "venue": "Научный",
-    "source_city": "Научный",
-    "price": null,
-    "genre": "джаз",
-    "event_type": "концерт",
-    "description": "«Новогодний джаз при свечах»",
-    "image": "/images/events/4821a63a2ed6311038db81618a98413d.jpg",
-    "source_url": "https://vk.com/wall-214055536_2513",
-    "reasons": [
-      "нет времени",
-      "нет цены"
-    ],
-    "fingerprint": "de442f63a87d529132636017d35cdc4fa4306446a372ec23210ff69a25cf6f94",
-    "additional_sources": [],
-    "source_conflicts": [],
-    "revision": "5a19383e4f248957",
-    "priority": 1
-  },
-  {
     "id": "1ca24134",
     "date": "2026-12-27",
     "time": "16:00",

@@ -633,3 +633,36 @@ def test_merged_session_can_be_limited_to_one_time(monkeypatch):
     assert not parser._merged_session(dict(event, time="20:00"))
     rule.pop("time")
     assert parser._merged_session(dict(event, time="20:00"))
+
+
+def test_explicit_missing_time_rule_is_not_a_wildcard(monkeypatch):
+    import parser
+    row=dict(date='2026-12-25',time=None,artist='Трио',source_url='https://example.test/weekly')
+    rule=dict(target='keep',url=row['source_url'],date=row['date'],artist=row['artist'],time=None)
+    monkeypatch.setattr(parser,'MERGED_SESSIONS',[rule])
+    assert parser._merged_session(row)
+    assert not parser._merged_session({**row,'time':'22:00'})
+    assert not parser._merged_session({**row,'id':'keep'})
+
+
+@pytest.mark.parametrize('old,target',[('a7d2ce06','182c7ffd'),('4c36f870','4c9b5b4e')])
+def test_confirmed_jazz_merges_survive_reparse_and_keep_other_sessions(old,target):
+    import json
+    from copy import deepcopy
+    from pathlib import Path
+    import parser
+    data=json.loads((Path(parser.__file__).parent/'events.json').read_text())
+    canonical=deepcopy(next(e for e in data if e['id']==target))
+    rule=next(r for r in parser.MERGED_SESSIONS if r['old']==old)
+    assert None in rule['times'] and canonical['time'] in rule['times']
+    reborn=dict(id=old,date=rule['date'],time=None,artist=rule['artist'],source_url=rule['url'],venue=canonical['venue'],source_city=canonical['source_city'])
+    known={**reborn,'time':canonical['time']}
+    late={**reborn,'id':'feed0001','time':'22:45'}
+    next_day={**reborn,'id':'feed0002','date':'2027-01-15','time':None}
+    rows=parser.deduplicate_events([deepcopy(canonical),reborn,known,late,next_day])
+    assert len(rows)==3
+    assert {row['id'] for row in rows}=={target,'feed0001','feed0002'}
+    kept=next(row for row in rows if row['id']==target)
+    for key in ['date','time','artist','source_city','venue','price','description','source_url','ticket_url','image','editorial_fields']:
+        assert kept.get(key)==canonical.get(key)
+    assert old in kept['merged_ids'] and rule['url'] in kept['additional_sources']

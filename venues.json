@@ -537,20 +537,6 @@
     "lon": 34.143145
   },
   {
-    "slug": "nauchnyy",
-    "name": "Научный",
-    "city": "Научный",
-    "address": "",
-    "event_count": 6,
-    "aliases": [
-      "Научный"
-    ],
-    "description": null,
-    "desc_baseline_count": 0,
-    "lat": null,
-    "lon": null
-  },
-  {
     "slug": "krymskiy-muzykalnyy-teatr",
     "name": "Крымский музыкальный театр",
     "city": "Симферополь",
@@ -614,6 +600,20 @@
     "desc_baseline_count": 1,
     "lat": 44.51786,
     "lon": 34.186504
+  },
+  {
+    "slug": "nauchnyy",
+    "name": "Научный",
+    "city": "Научный",
+    "address": "",
+    "event_count": 5,
+    "aliases": [
+      "Научный"
+    ],
+    "description": null,
+    "desc_baseline_count": 0,
+    "lat": null,
+    "lon": null
   },
   {
     "slug": "bahchisarayskiy-rayonnyy-dom-kultury",
@@ -1175,28 +1175,6 @@
     "lon": null
   },
   {
-    "slug": "dzhaz-klub-irey-simferopol",
-    "name": "Джаз-клуб «Ирей»",
-    "city": "Симферополь",
-    "address": "ул. Ленина, 25",
-    "event_count": 3,
-    "aliases": [
-      "Джаз-клуб «Ирей»",
-      "джаз-клуб «Ирей»"
-    ],
-    "description": "«Ирей» совмещает ресторан и музыкальный клуб. На его сцене звучат джаз, блюз и босанова. Здесь выступают Симферопольский диксиленд и участники проекта «Джазовые вечера в Севастополе», в том числе вокалистка Анна Шакель и трио «А3».",
-    "desc_baseline_count": 2,
-    "description_sources": [
-      "https://rest-irey.ru/",
-      "https://afisha.payberry.ru/irey",
-      "https://afisha.payberry.ru/jazzovii_express_irey",
-      "https://sevjazz.ru/"
-    ],
-    "description_checked_at": "2026-12-13",
-    "lat": null,
-    "lon": null
-  },
-  {
     "slug": "zal-hrustalnyy",
     "name": "Зал «Хрустальный»",
     "city": "Ялта",
@@ -1473,6 +1451,28 @@
     ],
     "description": null,
     "desc_baseline_count": 0,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "slug": "dzhaz-klub-irey-simferopol",
+    "name": "Джаз-клуб «Ирей»",
+    "city": "Симферополь",
+    "address": "ул. Ленина, 25",
+    "event_count": 2,
+    "aliases": [
+      "Джаз-клуб «Ирей»",
+      "джаз-клуб «Ирей»"
+    ],
+    "description": "«Ирей» совмещает ресторан и музыкальный клуб. На его сцене звучат джаз, блюз и босанова. Здесь выступают Симферопольский диксиленд и участники проекта «Джазовые вечера в Севастополе», в том числе вокалистка Анна Шакель и трио «А3».",
+    "desc_baseline_count": 2,
+    "description_sources": [
+      "https://rest-irey.ru/",
+      "https://afisha.payberry.ru/irey",
+      "https://afisha.payberry.ru/jazzovii_express_irey",
+      "https://sevjazz.ru/"
+    ],
+    "description_checked_at": "2026-12-13",
     "lat": null,
     "lon": null
   },

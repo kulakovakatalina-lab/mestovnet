@@ -20077,7 +20077,10 @@
       "genre": "https://vk.com/wall-214055536_2501",
       "image": "https://vk.com/wall-214055536_2501"
     },
-    "additional_sources": [],
+    "additional_sources": [
+      "https://vk.com/wall-214055536_2513",
+      "https://sevjazz.ru/"
+    ],
     "images": [
       "/images/events/220f08bc036a3de5ed7249405cda5617.jpg"
     ],
@@ -20086,7 +20089,10 @@
     "source_status": "active",
     "ticket_url": "https://afisha.payberry.ru/novogodnii_jazz",
     "needs_review": false,
-    "review_reasons": []
+    "review_reasons": [],
+    "merged_ids": [
+      "4c36f870"
+    ]
   },
   {
     "date": "2026-12-12",
@@ -20934,7 +20940,10 @@
       "genre": "https://t.me/sevastopol_jazz/1346",
       "image": "https://t.me/sevastopol_jazz/1346"
     },
-    "additional_sources": [],
+    "additional_sources": [
+      "https://vk.com/wall-214055536_2501",
+      "https://sevjazz.ru/"
+    ],
     "images": null,
     "image": "/images/events/b612a65d2636cf94b6ca5939f0aeecbc.jpg",
     "image_locked": true,
@@ -20956,7 +20965,10 @@
     ],
     "needs_review": false,
     "review_reasons": [],
-    "moderation_status": "approved"
+    "moderation_status": "approved",
+    "merged_ids": [
+      "a7d2ce06"
+    ]
   },
   {
     "id": "474a2926",
@@ -21744,31 +21756,6 @@
       "нет цены"
     ],
     "moderation_status": "approved"
-  },
-  {
-    "date": "2026-12-25",
-    "time": null,
-    "artist": "трио «АЗ», Анна Шакель",
-    "event_type": "концерт",
-    "venue": "Джаз-клуб «Ирей»",
-    "price": null,
-    "description": "трио «АЗ», Анна Шакель · Джаз-клуб «Ирей» · Севастополь · 2026-12-25",
-    "image": "/images/events/220f08bc036a3de5ed7249405cda5617.jpg",
-    "images": null,
-    "source_channel": "sevastopol_jazz",
-    "source_city": "Севастополь",
-    "post_date": "2026-12-03T13:23:30+00:00",
-    "source_url": "https://vk.com/wall-214055536_2501",
-    "id": "a7d2ce06",
-    "genre": "поп",
-    "needs_review": true,
-    "review_reasons": [
-      "Нет описания в источнике — проверьте краткую сводку",
-      "нет времени",
-      "нет цены"
-    ],
-    "description_summary": "трио «АЗ», Анна Шакель · Джаз-клуб «Ирей» · Севастополь · 2026-12-25",
-    "editorial_review": "Нет описания в источнике — проверьте краткую сводку"
   },
   {
     "id": "2f39c118",
@@ -22801,44 +22788,6 @@
     "needs_review": true,
     "review_reasons": [
       "город в описании не совпадает с карточкой"
-    ]
-  },
-  {
-    "id": "4c36f870",
-    "date": "2026-12-27",
-    "time": null,
-    "artist": "Анна Шакель, джаз-трио «А3»",
-    "event_type": "концерт",
-    "venue": "Научный",
-    "price": null,
-    "description": "«Новогодний джаз при свечах»",
-    "source_city": "Научный",
-    "source_channel": "sevastopol_jazz",
-    "genre": "джаз",
-    "source_url": "https://vk.com/wall-214055536_2513",
-    "field_sources": {
-      "id": "https://vk.com/wall-214055536_2513",
-      "date": "https://vk.com/wall-214055536_2513",
-      "artist": "https://vk.com/wall-214055536_2513",
-      "event_type": "https://vk.com/wall-214055536_2513",
-      "venue": "https://vk.com/wall-214055536_2513",
-      "description": "https://vk.com/wall-214055536_2513",
-      "source_city": "https://vk.com/wall-214055536_2513",
-      "source_channel": "https://vk.com/wall-214055536_2513",
-      "genre": "https://vk.com/wall-214055536_2513",
-      "image": "https://vk.com/wall-214055536_2513"
-    },
-    "additional_sources": [],
-    "images": [
-      "/images/events/4821a63a2ed6311038db81618a98413d.jpg"
-    ],
-    "image": "/images/events/4821a63a2ed6311038db81618a98413d.jpg",
-    "post_date": "2026-12-17T18:29:11+00:00",
-    "source_status": "active",
-    "needs_review": true,
-    "review_reasons": [
-      "нет времени",
-      "нет цены"
     ]
   },
   {

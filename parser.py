@@ -2228,7 +2228,8 @@ def _merged_session(event: dict) -> bool:
     url = (event.get("source_url") or "").split("?")[0].rstrip("/").replace("https://vk.ru/", "https://vk.com/")
     return any(event.get("id") != rule["target"] and url == rule["url"]
                and event.get("date") == rule["date"]
-               and (not rule.get("time") or event.get("time") == rule["time"])
+               and ("time" not in rule or event.get("time") == rule["time"])
+               and ("times" not in rule or event.get("time") in rule["times"])
                and event.get("artist") == rule["artist"] for rule in MERGED_SESSIONS)
 
 
