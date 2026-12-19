@@ -475,7 +475,7 @@ async function fetchEvents() {
     out.push({
       id: e.id, date: e.date,
       time: ovTimes[url] ?? e.time ?? "",
-      artist: ovNames[url] ?? e.artist ?? "Концерт",
+      artist: e.title || (ovNames[url] ?? e.artist ?? "Концерт"),
       venue: ovVenues[url] ?? e.venue ?? "",
       price: ovPrices[url] ?? e.price ?? "",
       sourceCity: rawCity || "",
@@ -606,7 +606,8 @@ function moderationCard(event, position, total, header = null) {
   const details = [
     header || `🔎 <b>Модерация ${position + 1} из ${total}</b>`,
     "",
-    `<b>${esc(event.artist || "Без названия")}</b>`,
+    `<b>${esc(event.title || event.artist || "Без названия")}</b>`,
+    event.title && event.artist && `Исполнитель: ${esc(event.artist)}`,
     `📅 ${esc(event.date || "дата не указана")}${event.time ? ` · ${esc(event.time)}` : ""}`,
     `📍 ${esc([event.source_city, event.venue].filter(Boolean).join(" · ") || "место не указано")}`,
     `🎫 ${esc(event.price || "стоимость не указана")}`,

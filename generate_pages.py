@@ -446,7 +446,7 @@ def published_events(events: list[dict]) -> list[dict]:
 # ── Статический рендер карточки события ──────────────────────────────────────
 
 def render_card(e: dict) -> str:
-    artist   = e.get("artist") or ""
+    artist   = e.get("title") or e.get("artist") or ""
     venue    = e.get("venue") or e.get("source_channel") or ""
     city     = e.get("source_city") or ""
     time_    = e.get("time") or ""
@@ -550,7 +550,7 @@ def make_jsonld_events(events: list) -> str:
 
         item: dict = {
             "@type":     "MusicEvent",
-            "name":      e.get("artist") or e.get("venue") or "Концерт",
+            "name":      e.get("title") or e.get("artist") or e.get("venue") or "Концерт",
             "startDate": jsonld_start_date(e),
             "location":  {
                 "@type": "MusicVenue",
@@ -757,7 +757,7 @@ def event_meta(event: dict) -> tuple[str, str]:
     карточка с конфликтующими метаданными не может попасть в публикацию и
     позже остановить деплой на проверке уникальности страниц.
     """
-    artist = event.get("artist") or "Мероприятие"
+    artist = event.get("title") or event.get("artist") or "Мероприятие"
     venue = event.get("venue") or ""
     city = event.get("source_city") or ""
     city_prep = CITY_PREP.get(city, f"в {city}" if city else "")
@@ -782,7 +782,7 @@ def event_meta(event: dict) -> tuple[str, str]:
 def make_event_page(event: dict, all_events: list[dict], today: str) -> str:
     """Генерирует страницу события на основе event.html (чистый URL /event/{id})."""
     eid   = event["id"]
-    artist   = event.get("artist") or "Мероприятие"
+    artist   = event.get("title") or event.get("artist") or "Мероприятие"
     city     = event.get("source_city") or ""
     title, description = event_meta(event)
 
@@ -836,7 +836,7 @@ def make_current_events_page(events: list[dict], today: str, css: str) -> str:
         # и на опубликованной странице /current-events/.
         image_src = image if image.startswith("http") else f"..{image}" if image else ""
         photo = (
-            f'<a href="{esc(image_src)}" target="_blank" rel="noopener"><img src="{esc(image_src)}" alt="Постер: {esc(event.get("artist") or "событие")}" loading="lazy"></a>'
+            f'<a href="{esc(image_src)}" target="_blank" rel="noopener"><img src="{esc(image_src)}" alt="Постер: {esc(event.get("title") or event.get("artist") or "событие")}" loading="lazy"></a>'
             if image_src else '<span class="no-photo">Нет постера</span>'
         )
         source = event.get("source_url") or ""
@@ -848,7 +848,7 @@ def make_current_events_page(events: list[dict], today: str, css: str) -> str:
             f"<td>{esc(event.get('time') or '—')}</td>"
             f"<td>{esc(event.get('venue') or '—')}</td>"
             f"<td>{esc(event.get('source_city') or '—')}</td>"
-            f"<td><a href=\"{DOMAIN}/event/{esc(event_id)}\">{esc(event.get('artist') or 'Событие')}</a></td>"
+            f"<td><a href=\"{DOMAIN}/event/{esc(event_id)}\">{esc(event.get('title') or event.get('artist') or 'Событие')}</a></td>"
             f"<td class=\"photo\">{photo}</td><td>{source_link}</td></tr>"
         )
     body = "\n".join(rows) or '<tr><td colspan="7">Ближайших событий пока нет.</td></tr>'
@@ -859,7 +859,7 @@ def make_current_events_page(events: list[dict], today: str, css: str) -> str:
 <link rel="canonical" href="{DOMAIN}/current-events/"><style>
 {css}
 body {{ background: var(--bg, #f8f8f6); color: var(--fg, #202225); }} main {{ max-width: 1400px; margin: 0 auto; padding: 32px 24px 64px; }} h1 {{ margin: 0 0 8px; }} .intro {{ color: var(--muted, #5f6368); margin: 0 0 28px; }} .back {{ display: inline-block; margin-bottom: 32px; color: var(--accent, #2468bb); }} .table-wrap {{ overflow-x: auto; border: 1px solid var(--border, #d6d8dc); border-radius: 12px; }} table {{ width: 100%; border-collapse: collapse; min-width: 980px; }} th, td {{ padding: 12px; text-align: left; vertical-align: middle; border-bottom: 1px solid var(--border, #d6d8dc); }} th {{ position: sticky; top: 0; background: var(--surface, #fff); color: var(--muted, #5f6368); font-size: 12px; text-transform: uppercase; letter-spacing: .06em; }} td.photo {{ width: 112px; }} td.photo img {{ display: block; width: 96px; height: 72px; object-fit: cover; border-radius: 6px; }} .no-photo {{ color: var(--muted, #5f6368); font-size: 13px; }}
-</style></head><body><main><a class="back" href="/">← На главную</a><h1>Актуальные события</h1><p class="intro">{len(upcoming)} событий начиная с {esc(fmt_date(today))}. Страница обновляется после каждой публикации афиши.</p><div class="table-wrap"><table><thead><tr><th>Дата</th><th>Время</th><th>Место</th><th>Город</th><th>Артист</th><th>Фото</th><th>Источник</th></tr></thead><tbody>{body}</tbody></table></div></main></body></html>'''
+</style></head><body><main><a class="back" href="/">← На главную</a><h1>Актуальные события</h1><p class="intro">{len(upcoming)} событий начиная с {esc(fmt_date(today))}. Страница обновляется после каждой публикации афиши.</p><div class="table-wrap"><table><thead><tr><th>Дата</th><th>Время</th><th>Место</th><th>Город</th><th>Событие</th><th>Фото</th><th>Источник</th></tr></thead><tbody>{body}</tbody></table></div></main></body></html>'''
 
 
 # ── Обновление index.html ─────────────────────────────────────────────────────
@@ -1057,7 +1057,7 @@ def make_venue_jsonld(venue: dict, upcoming: list[dict],
 
         item: dict = {
             "@type":     "MusicEvent",
-            "name":      e.get("artist") or e.get("venue") or "Концерт",
+            "name":      e.get("title") or e.get("artist") or e.get("venue") or "Концерт",
             "startDate": jsonld_start_date(e),
             "location":  {"@type": "MusicVenue", "name": venue["name"]},
         }
@@ -1483,6 +1483,11 @@ function formatDate(d) {{
   return {{ day: String(d.getDate()).padStart(2,'0'), month: MONTHS_GEN[d.getMonth()], dow: DOW[d.getDay()] }};
 }}
 {preview_price_js()}
+function eventTitle(ev, fallback) {{
+  return String(ev.title || fallback || '').replace(/[&<>"']/g, ch => ({{
+    '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;'
+  }})[ch]);
+}}
 
 function publishedEvents(data) {{
   return data.map((e, i) => {{
@@ -1500,7 +1505,7 @@ function eventRowHtml(ev, extraClass) {{
   const fmt   = ev.dateFmt || formatDate(parseDate(ev.date));
   const price = ev.priceDisplay || priceText(ev.price);
   const thumbHtml = ev.image
-    ? `<img src="${{ev.image}}" alt="${{ev.artist || ''}}" loading="lazy">`
+    ? `<img src="${{ev.image}}" alt="${{eventTitle(ev, ev.artist)}}" loading="lazy">`
     : `<div class="bg-${{genre}}" style="width:100%;height:100%;border-radius:inherit;display:flex;align-items:center;justify-content:center;">${{genreIcon(genre)}}</div>`;
   const rowClass = ['event-row', ev.cancelled ? 'cancelled' : '', extraClass || ''].filter(Boolean).join(' ');
   return `<a href="/event/${{ev.id}}" class="${{rowClass}}" data-genre="${{genre}}">
@@ -1511,7 +1516,7 @@ function eventRowHtml(ev, extraClass) {{
     </div>
     <div class="row-thumb">${{thumbHtml}}</div>
     <div>
-      <div class="row-artist">${{ev.cancelled ? '<span class="cancelled-badge">Отменено</span> ' : ''}}${{ev.artist || '—'}}</div>
+      <div class="row-artist">${{ev.cancelled ? '<span class="cancelled-badge">Отменено</span> ' : ''}}${{eventTitle(ev, ev.artist || '—')}}</div>
       <div class="row-desc">${{ev.description || ''}}</div>
       <div class="row-venue">
         <span>${{ev.venue || '—'}}</span>
@@ -1617,7 +1622,7 @@ def make_artist_jsonld(artist: dict, upcoming: list[dict], today: str) -> str:
 
         item: dict = {
             "@type":     "MusicEvent",
-            "name":      artist["name"],
+            "name":      e.get("title") or artist["name"],
             "startDate": jsonld_start_date(e),
             "performer": {"@type": "MusicGroup", "name": artist["name"]},
             "location":  {
@@ -1928,6 +1933,11 @@ function formatDate(d) {{
   return {{ day: String(d.getDate()).padStart(2,'0'), month: MONTHS_GEN[d.getMonth()], dow: DOW[d.getDay()] }};
 }}
 {preview_price_js()}
+function eventTitle(ev, fallback) {{
+  return String(ev.title || fallback || '').replace(/[&<>"']/g, ch => ({{
+    '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;'
+  }})[ch]);
+}}
 
 // Разбивает поле artist так же, как build_artists.py: запятые верхнего
 // уровня (не внутри скобок/«»), затем и/&/+/feat./ft./при участии/с участием.
@@ -2000,7 +2010,7 @@ function eventRowHtml(ev, extraClass) {{
     </div>
     <div class="row-thumb">${{thumbHtml}}</div>
     <div>
-      <div class="row-artist">${{ev.venue || '—'}}</div>
+      <div class="row-artist">${{eventTitle(ev, ev.venue || '—')}}</div>
       <div class="row-desc">${{ev.description || ''}}</div>
       <div class="row-venue">
         ${{others.length ? `<span>${{others.join(', ')}}</span><span class="row-venue-dot"></span>` : ''}}

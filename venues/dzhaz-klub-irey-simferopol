@@ -1135,6 +1135,11 @@ function priceText(p) {
   const min = String(Math.min(...amounts)).replace(/\B(?=(\d{3})+(?!\d))/g, '\u202f');
   return 'от ' + min + ' ₽';
 }
+function eventTitle(ev, fallback) {
+  return String(ev.title || fallback || '').replace(/[&<>"']/g, ch => ({
+    '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;'
+  })[ch]);
+}
 
 function publishedEvents(data) {
   return data.map((e, i) => {
@@ -1152,7 +1157,7 @@ function eventRowHtml(ev, extraClass) {
   const fmt   = ev.dateFmt || formatDate(parseDate(ev.date));
   const price = ev.priceDisplay || priceText(ev.price);
   const thumbHtml = ev.image
-    ? `<img src="${ev.image}" alt="${ev.artist || ''}" loading="lazy">`
+    ? `<img src="${ev.image}" alt="${eventTitle(ev, ev.artist)}" loading="lazy">`
     : `<div class="bg-${genre}" style="width:100%;height:100%;border-radius:inherit;display:flex;align-items:center;justify-content:center;">${genreIcon(genre)}</div>`;
   const rowClass = ['event-row', ev.cancelled ? 'cancelled' : '', extraClass || ''].filter(Boolean).join(' ');
   return `<a href="/event/${ev.id}" class="${rowClass}" data-genre="${genre}">
@@ -1163,7 +1168,7 @@ function eventRowHtml(ev, extraClass) {
     </div>
     <div class="row-thumb">${thumbHtml}</div>
     <div>
-      <div class="row-artist">${ev.cancelled ? '<span class="cancelled-badge">Отменено</span> ' : ''}${ev.artist || '—'}</div>
+      <div class="row-artist">${ev.cancelled ? '<span class="cancelled-badge">Отменено</span> ' : ''}${eventTitle(ev, ev.artist || '—')}</div>
       <div class="row-desc">${ev.description || ''}</div>
       <div class="row-venue">
         <span>${ev.venue || '—'}</span>

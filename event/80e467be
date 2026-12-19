@@ -1290,16 +1290,16 @@ async function load() {
 }
 
 function render(event) {
-  document.title = `${event.artist || 'Мероприятие'} — Местов.Нет`;
+  document.title = `${event.title || event.artist || 'Мероприятие'} — Местов.Нет`;
 
   const images = event.images && event.images.length ? event.images : (event.image ? [event.image] : []);
   const posterHtml = images.length
     ? `<div class="event-poster-wrap">${
         images.length === 1
-          ? `<img src="${safeUrl(images[0])}" alt="${escapeHtml(event.artist)}" loading="lazy" onerror="posterFallback(this)">`
+          ? `<img src="${safeUrl(images[0])}" alt="${escapeHtml(event.title || event.artist)}" loading="lazy" onerror="posterFallback(this)">`
           : `<div class="carousel" id="posterCarousel">
               <div class="carousel-track" id="carouselTrack">
-                ${images.map((img, i) => `<div class="carousel-slide${i === 0 ? ' active' : ''}"><img src="${safeUrl(img)}" alt="${escapeHtml(event.artist)}" loading="lazy" onerror="posterFallback(this)"></div>`).join('')}
+                ${images.map((img, i) => `<div class="carousel-slide${i === 0 ? ' active' : ''}"><img src="${safeUrl(img)}" alt="${escapeHtml(event.title || event.artist)}" loading="lazy" onerror="posterFallback(this)"></div>`).join('')}
               </div>
               <button class="carousel-btn carousel-btn-prev" id="carouselPrev">&#8249;</button>
               <button class="carousel-btn carousel-btn-next" id="carouselNext">&#8250;</button>
@@ -1313,10 +1313,10 @@ function render(event) {
   const visible = allUpcoming.slice(0, shownCount);
   const moreCards = visible.map(e => `
     <a href="/event/${escapeHtml(e.id)}" class="mini-card${e.cancelled ? ' cancelled' : ''}">
-      <div class="mini-img ${e.image ? 'bg-'+e.genre : 'bg-default'}">${e.image ? `<img src="${safeUrl(e.image)}" alt="${escapeHtml(e.artist)}" loading="lazy" onerror="this.parentElement.className='mini-img bg-default';this.parentElement.innerHTML=starIcon">` : starIcon}</div>
+      <div class="mini-img ${e.image ? 'bg-'+e.genre : 'bg-default'}">${e.image ? `<img src="${safeUrl(e.image)}" alt="${escapeHtml(e.title || e.artist)}" loading="lazy" onerror="this.parentElement.className='mini-img bg-default';this.parentElement.innerHTML=starIcon">` : starIcon}</div>
       <div class="mini-body">
         <div class="mini-date">${e.dateFmt.day} ${e.dateFmt.monthShort}${e.time ? ` · ${escapeHtml(e.time)}` : ''}</div>
-        <div class="mini-artist">${e.cancelled ? '<span class="cancelled-badge">Отменено</span> ' : ''}${escapeHtml(e.artist) || '—'}</div>
+        <div class="mini-artist">${e.cancelled ? '<span class="cancelled-badge">Отменено</span> ' : ''}${escapeHtml(e.title || e.artist) || '—'}</div>
         <div class="mini-venue">${escapeHtml(e.venue) || '—'} · ${escapeHtml(e.source_city) || '—'}</div>
       </div>
     </a>
@@ -1337,7 +1337,7 @@ function render(event) {
           <div class="event-info">
             <span class="event-info-genre">${GENRE_LABELS[event.genre]}</span>
             ${event.cancelled ? '<span class="cancelled-badge event-info-cancelled">Мероприятие отменено</span>' : ''}
-            <h1 class="event-info-artist">${escapeHtml(event.artist) || '—'}</h1>
+            <h1 class="event-info-artist">${escapeHtml(event.title || event.artist) || '—'}</h1>
             <div class="event-info-venue">${(function(){
               const vd = venueByAlias[event.venue || ''];
               const name = escapeHtml(event.venue) || '—';
@@ -1371,6 +1371,7 @@ function render(event) {
                 <span id="wantBtnText">Я пойду!</span>
               </a>`;
               })()}
+              ${safeUrl(event.ticket_url) ? `<a href="${safeUrl(event.ticket_url)}" target="_blank" rel="noopener" class="event-source-btn event-ticket-btn">Билеты</a>` : ''}
               <a href="${safeUrl(event.source_url) || '#'}" target="_blank" rel="noopener" class="event-source-btn">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                   <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
@@ -1511,10 +1512,10 @@ function renderMoreCards() {
   const visible = allUpcoming.slice(0, shownCount);
   const moreCards = visible.map(e => `
     <a href="/event/${escapeHtml(e.id)}" class="mini-card${e.cancelled ? ' cancelled' : ''}">
-      <div class="mini-img ${e.image ? 'bg-'+e.genre : 'bg-default'}">${e.image ? `<img src="${safeUrl(e.image)}" alt="${escapeHtml(e.artist)}" loading="lazy" onerror="this.parentElement.className='mini-img bg-default';this.parentElement.innerHTML=starIcon">` : starIcon}</div>
+      <div class="mini-img ${e.image ? 'bg-'+e.genre : 'bg-default'}">${e.image ? `<img src="${safeUrl(e.image)}" alt="${escapeHtml(e.title || e.artist)}" loading="lazy" onerror="this.parentElement.className='mini-img bg-default';this.parentElement.innerHTML=starIcon">` : starIcon}</div>
       <div class="mini-body">
         <div class="mini-date">${e.dateFmt.day} ${e.dateFmt.monthShort}${e.time ? ` · ${escapeHtml(e.time)}` : ''}</div>
-        <div class="mini-artist">${e.cancelled ? '<span class="cancelled-badge">Отменено</span> ' : ''}${escapeHtml(e.artist) || '—'}</div>
+        <div class="mini-artist">${e.cancelled ? '<span class="cancelled-badge">Отменено</span> ' : ''}${escapeHtml(e.title || e.artist) || '—'}</div>
         <div class="mini-venue">${escapeHtml(e.venue) || '—'} · ${escapeHtml(e.source_city) || '—'}</div>
       </div>
     </a>

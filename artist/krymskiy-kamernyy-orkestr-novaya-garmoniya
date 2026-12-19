@@ -1204,6 +1204,11 @@ function priceText(p) {
   const min = String(Math.min(...amounts)).replace(/\B(?=(\d{3})+(?!\d))/g, '\u202f');
   return 'от ' + min + ' ₽';
 }
+function eventTitle(ev, fallback) {
+  return String(ev.title || fallback || '').replace(/[&<>"']/g, ch => ({
+    '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;'
+  })[ch]);
+}
 
 // Разбивает поле artist так же, как build_artists.py: запятые верхнего
 // уровня (не внутри скобок/«»), затем и/&/+/feat./ft./при участии/с участием.
@@ -1276,7 +1281,7 @@ function eventRowHtml(ev, extraClass) {
     </div>
     <div class="row-thumb">${thumbHtml}</div>
     <div>
-      <div class="row-artist">${ev.venue || '—'}</div>
+      <div class="row-artist">${eventTitle(ev, ev.venue || '—')}</div>
       <div class="row-desc">${ev.description || ''}</div>
       <div class="row-venue">
         ${others.length ? `<span>${others.join(', ')}</span><span class="row-venue-dot"></span>` : ''}

@@ -233,3 +233,30 @@ class TestLayout:
             f"У события без даты /event/{eid} показан блок «Дата» — "
             "должен быть скрыт (дата неизвестна)"
         )
+
+    def test_edited_title_keeps_performer_link_on_mobile(
+        self, live_server, browser, sample_event, artists, project_root,
+    ):
+        import json
+        from generate_pages import make_event_page
+
+        performer = artists[0]
+        event = {**sample_event, 'title': 'Зимний джаз <вечер>',
+                 'artist': performer['name'], 'ticket_url': 'https://tickets.example.test/event/1', 'needs_review': False,
+                 'moderation_status': 'approved'}
+        page = browser.new_page(viewport=VIEWPORTS['mobile'])
+        errors = []
+        page.on('pageerror', lambda error: errors.append(str(error)))
+        page.route('**/events.json', lambda route: route.fulfill(
+            content_type='application/json', body=json.dumps([event])))
+        page.route(f"**/event/{event['id']}", lambda route: route.fulfill(
+            content_type='text/html', body=make_event_page(event, [event], event['date'])))
+        page.goto(f"{live_server}/event/{event['id']}", wait_until='networkidle')
+        assert page.locator('h1.event-info-artist').inner_text() == event['title']
+        assert page.locator(f".artist-more-link[href='/artist/{performer['slug']}']").count() == 1
+        assert page.locator('h1.event-info-artist вечер').count() == 0
+        assert page.locator('.event-ticket-btn').get_attribute('href') == event['ticket_url']
+        assert page.locator('.event-source-btn:not(.event-ticket-btn)').get_attribute('href') == event['source_url']
+        assert page.evaluate('document.documentElement.scrollWidth <= window.innerWidth + 2')
+        assert not errors
+        page.close()
