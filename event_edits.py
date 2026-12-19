@@ -32,7 +32,8 @@ def validate(event, cities=None, venues=None):
             continue
         if not isinstance(value, str) or not value.strip() or len(value) > limit:
             raise ValueError(f'{key}: требуется текст длиной до {limit} символов')
-        if re.search(r'[\x00-\x09\x0b-\x1f\x7f\ud800-\udfff]', value) or (key != 'description' and '\n' in value):
+        checked_value = value.replace('\r\n', '\n') if key == 'description' else value
+        if re.search(r'[\x00-\x09\x0b-\x1f\x7f\ud800-\udfff]', checked_value) or (key != 'description' and '\n' in value):
             raise ValueError(f'{key}: недопустимые символы')
     try:
         if date.fromisoformat(event['date']).isoformat() != event['date']:

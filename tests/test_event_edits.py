@@ -183,3 +183,32 @@ def test_new_source_and_later_edits_restore_all_historical_urls():
         apply_overrides([incoming],ledger)
         assert incoming['source_url']=='https://t.me/artist/3' and incoming['title']=='Зимний джаз'
         assert incoming['id']==original['id']
+
+
+@pytest.mark.parametrize('changes', [{'price':'700 ₽'}, {'source_url':'https://t.me/artist/2'}])
+def test_existing_crlf_description_allows_other_edits_without_normalization(changes):
+    original=event();original['description']='Первая строка\r\nВторая строка\nТретья 🎷\r\n'
+    expected=original['description'].encode('utf-8');before_revision=revision(original)
+    rows,ledger,result=apply_decisions([original],[decision(original,changes)],{'version':1,'operations':[]})
+    assert result[0]['status']=='applied'
+    assert rows[0]['description'].encode('utf-8')==expected
+    assert ledger['operations'][0]['before']['description'].encode('utf-8')==expected
+    assert ledger['operations'][0]['after']['description'].encode('utf-8')==expected
+    assert ledger['operations'][0]['base_revision']==before_revision
+    assert snapshot(original)['description'].encode('utf-8')==expected
+    assert revision(original)==before_revision
+    assert revision({**original,'description':original['description'].replace('\r\n','\n')})!=before_revision
+
+
+@pytest.mark.parametrize('description', ['Строка\r\nДругая','Строка\nДругая'])
+def test_description_line_endings_are_valid_without_mutation(description):
+    original=event();edited,ledger=apply(original,{'description':description})
+    assert edited['description']==description
+    assert ledger['operations'][0]['after']['description']==description
+
+
+@pytest.mark.parametrize('control', ['\r','\t','\x00','\x0b','\x0c','\x1f','\x7f'])
+def test_description_lone_cr_and_other_controls_remain_rejected(control):
+    original=event();request=decision(original,{'description':'До'+control+'После'})
+    rows,ledger,result=apply_decisions([original],[request],{'version':1,'operations':[]})
+    assert result[0]['status']=='rejected' and rows==[original] and ledger['operations']==[]

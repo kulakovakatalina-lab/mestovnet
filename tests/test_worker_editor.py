@@ -71,3 +71,75 @@ assert.equal(store.has(editKey(45)),false);
 '''
     path=tmp_path/'editor.mjs';path.write_text(script)
     subprocess.run([node,str(path)],check=True)
+
+
+def test_failed_publication_can_be_confirmed_later_without_duplicate_notifications(tmp_path):
+    node=shutil.which('node')
+    if not node:pytest.skip('Node required')
+    worker=(Path(__file__).resolve().parents[1]/'bot-cloudflare/worker.js').read_text()
+    script=worker.replace('export default {','const worker = {')+r'''
+import assert from 'node:assert/strict';
+import {webcrypto} from 'node:crypto';
+if(!globalThis.crypto)globalThis.crypto=webcrypto;
+const values=new Map(),notifications=[];
+const env={ADMIN_ID:'44',MODERATION_SYNC_TOKEN:'test',KV:{
+ get:async(k,o)=>values.has(k)?(o?.type==='json'?JSON.parse(values.get(k)):values.get(k)):null,
+ put:async(k,v)=>values.set(k,v)}};
+const event_id='12345678',operation_id='11111111-1111-4111-8111-111111111111';
+const after={artist:'Квартет',date:'2027-01-05',description:'Джаз',price:null,source_city:'Севастополь',source_url:'https://t.me/artist/2',time:'19:00',title:null,venue:'Клуб'};
+values.set('edit-audit:'+operation_id,JSON.stringify({event_id,after}));
+globalThis.fetch=async (url,options)=>{assert.ok(url.startsWith('https://api.telegram.org/'));notifications.push(JSON.parse(options.body));return Response.json({ok:true});};
+const request=(result,auth='test')=>new Request('https://worker.test/moderation/edit-result',{method:'POST',headers:{Authorization:'Bearer '+auth},body:JSON.stringify(result)});
+const failed={event_id,operation_id,status:'rejected',reason:'Deploy failed'};
+const published={event_id,operation_id,status:'published',deployment_sha:'a'.repeat(40),revision:await editRevision(after)};
+const saved=()=>JSON.parse(values.get(resultKey(operation_id)));
+assert.equal((await editResult(request(failed),env)).status,200);
+assert.equal(notifications.length,1);assert.equal(saved().status,'rejected');
+assert.equal((await editResult(request(failed),env)).status,200);
+assert.equal((await editResult(request({...failed,reason:'Another failure'}),env)).status,200);
+assert.equal(notifications.length,1);
+assert.equal((await editResult(request(published,'wrong'),env)).status,403);
+assert.equal((await editResult(request({...published,event_id:'87654321'}),env)).status,409);
+assert.equal((await editResult(request({...published,operation_id:'22222222-2222-4222-8222-222222222222'}),env)).status,409);
+assert.equal((await editResult(request({...published,deployment_sha:'not-a-sha'}),env)).status,409);
+assert.equal((await editResult(request({...published,revision:'b'.repeat(64)}),env)).status,409);
+assert.equal(notifications.length,1);assert.equal(saved().status,'rejected');
+assert.equal((await editResult(request(published),env)).status,200);
+assert.equal(notifications.length,2);assert.equal(saved().status,'published');
+assert.ok(notifications[1].text.includes('Изменения опубликованы и проверены'));
+assert.equal((await editResult(request(published),env)).status,200);
+assert.equal((await editResult(request(failed),env)).status,200);
+assert.equal(notifications.length,2);assert.equal(saved().status,'published');
+'''
+    path=tmp_path/'callback-retry.mjs';path.write_text(script)
+    subprocess.run([node,str(path)],check=True)
+
+
+def test_crlf_description_validation_and_revision_match_python_without_normalization(tmp_path):
+    import json
+    from event_edits import revision
+    from tests.test_event_edits import event
+    node=shutil.which('node')
+    if not node:pytest.skip('Node required')
+    row=event();row['description']='Первая строка\r\nВторая строка\nТретья 🎷\r\n'
+    original_description=row['description'];expected_revision=revision(row)
+    worker=(Path(__file__).resolve().parents[1]/'bot-cloudflare/worker.js').read_text()
+    script=worker.replace('export default {','const worker = {')+r'''
+import assert from 'node:assert/strict';
+import {webcrypto} from 'node:crypto';
+if(!globalThis.crypto)globalThis.crypto=webcrypto;
+'''+f'const row={json.dumps(row,ensure_ascii=False)};\nconst expected={json.dumps(expected_revision)};\n'+r'''
+const before=row.description;
+assert.equal(editError('description',row.description),null);
+assert.equal(editError('description','Строка\nДругая'),null);
+assert.equal(editError('description','Строка\r\nДругая'),null);
+for(const control of ['\r','\t','\x00','\x0b','\x0c','\x1f','\x7f'])assert.ok(editError('description','До'+control+'После'));
+assert.ok(editError('artist','Квартет\r\nДругое'));
+assert.equal(row.description,before);
+assert.equal(editSnapshot(row).description,before);
+assert.equal(await editRevision(row),expected);
+assert.notEqual(await editRevision({...row,description:before.replace(/\r\n/g,'\n')}),expected);
+'''
+    path=tmp_path/'crlf-description.mjs';path.write_text(script)
+    subprocess.run([node,str(path)],check=True)
+    assert row['description']==original_description and revision(row)==expected_revision

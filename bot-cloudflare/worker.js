@@ -1252,7 +1252,8 @@ function editError(field, value) {
   if (value === null && EDIT_OPTIONAL.has(field)) return null;
   if (!value || typeof value !== "string") return "Это поле обязательно.";
   if (Array.from(value).length > EDIT_FIELDS[field][1]) return `Допустимо до ${EDIT_FIELDS[field][1]} символов.`;
-  if (/[\x00-\x09\x0b-\x1f\x7f]/.test(value) || (field !== "description" && value.includes("\n"))) return "Проверьте переносы строк.";
+  const checkedValue = field === "description" ? value.replace(/\r\n/g, "\n") : value;
+  if (/[\x00-\x09\x0b-\x1f\x7f]/.test(checkedValue) || (field !== "description" && value.includes("\n"))) return "Проверьте переносы строк.";
   if (field === "date" && (!isoDate(value) || value.startsWith("0000"))) return "Укажите дату в формате ГГГГ-ММ-ДД.";
   if (field === "time" && !/^(?:[01]\d|2[0-3]):[0-5]\d$/.test(value)) return "Укажите время в формате ЧЧ:ММ.";
   if (field === "source_url") {
@@ -1390,7 +1391,10 @@ async function editResult(request, env) {
   if (!result || !EDIT_ID.test(result.event_id) || !/^[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}$/.test(result.operation_id) ||
       !["published","rejected"].includes(result.status)) return new Response("invalid result", {status:400});
   const key = resultKey(result.operation_id);
-  if (await env.KV.get(key)) return Response.json({ok:true});
+  const previous = await env.KV.get(key, {type:"json"});
+  if (previous && !(previous.status === "rejected" && result.status === "published")) {
+    return Response.json({ok:true});
+  }
   const audit = await env.KV.get(`edit-audit:${result.operation_id}`, {type:"json"});
   if (!audit || audit.event_id !== result.event_id) return new Response("unknown edit", {status:409});
   const published = result.status === "published";
