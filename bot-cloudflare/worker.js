@@ -670,6 +670,7 @@ function decisionButtons(event, nextPosition, label = "") {
 function moderationCardKb(event, nextPosition) {
   return { inline_keyboard: [
     decisionButtons(event, nextPosition),
+    [btn("Редактировать", `edit:open:${event.id}:${event.revision}`)],
     [btn("Пропустить ›", `mod:next:${nextPosition}`)],
   ]};
 }
@@ -840,7 +841,8 @@ async function handleEventStart(env, chatId, eventId) {
 }
 
 function conflictKeyboard(pending, nextPosition) {
-  const rows = pending.map(event => decisionButtons(event, nextPosition, event.id + " · "));
+  const rows = pending.map(event => [...decisionButtons(event, nextPosition, event.id + " · "),
+    btn("Редактировать", `edit:open:${event.id}:${event.revision}`)]);
   rows.push([btn("Пропустить задачу ›", `mod:next:${nextPosition}`)]);
   return { inline_keyboard: rows };
 }
@@ -981,6 +983,8 @@ async function onCallback(env, cb) {
   const msgId = cb.message.message_id;
   const userId = cb.from.id;
 
+  if (data.startsWith("edit:")) return editCallback(env, cb);
+
   if (data.startsWith("mod:")) {
     if (userId !== Number(env.ADMIN_ID)) {
       await answerCb(env, cb.id, "Модерация доступна только администратору.", true);
@@ -1094,6 +1098,12 @@ async function processUpdate(env, update) {
     const userId = (msg.from && msg.from.id) || 0;
     const text = (msg.text || "").trim();
     if (!text) return;
+    if (editAdmin(env, msg.chat, msg.from)) {
+      const id = eventLinkId(text);
+      if (id) return await beginEdit(env, chatId, id);
+      const draft = await env.KV.get(editKey(chatId), {type:"json"});
+      if (draft?.field && !text.startsWith("/")) return await setEditField(env, chatId, draft, text);
+    }
     if (text.startsWith("/")) await onCommand(env, chatId, userId, text);
     else if (text === BTN_DIGEST) await sendDigest(env, chatId, await getSub(env, chatId));
     else await send(env, chatId, "Что хочешь сделать?", mainMenuKb(), false);
@@ -1155,6 +1165,9 @@ export default {
     if (request.method === "GET" && url.pathname === EVENTS_API_PATH) {
       return eventsApiResponse(request, env);
     }
+    if (request.method === "POST" && url.pathname === "/moderation/edit-result") {
+      return editResult(request, env);
+    }
     if (request.method === "POST" && url.pathname === CATALOG_SYNC_PATH) {
       return catalogSyncResponse(request, env);
     }
@@ -1186,6 +1199,212 @@ export default {
     ctx.waitUntil(runEventReminders(env));
   },
 };
+
+// Редактор использует отдельный черновик. Для ревизии важны имена и порядок ключей.
+const EDIT_FIELDS = {
+  artist: ["Исполнитель", 180], date: ["Дата", 10], description: ["Описание", 4000],
+  price: ["Цена", 160], source_city: ["Город", 100], ticket_url: ["Билеты", 2048],
+  time: ["Время", 5], title: ["Название", 180], venue: ["Площадка", 250],
+};
+const EDIT_OPTIONAL = new Set(["title", "price", "ticket_url"]);
+const EDIT_ID = /^[a-f0-9]{8}(?:-[a-f0-9]{12})?$/;
+const editKey = id => `event-draft:${id}`;
+const resultKey = id => `edit-result:${id}`;
+const editAdmin = (env, chat, user) => chat?.type === "private" && user?.id === chat.id &&
+  user.id === Number(env.ADMIN_ID) && user.id > 0;
+const editSnapshot = event => Object.fromEntries(Object.keys(EDIT_FIELDS).map(k => [k, event[k] ?? null]));
+async function editRevision(snapshot) {
+  const bytes = new TextEncoder().encode(JSON.stringify(editSnapshot(snapshot)));
+  const hash = new Uint8Array(await crypto.subtle.digest("SHA-256", bytes));
+  return Array.from(hash, b => b.toString(16).padStart(2, "0")).join("");
+}
+
+function eventLinkId(text) {
+  return /^(?:https:\/\/)?mestov\.net\/event\/([a-f0-9]{8}(?:-[a-f0-9]{12})?)\/?(?:[?#][^\s]*)?$/.exec(text)?.[1];
+}
+
+async function editSource(id) {
+  if (!EDIT_ID.test(id)) return null;
+  const response = await fetch(EVENTS_URL, {cache:"no-store"});
+  if (!response.ok) throw new Error("events unavailable");
+  const events = await response.json();
+  const seen = new Set();
+  while (id && !seen.has(id) && seen.size < 5) {
+    const event = events.find(row => row.id === id);
+    if (event) return event;
+    // Никогда не загружаем URL из чата или Location напрямую.
+    seen.add(id);
+    const page = await fetch(`${SITE}/event/${id}`, {redirect:"manual", cache:"no-store"});
+    let link;
+    if ([301,302,307,308].includes(page.status)) link = page.headers.get("location");
+    else if (page.ok) {
+      const html = await page.text();
+      link = /<link\s+rel="canonical"\s+href="([^"]+)"/i.exec(html)?.[1];
+    }
+    id = eventLinkId(link?.startsWith("/event/") ? SITE + link : link || "");
+  }
+  return null;
+}
+
+function editError(field, value) {
+  if (!Object.hasOwn(EDIT_FIELDS, field)) return "Неизвестное поле.";
+  if (value === null && EDIT_OPTIONAL.has(field)) return null;
+  if (!value || typeof value !== "string") return "Это поле обязательно.";
+  if (Array.from(value).length > EDIT_FIELDS[field][1]) return `Допустимо до ${EDIT_FIELDS[field][1]} символов.`;
+  if (/[\x00-\x09\x0b-\x1f\x7f]/.test(value) || (field !== "description" && value.includes("\n"))) return "Проверьте переносы строк.";
+  if (field === "date" && (!isoDate(value) || value.startsWith("0000"))) return "Укажите дату в формате ГГГГ-ММ-ДД.";
+  if (field === "time" && !/^(?:[01]\d|2[0-3]):[0-5]\d$/.test(value)) return "Укажите время в формате ЧЧ:ММ.";
+  if (field === "ticket_url") {
+    try {
+      const url = new URL(value);
+      if (!/^https:\/\/[^/]/.test(value) || !url.hostname || url.username || url.password || /[\s\\]/.test(value)) throw new Error();
+    } catch { return "Укажите полную ссылку https:// на билеты."; }
+  }
+  return null;
+}
+
+async function editPanel(env, chatId, draft, note = "") {
+  draft.token = crypto.randomUUID().slice(0, 8);
+  await env.KV.put(editKey(chatId), JSON.stringify(draft), {expirationTtl:3600});
+  const action = (label, key) => btn(label, `edit:${draft.token}:${key}`);
+  const lines = [`Правка ${SITE}/event/${draft.id}`, note].filter(Boolean);
+  const rows = [];
+  if (draft.field) {
+    const field = draft.field;
+    lines.push(EDIT_FIELDS[field][0], Object.hasOwn(draft.changes, field) ?
+      draft.changes[field] ?? "—" : draft.before[field] ?? "—");
+    lines.push("Пришлите новое значение одним сообщением." +
+      ({date:" Формат ГГГГ-ММ-ДД.",time:" Формат ЧЧ:ММ.",price:" Укажите сумму, «Бесплатно» или несколько тарифов с условиями.",title:" Оставьте пустым, чтобы показывать исполнителя."}[field] || ""));
+    if (EDIT_OPTIONAL.has(field)) rows.push([action(field === "price" ? "Цена не указана" : "Очистить поле", "clear")]);
+    rows.push([action("Назад", "back")]);
+  } else {
+    const fields = ["title","artist","date","time","source_city","venue","price","ticket_url","description"];
+    for (const key of fields) {
+      const [label] = EDIT_FIELDS[key];
+      const changed = Object.hasOwn(draft.changes, key);
+      lines.push(`${label} — ${draft.before[key] ?? "—"}` + (changed ? ` → ${draft.changes[key] ?? "очистить"}` : ""));
+    }
+    lines.push("Выберите поле. Стрелка показывает новое значение.");
+    for (let i=0; i<fields.length; i+=2) {
+      rows.push(fields.slice(i,i+2).map(key => action(EDIT_FIELDS[key][0], key)));
+    }
+    if (Object.keys(draft.changes).length) rows.push([action("Сохранить и опубликовать", "save")]);
+  }
+  rows.push([action("Отмена", "cancel")]);
+  const parts = splitForTelegram(lines.join("\n"), 3800);
+  for (const [i, part] of parts.entries()) {
+    await send(env, chatId, part, i === parts.length - 1 ? {inline_keyboard:rows} : null, false);
+  }
+}
+
+async function pendingEdit(env, saved) {
+  return saved?.edit && !(await env.KV.get(resultKey(saved.edit.operation_id)));
+}
+
+async function beginEdit(env, chatId, id, expectedRevision) {
+  const previous = await env.KV.get(editKey(chatId), {type:"json"});
+  if (previous) return editPanel(env, chatId, previous, "Уже есть черновик. Завершите его или отмените и снова откройте ссылку.");
+  const event = await editSource(id);
+  if (!event || event.moderation_status === "rejected" || event.cancelled || event.source_status === "cancelled") {
+    return send(env, chatId, "Карточка недоступна для редактирования.");
+  }
+  const decision = await getModerationDecision(env, event.id);
+  if (decision?.status === "rejected" || await pendingEdit(env, decision)) {
+    return send(env, chatId, "Карточка отклонена или ожидает результата предыдущей правки.");
+  }
+  const queued = (await fetchModeration()).find(item => item.id === event.id);
+  if (expectedRevision && queued?.revision !== expectedRevision) {
+    return send(env, chatId, "Задача изменилась. Откройте свежую очередь.");
+  }
+  const before = editSnapshot(event);
+  return editPanel(env, chatId, {id:event.id, operation_id:crypto.randomUUID(),
+    base_revision:await editRevision(before), before, changes:{},
+    queue_revision:queued?.revision, decided_at:decision?.decided_at, source_url:event.source_url || ""});
+}
+
+async function saveEdit(env, chatId, draft) {
+  const event = await editSource(draft.id);
+  const item = (await fetchModeration()).find(e => e.id === draft.id);
+  const previous = await getModerationDecision(env, draft.id);
+  if (!event || event.id !== draft.id || event.moderation_status === "rejected" ||
+      event.cancelled || event.source_status === "cancelled" || previous?.status === "rejected" ||
+      previous?.decided_at !== draft.decided_at || await pendingEdit(env, previous) ||
+      item?.revision !== draft.queue_revision || (event.source_url || "") !== draft.source_url ||
+      await editRevision(event) !== draft.base_revision) {
+    return send(env, chatId, "Карточка или решение изменились. Правки не отправлены. Отмените черновик и откройте карточку заново.");
+  }
+  const {operation_id, base_revision, before, changes} = draft;
+  if (draft.field || !Object.keys(changes).length || Object.entries(changes).some(([k,v]) => editError(k,v))) {
+    return send(env, chatId, "Проверьте черновик перед отправкой.");
+  }
+  const decision = {event_id:event.id, source_url:draft.source_url, status:"approved",
+    fingerprint:item?.fingerprint, reasons:item?.reasons || [], decided_at:new Date().toISOString(),
+    edit:{operation_id,base_revision,before,changes}};
+  await env.KV.put(`edit-audit:${operation_id}`, JSON.stringify({...decision, after:{...before,...changes}}));
+  await setModerationDecision(env, event.id, decision);
+  await env.KV.delete(editKey(chatId));
+  const started = await triggerModerationPublish(env);
+  return send(env, chatId, started ? "Заявка на публикацию отправлена. Жду проверки сайта." :
+    "Правки в очереди. Запустить публикацию сейчас не удалось, подтверждения с сайта пока нет.");
+}
+
+async function editCallback(env, cb) {
+  const chat = cb.message.chat;
+  if (!editAdmin(env, chat, cb.from)) return answerCb(env, cb.id, "Редактор доступен администратору в личном чате.", true);
+  await answerCb(env, cb.id);
+  const [,token,key] = cb.data.split(":");
+  if (token === "open") {
+    const revision = cb.data.split(":")[3];
+    if (EDIT_ID.test(key) && /^[a-f0-9]{16}$/.test(revision)) return beginEdit(env, chat.id, key, revision);
+    return;
+  }
+  const draft = await env.KV.get(editKey(chat.id), {type:"json"});
+  if (!draft || token !== draft.token) return send(env, chat.id, "Кнопка устарела. Используйте последнее сообщение редактора.");
+  if (key === "cancel") {
+    await env.KV.delete(editKey(chat.id));
+    return send(env, chat.id, "Черновик отменён.");
+  }
+  if (key === "save") return saveEdit(env, chat.id, draft);
+  if (key === "clear" && EDIT_OPTIONAL.has(draft.field)) return setEditField(env, chat.id, draft, null);
+  if (key === "back") delete draft.field;
+  else if (Object.hasOwn(EDIT_FIELDS,key)) draft.field = key;
+  else return;
+  return editPanel(env, chat.id, draft);
+}
+
+async function setEditField(env, chatId, draft, value) {
+  const error = editError(draft.field, value);
+  if (error) return send(env, chatId, error);
+  if (value === draft.before[draft.field]) delete draft.changes[draft.field];
+  else draft.changes[draft.field] = value;
+  delete draft.field;
+  return editPanel(env, chatId, draft);
+}
+
+async function editResult(request, env) {
+  if (!env.MODERATION_SYNC_TOKEN || request.headers.get("Authorization") !== `Bearer ${env.MODERATION_SYNC_TOKEN}`) {
+    return new Response("forbidden", {status:403});
+  }
+  const result = await request.json().catch(() => null);
+  if (!result || !EDIT_ID.test(result.event_id) || !/^[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}$/.test(result.operation_id) ||
+      !["published","rejected"].includes(result.status)) return new Response("invalid result", {status:400});
+  const key = resultKey(result.operation_id);
+  if (await env.KV.get(key)) return Response.json({ok:true});
+  const audit = await env.KV.get(`edit-audit:${result.operation_id}`, {type:"json"});
+  if (!audit || audit.event_id !== result.event_id) return new Response("unknown edit", {status:409});
+  const published = result.status === "published";
+  if (published && (!/^[a-f0-9]{40}$/.test(result.deployment_sha) || result.revision !== await editRevision(audit.after))) {
+    return new Response("version mismatch", {status:409});
+  }
+  const label = `${SITE}/event/${result.event_id}`;
+  const message = published ? `Изменения опубликованы и проверены. ${label}` :
+    `Изменения не опубликованы. ${String(result.reason || "Проверьте данные").slice(0,500)}\n${label}`;
+  const sent = await send(env, env.ADMIN_ID, message, null, false);
+  if (!sent?.ok) return new Response("notification failed", {status:503});
+  await env.KV.put(key, JSON.stringify(result));
+  return Response.json({ok:true});
+}
+
 
 // Named exports keep the date and authorization behaviour unit-testable. They
 // are ignored by Cloudflare Workers at runtime.
