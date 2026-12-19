@@ -2167,7 +2167,7 @@ def _preserve_editorial_fields(result: dict, group: list[dict]) -> None:
     for row in group:
         if not row.get("id"):
             continue
-        for key in ("artist", "venue", "source_city", "price", "description", "genre", "time", "date", "title", "ticket_url"):
+        for key in ("artist", "venue", "source_city", "price", "description", "genre", "time", "date", "title", "ticket_url", "source_url"):
             if key in (row.get("editorial_fields") or []) and key in row and key not in locked:
                 locked[key] = row[key]
                 if row.get("source_url"):

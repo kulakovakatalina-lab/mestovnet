@@ -1330,7 +1330,6 @@ function render(event) {
                 <span id="wantBtnText">Я пойду!</span>
               </a>`;
               })()}
-              ${safeUrl(event.ticket_url) ? `<a href="${safeUrl(event.ticket_url)}" target="_blank" rel="noopener" class="event-source-btn event-ticket-btn">Билеты</a>` : ''}
               <a href="${safeUrl(event.source_url) || '#'}" target="_blank" rel="noopener" class="event-source-btn">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                   <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>

@@ -255,7 +255,7 @@ class TestLayout:
         assert page.locator('h1.event-info-artist').inner_text() == event['title']
         assert page.locator(f".artist-more-link[href='/artist/{performer['slug']}']").count() == 1
         assert page.locator('h1.event-info-artist вечер').count() == 0
-        assert page.locator('.event-ticket-btn').get_attribute('href') == event['ticket_url']
+        assert page.locator('.event-ticket-btn').count() == 0
         assert page.locator('.event-source-btn:not(.event-ticket-btn)').get_attribute('href') == event['source_url']
         assert page.evaluate('document.documentElement.scrollWidth <= window.innerWidth + 2')
         assert not errors

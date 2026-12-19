@@ -43,8 +43,8 @@ def test_multiple_fields_and_replay_are_one_immutable_operation():
 
 
 @pytest.mark.parametrize('bad', [{'date':'2026-02-30'}, {'time':'24:00'}, {'price':''},
-                                {'ticket_url':'https://user:password@example.org/ticket'},
-                                {'ticket_url':'javascript:alert(1)'}, {'unknown':'value'},
+                                {'source_url':'https://user:password@example.org/post'},
+                                {'source_url':'javascript:alert(1)'}, {'source_url':None}, {'ticket_url':'https://example.test/ticket'}, {'unknown':'value'},
                                 {'source_city':'Ялта'}, {'description':None}, {'artist':'SHAMAN'}])
 def test_invalid_changes_never_touch_event_or_ledger(bad):
     original = event(); old = deepcopy(original); ledger = {'version':1,'operations':[]}
@@ -67,7 +67,7 @@ def test_stale_source_or_version_and_operation_reuse_are_rejected():
 def test_edited_session_survives_reparse_without_changing_another_show():
     original = event()
     edited, ledger = apply(original, {'date':'2026-12-27','time':'20:00','artist':'Новый квартет',
-                                      'price':None,'ticket_url':None,'title':'Зимний концерт'})
+                                      'price':None,'title':'Зимний концерт'})
     fresh = {k:v for k,v in original.items() if k != 'id'}
     other = {**fresh,'date':'2026-12-28'}  # Same weekly source, a different show.
     raw = apply_overrides([deepcopy(edited),fresh,other], ledger)
@@ -75,7 +75,7 @@ def test_edited_session_survives_reparse_without_changing_another_show():
     assert len(merged)==2
     checked = next(row for row in merged if row.get('id')=='12345678')
     assert (checked['date'],checked['time'],checked['artist'])==('2026-12-27','20:00','Новый квартет')
-    assert checked['price'] is None and checked['ticket_url'] is None
+    assert checked['price'] is None
     assert checked['title']=='Зимний концерт'
     assert next(row for row in merged if row['date']=='2026-12-28')['artist']=='Квартет'
 
@@ -139,3 +139,47 @@ def test_title_fingerprint_preserves_legacy_cards_but_tracks_new_heading():
     original=event(); fp=event_fingerprint(original,[])
     assert event_fingerprint({**original,'title':None},[])==fp
     assert event_fingerprint({**original,'title':'Новая программа'},[])!=fp
+
+
+def test_source_change_is_explicit_audited_and_survives_old_and_new_sources():
+    from event_edits import publication_decision
+    from moderation_queue import event_fingerprint
+    original=event(); original['ticket_url']='https://example.test/foreign-ticket'
+    request=decision(original, {'source_url':'https://t.me/artist/2', 'price':None})
+    rows,ledger,result=apply_decisions([original],[request],{'version':1,'operations':[]})
+    edited=rows[0];op=ledger['operations'][0]
+    assert result[0]['status']=='applied'
+    assert edited['source_url']=='https://t.me/artist/2'
+    assert edited['ticket_url']==original['ticket_url']
+    assert op['before']['source_url']==original['source_url']
+    assert op['after']['source_url']==edited['source_url']
+    issues=['нет постера'];fp=event_fingerprint(edited,issues)
+    assert publication_decision(request,edited,issues,fp,ledger)['status']=='approved'
+    external={**edited,'source_url':'https://t.me/artist/999'}
+    assert publication_decision(request,external,issues,fp,ledger)['status'] is None
+    for url in [original['source_url'],edited['source_url']]:
+        fresh={**original,'source_url':url};fresh.pop('id')
+        other={**fresh,'date':'2026-12-28'};before_other=deepcopy(other)
+        restored=apply_overrides([fresh,other],ledger)
+        assert restored[0]['source_url']==edited['source_url']
+        assert restored[0]['id']==original['id'] and restored[0]['price'] is None
+        assert restored[1]==before_other and restored[1]['source_url']==url
+    fresh={**original,'id':'99887766'}
+    restored=apply_overrides([edited,fresh],ledger)
+    merged=deduplicate_events(restored)
+    assert len(merged)==1 and merged[0]['source_url']==edited['source_url']
+    # A previous draft cannot treat a later external source replacement as its own change.
+    assert apply_decisions([external],[request],{'version':1,'operations':[]})[2][0]['status']=='rejected'
+    assert apply_decisions(rows,[request],ledger)[2]==result
+
+
+def test_new_source_and_later_edits_restore_all_historical_urls():
+    original=event(); edited,ledger=apply(original,{'source_url':'https://t.me/artist/2'})
+    request=decision(edited,{'source_url':'https://t.me/artist/3','title':'Зимний джаз'})
+    rows,ledger,result=apply_decisions([edited],[request],ledger)
+    assert result[0]['status']=='applied'
+    for url in ['https://t.me/artist/1','https://t.me/artist/2','https://t.me/artist/3']:
+        incoming={**original,'source_url':url};incoming.pop('id')
+        apply_overrides([incoming],ledger)
+        assert incoming['source_url']=='https://t.me/artist/3' and incoming['title']=='Зимний джаз'
+        assert incoming['id']==original['id']

@@ -1204,10 +1204,10 @@ export default {
 // Редактор использует отдельный черновик. Для ревизии важны имена и порядок ключей.
 const EDIT_FIELDS = {
   artist: ["Исполнитель", 180], date: ["Дата", 10], description: ["Описание", 4000],
-  price: ["Цена", 160], source_city: ["Город", 100], ticket_url: ["Билеты", 2048],
+  price: ["Цена", 160], source_city: ["Город", 100], source_url: ["Источник", 2048],
   time: ["Время", 5], title: ["Название", 180], venue: ["Площадка", 250],
 };
-const EDIT_OPTIONAL = new Set(["title", "price", "ticket_url"]);
+const EDIT_OPTIONAL = new Set(["title", "price"]);
 const EDIT_ID = /^[a-f0-9]{8}(?:-[a-f0-9]{12})?$/;
 const editKey = id => `event-draft:${id}`;
 const resultKey = id => `edit-result:${id}`;
@@ -1255,11 +1255,11 @@ function editError(field, value) {
   if (/[\x00-\x09\x0b-\x1f\x7f]/.test(value) || (field !== "description" && value.includes("\n"))) return "Проверьте переносы строк.";
   if (field === "date" && (!isoDate(value) || value.startsWith("0000"))) return "Укажите дату в формате ГГГГ-ММ-ДД.";
   if (field === "time" && !/^(?:[01]\d|2[0-3]):[0-5]\d$/.test(value)) return "Укажите время в формате ЧЧ:ММ.";
-  if (field === "ticket_url") {
+  if (field === "source_url") {
     try {
       const url = new URL(value);
       if (!/^https:\/\/[^/]/.test(value) || !url.hostname || url.username || url.password || /[\s\\]/.test(value)) throw new Error();
-    } catch { return "Укажите полную ссылку https:// на билеты."; }
+    } catch { return "Укажите полную ссылку https:// на источник."; }
   }
   return null;
 }
@@ -1279,7 +1279,7 @@ async function editPanel(env, chatId, draft, note = "") {
     if (EDIT_OPTIONAL.has(field)) rows.push([action(field === "price" ? "Цена не указана" : "Очистить поле", "clear")]);
     rows.push([action("Назад", "back")]);
   } else {
-    const fields = ["title","artist","date","time","source_city","venue","price","ticket_url","description"];
+    const fields = ["title","artist","date","time","source_city","venue","price","source_url","description"];
     for (const key of fields) {
       const [label] = EDIT_FIELDS[key];
       const changed = Object.hasOwn(draft.changes, key);

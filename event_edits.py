@@ -10,8 +10,8 @@ import uuid
 
 ROOT = Path(__file__).resolve().parent
 FIELDS = dict(artist=180, date=10, description=4000, price=160, source_city=100,
-              ticket_url=2048, time=5, title=180, venue=250)
-OPTIONAL = {'title', 'price', 'ticket_url'}
+              source_url=2048, time=5, title=180, venue=250)
+OPTIONAL = {'title', 'price'}
 IDENTITY = ('date', 'time', 'artist', 'source_city', 'venue')
 ID = re.compile(r'[a-f0-9]{8}(?:-[a-f0-9]{12})?')
 
@@ -41,11 +41,11 @@ def validate(event, cities=None, venues=None):
         raise ValueError('date: нужен формат ГГГГ-ММ-ДД') from None
     if not re.fullmatch(r'(?:[01]\d|2[0-3]):[0-5]\d', event['time']):
         raise ValueError('time: нужен формат ЧЧ:ММ')
-    link = event.get('ticket_url')
+    link = event.get('source_url')
     if link:
         parsed = urlsplit(link)
         if parsed.scheme != 'https' or not parsed.hostname or parsed.username or parsed.password or re.search(r'[\s\\]', link):
-            raise ValueError('ticket_url: нужна полная ссылка https без логина и пароля')
+            raise ValueError('source_url: нужна полная ссылка https без логина и пароля')
     if cities is not None and event['source_city'] not in {c['name'] for c in cities if c.get('slug') != 'all'}:
         raise ValueError('source_city: выберите населённый пункт из справочника')
     known = [v for v in venues or [] if event['venue'] in [v['name'], *v.get('aliases', [])]]
@@ -145,7 +145,7 @@ def apply_overrides(events, ledger=None, redirects=None):
         group = groups.setdefault(key, dict(fields={}, identities=set(), urls=set()))
         group['fields'].update(op['changes'])
         group['identities'].update(value for value in [_identity(op['before']), _identity(op['after'])] if value is not None)
-        group['urls'].update(_url(u) for u in [op['source_url'], *op.get('additional_sources', [])] if u)
+        group['urls'].update(_url(u) for u in [op['source_url'], op['after'].get('source_url'), *op.get('additional_sources', [])] if u)
     for event in events:
         explicit = canonical(event.get('id'))
         matches = [key for key, group in groups.items() if explicit == key or (
@@ -167,7 +167,8 @@ def publication_decision(decision, event, issues, fingerprint, ledger):
                       if isinstance(edit, dict) and row['operation_id'] == edit.get('operation_id')), None)
     valid = (decision.get('status') == 'approved' and operation
              and operation['event_id'] == event.get('id')
-             and operation['source_url'] == decision.get('source_url') == event.get('source_url')
+             and operation['source_url'] == decision.get('source_url')
+             and operation['after'].get('source_url') == event.get('source_url')
              and operation['base_revision'] == edit.get('base_revision')
              and operation['before'] == edit.get('before')
              and operation['changes'] == edit.get('changes')
