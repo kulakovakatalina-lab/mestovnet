@@ -18,6 +18,7 @@ jobs:
     outputs:
       changed: ${{ steps.commit.outputs.changed }}
       deploy_ref: ${{ steps.commit.outputs.deploy_ref }}
+      has_edits: ${{ steps.edits.outputs.has_edits }}
     env:
       MODERATION_WORKER_URL: ${{ secrets.MODERATION_WORKER_URL }}
       MODERATION_SYNC_TOKEN: ${{ secrets.MODERATION_SYNC_TOKEN }}
@@ -26,6 +27,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
+          ref: main
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -44,6 +46,29 @@ jobs:
               raise SystemExit("Cannot read moderation decisions from Worker")
           PY
 
+      - name: Preserve rollback points
+        run: python3 scripts/version_snapshot.py protect --output /tmp/editor-before.json
+
+      - name: Apply editor operations
+        id: edits
+        run: |
+          python3 apply_event_edits.py --results /tmp/editor-results.json
+          python3 - <<'PY'
+          import json, os
+          results = json.load(open('/tmp/editor-results.json'))
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as output:
+              output.write(f"has_edits={'true' if results else 'false'}\n")
+          PY
+
+      - name: Save editor results for publication verification
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: editor-results
+          path: /tmp/editor-results.json
+          if-no-files-found: ignore
+          retention-days: 7
+
       - name: Apply moderation decision
         run: |
           python moderation_queue.py
@@ -51,24 +76,28 @@ jobs:
           python build_artists.py
           python generate_pages.py
 
+      - name: Validate publication
+        run: pytest tests/ -q
+
       - name: Commit and publish if changed
         id: commit
         run: |
           if git diff --quiet; then
             echo "Decision was already published; nothing to commit."
             echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "deploy_ref=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
             exit 0
           fi
           git config user.name "MestovNet Bot"
           git config user.email "mestovnet-bot@users.noreply.github.com"
           # Добавляем только данные и результаты сборки, а не любые новые файлы.
-          git add -A -- events.json moderation.json moderation_decisions.json \
+          git add -A -- events.json event_edits.json moderation.json moderation_decisions.json \
             source_health.json artists.json venues.json settings.json \
             .generated-pages.json .legacy-generated-pages-migrated.json \
             index.html cities/ genre/ venues/ artist/ event/ current-events/ \
             sitemap.xml robots.txt images/events/
           git commit -m "moderation: publish decision"
-          git push origin HEAD:main
+          python3 scripts/version_snapshot.py publish --before /tmp/editor-before.json --output /tmp/editor-release.json
           echo "changed=true" >> "$GITHUB_OUTPUT"
           echo "deploy_ref=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
 
@@ -79,3 +108,37 @@ jobs:
     with:
       deploy_ref: ${{ needs.publish.outputs.deploy_ref }}
     secrets: inherit
+
+
+  confirm-editor:
+    needs: [publish, deploy]
+    if: always() && needs.publish.outputs.has_edits == 'true'
+    runs-on: ubuntu-latest
+    env:
+      MODERATION_WORKER_URL: ${{ secrets.MODERATION_WORKER_URL }}
+      MODERATION_SYNC_TOKEN: ${{ secrets.MODERATION_SYNC_TOKEN }}
+      EXPECTED_REVISION: ${{ needs.publish.outputs.deploy_ref }}
+      PUBLISH_RESULT: ${{ needs.publish.result }}
+      DEPLOY_RESULT: ${{ needs.deploy.result }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.publish.outputs.deploy_ref || github.sha }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - uses: actions/download-artifact@v4
+        with:
+          name: editor-results
+          path: /tmp/editor-result
+      - name: Verify live publication and report result
+        run: |
+          python3 - <<'PY'
+          import json, os
+          from notify_event_edits import deliver
+          results = json.load(open('/tmp/editor-result/editor-results.json'))
+          failed = os.environ['PUBLISH_RESULT'] != 'success' or os.environ['DEPLOY_RESULT'] not in {'success', 'skipped'}
+          deliver(results, os.environ['EXPECTED_REVISION'], os.environ['MODERATION_WORKER_URL'],
+                  os.environ['MODERATION_SYNC_TOKEN'], failed=failed)
+          PY

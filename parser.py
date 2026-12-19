@@ -2167,8 +2167,8 @@ def _preserve_editorial_fields(result: dict, group: list[dict]) -> None:
     for row in group:
         if not row.get("id"):
             continue
-        for key in ("artist", "venue", "source_city", "price", "description", "genre", "time"):
-            if key in (row.get("editorial_fields") or []) and row.get(key) and key not in locked:
+        for key in ("artist", "venue", "source_city", "price", "description", "genre", "time", "date", "title", "ticket_url"):
+            if key in (row.get("editorial_fields") or []) and key in row and key not in locked:
                 locked[key] = row[key]
                 if row.get("source_url"):
                     result.setdefault("field_sources", {})[key] = (row.get("field_sources") or {}).get(key, row["source_url"])
@@ -3346,7 +3346,9 @@ def main(days_back: int = DAYS_BACK, dry_run: bool = False):
     if past_found:
         print(f"Отброшено новых прошедших событий: {past_found}")
 
-    merged_raw = existing + all_events
+    from event_edits import apply_overrides
+    editorial_redirects = {row["old"]: row["target"] for row in MERGED_SESSIONS}
+    merged_raw = apply_overrides(existing + all_events, redirects=editorial_redirects)
 
     before2 = len(merged_raw)
     merged = deduplicate_events(merged_raw)
@@ -3490,6 +3492,8 @@ def main(days_back: int = DAYS_BACK, dry_run: bool = False):
     )
 
     _print_validation_report(before_validation, accepted_count, rejected, restored_count)
+    apply_overrides(merged, redirects=editorial_redirects)
+    merged, _ = drop_excluded_artists(merged)
     prepare_descriptions(merged)
     _print_source_report(source_stats, validation_candidates, merged)
 

@@ -25,6 +25,7 @@ jobs:
     outputs:
       changed: ${{ steps.commit.outputs.changed }}
       deploy_ref: ${{ steps.commit.outputs.deploy_ref }}
+      has_edits: ${{ steps.edits.outputs.has_edits }}
     permissions:
       contents: write
       actions: write
@@ -99,10 +100,31 @@ jobs:
           path: .cache/llm
           key: ${{ steps.llm-cache.outputs.cache-primary-key }}
 
-      - name: Проверить события и обновить модерацию
+      - name: Проверить извлечённые события
+        run: python repair_event_data.py
+
+      - name: Apply editor operations
+        id: edits
         run: |
-          python repair_event_data.py
-          python moderation_queue.py
+          python3 apply_event_edits.py --allow-offline --results /tmp/editor-results.json
+          python3 - <<'PY'
+          import json, os
+          results = json.load(open('/tmp/editor-results.json'))
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as output:
+              output.write(f"has_edits={'true' if results else 'false'}\n")
+          PY
+
+      - name: Save editor results for publication verification
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: editor-results
+          path: /tmp/editor-results.json
+          if-no-files-found: ignore
+          retention-days: 7
+
+      - name: Обновить модерацию
+        run: python moderation_queue.py
 
       - name: Сохранить решения фильтра живой музыки
         if: always()
@@ -154,7 +176,7 @@ jobs:
           fi
 
           # Добавляем только данные и результаты сборки, а не любые новые файлы.
-          git add -A -- events.json moderation.json moderation_decisions.json \
+          git add -A -- events.json event_edits.json moderation.json moderation_decisions.json \
             source_health.json artists.json venues.json \
             .generated-pages.json .legacy-generated-pages-migrated.json \
             index.html cities/ genre/ venues/ artist/ event/ current-events/ \
@@ -328,4 +350,37 @@ jobs:
           with urllib.request.urlopen(request, timeout=30) as response:
               if response.status != 200:
                   raise RuntimeError(f"Telegram вернул HTTP {response.status}")
+          PY
+
+  confirm-editor:
+    needs: [parse-and-deploy, deploy]
+    if: always() && needs.parse-and-deploy.outputs.has_edits == 'true'
+    runs-on: ubuntu-latest
+    env:
+      MODERATION_WORKER_URL: ${{ secrets.MODERATION_WORKER_URL }}
+      MODERATION_SYNC_TOKEN: ${{ secrets.MODERATION_SYNC_TOKEN }}
+      EXPECTED_REVISION: ${{ needs.parse-and-deploy.outputs.deploy_ref }}
+      PUBLISH_RESULT: ${{ needs.parse-and-deploy.result }}
+      DEPLOY_RESULT: ${{ needs.deploy.result }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.parse-and-deploy.outputs.deploy_ref || github.sha }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - uses: actions/download-artifact@v4
+        with:
+          name: editor-results
+          path: /tmp/editor-result
+      - name: Verify live publication and report result
+        run: |
+          python3 - <<'PY'
+          import json, os
+          from notify_event_edits import deliver
+          results = json.load(open('/tmp/editor-result/editor-results.json'))
+          failed = os.environ['PUBLISH_RESULT'] != 'success' or os.environ['DEPLOY_RESULT'] not in {'success', 'skipped'}
+          deliver(results, os.environ['EXPECTED_REVISION'], os.environ['MODERATION_WORKER_URL'],
+                  os.environ['MODERATION_SYNC_TOKEN'], failed=failed)
           PY
