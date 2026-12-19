@@ -33,4 +33,7 @@ def test_immediate_workflow_syncs_decisions_and_generates_the_site():
     assert "MODERATION_SYNC_TOKEN: ${{ secrets.MODERATION_SYNC_TOKEN }}" in WORKFLOW
     assert "python moderation_queue.py" in WORKFLOW
     assert "python generate_pages.py" in WORKFLOW
-    assert 'git push origin HEAD:main' in WORKFLOW
+    assert 'scripts/version_snapshot.py publish' in WORKFLOW
+    assert 'events.json event_edits.json' in WORKFLOW
+    assert 'notify_event_edits import deliver' in WORKFLOW
+    assert WORKFLOW.index('apply_event_edits.py --results') < WORKFLOW.index('python moderation_queue.py')
