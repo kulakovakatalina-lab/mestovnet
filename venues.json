@@ -1207,10 +1207,15 @@
     "aliases": [
       "Зал «Хрустальный»"
     ],
-    "description": null,
-    "desc_baseline_count": 0,
+    "description": "«Хрустальный» — зал курортного комплекса «Ялта-Интурист» в Ялте, на улице Дражинского, 50. Площадка используется для мероприятий и концертных программ.",
+    "desc_baseline_count": 3,
     "lat": null,
-    "lon": null
+    "lon": null,
+    "description_sources": [
+      "https://www.yaltaintourist.ru/yalta/congress",
+      "https://t.me/hotel_yalta_intourist/3142"
+    ],
+    "description_checked_at": "2026-12-20"
   },
   {
     "slug": "zvezdnyy",
@@ -2973,10 +2978,14 @@
     "aliases": [
       "Севастопольский центр культуры и искусств"
     ],
-    "description": null,
-    "desc_baseline_count": 0,
+    "description": "Севастопольский центр культуры и искусств находится на улице Ленина, 25. В центре есть концертный, конференц- и выставочный залы; в афише — концерты и спектакли.",
+    "desc_baseline_count": 1,
     "lat": null,
-    "lon": null
+    "lon": null,
+    "description_sources": [
+      "https://xn--h1aduu.xn--p1ai/istoriya/"
+    ],
+    "description_checked_at": "2026-12-20"
   },
   {
     "slug": "sevastopol-art-kafe-snezhinka",
@@ -2987,10 +2996,15 @@
     "aliases": [
       "Севастополь, арт-кафе «Снежинка»"
     ],
-    "description": null,
-    "desc_baseline_count": 0,
+    "description": "Арт-кафе «Снежинка» находится на Большой Морской, 19 в Севастополе. Здесь проходят концерты, танцевальные и театральные вечера, кинопоказы, лекции и выставки.",
+    "desc_baseline_count": 1,
     "lat": null,
-    "lon": null
+    "lon": null,
+    "description_sources": [
+      "https://artsnezhinka.ru/",
+      "https://afisha.payberry.ru/snejinka"
+    ],
+    "description_checked_at": "2026-12-20"
   },
   {
     "slug": "massandra-egorovskiy-zal",
@@ -3001,10 +3015,15 @@
     "aliases": [
       "Массандра, Егоровский зал"
     ],
-    "description": null,
-    "desc_baseline_count": 0,
+    "description": "Егоровский зал находится на головном винзаводе «Массандра» и назван в честь винодела Александра Егорова. Помимо дегустаций, в зале проходят музыкальные концерты.",
+    "desc_baseline_count": 1,
     "lat": null,
-    "lon": null
+    "lon": null,
+    "description_sources": [
+      "https://old-mass.massandra.su/news/356-v-massandre-otkrylis-novye-degustacionnye-zaly.html",
+      "https://afisha.payberry.ru/jazz_v_massandre"
+    ],
+    "description_checked_at": "2026-12-20"
   },
   {
     "slug": "botanicheskiy-sad-kfu-rozovaya-gostinaya",
@@ -3048,10 +3067,16 @@
     "aliases": [
       "Гостиница \"Севастополь\""
     ],
-    "description": null,
-    "desc_baseline_count": 0,
+    "description": "Отель «Севастополь» находится на проспекте Нахимова, 8 в Севастополе. В отеле есть конференц-залы; здесь также проходят концерты.",
+    "desc_baseline_count": 1,
     "lat": null,
-    "lon": null
+    "lon": null,
+    "description_sources": [
+      "https://sevastopol-hotel.com.ru/contacts/",
+      "https://sevastopol-hotel.com.ru/vrb_resources/conference_booklet.pdf",
+      "https://krim-gf.ru/events/время-чудес/"
+    ],
+    "description_checked_at": "2026-12-20"
   },
   {
     "slug": "mramornye-peschery",
@@ -3094,10 +3119,16 @@
     "aliases": [
       "Театр им. Горького"
     ],
-    "description": null,
-    "desc_baseline_count": 0,
+    "description": "Крымский академический русский драматический театр имени М. Горького находится в Симферополе на улице Пушкина, 15. Театр ведёт историю с 1821 года; помимо спектаклей, здесь проходят концертные программы.",
+    "desc_baseline_count": 1,
     "lat": null,
-    "lon": null
+    "lon": null,
+    "description_sources": [
+      "https://rusteatrkrym.ru/krymskij-akademicheskij-russkij-dramaticheskij-teatr-imeni-m-gorkogo-2-2/kontakty/kontakty-i-kak-dobratsja/",
+      "https://www.culture.ru/institutes/10895/krymskii-akademicheskii-russkii-dramaticheskii-teatr-im-m-gorkogo",
+      "https://simferopol.kassa24.ru/event/orkestr2027-1"
+    ],
+    "description_checked_at": "2026-12-20"
   },
   {
     "slug": "sevastopol-stski",
@@ -3136,10 +3167,15 @@
     "aliases": [
       "МОА РЕСТ, ул. Большевистская, 28"
     ],
-    "description": null,
-    "desc_baseline_count": 0,
+    "description": "МОА РЕСТ — рыбный ресторан в Симферополе на Большевистской улице. В афише площадки есть выступления с вокалом и фортепиано.",
+    "desc_baseline_count": 1,
     "lat": null,
-    "lon": null
+    "lon": null,
+    "description_sources": [
+      "https://moa-rest-simferopol.clients.site/",
+      "https://t.me/purplecaseband/215"
+    ],
+    "description_checked_at": "2026-12-20"
   },
   {
     "slug": "karaoke-klub-soho",
@@ -3150,10 +3186,15 @@
     "aliases": [
       "Караоке-клуб «СОХО»"
     ],
-    "description": null,
-    "desc_baseline_count": 0,
+    "description": "«СОХО» — караоке-клуб в Севастополе, где проходят музыкальные вечера и выступления с живым сопровождением.",
+    "desc_baseline_count": 1,
     "lat": null,
-    "lon": null
+    "lon": null,
+    "description_sources": [
+      "https://vk.com/wall-142764067_831",
+      "https://tmaks.ru/en/c/vk/soho.sevas"
+    ],
+    "description_checked_at": "2026-12-20"
   },
   {
     "slug": "sevtyuz-osnovnaya-stsena",
