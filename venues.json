@@ -68,7 +68,7 @@
     "name": "Севастопольский ЦКиИ",
     "city": "Севастополь",
     "address": "ул. Ленина, 25",
-    "event_count": 31,
+    "event_count": 30,
     "aliases": [
       "СЦКИ",
       "СЦКИ, ул Ленина, 25, Севастополь",
@@ -90,7 +90,8 @@
       "Ресто-бар «У Чёрного моря»",
       "Ресторан 'У Чёрного моря'",
       "Ресторан «У Чёрного моря»",
-      "Ресторан «У Чёрного моря», Севастополь"
+      "Ресторан «У Чёрного моря», Севастополь",
+      "ресто-бар «У Чёрного моря»"
     ],
     "description": "За столиками здесь слушают живой вокал, танцуют под хиты 80–90-х и поют вместе с оркестром. Ирина Депутович ведёт ретровечеринки и музыкальные игры, Севастопольский эстрадный оркестр Валентина Таева привозит рок-хиты, а Любовь Фатеева играет мировые мелодии на виолончели.",
     "desc_baseline_count": 13,
@@ -552,6 +553,21 @@
     "lon": 34.100806
   },
   {
+    "slug": "boombox",
+    "name": "Boombox",
+    "city": "Севастополь",
+    "address": "ул. Одесская, 27Б",
+    "event_count": 5,
+    "aliases": [
+      "Boombox",
+      "Бар «Бумбокс»"
+    ],
+    "description": "Boombox — диско-бар и концертная площадка в Севастополе с живыми концертами и тематическими вечеринками. Среди гостей — Игорь Растеряев, панк-рок-группа «Йорш» и Helvegen, соединяющие фольклор с тяжёлым современным звучанием.",
+    "desc_baseline_count": 3,
+    "lat": 44.606507,
+    "lon": 33.520673
+  },
+  {
     "slug": "dvorets-dyulber",
     "name": "Дворец «Дюльбер»",
     "city": "Ялта",
@@ -706,21 +722,6 @@
     "desc_baseline_count": 4,
     "lat": 44.588803,
     "lon": 33.489841
-  },
-  {
-    "slug": "boombox",
-    "name": "Boombox",
-    "city": "Севастополь",
-    "address": "ул. Одесская, 27Б",
-    "event_count": 4,
-    "aliases": [
-      "Boombox",
-      "Бар «Бумбокс»"
-    ],
-    "description": "Boombox — диско-бар и концертная площадка в Севастополе с живыми концертами и тематическими вечеринками. Среди гостей — Игорь Растеряев, панк-рок-группа «Йорш» и Helvegen, соединяющие фольклор с тяжёлым современным звучанием.",
-    "desc_baseline_count": 3,
-    "lat": 44.606507,
-    "lon": 33.520673
   },
   {
     "slug": "teatr-imeni-a-s-pushkina",
@@ -2963,6 +2964,20 @@
     "lon": null
   },
   {
+    "slug": "sevastopolskiy-tsentr-kultury-i-iskusstv",
+    "name": "Севастопольский центр культуры и искусств",
+    "city": "Севастополь",
+    "address": "",
+    "event_count": 1,
+    "aliases": [
+      "Севастопольский центр культуры и искусств"
+    ],
+    "description": null,
+    "desc_baseline_count": 0,
+    "lat": null,
+    "lon": null
+  },
+  {
     "slug": "sevastopol-art-kafe-snezhinka",
     "name": "Севастополь, арт-кафе «Снежинка»",
     "city": "Севастополь",
@@ -3108,6 +3123,20 @@
     "lon": null
   },
   {
+    "slug": "stantsiya-kurskaya",
+    "name": "станция «Курская»",
+    "city": "Судак",
+    "address": "",
+    "event_count": 1,
+    "aliases": [
+      "станция «Курская»"
+    ],
+    "description": null,
+    "desc_baseline_count": 0,
+    "lat": null,
+    "lon": null
+  },
+  {
     "slug": "moa-rest",
     "name": "МОА РЕСТ",
     "city": "Симферополь",
@@ -3151,20 +3180,6 @@
       "https://sevtyuz.ru/section-media/news/novogodnij-kruiz-hit-sevtyuza-vozvrashaetsya-na-scenu/"
     ],
     "description_checked_at": "2026-12-14",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "slug": "stantsiya-kurskaya",
-    "name": "станция «Курская»",
-    "city": "Судак",
-    "address": "",
-    "event_count": 1,
-    "aliases": [
-      "станция «Курская»"
-    ],
-    "description": null,
-    "desc_baseline_count": 0,
     "lat": null,
     "lon": null
   }

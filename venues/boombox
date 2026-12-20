@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Boombox — афиша в Севастополе · Местов.Нет</title>
-  <meta name="description" content="Концерты и живая музыка в Boombox, в Севастополе. 1 ближайших событий. Расписание и билеты.">
+  <meta name="description" content="Концерты и живая музыка в Boombox, в Севастополе. 2 ближайших событий. Расписание и билеты.">
   <link rel="canonical" href="https://mestov.net/venues/boombox">
   <meta property="og:title" content="Boombox — афиша в Севастополе · Местов.Нет">
-  <meta property="og:description" content="Концерты и живая музыка в Boombox, в Севастополе. 1 ближайших событий. Расписание и билеты.">
+  <meta property="og:description" content="Концерты и живая музыка в Boombox, в Севастополе. 2 ближайших событий. Расписание и билеты.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -50,6 +50,21 @@
         "name": "АнимациЯ, Костя Кулясов"
       },
       "image": "/images/events/addd6a5b3066c590242ebf6ddfd9d001.jpg"
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "Neverlove Unluvd",
+      "startDate": "2027-03-20T19:00:00+03:00",
+      "location": {
+        "@type": "MusicVenue",
+        "name": "Boombox"
+      },
+      "description": "Концерт в рамках тура «Новая эра 2027»! Границы между лирикой и рёвом гитар, романтикой и провокацией стёрты. Neverlove и Unluvd объединились, чтобы дарить драйв вне рамок метала и поп-музыки. Новая эра — это свобода в каждой секунде. Раздели её с нами!",
+      "performer": {
+        "@type": "MusicGroup",
+        "name": "Neverlove Unluvd"
+      },
+      "image": "/images/events/3941c22c2f89a7c5959963b8a2c9306b.jpg"
     }
   ]
 }

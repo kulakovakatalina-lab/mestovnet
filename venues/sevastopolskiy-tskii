@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Севастопольский ЦКиИ — афиша в Севастополе · Местов.Нет</title>
-  <meta name="description" content="Концерты и живая музыка в Севастопольский ЦКиИ, в Севастополе. 6 ближайших событий. Расписание и билеты.">
+  <meta name="description" content="Концерты и живая музыка в Севастопольский ЦКиИ, в Севастополе. 5 ближайших событий. Расписание и билеты.">
   <link rel="canonical" href="https://mestov.net/venues/sevastopolskiy-tskii">
   <meta property="og:title" content="Севастопольский ЦКиИ — афиша в Севастополе · Местов.Нет">
-  <meta property="og:description" content="Концерты и живая музыка в Севастопольский ЦКиИ, в Севастополе. 6 ближайших событий. Расписание и билеты.">
+  <meta property="og:description" content="Концерты и живая музыка в Севастопольский ЦКиИ, в Севастополе. 5 ближайших событий. Расписание и билеты.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -80,21 +80,6 @@
         "name": "Севастопольский симфонический оркестр"
       },
       "image": "/images/events/ff4ed6d9c47c2493863326bb0a6338e5.jpg"
-    },
-    {
-      "@type": "MusicEvent",
-      "name": "Анна Шакель, ENWAY, Алим Куртмеметов, джаз-трио «А3»",
-      "startDate": "2027-01-03T18:00:00+03:00",
-      "location": {
-        "@type": "MusicVenue",
-        "name": "Севастопольский ЦКиИ"
-      },
-      "description": "«Новогодний джазовый экспресс» объединит рождественские стандарты и песни советского кино. Анна Шакель и ENWAY споют под аккомпанемент саксофониста Алима Куртмеметова и трио «А3». В программе — Let It Snow и «Пять минут» из «Карнавальной ночи».",
-      "performer": {
-        "@type": "MusicGroup",
-        "name": "Анна Шакель, ENWAY, Алим Куртмеметов, джаз-трио «А3»"
-      },
-      "image": "/images/events/fec482bc5cadc8837a901782c898ec9d.jpg"
     },
     {
       "@type": "MusicEvent",

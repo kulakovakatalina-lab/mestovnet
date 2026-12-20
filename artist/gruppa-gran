@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Грань — концерты в Крыму, Симферополь · Местов.Нет</title>
-  <meta name="description" content="Расписание концертов Грань в Крыму (Симферополь). 1 ближайших событий.">
+  <meta name="description" content="Расписание концертов Грань в Крыму (Симферополь). 0 ближайших событий.">
   <link rel="canonical" href="https://mestov.net/artist/gruppa-gran">
   <meta property="og:title" content="Грань — концерты в Крыму, Симферополь · Местов.Нет">
-  <meta property="og:description" content="Расписание концертов Грань в Крыму (Симферополь). 1 ближайших событий.">
+  <meta property="og:description" content="Расписание концертов Грань в Крыму (Симферополь). 0 ближайших событий.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -29,26 +29,6 @@
     {
       "@type": "MusicGroup",
       "name": "Грань"
-    },
-    {
-      "@type": "MusicEvent",
-      "name": "Грань",
-      "startDate": "2026-12-19T21:00:00+03:00",
-      "performer": {
-        "@type": "MusicGroup",
-        "name": "Грань"
-      },
-      "location": {
-        "@type": "MusicVenue",
-        "name": "Рок-н-рольщики (Симферополь)",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Симферополь",
-          "addressCountry": "RU"
-        }
-      },
-      "description": "кавер-концерт мировых и русскоязычных рок-хитов",
-      "image": "/images/events/auto-1229ff3bd36212438b80dbd94da676ee.jpg"
     }
   ]
 }
