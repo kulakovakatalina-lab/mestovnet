@@ -1,4 +1,43 @@
 {
   "version": 1,
-  "operations": []
+  "operations": [
+    {
+      "operation_id": "dc6fcda6-859a-420c-a66a-640bba33c2a4",
+      "event_id": "b13208ff",
+      "source_url": "https://yalta.kassa24.ru/event/orkestr2027",
+      "additional_sources": [
+        "https://t.me/koncertykrym/2453"
+      ],
+      "base_revision": "6db737ac6c5c3c383d6fded050c6747e70c8f858950c4f46a52eb3bb9e744493",
+      "before": {
+        "artist": "Оркестр.2027, Крымский академический симфонический оркестр",
+        "date": "2027-01-10",
+        "description": "Новогодний концерт Крымского академического симфонического оркестра",
+        "price": "500-700 ₽",
+        "source_city": "Ялта",
+        "source_url": "https://yalta.kassa24.ru/event/orkestr2027",
+        "time": "18:00",
+        "title": null,
+        "venue": "Ялтинский театр имени А. П. Чехова"
+      },
+      "changes": {
+        "price": "700 ₽",
+        "title": "Оркестр.2027",
+        "artist": "Крымский академический симфонический оркестр"
+      },
+      "after": {
+        "artist": "Крымский академический симфонический оркестр",
+        "date": "2027-01-10",
+        "description": "Новогодний концерт Крымского академического симфонического оркестра",
+        "price": "700 ₽",
+        "source_city": "Ялта",
+        "source_url": "https://yalta.kassa24.ru/event/orkestr2027",
+        "time": "18:00",
+        "title": "Оркестр.2027",
+        "venue": "Ялтинский театр имени А. П. Чехова"
+      },
+      "revision": "8d9afc8387b8d46633d608d24840b2f759e773eb04b75f1443d9c8efcd241576",
+      "decided_at": "2026-12-20T18:05:01.904Z"
+    }
+  ]
 }

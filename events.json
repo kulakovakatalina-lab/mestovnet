@@ -22468,10 +22468,10 @@
     "id": "b13208ff",
     "date": "2027-01-10",
     "time": "18:00",
-    "artist": "Оркестр.2027, Крымский академический симфонический оркестр",
+    "artist": "Крымский академический симфонический оркестр",
     "event_type": "концерт",
     "venue": "Ялтинский театр имени А. П. Чехова",
-    "price": "500-700 ₽",
+    "price": "700 ₽",
     "description": "Новогодний концерт Крымского академического симфонического оркестра",
     "source_city": "Ялта",
     "source_channel": "kassa24",
@@ -22501,12 +22501,19 @@
     "image": "/images/events/9309d7e964e6cd02ba9caeb7f3de83b4.jpg",
     "post_date": "2026-12-18T10:26:15+00:00",
     "source_status": "active",
-    "editorial_review": "Касса24: подтвердить программу и сеанс по первоисточнику",
     "ticket_url": "https://yalta.kassa24.ru/event/orkestr2027",
-    "needs_review": true,
-    "review_reasons": [
-      "Касса24: подтвердить программу и сеанс по первоисточнику"
-    ]
+    "needs_review": false,
+    "review_reasons": [],
+    "title": "Оркестр.2027",
+    "editorial_fields": [
+      "price",
+      "title",
+      "artist"
+    ],
+    "moderation_status": "approved",
+    "moderated_at": "2026-12-20T18:05:01.904Z",
+    "moderation_decision_reasons": [],
+    "moderation_decision_fingerprint": "16ab4dd34aab891a05a01b0b74323dce84966037c8a13d703d3a2184b6c2a418"
   },
   {
     "source_url": "https://simferopol.kassa24.ru/event/orkestr2027-1",
