@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Концерт «Космос в музыке» — концерты в Крыму, Научный · Местов.Нет</title>
-  <meta name="description" content="Расписание концертов Концерт «Космос в музыке» в Крыму (Научный). 0 ближайших событий.">
+  <meta name="description" content="Расписание концертов Концерт «Космос в музыке» в Крыму (Научный). 1 ближайших событий.">
   <link rel="canonical" href="https://mestov.net/artist/kontsert-kosmos-v-muzyke">
   <meta property="og:title" content="Концерт «Космос в музыке» — концерты в Крыму, Научный · Местов.Нет">
-  <meta property="og:description" content="Расписание концертов Концерт «Космос в музыке» в Крыму (Научный). 0 ближайших событий.">
+  <meta property="og:description" content="Расписание концертов Концерт «Космос в музыке» в Крыму (Научный). 1 ближайших событий.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -29,6 +29,26 @@
     {
       "@type": "MusicGroup",
       "name": "Концерт «Космос в музыке»"
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "Концерт «Космос в музыке»",
+      "startDate": "2027-01-04T17:30:00+03:00",
+      "performer": {
+        "@type": "MusicGroup",
+        "name": "Концерт «Космос в музыке»"
+      },
+      "location": {
+        "@type": "MusicVenue",
+        "name": "Астрофизическая обсерватория РАН (Научный)",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Научный",
+          "addressCountry": "RU"
+        }
+      },
+      "description": "Концерт солистов камерного оркестра «Новая гармония».",
+      "image": "/images/events/a59f2c487461fa043374853dd2cd5121.jpg"
     }
   ]
 }

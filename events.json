@@ -20917,7 +20917,7 @@
     "event_type": "концерт",
     "venue": "Астрофизическая обсерватория РАН (Научный)",
     "price": "от 1700 ₽",
-    "description": "Космос в музыке — концерт в Астрофизическая обсерватория РАН (Научный), Симферополь.",
+    "description": "Концерт солистов камерного оркестра «Новая гармония».",
     "source_city": "Научный",
     "source_channel": "yandex_afisha",
     "genre": "классика",
@@ -20930,7 +20930,7 @@
       "event_type": "https://afisha.yandex.ru/simferopol/concert/kosmos-v-muzyke-2024",
       "venue": "https://afisha.yandex.ru/simferopol/concert/kosmos-v-muzyke-2024",
       "price": "https://afisha.yandex.ru/simferopol/concert/kosmos-v-muzyke-2024",
-      "description": "https://afisha.yandex.ru/simferopol/concert/kosmos-v-muzyke-2024",
+      "description": "https://sim.afishagoroda.ru/events/koncert-kosmos-v-muzyke-nauchnyj-2026",
       "source_city": "https://afisha.yandex.ru/simferopol/concert/kosmos-v-muzyke-2024",
       "source_channel": "https://afisha.yandex.ru/simferopol/concert/kosmos-v-muzyke-2024",
       "genre": "https://afisha.yandex.ru/simferopol/concert/kosmos-v-muzyke-2024",
@@ -20950,9 +20950,10 @@
     "source_fetched_at": "2026-12-20T02:19:49.158292+00:00",
     "source_status": "active",
     "ticket_url": "https://afisha.yandex.ru/simferopol/concert/kosmos-v-muzyke-2024",
-    "needs_review": true,
-    "review_reasons": [
-      "город в описании не совпадает с карточкой"
+    "needs_review": false,
+    "review_reasons": [],
+    "editorial_fields": [
+      "description"
     ]
   },
   {
