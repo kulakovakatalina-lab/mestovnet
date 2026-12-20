@@ -243,6 +243,7 @@ VERIFIED_ADDRESS_BY_SLUG = {
     "art-kafe-snezhinka": "ул. Большая Морская, 19",
     "muzykalnoe-uchilische-im-p-i-chaykovskogo": "ул. Набережная имени 60-летия СССР, 31",
     "dzhaz-klub-irey-simferopol": "ул. Ленина, 25",
+    "gostinitsa-sevastopol": "проспект Нахимова, 8",
     "buhta-kazachya": "ул. Казачья, 47",
     "simferopol-kofeynya-turgenev": "ул. Аксакова, 1 / ул. Потёмкинская, 11",
     "retrokinoteatr": "ул. Ленина, 35",

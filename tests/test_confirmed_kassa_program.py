@@ -24,3 +24,18 @@ def test_confirmed_program_matches_catalogue_after_title_performer_separation(mo
     source.process_kassa24([row],out,{},same_event=parser._events_are_duplicates,same_venue=venue_match,
         now=datetime(2026,12,20,12,tzinfo=source.MOSCOW),fetch_catalog=lambda *a:None,fetch_detail=lambda url:'stub')
     assert not out and row==before
+
+
+def test_verified_hotel_address_survives_repeated_builds(tmp_path):
+    import subprocess
+    import sys
+    from tests.test_build_scripts import _copy_for_build
+    _copy_for_build(tmp_path)
+    before=(tmp_path/'events.json').read_bytes()
+    for _ in range(2):
+        subprocess.run([sys.executable,'build_venues.py'],cwd=tmp_path,check=True,capture_output=True)
+        venues=json.loads((tmp_path/'venues.json').read_text())
+        hotel=next(v for v in venues if v['slug']=='gostinitsa-sevastopol')
+        assert hotel['address']=='проспект Нахимова, 8'
+        assert hotel['city']=='Севастополь'
+        assert (tmp_path/'events.json').read_bytes()==before
