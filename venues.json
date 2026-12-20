@@ -3071,13 +3071,17 @@
     "slug": "dvorets-kultury-i-tvorchestva-chayka",
     "name": "Дворец культуры и творчества Чайка",
     "city": "Феодосия",
-    "address": "",
+    "address": "проспект Айвазовского, 45, корпус 7",
     "event_count": 1,
     "aliases": [
       "Дворец культуры и творчества Чайка"
     ],
-    "description": null,
-    "desc_baseline_count": 0,
+    "description": "Дворец культуры и творчества «Чайка» в Феодосии находится на проспекте Айвазовского, 45, корпус 7. Здесь расположены киноконцертный зал «Изумрудный» и пространства для праздничных и деловых мероприятий. В здании работает Музей Рыбы и Рыболовства.",
+    "desc_baseline_count": 1,
+    "description_sources": [
+      "https://feo-chayka.ru/"
+    ],
+    "description_checked_at": "2026-12-20",
     "lat": null,
     "lon": null
   },

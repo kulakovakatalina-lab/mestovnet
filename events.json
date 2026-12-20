@@ -22347,22 +22347,30 @@
     "source_url": "https://feodosiya.kassa24.ru/event/koncert-rozdestvenskaa-magia-bolsogo-kino",
     "ticket_url": "https://feodosiya.kassa24.ru/event/koncert-rozdestvenskaa-magia-bolsogo-kino",
     "source_channel": "kassa24",
-    "artist": "Концерт «Рождественская магия большого кино»",
+    "artist": "Музыкальный коллектив «Астерия»",
     "venue": "Дворец культуры и творчества Чайка",
     "source_city": "Феодосия",
     "date": "2027-01-07",
     "time": "18:00",
     "event_type": "концерт",
-    "description": "​7 января 2027 года | 18:00 Феодосия, ДКТ «Чайка» Проспект Айвазовского, 45, корпус 7 Вселенная большого кино при свечах «Рождественская магия большого кино» Иммерсивное музыкально-визуальное шоу. В рождественский вечер приглашаем вас в удивительный мир большого кино, где в мерцании сотен свечей оживут мелодии, покорившие сердца нескольких поколений. В исполнении музыкального коллектива «Астерия» под чарующее звучание скрипок, альта, виолончели и фортепиано прозвучат знаменитые музыкальные шедевры мирового кинематографа. Живое исполнение, художественная видеопроекция и сотни мерцающих свечей создадут эффект погружения в атмосферу любимых киноисторий.",
+    "description": "«Рождественская магия большого кино» — музыкальное шоу коллектива «Астерия» при свечах. Скрипки, альт, виолончель и фортепиано исполнят музыку мирового кинематографа. Живую музыку дополнят видеопроекции.",
     "price": "600-2000 ₽",
-    "needs_review": true,
-    "editorial_review": "Касса24: подтвердить программу и сеанс по первоисточнику",
+    "needs_review": false,
     "id": "0bfd894d",
     "genre": "поп",
-    "review_reasons": [
-      "Касса24: подтвердить программу и сеанс по первоисточнику"
-    ],
-    "image": "/images/events/auto-b57ad8b5852f0a7f15d5f793a34b8a7e.jpg"
+    "review_reasons": [],
+    "image": "/images/events/auto-b57ad8b5852f0a7f15d5f793a34b8a7e.jpg",
+    "title": "Рождественская магия большого кино",
+    "field_sources": {
+      "title": "https://feodosiya.kassa24.ru/event/koncert-rozdestvenskaa-magia-bolsogo-kino",
+      "artist": "https://feodosiya.kassa24.ru/event/koncert-rozdestvenskaa-magia-bolsogo-kino",
+      "description": "https://feodosiya.kassa24.ru/event/koncert-rozdestvenskaa-magia-bolsogo-kino"
+    },
+    "editorial_fields": [
+      "title",
+      "artist",
+      "description"
+    ]
   },
   {
     "source_url": "https://simferopol.kassa24.ru/event/rok-hity-poem-s-orkestrom-20-0",
