@@ -1176,6 +1176,29 @@
     "lon": null
   },
   {
+    "slug": "dzhaz-klub-irey-simferopol",
+    "name": "Джаз-клуб «Ирей»",
+    "city": "Симферополь",
+    "address": "ул. Ленина, 25",
+    "event_count": 3,
+    "aliases": [
+      "Джаз-клуб «Ирей»",
+      "Симферополь, джаз-клуб «Ирей»",
+      "джаз-клуб «Ирей»"
+    ],
+    "description": "«Ирей» совмещает ресторан и музыкальный клуб. На его сцене звучат джаз, блюз и босанова. Здесь выступают Симферопольский диксиленд и участники проекта «Джазовые вечера в Севастополе», в том числе вокалистка Анна Шакель и трио «А3».",
+    "desc_baseline_count": 2,
+    "description_sources": [
+      "https://rest-irey.ru/",
+      "https://afisha.payberry.ru/irey",
+      "https://afisha.payberry.ru/jazzovii_express_irey",
+      "https://sevjazz.ru/"
+    ],
+    "description_checked_at": "2026-12-13",
+    "lat": null,
+    "lon": null
+  },
+  {
     "slug": "zal-hrustalnyy",
     "name": "Зал «Хрустальный»",
     "city": "Ялта",
@@ -1452,29 +1475,6 @@
     ],
     "description": null,
     "desc_baseline_count": 0,
-    "lat": null,
-    "lon": null
-  },
-  {
-    "slug": "dzhaz-klub-irey-simferopol",
-    "name": "Джаз-клуб «Ирей»",
-    "city": "Симферополь",
-    "address": "ул. Ленина, 25",
-    "event_count": 3,
-    "aliases": [
-      "Джаз-клуб «Ирей»",
-      "Симферополь, джаз-клуб «Ирей»",
-      "джаз-клуб «Ирей»"
-    ],
-    "description": "«Ирей» совмещает ресторан и музыкальный клуб. На его сцене звучат джаз, блюз и босанова. Здесь выступают Симферопольский диксиленд и участники проекта «Джазовые вечера в Севастополе», в том числе вокалистка Анна Шакель и трио «А3».",
-    "desc_baseline_count": 2,
-    "description_sources": [
-      "https://rest-irey.ru/",
-      "https://afisha.payberry.ru/irey",
-      "https://afisha.payberry.ru/jazzovii_express_irey",
-      "https://sevjazz.ru/"
-    ],
-    "description_checked_at": "2026-12-13",
     "lat": null,
     "lon": null
   },
@@ -3043,7 +3043,7 @@
     "slug": "gostinitsa-sevastopol",
     "name": "Гостиница \"Севастополь\"",
     "city": "Севастополь",
-    "address": "проспект Нахимова, 8",
+    "address": "",
     "event_count": 1,
     "aliases": [
       "Гостиница \"Севастополь\""

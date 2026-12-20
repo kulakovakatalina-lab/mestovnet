@@ -32,8 +32,7 @@
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Севастополь",
-        "addressCountry": "RU",
-        "streetAddress": "проспект Нахимова, 8"
+        "addressCountry": "RU"
       }
     },
     {
@@ -1067,7 +1066,7 @@ footer {
       · <a href="/cities/sevastopol.html">Севастополь</a>
     </div>
     <h1 class="genre-hero-title">Гостиница &quot;Севастополь&quot;</h1>
-<div class="venue-address-block"><span class="venue-hero-address">проспект Нахимова, 8, Севастополь</span></div>
+
 
   </div>
 <div class="genre-hero-meta" id="upcoming-count"></div>
