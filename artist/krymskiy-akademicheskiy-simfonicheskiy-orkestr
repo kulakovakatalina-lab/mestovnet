@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Крымский академический симфонический оркестр — концерты в Крыму, Ялта, Симферополь, Севастополь · Местов.Нет</title>
-  <meta name="description" content="Расписание концертов Крымский академический симфонический оркестр в Крыму (Ялта, Симферополь, Севастополь). 3 ближайших событий.">
+  <meta name="description" content="Расписание концертов Крымский академический симфонический оркестр в Крыму (Ялта, Симферополь, Севастополь). 5 ближайших событий.">
   <link rel="canonical" href="https://mestov.net/artist/krymskiy-akademicheskiy-simfonicheskiy-orkestr">
   <meta property="og:title" content="Крымский академический симфонический оркестр — концерты в Крыму, Ялта, Симферополь, Севастополь · Местов.Нет">
-  <meta property="og:description" content="Расписание концертов Крымский академический симфонический оркестр в Крыму (Ялта, Симферополь, Севастополь). 3 ближайших событий.">
+  <meta property="og:description" content="Расписание концертов Крымский академический симфонический оркестр в Крыму (Ялта, Симферополь, Севастополь). 5 ближайших событий.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -89,6 +89,46 @@
       },
       "description": "Музыкальный вечер в исполнении камерного состава Крымского академического симфонического оркестра. Живое звучание, мерцающий свет свечей и любимые мелодии.",
       "image": "/images/events/dc11056e4de4e15d4e56995ddada3d29.jpg"
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "Оркестр.2027",
+      "startDate": "2027-01-09T18:00:00+03:00",
+      "performer": {
+        "@type": "MusicGroup",
+        "name": "Крымский академический симфонический оркестр"
+      },
+      "location": {
+        "@type": "MusicVenue",
+        "name": "СЦКИ",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Севастополь",
+          "addressCountry": "RU"
+        }
+      },
+      "description": "«Оркестр.2027» — новогодний концерт Крымского академического симфонического оркестра в Севастопольском центре культуры и искусств.",
+      "image": "/images/events/auto-c3916bcc0b39910042d05e9e34b7276d.jpg"
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "Оркестр.2027",
+      "startDate": "2027-01-13T18:30:00+03:00",
+      "performer": {
+        "@type": "MusicGroup",
+        "name": "Крымский академический симфонический оркестр"
+      },
+      "location": {
+        "@type": "MusicVenue",
+        "name": "Театр им. Горького",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Симферополь",
+          "addressCountry": "RU"
+        }
+      },
+      "description": "«Оркестр.2027» — новогодний концерт Крымского академического симфонического оркестра в театре имени Горького в Симферополе.",
+      "image": "/images/events/auto-b32a601b0a10a4ff183b73fd580c8332.jpg"
     }
   ]
 }

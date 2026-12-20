@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Севастопольский ЦКиИ — афиша в Севастополе · Местов.Нет</title>
-  <meta name="description" content="Концерты и живая музыка в Севастопольский ЦКиИ, в Севастополе. 5 ближайших событий. Расписание и билеты.">
+  <meta name="description" content="Концерты и живая музыка в Севастопольский ЦКиИ, в Севастополе. 6 ближайших событий. Расписание и билеты.">
   <link rel="canonical" href="https://mestov.net/venues/sevastopolskiy-tskii">
   <meta property="og:title" content="Севастопольский ЦКиИ — афиша в Севастополе · Местов.Нет">
-  <meta property="og:description" content="Концерты и живая музыка в Севастопольский ЦКиИ, в Севастополе. 5 ближайших событий. Расписание и билеты.">
+  <meta property="og:description" content="Концерты и живая музыка в Севастопольский ЦКиИ, в Севастополе. 6 ближайших событий. Расписание и билеты.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -95,6 +95,21 @@
         "name": "Anjelina, Мали, Джедже"
       },
       "image": "/images/events/0e28a60faa9497a2c5a3719d4269d396.jpg"
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "Оркестр.2027",
+      "startDate": "2027-01-09T18:00:00+03:00",
+      "location": {
+        "@type": "MusicVenue",
+        "name": "Севастопольский ЦКиИ"
+      },
+      "description": "«Оркестр.2027» — новогодний концерт Крымского академического симфонического оркестра в Севастопольском центре культуры и искусств.",
+      "performer": {
+        "@type": "MusicGroup",
+        "name": "Крымский академический симфонический оркестр"
+      },
+      "image": "/images/events/auto-c3916bcc0b39910042d05e9e34b7276d.jpg"
     },
     {
       "@type": "MusicEvent",

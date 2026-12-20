@@ -22376,64 +22376,93 @@
     "source_url": "https://simferopol.kassa24.ru/event/rok-hity-poem-s-orkestrom-20-0",
     "ticket_url": "https://simferopol.kassa24.ru/event/rok-hity-poem-s-orkestrom-20-0",
     "source_channel": "kassa24",
-    "artist": "Рок-хиты. Поём с оркестром. 2.0",
+    "artist": "Севастопольский эстрадный оркестр Валентина Таева",
     "venue": "ДЕПО",
     "source_city": "Симферополь",
     "date": "2027-01-08",
     "time": "20:00",
     "event_type": "концерт",
-    "description": "Уникальный караоке-концерт «Рок-хиты. Поём с оркестром. 2.0» - новая программа!!!Вы мечтали спеть свои любимые песни под аккомпанемент эстрадного оркестра? У вас есть уникальная возможность осуществить эту мечту! Будем петь все вместе, всем залом!!!Самые известные песни наших любимых рок-исполнителей в живом звучании Севастопольского эстрадного оркестра Валентина Таева. Наутилус Помпилиус, Король и Шут, Ленинград, Смысловые галлюцинации, Сплин, Чайф, Жуки, ДДТ и многие-многие другие!8 января. Симферополь. Клуб \"Депо\", ул. Киевская, д. 4Н.Начало в 20:00",
+    "description": "Караоке-концерт Севастопольского эстрадного оркестра Валентина Таева. Рок-хиты прозвучат вживую, а зрители смогут петь вместе с оркестром. В программе — песни «Наутилуса Помпилиуса», «Короля и Шута», «Ленинграда», «Сплина», «Чайфа» и других групп.",
     "price": "1000-1800 ₽",
-    "needs_review": true,
-    "editorial_review": "Касса24: подтвердить программу и сеанс по первоисточнику",
+    "needs_review": false,
     "id": "332d7a6d",
     "genre": "русский рок",
-    "review_reasons": [
-      "Касса24: подтвердить программу и сеанс по первоисточнику"
-    ],
-    "image": "/images/events/auto-20ba55cf6d19ce530a29e6f545c45e2b.jpg"
+    "review_reasons": [],
+    "image": "/images/events/auto-20ba55cf6d19ce530a29e6f545c45e2b.jpg",
+    "title": "Рок-хиты. Поём с оркестром. 2.0",
+    "field_sources": {
+      "title": "https://simferopol.kassa24.ru/event/rok-hity-poem-s-orkestrom-20-0",
+      "artist": "https://simferopol.kassa24.ru/event/rok-hity-poem-s-orkestrom-20-0",
+      "description": "https://simferopol.kassa24.ru/event/rok-hity-poem-s-orkestrom-20-0"
+    },
+    "editorial_fields": [
+      "title",
+      "artist",
+      "description"
+    ]
   },
   {
     "source_url": "https://sevastopol.kassa24.ru/event/orkestr2027-0",
     "ticket_url": "https://sevastopol.kassa24.ru/event/orkestr2027-0",
     "source_channel": "kassa24",
-    "artist": "Оркестр.2027",
+    "artist": "Крымский академический симфонический оркестр",
     "venue": "СЦКИ",
     "source_city": "Севастополь",
     "date": "2027-01-09",
     "time": "18:00",
     "event_type": "концерт",
-    "description": "Новогодний концерт Крымского академического симфонического оркестра",
+    "description": "«Оркестр.2027» — новогодний концерт Крымского академического симфонического оркестра в Севастопольском центре культуры и искусств.",
     "price": "500-1000 ₽",
-    "needs_review": true,
-    "editorial_review": "Касса24: подтвердить программу и сеанс по первоисточнику",
+    "needs_review": false,
     "id": "cade0b2a",
     "genre": "классика",
-    "review_reasons": [
-      "Касса24: подтвердить программу и сеанс по первоисточнику"
-    ],
-    "image": "/images/events/auto-c3916bcc0b39910042d05e9e34b7276d.jpg"
+    "review_reasons": [],
+    "image": "/images/events/auto-c3916bcc0b39910042d05e9e34b7276d.jpg",
+    "title": "Оркестр.2027",
+    "field_sources": {
+      "title": "https://sevastopol.kassa24.ru/event/orkestr2027-0",
+      "artist": "https://sevastopol.kassa24.ru/event/orkestr2027-0",
+      "description": "https://sevastopol.kassa24.ru/event/orkestr2027-0"
+    },
+    "editorial_fields": [
+      "title",
+      "artist",
+      "description"
+    ]
   },
   {
     "source_url": "https://yalta.kassa24.ru/event/koncert-po-volnam-nasej-pamati-novogodnij-vypusk-gruppy-muzik-eks",
     "ticket_url": "https://yalta.kassa24.ru/event/koncert-po-volnam-nasej-pamati-novogodnij-vypusk-gruppy-muzik-eks",
     "source_channel": "kassa24",
-    "artist": "Концерт «По волнам нашей памяти. Новогодний выпуск» группы «Мюзик экс»",
-    "venue": "Ялтинский театр имени А.П. Чехова",
+    "artist": "Группа «Мюзик-экс»",
+    "venue": "Ялтинский театр имени А. П. Чехова",
     "source_city": "Ялта",
     "date": "2027-01-09",
     "time": "18:00",
     "event_type": "концерт",
-    "description": "Приглашаем окунуться в золотую эпоху советской эстрады и продлить новогоднее настроение! Группа «Мюзик‑экс» подарит зрителям вечер, наполненный мелодиями, которые знают и любят несколько поколений. В программе — яркие музыкальные воспоминания о 70‑х и 80‑х годах. Прозвучат незаслуженно забытые сегодня прекрасные советские песни, а также культовые хиты в исполнении легендарных коллективов: «Самоцветы», «Воскресенье», «Песняры». Особую праздничную атмосферу создадут любимые новогодние композиции — те самые, что стали неотъемлемой частью зимних праздников! Живой звук и высокий уровень исполнения гарантируют вам отличное новогоднее настроение и яркие эмоции!",
+    "description": "Группа «Мюзик-экс» представит новогоднюю программу советской эстрады 1970–1980-х годов. В живом исполнении прозвучат песни из репертуара «Самоцветов», «Воскресенья», «Песняров» и новогодние композиции.",
     "price": "1000-1500 ₽",
-    "needs_review": true,
-    "editorial_review": "Касса24: подтвердить программу и сеанс по первоисточнику",
+    "needs_review": false,
     "id": "167c46a0",
     "genre": "поп",
-    "review_reasons": [
-      "Касса24: подтвердить программу и сеанс по первоисточнику"
+    "review_reasons": [],
+    "image": "/images/events/auto-ff8a379e8f1e9d567a5060af7197ea02.jpg",
+    "title": "По волнам нашей памяти. Новогодний выпуск",
+    "field_sources": {
+      "title": "https://yalta.kassa24.ru/event/koncert-po-volnam-nasej-pamati-novogodnij-vypusk-gruppy-muzik-eks",
+      "artist": "https://yalta.kassa24.ru/event/koncert-po-volnam-nasej-pamati-novogodnij-vypusk-gruppy-muzik-eks",
+      "description": "https://yalta.kassa24.ru/event/koncert-po-volnam-nasej-pamati-novogodnij-vypusk-gruppy-muzik-eks",
+      "venue": "https://yalta.kassa24.ru/event/koncert-po-volnam-nasej-pamati-novogodnij-vypusk-gruppy-muzik-eks",
+      "venue_slug": "https://yalta.kassa24.ru/event/koncert-po-volnam-nasej-pamati-novogodnij-vypusk-gruppy-muzik-eks"
+    },
+    "editorial_fields": [
+      "title",
+      "artist",
+      "description",
+      "venue",
+      "venue_slug"
     ],
-    "image": "/images/events/auto-ff8a379e8f1e9d567a5060af7197ea02.jpg"
+    "venue_slug": "yaltinskiy-teatr-imeni-a-p-chehova"
   },
   {
     "id": "b13208ff",
@@ -22483,22 +22512,30 @@
     "source_url": "https://simferopol.kassa24.ru/event/orkestr2027-1",
     "ticket_url": "https://simferopol.kassa24.ru/event/orkestr2027-1",
     "source_channel": "kassa24",
-    "artist": "Оркестр.2027",
+    "artist": "Крымский академический симфонический оркестр",
     "venue": "Театр им. Горького",
     "source_city": "Симферополь",
     "date": "2027-01-13",
     "time": "18:30",
     "event_type": "концерт",
-    "description": "Новогодний концерт Крымского академического симфонического оркестра",
+    "description": "«Оркестр.2027» — новогодний концерт Крымского академического симфонического оркестра в театре имени Горького в Симферополе.",
     "price": "500-1200 ₽",
-    "needs_review": true,
-    "editorial_review": "Касса24: подтвердить программу и сеанс по первоисточнику",
+    "needs_review": false,
     "id": "7b9ffd33",
     "genre": "классика",
-    "review_reasons": [
-      "Касса24: подтвердить программу и сеанс по первоисточнику"
-    ],
-    "image": "/images/events/auto-b32a601b0a10a4ff183b73fd580c8332.jpg"
+    "review_reasons": [],
+    "image": "/images/events/auto-b32a601b0a10a4ff183b73fd580c8332.jpg",
+    "title": "Оркестр.2027",
+    "field_sources": {
+      "title": "https://simferopol.kassa24.ru/event/orkestr2027-1",
+      "artist": "https://simferopol.kassa24.ru/event/orkestr2027-1",
+      "description": "https://simferopol.kassa24.ru/event/orkestr2027-1"
+    },
+    "editorial_fields": [
+      "title",
+      "artist",
+      "description"
+    ]
   },
   {
     "source_url": "https://yalta.kassa24.ru/event/puskin-metel",

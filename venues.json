@@ -447,6 +447,20 @@
     "lon": 33.525728
   },
   {
+    "slug": "yaltinskiy-teatr-imeni-a-p-chehova",
+    "name": "Ялтинский театр имени А. П. Чехова",
+    "city": "Ялта",
+    "address": "ул. Екатерининская, 13",
+    "event_count": 7,
+    "aliases": [
+      "Ялтинский театр имени А. П. Чехова"
+    ],
+    "description": "Оперные дуэты и бельканто, музыка Рахманинова и сказка «Чиполлино» с симфоническим оркестром — у театра есть программы для разных слушателей. Здесь проходят концерты абонементов «Сказки с оркестром» и «Виват виртуозы!».",
+    "desc_baseline_count": 5,
+    "lat": 44.492566,
+    "lon": 34.162337
+  },
+  {
     "slug": "dom-muzey-a-p-chehova-belaya-dacha",
     "name": "Дом-музей А.П. Чехова (Белая дача)",
     "city": "Ялта",
@@ -460,20 +474,6 @@
     "desc_baseline_count": 6,
     "lat": 44.491078,
     "lon": 34.141469
-  },
-  {
-    "slug": "yaltinskiy-teatr-imeni-a-p-chehova",
-    "name": "Ялтинский театр имени А. П. Чехова",
-    "city": "Ялта",
-    "address": "ул. Екатерининская, 13",
-    "event_count": 6,
-    "aliases": [
-      "Ялтинский театр имени А. П. Чехова"
-    ],
-    "description": "Оперные дуэты и бельканто, музыка Рахманинова и сказка «Чиполлино» с симфоническим оркестром — у театра есть программы для разных слушателей. Здесь проходят концерты абонементов «Сказки с оркестром» и «Виват виртуозы!».",
-    "desc_baseline_count": 5,
-    "lat": 44.492566,
-    "lon": 34.162337
   },
   {
     "slug": "eko-prostranstvo-ali-bair",
@@ -910,20 +910,6 @@
     "lon": null
   },
   {
-    "slug": "yaltinskiy-teatr-imeni-a-p-chehova-yalta",
-    "name": "Ялтинский театр имени А.П. Чехова",
-    "city": "Ялта",
-    "address": "",
-    "event_count": 4,
-    "aliases": [
-      "Ялтинский театр имени А.П. Чехова"
-    ],
-    "description": null,
-    "desc_baseline_count": 0,
-    "lat": null,
-    "lon": null
-  },
-  {
     "slug": "vinnyy-park-ponizovka",
     "name": "Винный парк (Понизовка)",
     "city": "Ялта",
@@ -1195,6 +1181,20 @@
       "https://sevjazz.ru/"
     ],
     "description_checked_at": "2026-12-13",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "slug": "yaltinskiy-teatr-imeni-a-p-chehova-yalta",
+    "name": "Ялтинский театр имени А.П. Чехова",
+    "city": "Ялта",
+    "address": "",
+    "event_count": 3,
+    "aliases": [
+      "Ялтинский театр имени А.П. Чехова"
+    ],
+    "description": null,
+    "desc_baseline_count": 0,
     "lat": null,
     "lon": null
   },

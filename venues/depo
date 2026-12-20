@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Депо — афиша в Симферополе · Местов.Нет</title>
-  <meta name="description" content="Концерты и живая музыка в Депо, в Симферополе. 2 ближайших событий. Расписание и билеты.">
+  <meta name="description" content="Концерты и живая музыка в Депо, в Симферополе. 3 ближайших событий. Расписание и билеты.">
   <link rel="canonical" href="https://mestov.net/venues/depo">
   <meta property="og:title" content="Депо — афиша в Симферополе · Местов.Нет">
-  <meta property="og:description" content="Концерты и живая музыка в Депо, в Симферополе. 2 ближайших событий. Расписание и билеты.">
+  <meta property="og:description" content="Концерты и живая музыка в Депо, в Симферополе. 3 ближайших событий. Расписание и билеты.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -35,6 +35,21 @@
         "addressCountry": "RU",
         "streetAddress": "ул. Киевская, д. 4н"
       }
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "Рок-хиты. Поём с оркестром. 2.0",
+      "startDate": "2027-01-08T20:00:00+03:00",
+      "location": {
+        "@type": "MusicVenue",
+        "name": "Депо"
+      },
+      "description": "Караоке-концерт Севастопольского эстрадного оркестра Валентина Таева. Рок-хиты прозвучат вживую, а зрители смогут петь вместе с оркестром. В программе — песни «Наутилуса Помпилиуса», «Короля и Шута», «Ленинграда», «Сплина», «Чайфа» и других групп.",
+      "performer": {
+        "@type": "MusicGroup",
+        "name": "Севастопольский эстрадный оркестр Валентина Таева"
+      },
+      "image": "/images/events/auto-20ba55cf6d19ce530a29e6f545c45e2b.jpg"
     },
     {
       "@type": "MusicEvent",
