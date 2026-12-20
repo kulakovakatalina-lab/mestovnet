@@ -22857,7 +22857,7 @@
     "time": null,
     "artist": "Анна Шакель, джаз-трио «А3»",
     "event_type": "концерт",
-    "venue": "Симферополь, джаз-клуб «Ирей»",
+    "venue": "Джаз-клуб «Ирей»",
     "price": null,
     "description": "«Новогодний джазовый экспресс»",
     "source_city": "Симферополь",
@@ -22887,7 +22887,8 @@
     "review_reasons": [
       "нет времени",
       "нет цены"
-    ]
+    ],
+    "venue_slug": "dzhaz-klub-irey-simferopol"
   },
   {
     "source_url": "https://yalta.kassa24.ru/event/cetvertyj-koncert-abonementa-vivat-virtuozy-2",

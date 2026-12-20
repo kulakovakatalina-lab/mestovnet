@@ -38,6 +38,7 @@ MOSCOW_TZ = ZoneInfo("Europe/Moscow")
 GENERATED_PAGES_MANIFEST = BASE_DIR / ".generated-pages.json"
 # Старые адреса объединённых заведений остаются доступными как переходы.
 VENUE_PAGE_REDIRECTS = {
+    "simferopol-dzhaz-klub-irey": "dzhaz-klub-irey-simferopol",
     "restoran-chistye-prudy": "chistye-prudy",
     "klub-kamelot": "kamelot",
     "kontsertnyy-zal-krao": "kontsertnyy-zal-krao-nauchnyy",

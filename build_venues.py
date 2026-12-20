@@ -44,6 +44,9 @@ ADDR_NUM_RE = re.compile(r"[А-ЯЁа-яёA-Za-z].*\d")
 # Группы норм-ключей, которые = одно физическое заведение.
 # (canon_id, каноническое имя, город, [норм-ключи вариантов])
 MERGE_GROUPS = [
+    ("dzhaz-klub-irey-simferopol", "Джаз-клуб «Ирей»", "Симферополь", [
+        "джаз-клуб ирей", "симферополь, джаз-клуб ирей",
+    ]),
     # Сначала узнаём полное имя: отделение адреса иначе превращает
     # «Симферополь, ул. Горького, 10, Дом дворянского собрания» в город.
     ("dom-dvoryanskogo-sobraniya", "Дом дворянского собрания", "Симферополь", [
@@ -193,7 +196,10 @@ MERGE_GROUPS = [
 
 # Старые названия, которые должны оставаться алиасами даже после удаления
 # последнего события с таким написанием. Они также сохраняют старые URL.
+SLUG_BY_MERGE_GROUP = {"dzhaz-klub-irey-simferopol": "dzhaz-klub-irey-simferopol"}
+
 PERSISTENT_ALIASES_BY_SLUG = {
+    "dzhaz-klub-irey-simferopol": {"Симферополь, джаз-клуб «Ирей»"},
     "restoran-u-chernogo-morya": {"Ресто-бар «У Чёрного моря»"},
 }
 
@@ -414,7 +420,7 @@ def main():
         # алиасы — варианты из событий и проверенные исторические названия
         aliases = {(e.get("venue") or "").strip() for e, _, _ in items}
 
-        slug = slugify(name)
+        slug = SLUG_BY_MERGE_GROUP.get(key, slugify(name))
         if slug in slug_seen:  # разрулим коллизии слагов
             slug = f"{slug}-{slugify(city) or len(venues)}"
         slug_seen[slug] = True
