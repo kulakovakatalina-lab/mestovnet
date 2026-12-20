@@ -85,7 +85,8 @@ jobs:
       - name: Commit and publish if changed
         id: commit
         run: |
-          if git diff --quiet; then
+          python3 scripts/stage_publication.py
+          if git diff --cached --quiet; then
             echo "Decision was already published; nothing to commit."
             echo "changed=false" >> "$GITHUB_OUTPUT"
             echo "deploy_ref=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
@@ -93,12 +94,6 @@ jobs:
           fi
           git config user.name "MestovNet Bot"
           git config user.email "mestovnet-bot@users.noreply.github.com"
-          # Добавляем только данные и результаты сборки, а не любые новые файлы.
-          git add -A -- events.json event_edits.json moderation.json moderation_decisions.json \
-            source_health.json artists.json venues.json settings.json \
-            .generated-pages.json .legacy-generated-pages-migrated.json \
-            index.html cities/ genre/ venues/ artist/ event/ current-events/ \
-            sitemap.xml robots.txt images/events/
           git commit -m "moderation: publish decision"
           python3 scripts/version_snapshot.py publish --before /tmp/editor-before.json --output /tmp/editor-release.json
           echo "changed=true" >> "$GITHUB_OUTPUT"

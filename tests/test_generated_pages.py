@@ -144,21 +144,18 @@ class TestEventPages:
             f"Похоже, сайт нужно пересобрать: python3 generate_pages.py"
         )
 
-    def test_title_contains_artist(self, upcoming_events, project_root):
+    def test_title_contains_event_heading(self, upcoming_events, project_root):
         problems = []
-        for e in self._sample(upcoming_events):
-            page = project_root / "event" / e["id"]
+        for event in self._sample(upcoming_events):
+            page = project_root / "event" / event["id"]
             if not page.is_file():
                 continue
             soup = _soup(page)
             title = soup.title.get_text() if soup.title else ""
-            expected = esc(e.get("artist") or "")
-            if expected and expected.split(",")[0].strip() not in BeautifulSoup(title, "html.parser").get_text():
-                # title экранирован через esc() в HTML, но title тэг в DOM уже раскодирован —
-                # сверяем по исходному (неэкранированному) артисту.
-                if (e.get("artist") or "").split(",")[0].strip() not in title:
-                    problems.append((e["id"], title))
-        assert not problems, f"<title> не содержит артиста события: {problems}"
+            expected = event.get("title") or event.get("artist") or ""
+            if expected and expected not in title:
+                problems.append((event["id"], title))
+        assert not problems, f"<title> не содержит название события: {problems}"
 
     def test_canonical_matches_own_url(self, upcoming_events, project_root):
         problems = []

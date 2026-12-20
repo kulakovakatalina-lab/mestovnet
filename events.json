@@ -22196,22 +22196,35 @@
     "source_url": "https://sevastopol.kassa24.ru/event/vrema-cudes-6",
     "ticket_url": "https://sevastopol.kassa24.ru/event/vrema-cudes-6",
     "source_channel": "kassa24",
-    "artist": "Время чудес",
+    "artist": "Камерный оркестр «Камерата Крыма»",
     "venue": "Гостиница \"Севастополь\"",
     "source_city": "Севастополь",
     "date": "2026-12-27",
     "time": "16:00",
     "event_type": "концерт",
-    "description": "Предновогодний вечер в сопровождении камерного оркестра Крымской государственной филармонии. Мы создали ля вас волшебство Новогоднего праздника! В праздничном концерте для зрителей прозвучат популярные новогодние произведения классической музыки: П.И. Чайковский балет \"Щелкунчик\", музыка из известных кинофильмов и многое другое. Не обойдется и без специальных сюрпризов от оркестра.",
+    "description": "«Время чудес» — новогодняя программа камерного оркестра «Камерата Крыма» Крымской государственной филармонии. Прозвучат музыка из «Щелкунчика» Петра Чайковского и мелодии из кинофильмов. Концерт пройдёт в зале «Адмирал» отеля «Севастополь», проспект Нахимова, 8.",
     "price": "700-1500 ₽",
-    "needs_review": true,
-    "editorial_review": "Касса24: подтвердить программу и сеанс по первоисточнику",
+    "needs_review": false,
     "id": "1ca24134",
     "genre": "классика",
-    "review_reasons": [
-      "Касса24: подтвердить программу и сеанс по первоисточнику"
+    "review_reasons": [],
+    "image": "/images/events/auto-872feff7a21e0aa53d3b98eea24f0308.jpg",
+    "title": "Время чудес",
+    "additional_sources": [
+      "https://krim-gf.ru/events/время-чудес/",
+      "https://quicktickets.ru/tour/cityId/168/organisationId/3104/s3101"
     ],
-    "image": "/images/events/auto-872feff7a21e0aa53d3b98eea24f0308.jpg"
+    "field_sources": {
+      "title": "https://quicktickets.ru/tour/cityId/168/organisationId/3104/s3101",
+      "artist": "https://quicktickets.ru/tour/cityId/168/organisationId/3104/s3101",
+      "description": "https://quicktickets.ru/tour/cityId/168/organisationId/3104/s3101",
+      "price": "https://sevastopol.kassa24.ru/event/vrema-cudes-6"
+    },
+    "editorial_fields": [
+      "title",
+      "artist",
+      "description"
+    ]
   },
   {
     "source_url": "https://sevastopol.kassa24.ru/event/novogodnij-koncert-2",

@@ -34,7 +34,9 @@ def test_immediate_workflow_syncs_decisions_and_generates_the_site():
     assert "python moderation_queue.py" in WORKFLOW
     assert "python generate_pages.py" in WORKFLOW
     assert 'scripts/version_snapshot.py publish' in WORKFLOW
-    assert 'events.json event_edits.json' in WORKFLOW
+    from scripts.stage_publication import FILES
+    assert {'events.json', 'event_edits.json'} <= FILES
+    assert WORKFLOW.index('python3 scripts/stage_publication.py') < WORKFLOW.index('git diff --cached --quiet')
     assert 'notify_event_edits import deliver' in WORKFLOW
     assert WORKFLOW.index('apply_event_edits.py --results') < WORKFLOW.index('python moderation_queue.py')
 
