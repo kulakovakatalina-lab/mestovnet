@@ -1,5 +1,28 @@
 [
   {
+    "id": "5c2aa95a",
+    "date": "2026-12-30",
+    "time": null,
+    "artist": "Андрей Рыбальченко, Радмила Фадеева, Виталий Омельченко",
+    "venue": "Севастополь, арт-кафе «Снежинка»",
+    "source_city": "Севастополь",
+    "price": null,
+    "genre": "поп",
+    "event_type": "концерт",
+    "description": "Концерт «Музыка & стихи».",
+    "image": "/images/events/4821a63a2ed6311038db81618a98413d.jpg",
+    "source_url": "https://vk.com/wall-214055536_2513",
+    "reasons": [
+      "нет времени",
+      "нет цены"
+    ],
+    "fingerprint": "83629deb36afa69292397c37541284b3929f80776bb53935c3c2653efdc6388b",
+    "additional_sources": [],
+    "source_conflicts": [],
+    "revision": "cd1a67951c6d6c5f",
+    "priority": 1
+  },
+  {
     "id": "38ad7bad",
     "date": "2027-01-02",
     "time": null,
@@ -26,23 +49,26 @@
     "id": "afda2d65",
     "date": "2027-01-03",
     "time": null,
-    "artist": "джаз-трио «А3», Анна Шакель, ENWAY, Алим Куртмеметов",
+    "artist": "джаз-трио «А3», Анна Шакель, ENWAY, Алим Куртмеметов, Новогодний джазовый экспресс",
     "venue": "Севастополь, СЦКИ",
     "source_city": "Севастополь",
     "price": null,
     "genre": "джаз",
     "event_type": "концерт",
-    "description": "«Новогодний джазовый экспресс»",
+    "description": "Новогодний джазовый экспресс с участием Анны Шакель, ENWAY (Энвер Каримов), Алима Куртмеметова и джаз-трио «А3».",
     "image": "/images/events/4821a63a2ed6311038db81618a98413d.jpg",
-    "source_url": "https://vk.com/wall-214055536_2513",
+    "source_url": "https://vk.com/wall-214055536_2516",
     "reasons": [
       "нет времени",
       "нет цены"
     ],
-    "fingerprint": "c0a39f2980f21a9b5a168e2e0761bdc1f66286fa27a461535be245967c0230b9",
-    "additional_sources": [],
+    "fingerprint": "5345b1dfa76db7fd8182618a816ee47d286f14db8ab888025cbd0e1dd0846432",
+    "additional_sources": [
+      "https://vk.com/wall-214055536_2515",
+      "https://vk.com/wall-214055536_2513"
+    ],
     "source_conflicts": [],
-    "revision": "999c2916c7447c27",
+    "revision": "6da060c89126f848",
     "priority": 1
   },
   {

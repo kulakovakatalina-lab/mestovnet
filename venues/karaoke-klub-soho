@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Караоке-клуб «СОХО» — афиша в Севастополе · Местов.Нет</title>
-  <meta name="description" content="Концерты и живая музыка в Караоке-клуб «СОХО», в Севастополе. 1 ближайших событий. Расписание и билеты.">
+  <meta name="description" content="Концерты и живая музыка в Караоке-клуб «СОХО», в Севастополе. 0 ближайших событий. Расписание и билеты.">
   <link rel="canonical" href="https://mestov.net/venues/karaoke-klub-soho">
   <meta property="og:title" content="Караоке-клуб «СОХО» — афиша в Севастополе · Местов.Нет">
-  <meta property="og:description" content="Концерты и живая музыка в Караоке-клуб «СОХО», в Севастополе. 1 ближайших событий. Расписание и билеты.">
+  <meta property="og:description" content="Концерты и живая музыка в Караоке-клуб «СОХО», в Севастополе. 0 ближайших событий. Расписание и билеты.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -34,21 +34,6 @@
         "addressLocality": "Севастополь",
         "addressCountry": "RU"
       }
-    },
-    {
-      "@type": "MusicEvent",
-      "name": "Эстрадно-духовой оркестр Валентина Таева",
-      "startDate": "2026-12-20T19:00:00+03:00",
-      "location": {
-        "@type": "MusicVenue",
-        "name": "Караоке-клуб «СОХО»"
-      },
-      "description": "Эстрадно-духовой оркестр Валентина Таева исполнит хиты «Короля и Шута», группы «Звери», «Кино» и других легенд русского рока.",
-      "performer": {
-        "@type": "MusicGroup",
-        "name": "Эстрадно-духовой оркестр Валентина Таева"
-      },
-      "image": "/images/events/dcff0930324dd0b53ec4237a576c2d89.jpg"
     }
   ]
 }
