@@ -68,7 +68,7 @@
     "name": "Севастопольский ЦКиИ",
     "city": "Севастополь",
     "address": "ул. Ленина, 25",
-    "event_count": 30,
+    "event_count": 31,
     "aliases": [
       "СЦКИ",
       "СЦКИ, ул Ленина, 25, Севастополь",
@@ -1184,6 +1184,25 @@
     "lon": null
   },
   {
+    "slug": "dom-dvoryanskogo-sobraniya",
+    "name": "Дом дворянского собрания",
+    "city": "Симферополь",
+    "address": "ул. Горького, 10",
+    "event_count": 3,
+    "aliases": [
+      "Дом дворянского собрания",
+      "Симферополь, ул. Горького, 10, Дом дворянского собрания"
+    ],
+    "description": "Зал в Симферополе на улице Горького, 10. Здесь Крымский академический симфонический оркестр исполняет программу «Музыка и свечи». Во время концерта у сцены используют безопасные свечи с искусственным пламенем.",
+    "desc_baseline_count": 1,
+    "description_sources": [
+      "https://simferopol.kassa24.ru/event/muzyka-i-sveci-3"
+    ],
+    "description_checked_at": "2026-12-13",
+    "lat": null,
+    "lon": null
+  },
+  {
     "slug": "yaltinskiy-teatr-imeni-a-p-chehova-yalta",
     "name": "Ялтинский театр имени А.П. Чехова",
     "city": "Ялта",
@@ -1517,24 +1536,6 @@
       "https://simferopol.kassa24.ru/object/muzykalnaa-studia-uutkompania",
       "https://afisha.payberry.ru/liubimie_novogodnie_pesni",
       "https://travelcrimea.com/novosti/20260911/4220108.html"
-    ],
-    "description_checked_at": "2026-12-13",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "slug": "dom-dvoryanskogo-sobraniya",
-    "name": "Дом дворянского собрания",
-    "city": "Симферополь",
-    "address": "ул. Горького, 10",
-    "event_count": 2,
-    "aliases": [
-      "Дом дворянского собрания"
-    ],
-    "description": "Зал в Симферополе на улице Горького, 10. Здесь Крымский академический симфонический оркестр исполняет программу «Музыка и свечи». Во время концерта у сцены используют безопасные свечи с искусственным пламенем.",
-    "desc_baseline_count": 1,
-    "description_sources": [
-      "https://simferopol.kassa24.ru/event/muzyka-i-sveci-3"
     ],
     "description_checked_at": "2026-12-13",
     "lat": null,
@@ -3130,20 +3131,6 @@
     "lon": null
   },
   {
-    "slug": "sevastopol-stski",
-    "name": "Севастополь, СЦКИ",
-    "city": "Севастополь",
-    "address": "",
-    "event_count": 1,
-    "aliases": [
-      "Севастополь, СЦКИ"
-    ],
-    "description": null,
-    "desc_baseline_count": 0,
-    "lat": null,
-    "lon": null
-  },
-  {
     "slug": "stantsiya-kurskaya",
     "name": "станция «Курская»",
     "city": "Судак",
@@ -3192,6 +3179,20 @@
       "https://t.me/purplecaseband/215"
     ],
     "description_checked_at": "2026-12-20",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "slug": "sevastopol-stski",
+    "name": "Севастополь, СЦКИ",
+    "city": "Севастополь",
+    "address": "",
+    "event_count": 1,
+    "aliases": [
+      "Севастополь, СЦКИ"
+    ],
+    "description": null,
+    "desc_baseline_count": 0,
     "lat": null,
     "lon": null
   },

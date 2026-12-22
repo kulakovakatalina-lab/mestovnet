@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Джаз-трио «А3» — концерты в Крыму, Севастополь, Научный, Симферополь · Местов.Нет</title>
-  <meta name="description" content="Расписание концертов Джаз-трио «А3» в Крыму (Севастополь, Научный, Симферополь). 4 ближайших событий.">
+  <meta name="description" content="Расписание концертов Джаз-трио «А3» в Крыму (Севастополь, Научный, Симферополь). 5 ближайших событий.">
   <link rel="canonical" href="https://mestov.net/artist/dzhaz-trio-a3">
   <meta property="og:title" content="Джаз-трио «А3» — концерты в Крыму, Севастополь, Научный, Симферополь · Местов.Нет">
-  <meta property="og:description" content="Расписание концертов Джаз-трио «А3» в Крыму (Севастополь, Научный, Симферополь). 4 ближайших событий.">
+  <meta property="og:description" content="Расписание концертов Джаз-трио «А3» в Крыму (Севастополь, Научный, Симферополь). 5 ближайших событий.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -89,6 +89,26 @@
       },
       "description": "Новогодний джазовый экспресс. Любимые мелодии из детства, новогодние песни в джазовых аранжировках.",
       "image": "/images/events/fec482bc5cadc8837a901782c898ec9d.jpg"
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "Джаз-трио «А3»",
+      "startDate": "2027-01-03",
+      "performer": {
+        "@type": "MusicGroup",
+        "name": "Джаз-трио «А3»"
+      },
+      "location": {
+        "@type": "MusicVenue",
+        "name": "Севастополь, СЦКИ",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Севастополь",
+          "addressCountry": "RU"
+        }
+      },
+      "description": "Новогодний джазовый экспресс с участием Анны Шакель, ENWAY (Энвер Каримов), Алима Куртмеметова и джаз-трио «А3».",
+      "image": "/images/events/4821a63a2ed6311038db81618a98413d.jpg"
     },
     {
       "@type": "MusicEvent",

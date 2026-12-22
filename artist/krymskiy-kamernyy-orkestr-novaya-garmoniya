@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Крымский камерный оркестр «Новая гармония» — концерты в Крыму, Крым, Симферополь, Феодосия · Местов.Нет</title>
-  <meta name="description" content="Расписание концертов Крымский камерный оркестр «Новая гармония» в Крыму (Крым, Симферополь, Феодосия). 6 ближайших событий.">
+  <meta name="description" content="Расписание концертов Крымский камерный оркестр «Новая гармония» в Крыму (Крым, Симферополь, Феодосия). 5 ближайших событий.">
   <link rel="canonical" href="https://mestov.net/artist/krymskiy-kamernyy-orkestr-novaya-garmoniya">
   <meta property="og:title" content="Крымский камерный оркестр «Новая гармония» — концерты в Крыму, Крым, Симферополь, Феодосия · Местов.Нет">
-  <meta property="og:description" content="Расписание концертов Крымский камерный оркестр «Новая гармония» в Крыму (Крым, Симферополь, Феодосия). 6 ближайших событий.">
+  <meta property="og:description" content="Расписание концертов Крымский камерный оркестр «Новая гармония» в Крыму (Крым, Симферополь, Феодосия). 5 ближайших событий.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -89,26 +89,6 @@
       },
       "description": "«Звуковой сплав. Новогодний» — концерт оркестра «Новая гармония» под управлением Дениса Карлова в Мраморной пещере. В программе — музыка Моцарта, Чайковского и Штрауса. 6+.",
       "image": "/images/events/9b21d21dc278cc2f0e8e99a4e9f275a7.jpg"
-    },
-    {
-      "@type": "MusicEvent",
-      "name": "Крымский камерный оркестр «Новая гармония»",
-      "startDate": "2027-01-04T17:30:00+03:00",
-      "performer": {
-        "@type": "MusicGroup",
-        "name": "Крымский камерный оркестр «Новая гармония»"
-      },
-      "location": {
-        "@type": "MusicVenue",
-        "name": "Астрофизическая обсерватория РАН",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Научный",
-          "addressCountry": "RU"
-        }
-      },
-      "description": "Концерт солистов камерного оркестра «Новая гармония».",
-      "image": "/images/events/a59f2c487461fa043374853dd2cd5121.jpg"
     },
     {
       "@type": "MusicEvent",
@@ -1120,7 +1100,7 @@ footer {
     </div>
     <h1 class="genre-hero-title">Крымский камерный оркестр «Новая гармония»</h1>
 <p class="venue-description">Камерный оркестр под управлением Дениса Карлова. В программе «Звуковой сплав 6» в Мраморной пещере — классика от барокко до современности, неоклассика, мелодии кино и мюзиклов.</p>
-<div class="venue-address-block"><span class="venue-hero-address">Играет: Крым, Симферополь, Феодосия, Мраморное, Научный, Ялта, Севастополь</span></div>
+<div class="venue-address-block"><span class="venue-hero-address">Играет: Крым, Симферополь, Феодосия, Мраморное, Ялта, Научный, Севастополь</span></div>
   </div>
 <div class="genre-hero-meta" id="upcoming-count"></div>
 </div>

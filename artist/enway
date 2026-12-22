@@ -16,11 +16,11 @@
 <!-- /Yandex.Metrika counter -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ENWAY — концерты в Крыму, Ялта, Научный, Севастополь · Местов.Нет</title>
-  <meta name="description" content="Расписание концертов ENWAY в Крыму (Ялта, Научный, Севастополь). 0 ближайших событий.">
+  <title>ENWAY — концерты в Крыму, Севастополь, Ялта, Научный · Местов.Нет</title>
+  <meta name="description" content="Расписание концертов ENWAY в Крыму (Севастополь, Ялта, Научный). 1 ближайших событий.">
   <link rel="canonical" href="https://mestov.net/artist/enway">
-  <meta property="og:title" content="ENWAY — концерты в Крыму, Ялта, Научный, Севастополь · Местов.Нет">
-  <meta property="og:description" content="Расписание концертов ENWAY в Крыму (Ялта, Научный, Севастополь). 0 ближайших событий.">
+  <meta property="og:title" content="ENWAY — концерты в Крыму, Севастополь, Ялта, Научный · Местов.Нет">
+  <meta property="og:description" content="Расписание концертов ENWAY в Крыму (Севастополь, Ялта, Научный). 1 ближайших событий.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -29,6 +29,26 @@
     {
       "@type": "MusicGroup",
       "name": "ENWAY"
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "ENWAY",
+      "startDate": "2027-01-03",
+      "performer": {
+        "@type": "MusicGroup",
+        "name": "ENWAY"
+      },
+      "location": {
+        "@type": "MusicVenue",
+        "name": "Севастополь, СЦКИ",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Севастополь",
+          "addressCountry": "RU"
+        }
+      },
+      "description": "Новогодний джазовый экспресс с участием Анны Шакель, ENWAY (Энвер Каримов), Алима Куртмеметова и джаз-трио «А3».",
+      "image": "/images/events/4821a63a2ed6311038db81618a98413d.jpg"
     }
   ]
 }
@@ -1000,7 +1020,7 @@ footer {
     </div>
     <h1 class="genre-hero-title">ENWAY</h1>
 <p class="venue-description">ENWAY — вокалист проекта «Джазовые вечера в Севастополе». С трио «А3» он исполняет песни Стинга, Элтона Джона и Леонида Агутина. В программе «Новогодний джазовый экспресс» ENWAY и Анна Шакель поют рождественские стандарты и песни из советских фильмов.</p>
-<div class="venue-address-block"><span class="venue-hero-address">Играет: Ялта, Научный, Севастополь</span></div>
+<div class="venue-address-block"><span class="venue-hero-address">Играет: Севастополь, Ялта, Научный</span></div>
   </div>
 <div class="genre-hero-meta" id="upcoming-count"></div>
 </div>
