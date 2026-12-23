@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Хай&#x27;Петри — концерты в Крыму, Севастополь, Симферополь, Ялта · Местов.Нет</title>
-  <meta name="description" content="Расписание концертов Хай&#x27;Петри в Крыму (Севастополь, Симферополь, Ялта). 2 ближайших событий.">
+  <meta name="description" content="Расписание концертов Хай&#x27;Петри в Крыму (Севастополь, Симферополь, Ялта). 1 ближайших событий.">
   <link rel="canonical" href="https://mestov.net/artist/hay-petri">
   <meta property="og:title" content="Хай&#x27;Петри — концерты в Крыму, Севастополь, Симферополь, Ялта · Местов.Нет">
-  <meta property="og:description" content="Расписание концертов Хай&#x27;Петри в Крыму (Севастополь, Симферополь, Ялта). 2 ближайших событий.">
+  <meta property="og:description" content="Расписание концертов Хай&#x27;Петри в Крыму (Севастополь, Симферополь, Ялта). 1 ближайших событий.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -49,26 +49,6 @@
       },
       "description": "Вокально-инструментальный дуэт «Хай’Петри» выступит с программой «С юга на запад» в севастопольском баре «Рок-н-рольщики» на ул. Ленина, 8.",
       "image": "/images/events/75cc55762042bb3d452ac0c580b037b5.jpg"
-    },
-    {
-      "@type": "MusicEvent",
-      "name": "Хай'Петри",
-      "startDate": "2027-01-02T21:00:00+03:00",
-      "performer": {
-        "@type": "MusicGroup",
-        "name": "Хай'Петри"
-      },
-      "location": {
-        "@type": "MusicVenue",
-        "name": "Ресторан «У Чёрного моря»",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Севастополь",
-          "addressCountry": "RU"
-        }
-      },
-      "description": "Живое выступление вокально-инструментального дуэта «Хай’Петри», любимые музыкальные хиты и настоящий рок-н-ролл, танцы, веселье и атмосфера нескончаемого праздника.",
-      "image": "/images/events/881233be621db0b7f21b505b6e390eec.png"
     }
   ]
 }
@@ -1060,7 +1040,7 @@ footer {
 </footer>
 
 <script>
-const ARTIST_ALIASES = ["Группа «Хай'Петри»", "Хай'Петри", "Хай’Петри", "дуэт «Хай Петри»", "Хай'Петри"];
+const ARTIST_ALIASES = ["Группа «Хай'Петри»", "Хай'Петри", "дуэт «Хай Петри»", "Хай'Петри"];
 const ARTIST_ALIAS_SET = new Set(ARTIST_ALIASES);
 
 const GENRE_MAP = {

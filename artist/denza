@@ -16,11 +16,11 @@
 <!-- /Yandex.Metrika counter -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Дэнза — концерты в Крыму, Бахчисарай, Ялта · Местов.Нет</title>
-  <meta name="description" content="Расписание концертов Дэнза в Крыму (Бахчисарай, Ялта). 0 ближайших событий.">
+  <title>Дэнза — концерты в Крыму, Бахчисарай, Ялта, Севастополь · Местов.Нет</title>
+  <meta name="description" content="Расписание концертов Дэнза в Крыму (Бахчисарай, Ялта, Севастополь). 1 ближайших событий.">
   <link rel="canonical" href="https://mestov.net/artist/denza">
-  <meta property="og:title" content="Дэнза — концерты в Крыму, Бахчисарай, Ялта · Местов.Нет">
-  <meta property="og:description" content="Расписание концертов Дэнза в Крыму (Бахчисарай, Ялта). 0 ближайших событий.">
+  <meta property="og:title" content="Дэнза — концерты в Крыму, Бахчисарай, Ялта, Севастополь · Местов.Нет">
+  <meta property="og:description" content="Расписание концертов Дэнза в Крыму (Бахчисарай, Ялта, Севастополь). 1 ближайших событий.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -29,6 +29,26 @@
     {
       "@type": "MusicGroup",
       "name": "Дэнза"
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "Дэнза",
+      "startDate": "2026-12-26T17:00:00+03:00",
+      "performer": {
+        "@type": "MusicGroup",
+        "name": "Дэнза"
+      },
+      "location": {
+        "@type": "MusicVenue",
+        "name": "Таверна «Дирижабль»",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Севастополь",
+          "addressCountry": "RU"
+        }
+      },
+      "description": "Жизнеутверждающий концерт с участием Дэнзы и ТаборBand. Песни Дэнзы — это одновременно простые, искренние истории и глубокие размышления, рассказанные с теплом, юмором и живым человеческим взглядом.",
+      "image": "/images/events/auto-d677bcda5256b7be425132fa531fd9de.jpg"
     }
   ]
 }
@@ -1000,7 +1020,7 @@ footer {
     </div>
     <h1 class="genre-hero-title">Дэнза</h1>
 <p class="venue-description">Исполнитель блюза, реггей, рок-н-ролла и авторских песен. Выступает в «Арт-Ковчеге» с квартирниками у костра и концертами вместе с музыкантами Бельбекской долины.</p>
-<div class="venue-address-block"><span class="venue-hero-address">Играет: Бахчисарай, Ялта</span></div>
+<div class="venue-address-block"><span class="venue-hero-address">Играет: Бахчисарай, Ялта, Севастополь</span></div>
   </div>
 <div class="genre-hero-meta" id="upcoming-count"></div>
 </div>

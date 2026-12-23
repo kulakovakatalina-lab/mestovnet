@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Елена Голофеева — концерты в Крыму, Севастополь, Ялта, Крым · Местов.Нет</title>
-  <meta name="description" content="Расписание концертов Елена Голофеева в Крыму (Севастополь, Ялта, Крым). 4 ближайших событий.">
+  <meta name="description" content="Расписание концертов Елена Голофеева в Крыму (Севастополь, Ялта, Крым). 5 ближайших событий.">
   <link rel="canonical" href="https://mestov.net/artist/elena-golofeeva">
   <meta property="og:title" content="Елена Голофеева — концерты в Крыму, Севастополь, Ялта, Крым · Местов.Нет">
-  <meta property="og:description" content="Расписание концертов Елена Голофеева в Крыму (Севастополь, Ялта, Крым). 4 ближайших событий.">
+  <meta property="og:description" content="Расписание концертов Елена Голофеева в Крыму (Севастополь, Ялта, Крым). 5 ближайших событий.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -49,6 +49,26 @@
       },
       "description": "Роскошная музыкальная программа в лучших традициях Голливуда: джаз, блюз, свинг, рок-н-ролл, знаменитые мелодии из кинофильмов и любимые новогодние композиции.",
       "image": "/images/events/feb58a56376ab3a7550404da4178d862.jpg"
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "Елена Голофеева",
+      "startDate": "2026-12-29T19:00:00+03:00",
+      "performer": {
+        "@type": "MusicGroup",
+        "name": "Елена Голофеева"
+      },
+      "location": {
+        "@type": "MusicVenue",
+        "name": "Арт-кафе «Снежинка»",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Севастополь",
+          "addressCountry": "RU"
+        }
+      },
+      "description": "Удивительно красивый и романтичный праздник любимого кино и живой музыки в атмосфере новогоднего волшебства! Нарядная ёлка, мерцание свечей, уютные столики. На экране — кадры из любимых фильмов и мультфильмов, а в зале звучит прекрасная живая музыка.",
+      "image": "/images/events/auto-e6b1325607f474c92c83ccf9cfd3ccb8.jpg"
     },
     {
       "@type": "MusicEvent",
@@ -100,7 +120,7 @@
       },
       "location": {
         "@type": "MusicVenue",
-        "name": "Отель Palmira Palace Resort & SPA",
+        "name": "Отель Palmira Palace Resort & SPA, г. Ялта",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Ялта",
@@ -108,7 +128,7 @@
         }
       },
       "description": "Рождественский фестиваль-маркет «Скажите Jazz» в Palmira Palace. Елена Голофеева и джазовый состав исполнят праздничные стандарты, а вокальный ансамбль «Аксион» — рождественские колядки.",
-      "image": "/images/events/91f04887d9a44de99e1cca819ce0bbbc.jpg"
+      "image": "/images/events/4653d955d38d81a90fb0743486472b66.jpg"
     }
   ]
 }

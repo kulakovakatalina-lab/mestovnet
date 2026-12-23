@@ -4,7 +4,7 @@
     "name": "Арт-кафе «Снежинка»",
     "city": "Севастополь",
     "address": "ул. Большая Морская, 19",
-    "event_count": 65,
+    "event_count": 68,
     "aliases": [
       "Арт-кафе «Снежинка»",
       "Арт-кафе «Снежинка», Большая Морская, 19",
@@ -90,7 +90,8 @@
       "Ресто-бар «У Чёрного моря»",
       "Ресторан 'У Чёрного моря'",
       "Ресторан «У Чёрного моря»",
-      "Ресторан «У Чёрного моря», Севастополь"
+      "Ресторан «У Чёрного моря», Севастополь",
+      "ресто-бар «У Чёрного моря»"
     ],
     "description": "За столиками здесь слушают живой вокал, танцуют под хиты 80–90-х и поют вместе с оркестром. Ирина Депутович ведёт ретровечеринки и музыкальные игры, Севастопольский эстрадный оркестр Валентина Таева привозит рок-хиты, а Любовь Фатеева играет мировые мелодии на виолончели.",
     "desc_baseline_count": 13,
@@ -158,6 +159,21 @@
     "lon": 34.1258
   },
   {
+    "slug": "dvorets-kultury-profsoyuzov",
+    "name": "Дворец культуры профсоюзов",
+    "city": "Симферополь",
+    "address": "",
+    "event_count": 18,
+    "aliases": [
+      "ДК профсоюзов",
+      "Дворец культуры профсоюзов"
+    ],
+    "description": "На этой сцене встречаются шансон, хоровая музыка и оркестровые шоу. Здесь выступают Владимир Ждамиров, хор Сретенского монастыря и Jawa с песнями «Сектора Газа». А на «Симфонии оживших картин» музыка оркестра сопровождает мировую живопись в свете свечей.",
+    "desc_baseline_count": 10,
+    "lat": 44.964773,
+    "lon": 34.106607
+  },
+  {
     "slug": "tavrida-art",
     "name": "ТАВРИДА.АРТ",
     "city": "Судак",
@@ -170,21 +186,6 @@
     "desc_baseline_count": 17,
     "lat": 44.835312,
     "lon": 35.016803
-  },
-  {
-    "slug": "dvorets-kultury-profsoyuzov",
-    "name": "Дворец культуры профсоюзов",
-    "city": "Симферополь",
-    "address": "",
-    "event_count": 17,
-    "aliases": [
-      "ДК профсоюзов",
-      "Дворец культуры профсоюзов"
-    ],
-    "description": "На этой сцене встречаются шансон, хоровая музыка и оркестровые шоу. Здесь выступают Владимир Ждамиров, хор Сретенского монастыря и Jawa с песнями «Сектора Газа». А на «Симфонии оживших картин» музыка оркестра сопровождает мировую живопись в свете свечей.",
-    "desc_baseline_count": 10,
-    "lat": 44.964773,
-    "lon": 34.106607
   },
   {
     "slug": "kontsertnyy-zal-yubileynyy",
@@ -567,6 +568,20 @@
     "lon": 33.520673
   },
   {
+    "slug": "teatr-imeni-a-s-pushkina",
+    "name": "Театр имени А. С. Пушкина",
+    "city": "Евпатория",
+    "address": "",
+    "event_count": 5,
+    "aliases": [
+      "Театр имени А. С. Пушкина"
+    ],
+    "description": "Евпаторийский театр имени А.С. Пушкина — историческое здание 1910 года с трёхъярусным залом на 1000 зрителей.",
+    "desc_baseline_count": 1,
+    "lat": 45.190742,
+    "lon": 33.367941
+  },
+  {
     "slug": "dvorets-dyulber",
     "name": "Дворец «Дюльбер»",
     "city": "Ялта",
@@ -723,20 +738,6 @@
     "lon": 33.489841
   },
   {
-    "slug": "teatr-imeni-a-s-pushkina",
-    "name": "Театр имени А. С. Пушкина",
-    "city": "Евпатория",
-    "address": "",
-    "event_count": 4,
-    "aliases": [
-      "Театр имени А. С. Пушкина"
-    ],
-    "description": "Евпаторийский театр имени А.С. Пушкина — историческое здание 1910 года с трёхъярусным залом на 1000 зрителей.",
-    "desc_baseline_count": 1,
-    "lat": 45.190742,
-    "lon": 33.367941
-  },
-  {
     "slug": "narodnyy-bar",
     "name": "Народный бар",
     "city": "Ялта",
@@ -865,6 +866,27 @@
     "description": "Круглый зал гостиницы Крымской астрофизической обсерватории находится в Научном на улице Научной, 56. Здесь проходят камерные концерты, в том числе выступления солистов оркестра «Новая гармония».",
     "desc_baseline_count": 4,
     "description_checked_at": "2026-12-14",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "slug": "buhta-kazachya",
+    "name": "Бухта Казачья",
+    "city": "Севастополь",
+    "address": "ул. Казачья, 47",
+    "event_count": 4,
+    "aliases": [
+      "Бухта Казачья"
+    ],
+    "description": "У культурного центра «Бухта Казачья» есть киноконцертный зал и летняя эстрада. В афише центра соседствуют семейные программы с участием местных студий и концерты приглашённых музыкантов. Эстрадный оркестр Валентина Таева и Ольга Панкратова выступают здесь с джазом и новогодними песнями.",
+    "desc_baseline_count": 3,
+    "description_sources": [
+      "https://mkcsev.ru/about/",
+      "https://mkcsev.ru/areas/cinema-and-concert-hall/kinokontsertnyy-zal/",
+      "https://mkcsev.ru/events/novogodnie-meropriyatiya/navstrechu-novogodnemu-chudu-v-kazachey-bukhte/",
+      "https://mkcsev.ru/events/meropriyatiya/novogodniy-muzykalnyy-feyerverk-vstrechaem-prazdnik-pod-lyubimye-melodii/"
+    ],
+    "description_checked_at": "2026-12-13",
     "lat": null,
     "lon": null
   },
@@ -1140,27 +1162,6 @@
     "lon": null
   },
   {
-    "slug": "buhta-kazachya",
-    "name": "Бухта Казачья",
-    "city": "Севастополь",
-    "address": "ул. Казачья, 47",
-    "event_count": 3,
-    "aliases": [
-      "Бухта Казачья"
-    ],
-    "description": "У культурного центра «Бухта Казачья» есть киноконцертный зал и летняя эстрада. В афише центра соседствуют семейные программы с участием местных студий и концерты приглашённых музыкантов. Эстрадный оркестр Валентина Таева и Ольга Панкратова выступают здесь с джазом и новогодними песнями.",
-    "desc_baseline_count": 3,
-    "description_sources": [
-      "https://mkcsev.ru/about/",
-      "https://mkcsev.ru/areas/cinema-and-concert-hall/kinokontsertnyy-zal/",
-      "https://mkcsev.ru/events/novogodnie-meropriyatiya/navstrechu-novogodnemu-chudu-v-kazachey-bukhte/",
-      "https://mkcsev.ru/events/meropriyatiya/novogodniy-muzykalnyy-feyerverk-vstrechaem-prazdnik-pod-lyubimye-melodii/"
-    ],
-    "description_checked_at": "2026-12-13",
-    "lat": null,
-    "lon": null
-  },
-  {
     "slug": "dzhaz-klub-irey-simferopol",
     "name": "Джаз-клуб «Ирей»",
     "city": "Симферополь",
@@ -1178,25 +1179,6 @@
       "https://afisha.payberry.ru/irey",
       "https://afisha.payberry.ru/jazzovii_express_irey",
       "https://sevjazz.ru/"
-    ],
-    "description_checked_at": "2026-12-13",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "slug": "dom-dvoryanskogo-sobraniya",
-    "name": "Дом дворянского собрания",
-    "city": "Симферополь",
-    "address": "ул. Горького, 10",
-    "event_count": 3,
-    "aliases": [
-      "Дом дворянского собрания",
-      "Симферополь, ул. Горького, 10, Дом дворянского собрания"
-    ],
-    "description": "Зал в Симферополе на улице Горького, 10. Здесь Крымский академический симфонический оркестр исполняет программу «Музыка и свечи». Во время концерта у сцены используют безопасные свечи с искусственным пламенем.",
-    "desc_baseline_count": 1,
-    "description_sources": [
-      "https://simferopol.kassa24.ru/event/muzyka-i-sveci-3"
     ],
     "description_checked_at": "2026-12-13",
     "lat": null,
@@ -1502,25 +1484,6 @@
     "lon": null
   },
   {
-    "slug": "sevastopol-art-kafe-snezhinka",
-    "name": "Севастополь, арт-кафе «Снежинка»",
-    "city": "Севастополь",
-    "address": "",
-    "event_count": 2,
-    "aliases": [
-      "Севастополь, арт-кафе «Снежинка»"
-    ],
-    "description": "Арт-кафе «Снежинка» находится на Большой Морской, 19 в Севастополе. Здесь проходят концерты, танцевальные и театральные вечера, кинопоказы, лекции и выставки.",
-    "desc_baseline_count": 1,
-    "description_sources": [
-      "https://artsnezhinka.ru/",
-      "https://afisha.payberry.ru/snejinka"
-    ],
-    "description_checked_at": "2026-12-20",
-    "lat": null,
-    "lon": null
-  },
-  {
     "slug": "art-prostranstvo-uyutkompaniya",
     "name": "Арт-пространство «УютКомпаниЯ»",
     "city": "Симферополь",
@@ -1542,6 +1505,24 @@
     "lon": null
   },
   {
+    "slug": "dom-dvoryanskogo-sobraniya",
+    "name": "Дом дворянского собрания",
+    "city": "Симферополь",
+    "address": "ул. Горького, 10",
+    "event_count": 2,
+    "aliases": [
+      "Дом дворянского собрания"
+    ],
+    "description": "Зал в Симферополе на улице Горького, 10. Здесь Крымский академический симфонический оркестр исполняет программу «Музыка и свечи». Во время концерта у сцены используют безопасные свечи с искусственным пламенем.",
+    "desc_baseline_count": 1,
+    "description_sources": [
+      "https://simferopol.kassa24.ru/event/muzyka-i-sveci-3"
+    ],
+    "description_checked_at": "2026-12-13",
+    "lat": null,
+    "lon": null
+  },
+  {
     "slug": "kontsertnyy-zal-krao-nauchnyy",
     "name": "Концертный зал КРаО (Научный)",
     "city": "Научный",
@@ -1557,6 +1538,21 @@
       "https://afisha.yandex.ru/simferopol/concert/kosmos-vnutri-simfo-rok-na-skripkakh-mirovye-khity"
     ],
     "description_checked_at": "2026-12-13",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "slug": "g-simferopol",
+    "name": "г. Симферополь",
+    "city": "Симферополь",
+    "address": "ул. Горького, 10, Дом дворянского собрания",
+    "event_count": 2,
+    "aliases": [
+      "г. Симферополь, ул. Горького, 10, Дом дворянского собрания",
+      "г. Симферополь, ул. Киевская, 115, Дворец культуры профсоюзов"
+    ],
+    "description": null,
+    "desc_baseline_count": 0,
     "lat": null,
     "lon": null
   },
@@ -2938,21 +2934,16 @@
     "lon": null
   },
   {
-    "slug": "otel-palmira-palace-resort-spa",
-    "name": "Отель Palmira Palace Resort & SPA",
+    "slug": "otel-palmira-palace-resort-spa-g-yalta",
+    "name": "Отель Palmira Palace Resort & SPA, г. Ялта",
     "city": "Ялта",
     "address": "",
     "event_count": 1,
     "aliases": [
-      "Отель Palmira Palace Resort & SPA"
+      "Отель Palmira Palace Resort & SPA, г. Ялта"
     ],
-    "description": "Отель на Южном берегу Крыма, где проходят музыкальные фестивали и концерты. На рождественском фестивале-маркете «Скажите Jazz» здесь выступают джазовые музыканты и вокальный ансамбль «Аксион», а музыкальную программу дополняют ярмарка и дегустации.",
-    "desc_baseline_count": 1,
-    "description_sources": [
-      "https://t.me/skazhitejazz/1608",
-      "https://t.me/skazhitejazz/1619"
-    ],
-    "description_checked_at": "2026-12-13",
+    "description": null,
+    "desc_baseline_count": 0,
     "lat": null,
     "lon": null
   },
@@ -3001,6 +2992,25 @@
     "desc_baseline_count": 1,
     "description_sources": [
       "https://xn--h1aduu.xn--p1ai/istoriya/"
+    ],
+    "description_checked_at": "2026-12-20",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "slug": "sevastopol-art-kafe-snezhinka",
+    "name": "Севастополь, арт-кафе «Снежинка»",
+    "city": "Севастополь",
+    "address": "",
+    "event_count": 1,
+    "aliases": [
+      "Севастополь, арт-кафе «Снежинка»"
+    ],
+    "description": "Арт-кафе «Снежинка» находится на Большой Морской, 19 в Севастополе. Здесь проходят концерты, танцевальные и театральные вечера, кинопоказы, лекции и выставки.",
+    "desc_baseline_count": 1,
+    "description_sources": [
+      "https://artsnezhinka.ru/",
+      "https://afisha.payberry.ru/snejinka"
     ],
     "description_checked_at": "2026-12-20",
     "lat": null,
@@ -3164,6 +3174,20 @@
     "lon": null
   },
   {
+    "slug": "sevastopol-stski",
+    "name": "Севастополь, СЦКИ",
+    "city": "Севастополь",
+    "address": "",
+    "event_count": 1,
+    "aliases": [
+      "Севастополь, СЦКИ"
+    ],
+    "description": null,
+    "desc_baseline_count": 0,
+    "lat": null,
+    "lon": null
+  },
+  {
     "slug": "moa-rest",
     "name": "МОА РЕСТ",
     "city": "Симферополь",
@@ -3183,20 +3207,6 @@
     "lon": null
   },
   {
-    "slug": "sevastopol-stski",
-    "name": "Севастополь, СЦКИ",
-    "city": "Севастополь",
-    "address": "",
-    "event_count": 1,
-    "aliases": [
-      "Севастополь, СЦКИ"
-    ],
-    "description": null,
-    "desc_baseline_count": 0,
-    "lat": null,
-    "lon": null
-  },
-  {
     "slug": "sevtyuz-osnovnaya-stsena",
     "name": "СевТЮЗ (Основная сцена)",
     "city": "Севастополь",
@@ -3212,6 +3222,62 @@
       "https://sevtyuz.ru/section-media/news/novogodnij-kruiz-hit-sevtyuza-vozvrashaetsya-na-scenu/"
     ],
     "description_checked_at": "2026-12-14",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "slug": "taverna-dirizhabl",
+    "name": "Таверна «Дирижабль»",
+    "city": "Севастополь",
+    "address": "",
+    "event_count": 1,
+    "aliases": [
+      "Таверна «Дирижабль»"
+    ],
+    "description": null,
+    "desc_baseline_count": 0,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "slug": "kruglyy-zal-krao-ul-nauchnaya",
+    "name": "Круглый зал КрАО, ул Научная",
+    "city": "Научный",
+    "address": "42с1, п. Научный, Бахчисарайский р-н",
+    "event_count": 1,
+    "aliases": [
+      "Круглый зал КрАО, ул Научная, 42с1, п. Научный, Бахчисарайский р-н"
+    ],
+    "description": null,
+    "desc_baseline_count": 0,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "slug": "biblioteka-im-l-n-tolstogo",
+    "name": "Библиотека им. Л.Н. Толстого",
+    "city": "Севастополь",
+    "address": "",
+    "event_count": 1,
+    "aliases": [
+      "Библиотека им. Л.Н. Толстого"
+    ],
+    "description": null,
+    "desc_baseline_count": 0,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "slug": "teatr-tantsa-im-v-a-elizarova",
+    "name": "Театр танца им. В.А. Елизарова",
+    "city": "Севастополь",
+    "address": "",
+    "event_count": 1,
+    "aliases": [
+      "Театр танца им. В.А. Елизарова"
+    ],
+    "description": null,
+    "desc_baseline_count": 0,
     "lat": null,
     "lon": null
   }
