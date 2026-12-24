@@ -4,7 +4,7 @@
     "name": "Арт-кафе «Снежинка»",
     "city": "Севастополь",
     "address": "ул. Большая Морская, 19",
-    "event_count": 68,
+    "event_count": 69,
     "aliases": [
       "Арт-кафе «Снежинка»",
       "Арт-кафе «Снежинка», Большая Морская, 19",
@@ -40,7 +40,7 @@
     "name": "Рок-н-рольщики (Севастополь)",
     "city": "Севастополь",
     "address": "ул. Ленина, 8",
-    "event_count": 54,
+    "event_count": 55,
     "aliases": [
       "Рок-н-рольщики (Севастополь)"
     ],
@@ -90,8 +90,7 @@
       "Ресто-бар «У Чёрного моря»",
       "Ресторан 'У Чёрного моря'",
       "Ресторан «У Чёрного моря»",
-      "Ресторан «У Чёрного моря», Севастополь",
-      "ресто-бар «У Чёрного моря»"
+      "Ресторан «У Чёрного моря», Севастополь"
     ],
     "description": "За столиками здесь слушают живой вокал, танцуют под хиты 80–90-х и поют вместе с оркестром. Ирина Депутович ведёт ретровечеринки и музыкальные игры, Севастопольский эстрадный оркестр Валентина Таева привозит рок-хиты, а Любовь Фатеева играет мировые мелодии на виолончели.",
     "desc_baseline_count": 13,
@@ -680,6 +679,27 @@
     "lon": null
   },
   {
+    "slug": "buhta-kazachya",
+    "name": "Бухта Казачья",
+    "city": "Севастополь",
+    "address": "ул. Казачья, 47",
+    "event_count": 5,
+    "aliases": [
+      "Бухта Казачья"
+    ],
+    "description": "У культурного центра «Бухта Казачья» есть киноконцертный зал и летняя эстрада. В афише центра соседствуют семейные программы с участием местных студий и концерты приглашённых музыкантов. Эстрадный оркестр Валентина Таева и Ольга Панкратова выступают здесь с джазом и новогодними песнями.",
+    "desc_baseline_count": 3,
+    "description_sources": [
+      "https://mkcsev.ru/about/",
+      "https://mkcsev.ru/areas/cinema-and-concert-hall/kinokontsertnyy-zal/",
+      "https://mkcsev.ru/events/novogodnie-meropriyatiya/navstrechu-novogodnemu-chudu-v-kazachey-bukhte/",
+      "https://mkcsev.ru/events/meropriyatiya/novogodniy-muzykalnyy-feyerverk-vstrechaem-prazdnik-pod-lyubimye-melodii/"
+    ],
+    "description_checked_at": "2026-12-13",
+    "lat": null,
+    "lon": null
+  },
+  {
     "slug": "btr-bar-tyazhelogo-roka",
     "name": "БТР / Бар тяжёлого рока",
     "city": "Севастополь",
@@ -866,27 +886,6 @@
     "description": "Круглый зал гостиницы Крымской астрофизической обсерватории находится в Научном на улице Научной, 56. Здесь проходят камерные концерты, в том числе выступления солистов оркестра «Новая гармония».",
     "desc_baseline_count": 4,
     "description_checked_at": "2026-12-14",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "slug": "buhta-kazachya",
-    "name": "Бухта Казачья",
-    "city": "Севастополь",
-    "address": "ул. Казачья, 47",
-    "event_count": 4,
-    "aliases": [
-      "Бухта Казачья"
-    ],
-    "description": "У культурного центра «Бухта Казачья» есть киноконцертный зал и летняя эстрада. В афише центра соседствуют семейные программы с участием местных студий и концерты приглашённых музыкантов. Эстрадный оркестр Валентина Таева и Ольга Панкратова выступают здесь с джазом и новогодними песнями.",
-    "desc_baseline_count": 3,
-    "description_sources": [
-      "https://mkcsev.ru/about/",
-      "https://mkcsev.ru/areas/cinema-and-concert-hall/kinokontsertnyy-zal/",
-      "https://mkcsev.ru/events/novogodnie-meropriyatiya/navstrechu-novogodnemu-chudu-v-kazachey-bukhte/",
-      "https://mkcsev.ru/events/meropriyatiya/novogodniy-muzykalnyy-feyerverk-vstrechaem-prazdnik-pod-lyubimye-melodii/"
-    ],
-    "description_checked_at": "2026-12-13",
     "lat": null,
     "lon": null
   },
@@ -1195,6 +1194,25 @@
     ],
     "description": null,
     "desc_baseline_count": 0,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "slug": "kontsertnyy-zal-krao-nauchnyy",
+    "name": "Концертный зал КРаО (Научный)",
+    "city": "Научный",
+    "address": "",
+    "event_count": 3,
+    "aliases": [
+      "Концертный зал КРаО",
+      "Концертный зал КРаО (Научный)"
+    ],
+    "description": "Концертная площадка Крымской астрофизической обсерватории в посёлке Научный. В афише встречаются камерные программы солистов «Новой гармонии» и симфо-рок на скрипках. Для конкретного концерта стоит сверить зал с анонсом организатора.",
+    "desc_baseline_count": 1,
+    "description_sources": [
+      "https://afisha.yandex.ru/simferopol/concert/kosmos-vnutri-simfo-rok-na-skripkakh-mirovye-khity"
+    ],
+    "description_checked_at": "2026-12-13",
     "lat": null,
     "lon": null
   },
@@ -1523,29 +1541,10 @@
     "lon": null
   },
   {
-    "slug": "kontsertnyy-zal-krao-nauchnyy",
-    "name": "Концертный зал КРаО (Научный)",
-    "city": "Научный",
-    "address": "",
-    "event_count": 2,
-    "aliases": [
-      "Концертный зал КРаО",
-      "Концертный зал КРаО (Научный)"
-    ],
-    "description": "Концертная площадка Крымской астрофизической обсерватории в посёлке Научный. В афише встречаются камерные программы солистов «Новой гармонии» и симфо-рок на скрипках. Для конкретного концерта стоит сверить зал с анонсом организатора.",
-    "desc_baseline_count": 1,
-    "description_sources": [
-      "https://afisha.yandex.ru/simferopol/concert/kosmos-vnutri-simfo-rok-na-skripkakh-mirovye-khity"
-    ],
-    "description_checked_at": "2026-12-13",
-    "lat": null,
-    "lon": null
-  },
-  {
     "slug": "g-simferopol",
     "name": "г. Симферополь",
     "city": "Симферополь",
-    "address": "ул. Горького, 10, Дом дворянского собрания",
+    "address": "ул. Киевская, 115, Дворец культуры профсоюзов",
     "event_count": 2,
     "aliases": [
       "г. Симферополь, ул. Горького, 10, Дом дворянского собрания",
@@ -2934,20 +2933,6 @@
     "lon": null
   },
   {
-    "slug": "otel-palmira-palace-resort-spa-g-yalta",
-    "name": "Отель Palmira Palace Resort & SPA, г. Ялта",
-    "city": "Ялта",
-    "address": "",
-    "event_count": 1,
-    "aliases": [
-      "Отель Palmira Palace Resort & SPA, г. Ялта"
-    ],
-    "description": null,
-    "desc_baseline_count": 0,
-    "lat": null,
-    "lon": null
-  },
-  {
     "slug": "muzey-mariny-i-anastasii-tsvetaevyh",
     "name": "Музей Марины и Анастасии Цветаевых",
     "city": "Феодосия",
@@ -3188,40 +3173,30 @@
     "lon": null
   },
   {
-    "slug": "moa-rest",
-    "name": "МОА РЕСТ",
-    "city": "Симферополь",
-    "address": "ул. Большевистская, 28",
+    "slug": "biblioteka-im-l-n-tolstogo",
+    "name": "Библиотека им. Л.Н. Толстого",
+    "city": "Севастополь",
+    "address": "",
     "event_count": 1,
     "aliases": [
-      "МОА РЕСТ, ул. Большевистская, 28"
+      "Библиотека им. Л.Н. Толстого"
     ],
-    "description": "МОА РЕСТ — рыбный ресторан в Симферополе на Большевистской улице. В афише площадки есть выступления с вокалом и фортепиано.",
-    "desc_baseline_count": 1,
-    "description_sources": [
-      "https://moa-rest-simferopol.clients.site/",
-      "https://t.me/purplecaseband/215"
-    ],
-    "description_checked_at": "2026-12-20",
+    "description": null,
+    "desc_baseline_count": 0,
     "lat": null,
     "lon": null
   },
   {
-    "slug": "sevtyuz-osnovnaya-stsena",
-    "name": "СевТЮЗ (Основная сцена)",
+    "slug": "teatr-tantsa-im-v-a-elizarova",
+    "name": "Театр танца им. В.А. Елизарова",
     "city": "Севастополь",
-    "address": "просп. Гагарина, 16",
+    "address": "",
     "event_count": 1,
     "aliases": [
-      "СевТЮЗ (Основная сцена)"
+      "Театр танца им. В.А. Елизарова"
     ],
-    "description": "Основная сцена Севастопольского театра юного зрителя находится на проспекте Гагарина, 16. Здесь показывают спектакли и музыкальные постановки, в том числе спектакль-концерт «Новогодний круиз».",
-    "desc_baseline_count": 1,
-    "description_sources": [
-      "https://sevtyuz.ru/contacts/",
-      "https://sevtyuz.ru/section-media/news/novogodnij-kruiz-hit-sevtyuza-vozvrashaetsya-na-scenu/"
-    ],
-    "description_checked_at": "2026-12-14",
+    "description": null,
+    "desc_baseline_count": 0,
     "lat": null,
     "lon": null
   },
@@ -3254,13 +3229,32 @@
     "lon": null
   },
   {
-    "slug": "biblioteka-im-l-n-tolstogo",
-    "name": "Библиотека им. Л.Н. Толстого",
-    "city": "Севастополь",
+    "slug": "moa-rest",
+    "name": "МОА РЕСТ",
+    "city": "Симферополь",
+    "address": "ул. Большевистская, 28",
+    "event_count": 1,
+    "aliases": [
+      "МОА РЕСТ, ул. Большевистская, 28"
+    ],
+    "description": "МОА РЕСТ — рыбный ресторан в Симферополе на Большевистской улице. В афише площадки есть выступления с вокалом и фортепиано.",
+    "desc_baseline_count": 1,
+    "description_sources": [
+      "https://moa-rest-simferopol.clients.site/",
+      "https://t.me/purplecaseband/215"
+    ],
+    "description_checked_at": "2026-12-20",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "slug": "otel-palmira-palace-resort-spa-g-yalta",
+    "name": "Отель Palmira Palace Resort & SPA, г. Ялта",
+    "city": "Ялта",
     "address": "",
     "event_count": 1,
     "aliases": [
-      "Библиотека им. Л.Н. Толстого"
+      "Отель Palmira Palace Resort & SPA, г. Ялта"
     ],
     "description": null,
     "desc_baseline_count": 0,
@@ -3268,13 +3262,32 @@
     "lon": null
   },
   {
-    "slug": "teatr-tantsa-im-v-a-elizarova",
-    "name": "Театр танца им. В.А. Елизарова",
+    "slug": "sevtyuz-osnovnaya-stsena",
+    "name": "СевТЮЗ (Основная сцена)",
     "city": "Севастополь",
+    "address": "просп. Гагарина, 16",
+    "event_count": 1,
+    "aliases": [
+      "СевТЮЗ (Основная сцена)"
+    ],
+    "description": "Основная сцена Севастопольского театра юного зрителя находится на проспекте Гагарина, 16. Здесь показывают спектакли и музыкальные постановки, в том числе спектакль-концерт «Новогодний круиз».",
+    "desc_baseline_count": 1,
+    "description_sources": [
+      "https://sevtyuz.ru/contacts/",
+      "https://sevtyuz.ru/section-media/news/novogodnij-kruiz-hit-sevtyuza-vozvrashaetsya-na-scenu/"
+    ],
+    "description_checked_at": "2026-12-14",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "slug": "kontsert-holl-hrustalnyy",
+    "name": "концерт-холл «Хрустальный»",
+    "city": "Ялта",
     "address": "",
     "event_count": 1,
     "aliases": [
-      "Театр танца им. В.А. Елизарова"
+      "концерт-холл «Хрустальный»"
     ],
     "description": null,
     "desc_baseline_count": 0,

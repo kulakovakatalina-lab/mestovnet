@@ -33,7 +33,7 @@
         "@type": "PostalAddress",
         "addressLocality": "Симферополь",
         "addressCountry": "RU",
-        "streetAddress": "ул. Горького, 10, Дом дворянского собрания"
+        "streetAddress": "ул. Киевская, 115, Дворец культуры профсоюзов"
       }
     },
     {
@@ -53,7 +53,7 @@
     },
     {
       "@type": "MusicEvent",
-      "name": "другие таланты нашего полуострова, лучшие артисты Крыма – музыканты, танцоры, народные ансамбли",
+      "name": "другие таланты нашего полуострова, лучшие артисты Крыма”, “музыканты, танцоры, народные ансамбли",
       "startDate": "2026-12-27T18:00:00+03:00",
       "location": {
         "@type": "MusicVenue",
@@ -62,9 +62,9 @@
       "description": "Большой праздничный концерт «Новогодний фейерверк» — незабываемый вечер великолепной музыки, ярких выступлений и настоящего новогоднего настроения!",
       "performer": {
         "@type": "MusicGroup",
-        "name": "другие таланты нашего полуострова, лучшие артисты Крыма – музыканты, танцоры, народные ансамбли"
+        "name": "другие таланты нашего полуострова, лучшие артисты Крыма”, “музыканты, танцоры, народные ансамбли"
       },
-      "image": "/images/events/1bcbf48019e62d28267dcfb6a304f973.jpg"
+      "image": "/images/events/16e9707286314863d79ee813bd15ae21.jpg"
     }
   ]
 }
@@ -1082,7 +1082,7 @@ footer {
       · <a href="/cities/simferopol.html">Симферополь</a>
     </div>
     <h1 class="genre-hero-title">г. Симферополь</h1>
-<div class="venue-address-block"><span class="venue-hero-address">ул. Горького, 10, Дом дворянского собрания, Симферополь</span></div>
+<div class="venue-address-block"><span class="venue-hero-address">ул. Киевская, 115, Дворец культуры профсоюзов, Симферополь</span></div>
 
   </div>
 <div class="genre-hero-meta" id="upcoming-count"></div>
