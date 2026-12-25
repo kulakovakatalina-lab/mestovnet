@@ -1040,7 +1040,7 @@ footer {
 </footer>
 
 <script>
-const ARTIST_ALIASES = ["Группа «Проект С»", "Группа «Проект-С»", "Проект С", "Проект-С", "Проект-С"];
+const ARTIST_ALIASES = ["Группа «Проект С»", "Группа «Проект-С»", "Проект С", "Проект-С", "группа «Проект С»", "Проект-С"];
 const ARTIST_ALIAS_SET = new Set(ARTIST_ALIASES);
 
 const GENRE_MAP = {

@@ -19007,7 +19007,7 @@
       "/images/events/ded79da09e3b9d892169bd412338bfa1.jpg"
     ],
     "image": "/images/events/ded79da09e3b9d892169bd412338bfa1.jpg",
-    "post_date": "2026-12-24T03:40:45.538343+00:00",
+    "post_date": "2026-12-25T03:26:17.550423+00:00",
     "auto_updated": true,
     "auto_updated_fields": [
       "description"
@@ -19357,11 +19357,11 @@
     "original_poster": "/images/events/143de3741f4dc4e2763e988adfa337d4.jpg",
     "post_date": "2026-11-30T11:35:09+00:00",
     "source_status": "active",
-    "needs_review": false,
+    "needs_review": true,
     "review_reasons": [
-      "нет цены"
-    ],
-    "moderation_status": "approved"
+      "нет цены",
+      "разные исполнители на одной площадке в одно время: группа «Проект С» (id 56512ac9)"
+    ]
   },
   {
     "date": "2026-12-31",
@@ -19878,7 +19878,7 @@
     "source_status": "active",
     "needs_review": false,
     "review_reasons": [],
-    "moderation_status": "approved"
+    "moderation_status": "archived"
   },
   {
     "date": "2026-12-10",
@@ -20728,7 +20728,7 @@
     ],
     "image": "/images/events/d1693cbd524783dfbeade1fab66dd129.jpg",
     "image_locked": true,
-    "post_date": "2026-12-24T03:40:47.217814+00:00",
+    "post_date": "2026-12-25T03:26:18.868982+00:00",
     "source_status": "active",
     "ticket_url": "https://feo.afishagoroda.ru/events/v-gostiax-u-aivazovskogo#buy",
     "needs_review": false,
@@ -20769,7 +20769,7 @@
     ],
     "image": "/images/events/ea35199322e6aaa471c762fc254944fe.jpg",
     "image_locked": true,
-    "post_date": "2026-12-24T03:40:48.026862+00:00",
+    "post_date": "2026-12-25T03:26:19.612586+00:00",
     "source_status": "active",
     "ticket_url": "https://feo.afishagoroda.ru/events/v-gostiax-u-aivazovskogo#buy",
     "needs_review": false,
@@ -21715,7 +21715,7 @@
       "/images/events/5b4a98a609f6620debac9db17b46ee28.jpg"
     ],
     "image": "/images/events/5b4a98a609f6620debac9db17b46ee28.jpg",
-    "post_date": "2026-12-24T03:40:45.538296+00:00",
+    "post_date": "2026-12-25T03:26:17.550377+00:00",
     "source_status": "active",
     "needs_review": false,
     "review_reasons": []
@@ -22627,6 +22627,7 @@
       "image": "https://sim.afishagoroda.ru/events/simfo-rok-na-skripkah-mirovye-hity-nauchnyj-2026"
     },
     "additional_sources": [
+      "https://t.me/dlyadushi_Crimea/6775",
       "https://vk.com/wall-229006920_191",
       "https://t.me/dlyadushi_Crimea/6772",
       "https://afisha.yandex.ru/simferopol/concert/kosmos-vnutri-simfo-rok-na-skripkakh-mirovye-khity",
@@ -22634,10 +22635,10 @@
     ],
     "images": [
       "/images/events/cbc3c3360427a191fcae04f0ca663984.png",
-      "/images/events/a84c314f3de9e825d5223f1aa867d5d1.jpg"
+      "/images/events/5dee361273e5e7e6944c437b6c89b582.jpg"
     ],
     "image": "/images/events/cbc3c3360427a191fcae04f0ca663984.png",
-    "post_date": "2026-12-24T03:40:45.538171+00:00",
+    "post_date": "2026-12-25T03:26:17.550237+00:00",
     "auto_updated": true,
     "auto_updated_fields": [
       "genre"
@@ -23122,7 +23123,7 @@
       "/images/events/cbc3c3360427a191fcae04f0ca663984.png"
     ],
     "image": "/images/events/cbc3c3360427a191fcae04f0ca663984.png",
-    "post_date": "2026-12-24T03:40:45.538262+00:00",
+    "post_date": "2026-12-25T03:26:17.550345+00:00",
     "source_status": "active",
     "needs_review": true,
     "review_reasons": [
@@ -23194,7 +23195,7 @@
     "auto_updated_fields": [
       "genre"
     ],
-    "source_last_checked_at": "2026-12-24T03:43:16.163371+00:00",
+    "source_last_checked_at": "2026-12-25T03:28:30.081869+00:00",
     "source_status": "active",
     "ticket_url": "https://simferopol.kassa24.ru/event/muzyka-i-sveci-3",
     "needs_review": false,
@@ -23573,73 +23574,47 @@
     ]
   },
   {
-    "date": "2026-12-26",
-    "time": "17:00",
-    "artist": "Дэнза, ТаборBand",
-    "event_type": "концерт",
-    "venue": "Таверна «Дирижабль»",
-    "price": null,
-    "description": "Жизнеутверждающий концерт с участием Дэнзы и ТаборBand. Песни Дэнзы — это одновременно простые, искренние истории и глубокие размышления, рассказанные с теплом, юмором и живым человеческим взглядом.",
-    "image": "/images/events/auto-d677bcda5256b7be425132fa531fd9de.jpg",
-    "images": null,
-    "source_channel": "BelbekskayaYarmarka",
-    "source_city": "Севастополь",
-    "post_date": "2026-12-22T15:30:13+00:00",
-    "source_url": "https://t.me/BelbekskayaYarmarka/2271",
-    "id": "5cbff5ac",
-    "source_status": "active",
-    "source_last_checked_at": "2026-12-24T03:43:16.163371+00:00",
-    "auto_updated": true,
-    "auto_updated_fields": [
-      "artist",
-      "genre"
-    ],
-    "genre": "юмор",
-    "needs_review": false,
-    "review_reasons": [
-      "нет цены"
-    ],
-    "moderation_status": "approved"
-  },
-  {
     "id": "962ce08b",
     "date": "2027-01-09",
     "time": "17:00",
     "artist": "Two Violins",
     "event_type": "концерт",
-    "venue": "Круглый зал КрАО, ул Научная, 42с1, п. Научный, Бахчисарайский р-н",
+    "venue": "Круглый зал КрАО, ул Научная, 56, п. Научный, Бахчисарайский р-н",
     "price": null,
-    "description": "В концертном зале обсерватории выступит группа Two violins, с уникальным форматом игры на скрипках, сочетающем в себе прогрессивный рок и классические музыкальные традиции. Вы услышите известные мировые хиты в авторской оранжировке - песни таких исполнителей, как Scorpions, Queen, Nirvana, Michael Jackson, System of a Down, КИШ, Гагарина, The Cranberries, Linkin Park, Дженкинс, Metallica, Adele, Imagine Dragons, Evanescence и новогоднее попурри.",
+    "description": "В концертном зале обсерватории выступит группа Two Violins, с уникальным форматом игры на скрипках, сочетающем в себе прогрессивный рок и классические музыкальные традиции. Вы услышите известные мировые хиты в авторской оранжировке - песни таких исполнителей, как Scorpions, Queen, Nirvana, Michael Jackson, System of a Down, КИШ, Гагарина, The Cranberries, Linkin Park, Дженкинс, Metallica, Adele, Imagine Dragons, Evanescence и новогоднее попурри.",
     "source_city": "Научный",
     "source_channel": "dlyadushi_Crimea",
     "genre": "метал",
-    "source_url": "https://t.me/dlyadushi_Crimea/6772",
+    "source_url": "https://t.me/dlyadushi_Crimea/6775",
     "field_sources": {
-      "date": "https://vk.com/wall-229006920_191",
-      "time": "https://t.me/dlyadushi_Crimea/6772",
-      "artist": "https://vk.com/wall-229006920_191",
-      "event_type": "https://vk.com/wall-229006920_191",
-      "venue": "https://vk.com/wall-229006920_191",
-      "description": "https://vk.com/wall-229006920_191",
-      "source_city": "https://vk.com/wall-229006920_191",
-      "source_channel": "https://vk.com/wall-229006920_191",
-      "image": "https://t.me/dlyadushi_Crimea/6772"
+      "id": "https://t.me/dlyadushi_Crimea/6772",
+      "date": "https://t.me/dlyadushi_Crimea/6775",
+      "time": "https://t.me/dlyadushi_Crimea/6775",
+      "artist": "https://t.me/dlyadushi_Crimea/6775",
+      "event_type": "https://t.me/dlyadushi_Crimea/6775",
+      "venue": "https://t.me/dlyadushi_Crimea/6775",
+      "description": "https://t.me/dlyadushi_Crimea/6775",
+      "source_city": "https://t.me/dlyadushi_Crimea/6775",
+      "source_channel": "https://t.me/dlyadushi_Crimea/6775",
+      "genre": "https://t.me/dlyadushi_Crimea/6772",
+      "image": "https://t.me/dlyadushi_Crimea/6775"
     },
     "additional_sources": [
-      "https://vk.com/wall-229006920_191"
+      "https://vk.com/wall-229006920_191",
+      "https://t.me/dlyadushi_Crimea/6772"
     ],
     "images": [
-      "/images/events/4eeacdf1ccedb25a7332c10d16d6c01d.jpg",
-      "/images/events/a84c314f3de9e825d5223f1aa867d5d1.jpg"
+      "/images/events/5dee361273e5e7e6944c437b6c89b582.jpg",
+      "/images/events/4eeacdf1ccedb25a7332c10d16d6c01d.jpg"
     ],
-    "image": "/images/events/4eeacdf1ccedb25a7332c10d16d6c01d.jpg",
-    "post_date": "2026-12-22T23:36:31+00:00",
-    "source_status": "active",
-    "source_last_checked_at": "2026-12-24T03:43:16.163371+00:00",
+    "image": "/images/events/5dee361273e5e7e6944c437b6c89b582.jpg",
+    "post_date": "2026-12-24T17:46:41+00:00",
     "auto_updated": true,
     "auto_updated_fields": [
       "genre"
     ],
+    "source_last_checked_at": "2026-12-24T03:43:16.163371+00:00",
+    "source_status": "active",
     "needs_review": false,
     "review_reasons": [
       "нет цены"
@@ -23672,6 +23647,157 @@
     "review_reasons": [
       "нет цены"
     ],
+    "moderation_status": "archived"
+  },
+  {
+    "id": "cfbd6a13",
+    "date": "2026-12-25",
+    "time": "21:00",
+    "artist": "группа «Домино»",
+    "event_type": "концерт",
+    "venue": "Рок-н-рольщики (Севастополь)",
+    "price": null,
+    "description": "Новогодняя музыка и хиты русского поп-рока в исполнении группы «Домино»",
+    "source_city": "Севастополь",
+    "source_channel": "rocknroll_92",
+    "genre": "поп-рок",
+    "source_url": "https://t.me/rocknroll_92/8138",
+    "field_sources": {
+      "id": "https://t.me/rocknroll_92/8138",
+      "date": "https://t.me/rocknroll_92/8138",
+      "time": "https://t.me/rocknroll_92/8138",
+      "artist": "https://t.me/rocknroll_92/8138",
+      "event_type": "https://t.me/rocknroll_92/8138",
+      "venue": "https://t.me/rocknroll_92/8138",
+      "description": "https://t.me/rocknroll_92/8138",
+      "source_city": "https://t.me/rocknroll_92/8138",
+      "source_channel": "https://t.me/rocknroll_92/8138",
+      "genre": "https://t.me/rocknroll_92/8138",
+      "image": "https://t.me/rocknroll_92/8138"
+    },
+    "additional_sources": [],
+    "images": [
+      "/images/events/dac634bf037c9e0f0d5902b28b13efa7.jpg",
+      "/images/events/8cb5eae87f750f7417a2c57d5efeb212.jpg"
+    ],
+    "image": "/images/events/dac634bf037c9e0f0d5902b28b13efa7.jpg",
+    "post_date": "2026-12-23T10:14:52+00:00",
+    "source_status": "active",
+    "needs_review": false,
+    "review_reasons": [
+      "нет цены"
+    ],
+    "moderation_status": "approved"
+  },
+  {
+    "date": "2026-12-27",
+    "time": "19:00",
+    "artist": "Блестящие музыканты",
+    "event_type": "концерт",
+    "venue": "Арт-кафе «Снежинка»",
+    "price": null,
+    "description": "Новогодний Бал с живой музыкой, включающей вальсы, фокстроты, танго, джаз, латина, польки и рок-н-ролл.",
+    "image": "/images/events/c5178c39f4f63f0314e79bdf3a5fe0b2.jpg",
+    "images": [
+      "/images/events/c5178c39f4f63f0314e79bdf3a5fe0b2.jpg",
+      "/images/events/8b330ab60cddbcc5671d4c2a87d451e0.jpg"
+    ],
+    "source_channel": "artcafesnezhinka",
+    "source_city": "Севастополь",
+    "post_date": "2026-12-23T10:48:58+00:00",
+    "source_url": "https://t.me/artcafesnezhinka/2320",
+    "id": "05f6f617",
+    "genre": "джаз",
+    "needs_review": false,
+    "review_reasons": [
+      "нет цены"
+    ],
+    "moderation_status": "approved"
+  },
+  {
+    "id": "141cbe4b-e461581a8516",
+    "date": "2027-01-09",
+    "time": "17:00",
+    "artist": "Концерт «Космос внутри. Симфо-рок на скрипках. Мировые хиты»",
+    "event_type": "концерт",
+    "venue": "Концертный зал КРаО",
+    "price": "1 700–3 000 ₽",
+    "description": "Приглашаем вас посетить концерт «Космос внутри. Симфо-рок на скрипках. Мировые хиты»! Приходите на мероприятие и получите неповторимые эмоции!",
+    "source_city": "Научный",
+    "source_channel": "afisha_goroda",
+    "genre": "рок",
+    "source_url": "https://sim.afishagoroda.ru/events/simfo-rok-na-skripkah-mirovye-hity-nauchnyj-2026",
+    "field_sources": {
+      "id": "https://sim.afishagoroda.ru/events/simfo-rok-na-skripkah-mirovye-hity-nauchnyj-2026",
+      "date": "https://sim.afishagoroda.ru/events/simfo-rok-na-skripkah-mirovye-hity-nauchnyj-2026",
+      "time": "https://sim.afishagoroda.ru/events/simfo-rok-na-skripkah-mirovye-hity-nauchnyj-2026",
+      "artist": "https://sim.afishagoroda.ru/events/simfo-rok-na-skripkah-mirovye-hity-nauchnyj-2026",
+      "event_type": "https://sim.afishagoroda.ru/events/simfo-rok-na-skripkah-mirovye-hity-nauchnyj-2026",
+      "venue": "https://sim.afishagoroda.ru/events/simfo-rok-na-skripkah-mirovye-hity-nauchnyj-2026",
+      "price": "https://sim.afishagoroda.ru/events/simfo-rok-na-skripkah-mirovye-hity-nauchnyj-2026",
+      "description": "https://sim.afishagoroda.ru/events/simfo-rok-na-skripkah-mirovye-hity-nauchnyj-2026",
+      "source_city": "https://sim.afishagoroda.ru/events/simfo-rok-na-skripkah-mirovye-hity-nauchnyj-2026",
+      "source_channel": "https://sim.afishagoroda.ru/events/simfo-rok-na-skripkah-mirovye-hity-nauchnyj-2026",
+      "genre": "https://sim.afishagoroda.ru/events/simfo-rok-na-skripkah-mirovye-hity-nauchnyj-2026",
+      "image": "https://sim.afishagoroda.ru/events/simfo-rok-na-skripkah-mirovye-hity-nauchnyj-2026"
+    },
+    "additional_sources": [],
+    "images": [
+      "/images/events/cbc3c3360427a191fcae04f0ca663984.png"
+    ],
+    "image": "/images/events/cbc3c3360427a191fcae04f0ca663984.png",
+    "post_date": "2026-12-25T03:26:17.550325+00:00",
+    "source_status": "active",
+    "needs_review": false,
+    "review_reasons": []
+  },
+  {
+    "date": "2026-12-29",
+    "time": "19:00",
+    "artist": "Новогодний концерт Ансамбля песни, пляски Краснознаменного Черноморского флота",
+    "venue": "Бухта Казачья",
+    "event_type": "концерт",
+    "description": "29 декабря в 19:00 в МКЦ «Бухта Казачья» состоится праздничный концерт Ансамбля песни и пляски Краснознаменного Черноморского флота. Под руководством начальника — художественного руководителя ансамбля, заслуженного деятеля искусств Севастополя и Республики Крым, лауреата премии Министерства обороны в области культуры и искусств капитана 2 ранга Алексея Костяникова артисты представят программу с любимыми новогодними песнями, танцевальными мелодиями и яркими хореографическими номерами. Гостей ждут живое исполнение, красочные сценические костюмы, знакомые музыкальные произведения и новые номера. Концерт подарит возможность всей семьей насладиться искусством прославленного коллектива Черноморского флота и провести предновогодний вечер в кругу близких. Вход по пригласительным, которые можно получить бесплатно в кассе МКЦ. #культураСевастополя #МКЦБухтаКазачья",
+    "price": null,
+    "source_url": "https://mkcsev.ru/events/meropriyatiya/novogodniy-kontsert-ansamblya-pesni-i-plyaski-krasnoznamennogo-chernomorskogo-flota/",
+    "source_city": "Севастополь",
+    "source_channel": "mkc_sev",
+    "image": "/images/events/5448d461a2cce64be357ab91c1f9762c.jpg",
+    "id": "70bcd988",
+    "genre": "другое",
+    "needs_review": false,
+    "review_reasons": [
+      "нет цены"
+    ],
+    "moderation_status": "approved"
+  },
+  {
+    "date": "2026-12-26",
+    "time": "17:00",
+    "artist": "Дэнза, ТаборBand",
+    "event_type": "концерт",
+    "venue": "Таверна «Дирижабль»",
+    "price": null,
+    "description": "Жизнеутверждающий концерт с участием Дэнзы и ТаборBand. Песни Дэнзы — это одновременно простые, искренние истории и глубокие размышления, рассказанные с теплом, юмором и живым человеческим взглядом.",
+    "image": "/images/events/auto-d677bcda5256b7be425132fa531fd9de.jpg",
+    "images": null,
+    "source_channel": "BelbekskayaYarmarka",
+    "source_city": "Севастополь",
+    "post_date": "2026-12-22T15:30:13+00:00",
+    "source_url": "https://t.me/BelbekskayaYarmarka/2271",
+    "id": "5cbff5ac",
+    "source_status": "active",
+    "source_last_checked_at": "2026-12-25T03:28:30.081869+00:00",
+    "auto_updated": true,
+    "auto_updated_fields": [
+      "artist",
+      "genre"
+    ],
+    "genre": "юмор",
+    "needs_review": false,
+    "review_reasons": [
+      "нет цены"
+    ],
     "moderation_status": "approved"
   },
   {
@@ -23682,7 +23808,7 @@
     "venue": "г. Симферополь, ул. Киевская, 115, Дворец культуры профсоюзов",
     "price": "500-1200 рублей",
     "description": "Большой праздничный концерт «Новогодний фейерверк» — незабываемый вечер великолепной музыки, ярких выступлений и настоящего новогоднего настроения!",
-    "image": "/images/events/16e9707286314863d79ee813bd15ae21.jpg",
+    "image": "/images/events/ad57a2c84c6bb0e99d4d513a9d507eda.jpg",
     "images": null,
     "source_channel": "crimea_event",
     "source_city": "Симферополь",
@@ -23690,7 +23816,7 @@
     "source_url": "https://t.me/crimea_event/5737",
     "id": "9b619e5e",
     "source_status": "active",
-    "source_last_checked_at": "2026-12-24T03:43:16.163371+00:00",
+    "source_last_checked_at": "2026-12-25T03:28:30.081869+00:00",
     "auto_updated": true,
     "auto_updated_fields": [
       "artist",
@@ -23709,10 +23835,10 @@
     "venue": "Отель Palmira Palace Resort & SPA, г. Ялта",
     "price": "1000-2500",
     "description": "Рождественский фестиваль-маркет «Скажите Jazz» в Palmira Palace. Елена Голофеева и джазовый состав исполнят праздничные стандарты, а вокальный ансамбль «Аксион» — рождественские колядки.",
-    "image": "/images/events/4a25454c0b83cc508c6d4d0629791d2d.jpg",
+    "image": "/images/events/7038e5090fb23279ec19e0e10564b5c5.jpg",
     "images": [
-      "/images/events/4a25454c0b83cc508c6d4d0629791d2d.jpg",
-      "/images/events/51dc2004f17f06a7cc7d7b1a557f01d0.jpg"
+      "/images/events/7038e5090fb23279ec19e0e10564b5c5.jpg",
+      "/images/events/0f190fa0da5ca7b48115cd94b710b21d.jpg"
     ],
     "source_channel": "crimea_event",
     "source_city": "Ялта",
@@ -23738,7 +23864,7 @@
     ],
     "id": "4393807d",
     "source_status": "active",
-    "source_last_checked_at": "2026-12-24T03:43:16.163371+00:00",
+    "source_last_checked_at": "2026-12-25T03:28:30.081869+00:00",
     "auto_updated": true,
     "auto_updated_fields": [
       "genre"
@@ -23746,6 +23872,49 @@
     "genre": "джаз",
     "needs_review": false,
     "review_reasons": [],
+    "moderation_status": "approved"
+  },
+  {
+    "id": "b169f40e",
+    "date": "2027-01-03",
+    "time": "18:00",
+    "artist": "Крымский академический симфонический оркестр",
+    "event_type": "концерт",
+    "venue": "концерт-холл «Хрустальный»",
+    "price": null,
+    "description": "Концерт «Музыка и свечи» в исполнении Крымского академического симфонического оркестра. В программе - произведения Штрауса, Понкьелли, Андерсона и любимые новогодние мелодии.",
+    "source_city": "Ялта",
+    "source_channel": "hotel_yalta_intourist",
+    "genre": "классика",
+    "source_url": "https://vk.com/wall-14722524_64548",
+    "field_sources": {
+      "date": "https://vk.com/wall-14722524_64548",
+      "time": "https://vk.com/wall-14722524_64548",
+      "artist": "https://vk.com/wall-14722524_64548",
+      "event_type": "https://vk.com/wall-14722524_64548",
+      "venue": "https://vk.com/wall-14722524_64548",
+      "description": "https://vk.com/wall-14722524_64548",
+      "source_city": "https://vk.com/wall-14722524_64548",
+      "source_channel": "https://vk.com/wall-14722524_64548"
+    },
+    "additional_sources": [
+      "https://t.me/hotel_yalta_intourist/3150"
+    ],
+    "images": [
+      "/images/events/18b1e5a59263bb2f788cddc915aa8430.jpg"
+    ],
+    "image": "/images/events/18b1e5a59263bb2f788cddc915aa8430.jpg",
+    "post_date": "2026-12-23T16:58:37+00:00",
+    "source_status": "active",
+    "source_last_checked_at": "2026-12-25T03:28:30.081869+00:00",
+    "auto_updated": true,
+    "auto_updated_fields": [
+      "genre"
+    ],
+    "needs_review": false,
+    "review_reasons": [
+      "нет цены"
+    ],
     "moderation_status": "approved"
   },
   {
@@ -23771,12 +23940,9 @@
     "image_locked": true,
     "id": "0cbd2ebf",
     "source_status": "active",
-    "source_last_checked_at": "2026-12-24T03:43:16.163371+00:00",
+    "source_last_checked_at": "2026-12-25T03:28:30.081869+00:00",
     "auto_updated": true,
     "auto_updated_fields": [
-      "artist",
-      "venue",
-      "event_type",
       "genre"
     ],
     "genre": "рок",
@@ -23795,12 +23961,12 @@
     "source_channel": "yandex_afisha",
     "source_city": "Симферополь",
     "post_date": null,
-    "source_fetched_at": "2026-12-24T03:39:13.505930+00:00",
+    "source_fetched_at": "2026-12-25T03:24:50.244180+00:00",
     "image": "/images/events/57c21ca43b0d6ad7cb537b4d14926479.jpg",
     "source_url": "https://afisha.yandex.ru/simferopol/concert/aura-shou-orkestr-pri-svechakh-novogodniaia-skazka",
     "id": "ebb8fef8",
     "source_status": "active",
-    "source_last_checked_at": "2026-12-24T03:43:16.163371+00:00",
+    "source_last_checked_at": "2026-12-25T03:28:30.081869+00:00",
     "auto_updated": true,
     "auto_updated_fields": [
       "genre"
@@ -23822,12 +23988,12 @@
     "source_channel": "yandex_afisha",
     "source_city": "Севастополь",
     "post_date": null,
-    "source_fetched_at": "2026-12-24T03:39:13.505930+00:00",
+    "source_fetched_at": "2026-12-25T03:24:50.244180+00:00",
     "image": "/images/events/3a8f71e86d05e7111f77643014450e09.jpg",
     "source_url": "https://afisha.yandex.ru/sevastopol/concert/atmosfera-shou-estetika-zhivoi-muzyki",
     "id": "4da9015d",
     "source_status": "active",
-    "source_last_checked_at": "2026-12-24T03:43:16.163371+00:00",
+    "source_last_checked_at": "2026-12-25T03:28:30.081869+00:00",
     "auto_updated": true,
     "auto_updated_fields": [
       "genre"
@@ -23849,12 +24015,12 @@
     "source_channel": "yandex_afisha",
     "source_city": "Севастополь",
     "post_date": null,
-    "source_fetched_at": "2026-12-24T03:39:13.505930+00:00",
+    "source_fetched_at": "2026-12-25T03:24:50.244180+00:00",
     "image": "/images/events/ba7622f02ace118fb0ee8cf117ee8e35.png",
     "source_url": "https://afisha.yandex.ru/sevastopol/concert/orkestr-pri-svechakh-aura-show-muzyka-liubvi",
     "id": "799c2e33",
     "source_status": "active",
-    "source_last_checked_at": "2026-12-24T03:43:16.163371+00:00",
+    "source_last_checked_at": "2026-12-25T03:28:30.081869+00:00",
     "auto_updated": true,
     "auto_updated_fields": [
       "genre"
@@ -23875,13 +24041,13 @@
     "description": "О концерте «Атмосфера» — один из самых волнующих музыкальных вечеров сезона, где эстетика тысяч мерцающих свечей объединится с виртуозным исполнением живым оркестром мировых хитов разных эпох: от Баха и Вивальди до Ханса Циммера, Queen, Людовико Эйнауди, Adele и культовых саундтреков современности.\r\n\r\nЭто не академический концерт в привычном понимании. Это красивое оркестровое шоу, в котором музыка становится частью особенного момента. Пространство зала преображает тёплый блеск свечей, создавая эффект полного погружения, а за инструментами — настоящие маэстро, солисты оркестра.\r\n\r\nВ программе собраны произведения, которые давно стали частью нашей культурной ДНК: мелодии из любимых фильмов и сериалов, мировая классика, легендарные хиты, узнаваемые с первых нот.\r\n\r\n«Атмосфера» — идеальный повод для красивого выхода в свет: свидание, романтический сюрприз, подарок близкому человеку или встреча с друзьями.",
     "source_channel": "afisha_ru",
     "source_city": "Севастополь",
-    "post_date": "2026-12-24T03:40:03.027651+00:00",
+    "post_date": "2026-12-25T03:25:38.381552+00:00",
     "image": "/images/events/c79fe0dbf63babdd0c304d3ffd8aca5e.jpg",
     "source_url": "https://www.afisha.ru/concert/atmosfera-velikie-hity-orkestr-v-siyanii-svechiy-6059542/",
     "genre": "рок",
     "id": "615c0cf0",
     "source_status": "active",
-    "source_last_checked_at": "2026-12-24T03:43:16.163371+00:00",
+    "source_last_checked_at": "2026-12-25T03:28:30.081869+00:00",
     "auto_updated": true,
     "auto_updated_fields": [
       "genre"
@@ -23925,14 +24091,14 @@
       "/images/events/a59f2c487461fa043374853dd2cd5121.jpg"
     ],
     "image": "/images/events/a59f2c487461fa043374853dd2cd5121.jpg",
-    "post_date": "2026-12-24T03:40:45.538279+00:00",
+    "post_date": "2026-12-25T03:26:17.550362+00:00",
     "source_status": "active",
     "ticket_url": "https://afisha.yandex.ru/simferopol/concert/kosmos-v-muzyke-2024",
     "editorial_fields": [
       "description"
     ],
     "image_locked": true,
-    "source_last_checked_at": "2026-12-24T03:43:16.163371+00:00",
+    "source_last_checked_at": "2026-12-25T03:28:30.081869+00:00",
     "auto_updated": true,
     "auto_updated_fields": [
       "genre"
@@ -23951,7 +24117,7 @@
     "description": "Только этой зимой оркестр Aura Show зажжёт тысячу свечей, чтобы вернуть вам ощущение настоящей новогодней сказки. Мы собрали всё, от чего у вас до сих пор мурашки в предпраздничные вечера: от волшебной «Hedwig’s Theme» из «Гарри Поттера» до озорного «Jingle Bell Rock» из «Один дома» и эпичной «The Call» из «Хроник Нарнии». Здесь встретятся новогодняя классика Disney и «Happy New Year» от ABBA, «Щелкунчик» Чайковского и «Пять минут» из «Карнавальной ночи», голливудские рождественские хиты и любимые советские мелодии. Это ваш личный новогодний вечер, где каждая нота — это ощущение праздника и ваших воспоминаний. Оркестр сыграет вживую музыку, которая заставляет верить в чудо, в атмосфере тысячи свечей.",
     "source_channel": "afisha_goroda",
     "source_city": "Симферополь",
-    "post_date": "2026-12-24T03:40:45.538311+00:00",
+    "post_date": "2026-12-25T03:26:17.550392+00:00",
     "image": "/images/events/411725fccd7c94116d6b16d36554934f.jpg",
     "source_url": "https://sim.afishagoroda.ru/events/aura-shou-novogodnyaya-skazka-orkestr-pri-svechah-2027",
     "additional_sources": [
@@ -23960,7 +24126,7 @@
     ],
     "id": "c2e7c368",
     "source_status": "active",
-    "source_last_checked_at": "2026-12-24T03:43:16.163371+00:00",
+    "source_last_checked_at": "2026-12-25T03:28:30.081869+00:00",
     "auto_updated": true,
     "auto_updated_fields": [
       "genre"
@@ -24004,9 +24170,9 @@
       "/images/events/43ca23fa5175649fc0e0949b691c6357.jpg"
     ],
     "image": "/images/events/b01a88754b9645d5d50689354d57e629.jpg",
-    "post_date": "2026-12-24T03:40:45.538326+00:00",
+    "post_date": "2026-12-25T03:26:17.550407+00:00",
     "source_status": "active",
-    "source_last_checked_at": "2026-12-24T03:43:16.163371+00:00",
+    "source_last_checked_at": "2026-12-25T03:28:30.081869+00:00",
     "auto_updated": true,
     "auto_updated_fields": [
       "genre"
@@ -24026,7 +24192,7 @@
     "description": "Шоу «Саундтреки Голливуда»: оркестр «Атмосфера» в сиянии тысяч свечей оживляет шедевры кино. Представьте вечер, где границы между реальностью и магией кинематографа стираются с первой же ноты. Оркестр «Атмосфера» приглашает вас на грандиозный концерт, где легендарные киноистории оживают в мерцании трех тысяч свечей. От космических масштабов «Интерстеллара» и эпичных миров «Властелина колец» до чувственной лирики «Титаника» и «Звезда родилась» – культовые темы главных шедевров кинематографа зазвучат по-новому. Мощная энергия живого симфонического оркестра и виртуозное исполнение солистов подарят любимым композициям невероятную глубину, а мягкий бархатный свет тысяч свечей превратит пространство в настоящую киносказку. Разрешите себе на один вечер стать частью настоящего искусства. Забудьте о повседневных заботах, отключите телефон и погрузитесь в мир, где правила задает только музыка. Здесь знакомые с детства мелодии вызывают настоящую бурю эмоций, а атмосфера зала оставляет воспоминания, к которым хочется возвращаться снова и снова. Шоу оркестра «Атмосфера» – это не просто концерт. Это полное погружение, эстетический восторг и эмоциональное путешествие, которое дарит настоящие мурашки. Никакой будничной суеты: только вы, любимый кинематограф, чарующие звуки и момент чистой гармонии.",
     "source_channel": "afisha_goroda",
     "source_city": "Симферополь",
-    "post_date": "2026-12-24T03:40:45.538358+00:00",
+    "post_date": "2026-12-25T03:26:17.550439+00:00",
     "image": "/images/events/b53481f6357e284e897e5b700705888b.jpg",
     "source_url": "https://sim.afishagoroda.ru/events/atmosfera-saundtreki-gollivuda-orkestr-v-siyanii-svechej-solnechnogorsk-2027",
     "ticket_url": "https://sim.afishagoroda.ru/events/atmosfera-saundtreki-gollivuda-orkestr-v-siyanii-svechej-solnechnogorsk-2027#buy",
@@ -24036,7 +24202,7 @@
     "image_locked": true,
     "id": "cad766d9",
     "source_status": "active",
-    "source_last_checked_at": "2026-12-24T03:43:16.163371+00:00",
+    "source_last_checked_at": "2026-12-25T03:28:30.081869+00:00",
     "auto_updated": true,
     "auto_updated_fields": [
       "genre"
@@ -24080,9 +24246,9 @@
       "/images/events/ba7622f02ace118fb0ee8cf117ee8e35.png"
     ],
     "image": "/images/events/3e4e7f03560f604aa88ab5f1b7a8c0f4.jpg",
-    "post_date": "2026-12-24T03:40:46.285890+00:00",
+    "post_date": "2026-12-25T03:26:18.182140+00:00",
     "source_status": "active",
-    "source_last_checked_at": "2026-12-24T03:43:16.163371+00:00",
+    "source_last_checked_at": "2026-12-25T03:28:30.081869+00:00",
     "auto_updated": true,
     "auto_updated_fields": [
       "genre"
@@ -24125,9 +24291,9 @@
       "/images/events/3ec81341d1175575122ec6db54bbf9d0.jpg"
     ],
     "image": "/images/events/e62e5a74d7e2a51dd73f66e615ddce63.jpg",
-    "post_date": "2026-12-24T03:40:46.285959+00:00",
+    "post_date": "2026-12-25T03:26:18.182237+00:00",
     "source_status": "active",
-    "source_last_checked_at": "2026-12-24T03:43:16.163371+00:00",
+    "source_last_checked_at": "2026-12-25T03:28:30.081869+00:00",
     "auto_updated": true,
     "auto_updated_fields": [
       "genre"
@@ -24169,9 +24335,9 @@
       "/images/events/95241c3a0808e2df08e91b7d75c1d7a3.jpg"
     ],
     "image": "/images/events/068f377b4d739256901ca3677b542fb0.jpg",
-    "post_date": "2026-12-24T03:40:46.285980+00:00",
+    "post_date": "2026-12-25T03:26:18.182258+00:00",
     "source_status": "active",
-    "source_last_checked_at": "2026-12-24T03:43:16.163371+00:00",
+    "source_last_checked_at": "2026-12-25T03:28:30.081869+00:00",
     "auto_updated": true,
     "auto_updated_fields": [
       "genre"
@@ -24190,7 +24356,7 @@
     "description": "Спектакль-концерт «Новогодний круиз»: история Василия и Василисы с новогодним путешествием на круизном лайнере. Представление СевТЮЗа проходит на Основной сцене, проспект Гагарина, 16. Возрастное ограничение — 12+.",
     "source_channel": "afisha_goroda",
     "source_city": "Севастополь",
-    "post_date": "2026-12-24T03:40:46.285999+00:00",
+    "post_date": "2026-12-25T03:26:18.182276+00:00",
     "image": "/images/events/d63c3f536cc6b724fe9ce1f4d3cdbccc.jpg",
     "source_url": "https://sev.afishagoroda.ru/events/novogodnii-koncert-2026",
     "additional_sources": [
@@ -24208,7 +24374,7 @@
     ],
     "id": "3257f796",
     "source_status": "active",
-    "source_last_checked_at": "2026-12-24T03:43:16.163371+00:00",
+    "source_last_checked_at": "2026-12-25T03:28:30.081869+00:00",
     "auto_updated": true,
     "auto_updated_fields": [
       "genre"
@@ -24253,7 +24419,7 @@
       "/images/events/dcd475a81a82c90d6b369e83597aee71.jpg"
     ],
     "image": "/images/events/0e28a60faa9497a2c5a3719d4269d396.jpg",
-    "post_date": "2026-12-24T03:40:46.286015+00:00",
+    "post_date": "2026-12-25T03:26:18.182293+00:00",
     "source_status": "active",
     "merged_ids": [
       "c2b6dbd8"
@@ -24262,7 +24428,7 @@
       "venue",
       "description"
     ],
-    "source_last_checked_at": "2026-12-24T03:43:16.163371+00:00",
+    "source_last_checked_at": "2026-12-25T03:28:30.081869+00:00",
     "auto_updated": true,
     "auto_updated_fields": [
       "genre"
@@ -24281,7 +24447,7 @@
     "description": "Эстетика живой музыки: оркестр «Атмосфера» впервые представит эксклюзивную программу в сиянии 3000 свечей. На одной сцене в рамках мирового гастрольного тура по Европе прозвучат произведения Ханса Циммера, Эйнауди, Ланы Дель Рей, а также культовые саундтреки и всемирно известные музыкальные хиты, покорившие миллионы слушателей. Мы живем во времена, когда впечатления стали бесконечными, а счастливые воспоминания — редкостью. «Атмосфера» родилась для того, чтобы это исправить. Один из самых волнующих музыкальных вечеров сезона, где эстетика тысяч мерцающих свечей объединится с виртуозным исполнением живого оркестра композиций из разных эпох. «Атмосфера» — это не академический концерт в привычном понимании. Это оркестр в сиянии свечей, в котором музыка становится частью особенного момента. Пространство зала преображает теплый блеск свечей, создавая эффект полного погружения, а знаменитые композиции звучат так, словно их представляют сами авторы. Это и не удивительно, ведь за инструментами — настоящие маэстро, солисты оркестра, чье мастерство позволяет услышать знакомые ноты во всей их красоте и эмоциональной глубине. Главная особенность проекта — его способность говорить со зрителем любого возраста на понятном языке музыки. Чтобы получить удовольствие от концерта, не нужно разбираться в жанрах или знать биографии великих композиторов. В программе собраны произведения, которые давно стали частью нашей культурной ДНК: мелодии из любимых фильмов и сериалов, мировая классика, легендарные хиты, узнаваемые с первых нот. Именно поэтому между сценой и зрительным залом почти не остается дистанции. «Атмосфера» становится идеальным поводом для красивого выхода в свет. Это готовый сценарий вечера для свидания, романтического сюрприза, подарка близкому человеку или встречи с друзьями. Многие зрители выбирают «Атмосферу» как возможность нарядиться в свой эффектный образ, провести время вне повседневной рутины и разделить впечатления, которых так не хватает в обычных буднях: вдохновения, легкого волнения и ощущения праздника. Мы обращаемся к культурным событиям по тем же причинам, по которым когда-то отправлялись в путешествия: чтобы увидеть мир под другим ракурсом. В «Атмосфере» эту задачу решают без сложных концепций — живой оркестр, тысячи свечей и музыка, которая сопровождает человечество на протяжении веков. Все это превращает обычный вечер в вашу собственную историю, которая больше напоминает сюжет киноленты, чем повседневность. «Атмосфера» — это музыка, которую знают миллионы. 3000 свечей. Живой оркестр. Но люди приходят сюда не только за этим. Они приходят за редким ощущением, которое все труднее встретить во взрослой жизни, — способностью искренне удивляться. Удивляться красоте момента, собственным чувствам и тому, как один вечер может неожиданно напомнить: самые важные события не всегда случаются по большим поводам. Читать полностью",
     "source_channel": "afisha_goroda",
     "source_city": "Севастополь",
-    "post_date": "2026-12-24T03:40:46.286031+00:00",
+    "post_date": "2026-12-25T03:26:18.182309+00:00",
     "image": "/images/events/af1bfa2bc0ab4d0243b09240e0c1e9c2.jpg",
     "source_url": "https://sev.afishagoroda.ru/events/atmosfera-velikie-hity-stoletij-orkestr-v-siyanii-svechej-korolev-2027-1",
     "ticket_url": "https://sev.afishagoroda.ru/events/atmosfera-velikie-hity-stoletij-orkestr-v-siyanii-svechej-korolev-2027-1#buy",
@@ -24291,7 +24457,7 @@
     "image_locked": true,
     "id": "c07c03f3",
     "source_status": "active",
-    "source_last_checked_at": "2026-12-24T03:43:16.163371+00:00",
+    "source_last_checked_at": "2026-12-25T03:28:30.081869+00:00",
     "auto_updated": true,
     "auto_updated_fields": [
       "genre"
@@ -24312,12 +24478,12 @@
     "description": "Оркестр при свечах Аура Шоу приглашает вас на самую тёплую и интимную программу сезона, написанную специально ко дню всех влюблённых. «Музыка Любви» — это путешествие по всем оттенкам страсти. От трагедии «Титаника» до комедии «Красотки». От классики Рахманинова до пронзительных хитов Adele и Lady Gaga. Мы соединили мощь вечной классики, магию мирового кино и огонь современных хитов. Это не академический концерт, а эмоциональное погружение. Здесь можно плакать, держась за руку любимого, и шептать «Это моя песня» подруге. Это пространство, где оживают ваши воспоминания. Где каждая нота — отсылка к любимой сцене, сериалу или моменту из жизни. Приготовьтесь чувствовать всё. Программа: The Verve Bitter Sweet Symphony (фильм «Жестокие игры») Roy Orbison Oh, Pretty Woman (фильм «Красотка») Elton John Can You Feel the Love Tonight (фильм «Король Лев») Elvis Presley Can’t Help Falling in Love Ed Sheeran Perfect (мультфильм «Вверх») Lady Gaga Shallow (фильм «Звезда родилась») Enya Only Time (фильм «Сладкий ноябрь») Adele When We Were Young Lana Del Rey Young and Beautiful (фильм «Великий Гэтсби») Sting Shape of my heart (фильм «Леон») Rachmaninoff Rhapsody on a Theme of Paganini, Op. 43 — Var. 18 Ludovico Einaudi I Giorni (фильм \" 1+1«) Ludovico Einaudi Experience Yiruma River Flows In You Анна Герман Город влюблённых Hans Zimmer Cornfield Chase (by Interstellar) Hans Zimmer Now We Are Free (фильм «Гладиатор») Max Richter On The Nature Of Daylight James Horner My Heart Will Go On (фильм «Титаник») Queen Bohemian Rhapsody 21 Aerosmith I Don’t Want to Miss a Thing The Irrepressibles In This Shirt (фильм «Три метра над уровнем неба») Мачете Нежность",
     "source_channel": "afisha_goroda",
     "source_city": "Севастополь",
-    "post_date": "2026-12-24T03:40:47.217659+00:00",
+    "post_date": "2026-12-25T03:26:18.868802+00:00",
     "image": "/images/events/fa54845952444daf862bb0e4a0225fc8.jpg",
     "source_url": "https://sev.afishagoroda.ru/events/orkestr-pri-svechah-aura-shou-muzyka-lyubvi-2027",
     "id": "74de39d5",
     "source_status": "active",
-    "source_last_checked_at": "2026-12-24T03:43:16.163371+00:00",
+    "source_last_checked_at": "2026-12-25T03:28:30.081869+00:00",
     "auto_updated": true,
     "auto_updated_fields": [
       "genre"
@@ -24362,7 +24528,7 @@
       "/images/events/3ec81341d1175575122ec6db54bbf9d0.jpg"
     ],
     "image": "/images/events/addd6a5b3066c590242ebf6ddfd9d001.jpg",
-    "post_date": "2026-12-24T03:40:47.217727+00:00",
+    "post_date": "2026-12-25T03:26:18.868892+00:00",
     "source_status": "active",
     "merged_ids": [
       "d0d52f36"
@@ -24370,7 +24536,7 @@
     "editorial_fields": [
       "description"
     ],
-    "source_last_checked_at": "2026-12-24T03:43:16.163371+00:00",
+    "source_last_checked_at": "2026-12-25T03:28:30.081869+00:00",
     "auto_updated": true,
     "auto_updated_fields": [
       "genre"
@@ -24412,9 +24578,9 @@
       "/images/events/95241c3a0808e2df08e91b7d75c1d7a3.jpg"
     ],
     "image": "/images/events/3941c22c2f89a7c5959963b8a2c9306b.jpg",
-    "post_date": "2026-12-24T03:40:47.217749+00:00",
+    "post_date": "2026-12-25T03:26:18.868913+00:00",
     "source_status": "active",
-    "source_last_checked_at": "2026-12-24T03:43:16.163371+00:00",
+    "source_last_checked_at": "2026-12-25T03:28:30.081869+00:00",
     "auto_updated": true,
     "auto_updated_fields": [
       "genre"
@@ -24433,7 +24599,7 @@
     "description": "Только этой зимой оркестр Aura Show зажжёт тысячу свечей, чтобы вернуть вам ощущение настоящей новогодней сказки. Мы собрали всё, от чего у вас до сих пор мурашки в предпраздничные вечера: от волшебной «Hedwig’s Theme» из «Гарри Поттера» до озорного «Jingle Bell Rock» из «Один дома» и эпичной «The Call» из «Хроник Нарнии». Здесь встретятся новогодняя классика Disney и «Happy New Year» от ABBA, «Щелкунчик» Чайковского и «Пять минут» из «Карнавальной ночи», голливудские рождественские хиты и любимые советские мелодии. Это ваш личный новогодний вечер, где каждая нота — это ощущение праздника и ваших воспоминаний. Оркестр сыграет вживую музыку, которая заставляет верить в чудо, в атмосфере тысячи свечей.",
     "source_channel": "afisha_goroda",
     "source_city": "Севастополь",
-    "post_date": "2026-12-24T03:40:47.217783+00:00",
+    "post_date": "2026-12-25T03:26:18.868948+00:00",
     "image": "/images/events/d4e949055e8f1be51a7fc6b4cae1afb7.jpg",
     "source_url": "https://sev.afishagoroda.ru/events/aura-shou-novogodnyaya-skazka-orkestr-pri-svechah-2027",
     "editorial_review": "Касса24: подтвердить программу и сеанс по первоисточнику",
@@ -24444,7 +24610,7 @@
     "ticket_url": "https://sevastopol.kassa24.ru/event/orkestr-pri-svecah-aura-sou-novogodnaa-skazka",
     "id": "77fbb2f4",
     "source_status": "active",
-    "source_last_checked_at": "2026-12-24T03:43:16.163371+00:00",
+    "source_last_checked_at": "2026-12-25T03:28:30.081869+00:00",
     "auto_updated": true,
     "auto_updated_fields": [
       "genre"
@@ -24489,9 +24655,9 @@
       "/images/events/a240de84d0d323b7780feb41703bdc3a.jpg"
     ],
     "image": "/images/events/20e5909fa35dc214df582fe58340aa8a.jpg",
-    "post_date": "2026-12-24T03:40:47.217799+00:00",
+    "post_date": "2026-12-25T03:26:18.868965+00:00",
     "source_status": "active",
-    "source_last_checked_at": "2026-12-24T03:43:16.163371+00:00",
+    "source_last_checked_at": "2026-12-25T03:28:30.081869+00:00",
     "auto_updated": true,
     "auto_updated_fields": [
       "genre"
@@ -24501,122 +24667,43 @@
     "moderation_status": "approved"
   },
   {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "time": "21:00",
-    "artist": "группа «Домино»",
-    "event_type": "концерт",
-    "venue": "Рок-н-рольщики (Севастополь)",
+    "artist": "группа «Проект С»",
+    "event_type": "вечеринка",
+    "venue": "Рок-н-рольщики (Симферополь)",
     "price": null,
-    "description": "Новогодняя музыка и хиты русского поп-рока в исполнении группы «Домино»",
-    "image": "/images/events/dac634bf037c9e0f0d5902b28b13efa7.jpg",
+    "description": "Новогодняя музыка и любимые танцевальные хиты.",
+    "image": "/images/events/beb6a37df068cc168866ab2a63e1b009.jpg",
     "images": null,
-    "source_channel": "rocknroll_92",
-    "source_city": "Севастополь",
-    "post_date": "2026-12-23T10:14:52+00:00",
-    "source_url": "https://t.me/rocknroll_92/8138",
-    "id": "cfbd6a13",
-    "genre": "поп-рок",
-    "needs_review": false,
+    "source_channel": "rocknroll_82",
+    "source_city": "Симферополь",
+    "post_date": "2026-12-23T08:41:59+00:00",
+    "source_url": "https://t.me/rocknroll_82/1397",
+    "id": "56512ac9",
+    "genre": "другое",
+    "needs_review": true,
     "review_reasons": [
-      "нет цены"
-    ],
-    "moderation_status": "approved"
-  },
-  {
-    "id": "b169f40e",
-    "date": "2027-01-03",
-    "time": "18:00",
-    "artist": "Крымский академический симфонический оркестр",
-    "event_type": "концерт",
-    "venue": "концерт-холл «Хрустальный»",
-    "price": null,
-    "description": "Концерт «Музыка и свечи» в исполнении Крымского академического симфонического оркестра. В программе - произведения Штрауса, Понкьелли, Андерсона и любимые новогодние мелодии.",
-    "source_city": "Ялта",
-    "source_channel": "hotel_yalta_intourist",
-    "genre": "классика",
-    "source_url": "https://vk.com/wall-14722524_64548",
-    "field_sources": {
-      "date": "https://vk.com/wall-14722524_64548",
-      "time": "https://vk.com/wall-14722524_64548",
-      "artist": "https://vk.com/wall-14722524_64548",
-      "event_type": "https://vk.com/wall-14722524_64548",
-      "venue": "https://vk.com/wall-14722524_64548",
-      "description": "https://vk.com/wall-14722524_64548",
-      "source_city": "https://vk.com/wall-14722524_64548",
-      "source_channel": "https://vk.com/wall-14722524_64548"
-    },
-    "additional_sources": [
-      "https://t.me/hotel_yalta_intourist/3150"
-    ],
-    "images": [
-      "/images/events/7a63d1041821d9657ad284ccd1b8c367.jpg"
-    ],
-    "image": "/images/events/7a63d1041821d9657ad284ccd1b8c367.jpg",
-    "post_date": "2026-12-23T16:58:37+00:00",
-    "source_status": "active",
-    "needs_review": false,
-    "review_reasons": [
-      "нет цены"
-    ],
-    "moderation_status": "approved"
+      "нет цены",
+      "разные исполнители на одной площадке в одно время: Группа «Домино» (id 79525d14)"
+    ]
   },
   {
     "date": "2026-12-27",
-    "time": "19:00",
-    "artist": "Блестящие музыканты",
-    "event_type": "концерт",
-    "venue": "Арт-кафе «Снежинка»",
+    "time": "21:00",
+    "artist": "группа «Домино»",
+    "event_type": "вечеринка",
+    "venue": "Рок-н-рольщики (Симферополь)",
     "price": null,
-    "description": "Новогодний Бал с живой музыкой, включающей вальсы, фокстроты, танго, джаз, латина, польки и рок-н-ролл.",
-    "image": "/images/events/c5178c39f4f63f0314e79bdf3a5fe0b2.jpg",
-    "images": [
-      "/images/events/c5178c39f4f63f0314e79bdf3a5fe0b2.jpg",
-      "/images/events/8b330ab60cddbcc5671d4c2a87d451e0.jpg"
-    ],
-    "source_channel": "artcafesnezhinka",
-    "source_city": "Севастополь",
-    "post_date": "2026-12-23T10:48:58+00:00",
-    "source_url": "https://t.me/artcafesnezhinka/2320",
-    "id": "05f6f617",
-    "genre": "джаз",
-    "needs_review": false,
-    "review_reasons": [
-      "нет цены"
-    ],
-    "moderation_status": "approved"
-  },
-  {
-    "date": "2027-01-09",
-    "time": "17:00",
-    "artist": "Концерт «Космос внутри. Симфо-рок на скрипках. Мировые хиты»",
-    "venue": "Концертный зал КРаО",
-    "event_type": "концерт",
-    "price": "1 700–3 000 ₽",
-    "description": "Приглашаем вас посетить концерт «Космос внутри. Симфо-рок на скрипках. Мировые хиты»! Приходите на мероприятие и получите неповторимые эмоции!",
-    "source_channel": "afisha_goroda",
-    "source_city": "Научный",
-    "post_date": "2026-12-24T03:40:45.538241+00:00",
-    "image": "/images/events/cbc3c3360427a191fcae04f0ca663984.png",
-    "source_url": "https://sim.afishagoroda.ru/events/simfo-rok-na-skripkah-mirovye-hity-nauchnyj-2026",
-    "id": "141cbe4b-e461581a8516",
-    "genre": "рок",
-    "needs_review": false,
-    "review_reasons": []
-  },
-  {
-    "date": "2026-12-29",
-    "time": "19:00",
-    "artist": "Новогодний концерт Ансамбля песни, пляски Краснознаменного Черноморского флота",
-    "venue": "Бухта Казачья",
-    "event_type": "концерт",
-    "description": "29 декабря в 19:00 в МКЦ «Бухта Казачья» состоится праздничный концерт Ансамбля песни и пляски Краснознаменного Черноморского флота. Под руководством начальника — художественного руководителя ансамбля, заслуженного деятеля искусств Севастополя и Республики Крым, лауреата премии Министерства обороны в области культуры и искусств капитана 2 ранга Алексея Костяникова артисты представят программу с любимыми новогодними песнями, танцевальными мелодиями и яркими хореографическими номерами. Гостей ждут живое исполнение, красочные сценические костюмы, знакомые музыкальные произведения и новые номера. Концерт подарит возможность всей семьей насладиться искусством прославленного коллектива Черноморского флота и провести предновогодний вечер в кругу близких. Вход по пригласительным, которые можно получить бесплатно в кассе МКЦ. #культураСевастополя #МКЦБухтаКазачья",
-    "price": null,
-    "source_url": "https://mkcsev.ru/events/meropriyatiya/novogodniy-kontsert-ansamblya-pesni-i-plyaski-krasnoznamennogo-chernomorskogo-flota/",
-    "source_city": "Севастополь",
-    "source_channel": "mkc_sev",
-    "image": "/images/events/5448d461a2cce64be357ab91c1f9762c.jpg",
-    "id": "70bcd988",
-    "genre": "другое",
+    "description": "Новогодние треки и хиты русского поп-рока.",
+    "image": "/images/events/beb6a37df068cc168866ab2a63e1b009.jpg",
+    "images": null,
+    "source_channel": "rocknroll_82",
+    "source_city": "Симферополь",
+    "post_date": "2026-12-23T08:41:59+00:00",
+    "source_url": "https://t.me/rocknroll_82/1397",
+    "id": "dca01451",
+    "genre": "поп-рок",
     "needs_review": false,
     "review_reasons": [
       "нет цены"

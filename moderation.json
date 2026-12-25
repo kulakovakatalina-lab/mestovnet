@@ -1,5 +1,89 @@
 [
   {
+    "id": "79525d14",
+    "date": "2026-12-26",
+    "time": "21:00",
+    "artist": "Группа «Домино»",
+    "venue": "Рок-н-рольщики (Симферополь)",
+    "source_city": "Симферополь",
+    "price": null,
+    "genre": "поп-рок",
+    "event_type": "концерт",
+    "description": "Новогодняя музыка и хиты русского поп-рока.",
+    "image": "/images/events/auto-68759aaa035180b47ca7b95f9a30ccdb.jpg",
+    "source_url": "https://vk.com/wall-237501275_275",
+    "reasons": [
+      "нет цены",
+      "разные исполнители на одной площадке в одно время: группа «Проект С» (id 56512ac9)"
+    ],
+    "fingerprint": "c1b726dd14d6cbb90d6258887d88a4a19c67a358138a46ac1173a89a584fd9e2",
+    "additional_sources": [
+      "https://t.me/rocknroll_82/1225"
+    ],
+    "source_conflicts": [],
+    "group_id": "schedule:56512ac9,79525d14",
+    "conflict_cards": [
+      {
+        "id": "56512ac9",
+        "artist": "группа «Проект С»",
+        "source_city": "Симферополь",
+        "venue": "Рок-н-рольщики (Симферополь)",
+        "date": "2026-12-26",
+        "time": "21:00",
+        "price": null,
+        "genre": "другое",
+        "event_type": "вечеринка",
+        "source_url": "https://t.me/rocknroll_82/1397",
+        "additional_sources": null,
+        "description": "Новогодняя музыка и любимые танцевальные хиты."
+      }
+    ],
+    "revision": "4e9cfa884c223078",
+    "priority": 0
+  },
+  {
+    "id": "56512ac9",
+    "date": "2026-12-26",
+    "time": "21:00",
+    "artist": "группа «Проект С»",
+    "venue": "Рок-н-рольщики (Симферополь)",
+    "source_city": "Симферополь",
+    "price": null,
+    "genre": "другое",
+    "event_type": "вечеринка",
+    "description": "Новогодняя музыка и любимые танцевальные хиты.",
+    "image": "/images/events/beb6a37df068cc168866ab2a63e1b009.jpg",
+    "source_url": "https://t.me/rocknroll_82/1397",
+    "reasons": [
+      "нет цены",
+      "разные исполнители на одной площадке в одно время: Группа «Домино» (id 79525d14)"
+    ],
+    "fingerprint": "c0edd35a380e8e239a8c80774ad80a365cad70be4f2b84409a9ade3f1409cd25",
+    "additional_sources": [],
+    "source_conflicts": [],
+    "group_id": "schedule:56512ac9,79525d14",
+    "conflict_cards": [
+      {
+        "id": "79525d14",
+        "artist": "Группа «Домино»",
+        "source_city": "Симферополь",
+        "venue": "Рок-н-рольщики (Симферополь)",
+        "date": "2026-12-26",
+        "time": "21:00",
+        "price": null,
+        "genre": "поп-рок",
+        "event_type": "концерт",
+        "source_url": "https://vk.com/wall-237501275_275",
+        "additional_sources": [
+          "https://t.me/rocknroll_82/1225"
+        ],
+        "description": "Новогодняя музыка и хиты русского поп-рока."
+      }
+    ],
+    "revision": "4f7a86d884e26abc",
+    "priority": 0
+  },
+  {
     "id": "38ad7bad",
     "date": "2027-01-02",
     "time": null,

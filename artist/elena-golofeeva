@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Елена Голофеева — концерты в Крыму, Севастополь, Ялта, Крым · Местов.Нет</title>
-  <meta name="description" content="Расписание концертов Елена Голофеева в Крыму (Севастополь, Ялта, Крым). 5 ближайших событий.">
+  <meta name="description" content="Расписание концертов Елена Голофеева в Крыму (Севастополь, Ялта, Крым). 4 ближайших событий.">
   <link rel="canonical" href="https://mestov.net/artist/elena-golofeeva">
   <meta property="og:title" content="Елена Голофеева — концерты в Крыму, Севастополь, Ялта, Крым · Местов.Нет">
-  <meta property="og:description" content="Расписание концертов Елена Голофеева в Крыму (Севастополь, Ялта, Крым). 5 ближайших событий.">
+  <meta property="og:description" content="Расписание концертов Елена Голофеева в Крыму (Севастополь, Ялта, Крым). 4 ближайших событий.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -29,26 +29,6 @@
     {
       "@type": "MusicGroup",
       "name": "Елена Голофеева"
-    },
-    {
-      "@type": "MusicEvent",
-      "name": "Елена Голофеева",
-      "startDate": "2026-12-24T19:00:00+03:00",
-      "performer": {
-        "@type": "MusicGroup",
-        "name": "Елена Голофеева"
-      },
-      "location": {
-        "@type": "MusicVenue",
-        "name": "Арт-кафе «Снежинка»",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Севастополь",
-          "addressCountry": "RU"
-        }
-      },
-      "description": "Роскошная музыкальная программа в лучших традициях Голливуда: джаз, блюз, свинг, рок-н-ролл, знаменитые мелодии из кинофильмов и любимые новогодние композиции.",
-      "image": "/images/events/feb58a56376ab3a7550404da4178d862.jpg"
     },
     {
       "@type": "MusicEvent",
@@ -128,7 +108,7 @@
         }
       },
       "description": "Рождественский фестиваль-маркет «Скажите Jazz» в Palmira Palace. Елена Голофеева и джазовый состав исполнят праздничные стандарты, а вокальный ансамбль «Аксион» — рождественские колядки.",
-      "image": "/images/events/4a25454c0b83cc508c6d4d0629791d2d.jpg"
+      "image": "/images/events/7038e5090fb23279ec19e0e10564b5c5.jpg"
     }
   ]
 }

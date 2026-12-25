@@ -54,7 +54,7 @@
     "name": "Рок-н-рольщики (Симферополь)",
     "city": "Симферополь",
     "address": "",
-    "event_count": 50,
+    "event_count": 52,
     "aliases": [
       "Рок-н-рольщики (Симферополь)"
     ],
@@ -3201,27 +3201,13 @@
     "lon": null
   },
   {
-    "slug": "taverna-dirizhabl",
-    "name": "Таверна «Дирижабль»",
-    "city": "Севастополь",
+    "slug": "kruglyy-zal-krao-ul-nauchnaya-56-p-nauchnyy-bahchisarayskiy-r-n",
+    "name": "Круглый зал КрАО, ул Научная, 56, п. Научный, Бахчисарайский р-н",
+    "city": "Научный",
     "address": "",
     "event_count": 1,
     "aliases": [
-      "Таверна «Дирижабль»"
-    ],
-    "description": null,
-    "desc_baseline_count": 0,
-    "lat": null,
-    "lon": null
-  },
-  {
-    "slug": "kruglyy-zal-krao-ul-nauchnaya",
-    "name": "Круглый зал КрАО, ул Научная",
-    "city": "Научный",
-    "address": "42с1, п. Научный, Бахчисарайский р-н",
-    "event_count": 1,
-    "aliases": [
-      "Круглый зал КрАО, ул Научная, 42с1, п. Научный, Бахчисарайский р-н"
+      "Круглый зал КрАО, ул Научная, 56, п. Научный, Бахчисарайский р-н"
     ],
     "description": null,
     "desc_baseline_count": 0,
@@ -3248,6 +3234,20 @@
     "lon": null
   },
   {
+    "slug": "taverna-dirizhabl",
+    "name": "Таверна «Дирижабль»",
+    "city": "Севастополь",
+    "address": "",
+    "event_count": 1,
+    "aliases": [
+      "Таверна «Дирижабль»"
+    ],
+    "description": null,
+    "desc_baseline_count": 0,
+    "lat": null,
+    "lon": null
+  },
+  {
     "slug": "otel-palmira-palace-resort-spa-g-yalta",
     "name": "Отель Palmira Palace Resort & SPA, г. Ялта",
     "city": "Ялта",
@@ -3255,6 +3255,20 @@
     "event_count": 1,
     "aliases": [
       "Отель Palmira Palace Resort & SPA, г. Ялта"
+    ],
+    "description": null,
+    "desc_baseline_count": 0,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "slug": "kontsert-holl-hrustalnyy",
+    "name": "концерт-холл «Хрустальный»",
+    "city": "Ялта",
+    "address": "",
+    "event_count": 1,
+    "aliases": [
+      "концерт-холл «Хрустальный»"
     ],
     "description": null,
     "desc_baseline_count": 0,
@@ -3277,20 +3291,6 @@
       "https://sevtyuz.ru/section-media/news/novogodnij-kruiz-hit-sevtyuza-vozvrashaetsya-na-scenu/"
     ],
     "description_checked_at": "2026-12-14",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "slug": "kontsert-holl-hrustalnyy",
-    "name": "концерт-холл «Хрустальный»",
-    "city": "Ялта",
-    "address": "",
-    "event_count": 1,
-    "aliases": [
-      "концерт-холл «Хрустальный»"
-    ],
-    "description": null,
-    "desc_baseline_count": 0,
     "lat": null,
     "lon": null
   }

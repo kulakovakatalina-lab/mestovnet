@@ -52,18 +52,18 @@
     },
     {
       "@type": "MusicEvent",
-      "name": "Группа «Домино»",
-      "startDate": "2026-12-26T21:00:00+03:00",
+      "name": "группа «Домино»",
+      "startDate": "2026-12-27T21:00:00+03:00",
       "location": {
         "@type": "MusicVenue",
         "name": "Рок-н-рольщики (Симферополь)"
       },
-      "description": "Новогодняя музыка и хиты русского поп-рока.",
+      "description": "Новогодние треки и хиты русского поп-рока.",
       "performer": {
         "@type": "MusicGroup",
-        "name": "Группа «Домино»"
+        "name": "группа «Домино»"
       },
-      "image": "/images/events/auto-68759aaa035180b47ca7b95f9a30ccdb.jpg"
+      "image": "/images/events/beb6a37df068cc168866ab2a63e1b009.jpg"
     }
   ]
 }
