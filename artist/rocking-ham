@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Rocking Ham — концерты в Крыму, Севастополь, Научный · Местов.Нет</title>
-  <meta name="description" content="Расписание концертов Rocking Ham в Крыму (Севастополь, Научный). 1 ближайших событий.">
+  <meta name="description" content="Расписание концертов Rocking Ham в Крыму (Севастополь, Научный). 0 ближайших событий.">
   <link rel="canonical" href="https://mestov.net/artist/rocking-ham">
   <meta property="og:title" content="Rocking Ham — концерты в Крыму, Севастополь, Научный · Местов.Нет">
-  <meta property="og:description" content="Расписание концертов Rocking Ham в Крыму (Севастополь, Научный). 1 ближайших событий.">
+  <meta property="og:description" content="Расписание концертов Rocking Ham в Крыму (Севастополь, Научный). 0 ближайших событий.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -29,26 +29,6 @@
     {
       "@type": "MusicGroup",
       "name": "Rocking Ham"
-    },
-    {
-      "@type": "MusicEvent",
-      "name": "Rocking Ham",
-      "startDate": "2026-12-25T19:00:00+03:00",
-      "performer": {
-        "@type": "MusicGroup",
-        "name": "Rocking Ham"
-      },
-      "location": {
-        "@type": "MusicVenue",
-        "name": "Севастополь, арт-кафе «Снежинка»",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Севастополь",
-          "addressCountry": "RU"
-        }
-      },
-      "description": "«Рок-н-ролл под Новый год»",
-      "image": "/images/events/27f405e4772f5d6cea741788b99abe23.jpg"
     }
   ]
 }
@@ -1040,7 +1020,7 @@ footer {
 </footer>
 
 <script>
-const ARTIST_ALIASES = ["Rocking Ham", "Группа «Rocking Ham»", "Rocking Ham"];
+const ARTIST_ALIASES = ["Rocking Ham", "Группа Rocking Ham", "Группа «Rocking Ham»", "Rocking Ham"];
 const ARTIST_ALIAS_SET = new Set(ARTIST_ALIASES);
 
 const GENRE_MAP = {

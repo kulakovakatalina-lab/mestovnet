@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Севастополь, арт-кафе «Снежинка» — афиша в Севастополе · Местов.Нет</title>
-  <meta name="description" content="Концерты и живая музыка в Севастополь, арт-кафе «Снежинка», в Севастополе. 1 ближайших событий. Расписание и билеты.">
+  <meta name="description" content="Концерты и живая музыка в Севастополь, арт-кафе «Снежинка», в Севастополе. 0 ближайших событий. Расписание и билеты.">
   <link rel="canonical" href="https://mestov.net/venues/sevastopol-art-kafe-snezhinka">
   <meta property="og:title" content="Севастополь, арт-кафе «Снежинка» — афиша в Севастополе · Местов.Нет">
-  <meta property="og:description" content="Концерты и живая музыка в Севастополь, арт-кафе «Снежинка», в Севастополе. 1 ближайших событий. Расписание и билеты.">
+  <meta property="og:description" content="Концерты и живая музыка в Севастополь, арт-кафе «Снежинка», в Севастополе. 0 ближайших событий. Расписание и билеты.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -34,21 +34,6 @@
         "addressLocality": "Севастополь",
         "addressCountry": "RU"
       }
-    },
-    {
-      "@type": "MusicEvent",
-      "name": "Rocking Ham",
-      "startDate": "2026-12-25T19:00:00+03:00",
-      "location": {
-        "@type": "MusicVenue",
-        "name": "Севастополь, арт-кафе «Снежинка»"
-      },
-      "description": "«Рок-н-ролл под Новый год»",
-      "performer": {
-        "@type": "MusicGroup",
-        "name": "Rocking Ham"
-      },
-      "image": "/images/events/27f405e4772f5d6cea741788b99abe23.jpg"
     }
   ]
 }

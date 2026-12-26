@@ -16,11 +16,11 @@
 <!-- /Yandex.Metrika counter -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Массандра, Егоровский зал — афиша в Ялте · Местов.Нет</title>
-  <meta name="description" content="Концерты и живая музыка в Массандра, Егоровский зал, в Ялте. 1 ближайших событий. Расписание и билеты.">
-  <link rel="canonical" href="https://mestov.net/venues/massandra-egorovskiy-zal">
-  <meta property="og:title" content="Массандра, Егоровский зал — афиша в Ялте · Местов.Нет">
-  <meta property="og:description" content="Концерты и живая музыка в Массандра, Егоровский зал, в Ялте. 1 ближайших событий. Расписание и билеты.">
+  <title>концертный зал «Юбилейный» (малый зал) — афиша в Ялте · Местов.Нет</title>
+  <meta name="description" content="Концерты и живая музыка в концертный зал «Юбилейный» (малый зал), в Ялте. 1 ближайших событий. Расписание и билеты.">
+  <link rel="canonical" href="https://mestov.net/venues/kontsertnyy-zal-yubileynyy-malyy-zal">
+  <meta property="og:title" content="концертный зал «Юбилейный» (малый зал) — афиша в Ялте · Местов.Нет">
+  <meta property="og:description" content="Концерты и живая музыка в концертный зал «Юбилейный» (малый зал), в Ялте. 1 ближайших событий. Расписание и билеты.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -28,7 +28,7 @@
   "@graph": [
     {
       "@type": "MusicVenue",
-      "name": "Массандра, Егоровский зал",
+      "name": "концертный зал «Юбилейный» (малый зал)",
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Ялта",
@@ -37,24 +37,24 @@
     },
     {
       "@type": "MusicEvent",
-      "name": "Анна Шакель, Дмитрий Байструченко, джаз-трио «А3»",
-      "startDate": "2027-01-07T18:00:00+03:00",
+      "name": "Крымское киноконцертное объединение",
+      "startDate": "2026-12-29T17:00:00+03:00",
       "location": {
         "@type": "MusicVenue",
-        "name": "Массандра, Егоровский зал"
+        "name": "концертный зал «Юбилейный» (малый зал)"
       },
-      "description": "«Рождественский концерт»",
+      "description": "Музыкально-развлекательная программа «Анекдот под Новый год». В этот вечер академическая музыка встретится с искромётным юмором, а привычные концертные номера заиграют новыми красками. В программе – оперные арии, джазовые импровизации, инструментальные дуэли, музыкальные пародии и бессмертные музыкальные шедевры.",
       "performer": {
         "@type": "MusicGroup",
-        "name": "Анна Шакель, Дмитрий Байструченко, джаз-трио «А3»"
+        "name": "Крымское киноконцертное объединение"
       },
-      "image": "/images/events/e1405ba2580a0ca7289c3b06e7c19ad5.jpg"
+      "image": "/images/events/f1cdc7a0ed0872cae86a019c64c22ee4.jpg"
     }
   ]
 }
 </script>
   <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Местов.Нет", "item": "https://mestov.net/"}, {"@type": "ListItem", "position": 2, "name": "Ялта", "item": "https://mestov.net/cities/yalta.html"}, {"@type": "ListItem", "position": 3, "name": "Массандра, Егоровский зал"}]}
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Местов.Нет", "item": "https://mestov.net/"}, {"@type": "ListItem", "position": 2, "name": "Ялта", "item": "https://mestov.net/cities/yalta.html"}, {"@type": "ListItem", "position": 3, "name": "концертный зал «Юбилейный» (малый зал)"}]}
 </script>
   <style>
 
@@ -1065,9 +1065,9 @@ footer {
       <a href="/">Местов.Нет</a>
       · <a href="/cities/yalta.html">Ялта</a>
     </div>
-    <h1 class="genre-hero-title">Массандра, Егоровский зал</h1>
+    <h1 class="genre-hero-title">концертный зал «Юбилейный» (малый зал)</h1>
 
-<p class="venue-description">Егоровский зал находится на головном винзаводе «Массандра» и назван в честь винодела Александра Егорова. Помимо дегустаций, в зале проходят музыкальные концерты.</p>
+
   </div>
 <div class="genre-hero-meta" id="upcoming-count"></div>
 </div>
@@ -1091,7 +1091,7 @@ footer {
 
 
 <script>
-const VENUE_ALIASES = ["Массандра, Егоровский зал", "Массандра, Егоровский зал"];
+const VENUE_ALIASES = ["концертный зал «Юбилейный» (малый зал)", "концертный зал «Юбилейный» (малый зал)"];
 
 const GENRE_MAP = {
   'джаз':'jazz','рок':'rock','русский рок':'rock','панк-рок':'rock',

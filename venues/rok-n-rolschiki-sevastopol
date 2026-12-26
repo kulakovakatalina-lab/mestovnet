@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Рок-н-рольщики (Севастополь) — афиша в Севастополе · Местов.Нет</title>
-  <meta name="description" content="Концерты и живая музыка в Рок-н-рольщики (Севастополь), в Севастополе. 2 ближайших событий. Расписание и билеты.">
+  <meta name="description" content="Концерты и живая музыка в Рок-н-рольщики (Севастополь), в Севастополе. 1 ближайших событий. Расписание и билеты.">
   <link rel="canonical" href="https://mestov.net/venues/rok-n-rolschiki-sevastopol">
   <meta property="og:title" content="Рок-н-рольщики (Севастополь) — афиша в Севастополе · Местов.Нет">
-  <meta property="og:description" content="Концерты и живая музыка в Рок-н-рольщики (Севастополь), в Севастополе. 2 ближайших событий. Расписание и билеты.">
+  <meta property="og:description" content="Концерты и живая музыка в Рок-н-рольщики (Севастополь), в Севастополе. 1 ближайших событий. Расписание и билеты.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -35,21 +35,6 @@
         "addressCountry": "RU",
         "streetAddress": "ул. Ленина, 8"
       }
-    },
-    {
-      "@type": "MusicEvent",
-      "name": "группа «Домино»",
-      "startDate": "2026-12-25T21:00:00+03:00",
-      "location": {
-        "@type": "MusicVenue",
-        "name": "Рок-н-рольщики (Севастополь)"
-      },
-      "description": "Новогодняя музыка и хиты русского поп-рока в исполнении группы «Домино»",
-      "performer": {
-        "@type": "MusicGroup",
-        "name": "группа «Домино»"
-      },
-      "image": "/images/events/dac634bf037c9e0f0d5902b28b13efa7.jpg"
     },
     {
       "@type": "MusicEvent",

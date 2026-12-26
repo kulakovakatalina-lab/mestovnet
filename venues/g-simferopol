@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>г. Симферополь — афиша в Симферополе · Местов.Нет</title>
-  <meta name="description" content="Концерты и живая музыка в г. Симферополь, в Симферополе. 2 ближайших событий. Расписание и билеты.">
+  <meta name="description" content="Концерты и живая музыка в г. Симферополь, в Симферополе. 1 ближайших событий. Расписание и билеты.">
   <link rel="canonical" href="https://mestov.net/venues/g-simferopol">
   <meta property="og:title" content="г. Симферополь — афиша в Симферополе · Местов.Нет">
-  <meta property="og:description" content="Концерты и живая музыка в г. Симферополь, в Симферополе. 2 ближайших событий. Расписание и билеты.">
+  <meta property="og:description" content="Концерты и живая музыка в г. Симферополь, в Симферополе. 1 ближайших событий. Расписание и билеты.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -35,21 +35,6 @@
         "addressCountry": "RU",
         "streetAddress": "ул. Киевская, 115, Дворец культуры профсоюзов"
       }
-    },
-    {
-      "@type": "MusicEvent",
-      "name": "Камерный состав Крымского академического симфонического оркестра",
-      "startDate": "2026-12-25T19:00:00+03:00",
-      "location": {
-        "@type": "MusicVenue",
-        "name": "г. Симферополь"
-      },
-      "description": "Главные произведения мировой классики прозвучат в исполнении камерного состава Крымского академического симфонического оркестра.",
-      "performer": {
-        "@type": "MusicGroup",
-        "name": "Камерный состав Крымского академического симфонического оркестра"
-      },
-      "image": "/images/events/6242877bf45a77469f35da9cf60c665d.jpg"
     },
     {
       "@type": "MusicEvent",

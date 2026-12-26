@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Джаз-клуб «Ирей» — афиша в Симферополе · Местов.Нет</title>
-  <meta name="description" content="Концерты и живая музыка в Джаз-клуб «Ирей», в Симферополе. 1 ближайших событий. Расписание и билеты.">
+  <meta name="description" content="Концерты и живая музыка в Джаз-клуб «Ирей», в Симферополе. 0 ближайших событий. Расписание и билеты.">
   <link rel="canonical" href="https://mestov.net/venues/dzhaz-klub-irey-simferopol">
   <meta property="og:title" content="Джаз-клуб «Ирей» — афиша в Симферополе · Местов.Нет">
-  <meta property="og:description" content="Концерты и живая музыка в Джаз-клуб «Ирей», в Симферополе. 1 ближайших событий. Расписание и билеты.">
+  <meta property="og:description" content="Концерты и живая музыка в Джаз-клуб «Ирей», в Симферополе. 0 ближайших событий. Расписание и билеты.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -35,21 +35,6 @@
         "addressCountry": "RU",
         "streetAddress": "ул. Ленина, 25"
       }
-    },
-    {
-      "@type": "MusicEvent",
-      "name": "Анна Шакель, джаз-трио «А3»",
-      "startDate": "2026-12-25T19:30:00+03:00",
-      "location": {
-        "@type": "MusicVenue",
-        "name": "Джаз-клуб «Ирей»"
-      },
-      "description": "«Новогодний джазовый экспресс» в клубе «Ирей». Анна Шакель и трио «А3» исполнят рождественские стандарты и «Пять минут» из «Карнавальной ночи» в джазовой аранжировке.",
-      "performer": {
-        "@type": "MusicGroup",
-        "name": "Анна Шакель, джаз-трио «А3»"
-      },
-      "image": "/images/events/b612a65d2636cf94b6ca5939f0aeecbc.jpg"
     }
   ]
 }

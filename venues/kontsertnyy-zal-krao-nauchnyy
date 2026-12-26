@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Концертный зал КРаО (Научный) — афиша в Научном · Местов.Нет</title>
-  <meta name="description" content="Концерты и живая музыка в Концертный зал КРаО (Научный), в Научном. 2 ближайших событий. Расписание и билеты.">
+  <meta name="description" content="Концерты и живая музыка в Концертный зал КРаО (Научный), в Научном. 1 ближайших событий. Расписание и билеты.">
   <link rel="canonical" href="https://mestov.net/venues/kontsertnyy-zal-krao-nauchnyy">
   <meta property="og:title" content="Концертный зал КРаО (Научный) — афиша в Научном · Местов.Нет">
-  <meta property="og:description" content="Концерты и живая музыка в Концертный зал КРаО (Научный), в Научном. 2 ближайших событий. Расписание и билеты.">
+  <meta property="og:description" content="Концерты и живая музыка в Концертный зал КРаО (Научный), в Научном. 1 ближайших событий. Расписание и билеты.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -34,21 +34,6 @@
         "addressLocality": "Научный",
         "addressCountry": "RU"
       }
-    },
-    {
-      "@type": "MusicEvent",
-      "name": "Концерт «Космос внутри. Симфо-рок на скрипках. Мировые хиты»",
-      "startDate": "2026-12-25T19:00:00+03:00",
-      "location": {
-        "@type": "MusicVenue",
-        "name": "Концертный зал КРаО (Научный)"
-      },
-      "description": "Группа Two Violins исполнит мировые рок- и поп-хиты на скрипках в концертном зале Крымской астрофизической обсерватории. 25 декабря в 19:00, концертный зал КРаО, посёлок Научный. 6+.",
-      "performer": {
-        "@type": "MusicGroup",
-        "name": "Концерт «Космос внутри. Симфо-рок на скрипках. Мировые хиты»"
-      },
-      "image": "/images/events/cbc3c3360427a191fcae04f0ca663984.png"
     },
     {
       "@type": "MusicEvent",

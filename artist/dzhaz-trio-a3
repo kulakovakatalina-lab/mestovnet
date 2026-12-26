@@ -16,11 +16,11 @@
 <!-- /Yandex.Metrika counter -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Джаз-трио «А3» — концерты в Крыму, Севастополь, Симферополь, Научный · Местов.Нет</title>
-  <meta name="description" content="Расписание концертов Джаз-трио «А3» в Крыму (Севастополь, Симферополь, Научный). 5 ближайших событий.">
+  <title>Джаз-трио «А3» — концерты в Крыму, Севастополь, Научный, Симферополь · Местов.Нет</title>
+  <meta name="description" content="Расписание концертов Джаз-трио «А3» в Крыму (Севастополь, Научный, Симферополь). 4 ближайших событий.">
   <link rel="canonical" href="https://mestov.net/artist/dzhaz-trio-a3">
-  <meta property="og:title" content="Джаз-трио «А3» — концерты в Крыму, Севастополь, Симферополь, Научный · Местов.Нет">
-  <meta property="og:description" content="Расписание концертов Джаз-трио «А3» в Крыму (Севастополь, Симферополь, Научный). 5 ближайших событий.">
+  <meta property="og:title" content="Джаз-трио «А3» — концерты в Крыму, Севастополь, Научный, Симферополь · Местов.Нет">
+  <meta property="og:description" content="Расписание концертов Джаз-трио «А3» в Крыму (Севастополь, Научный, Симферополь). 4 ближайших событий.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -29,26 +29,6 @@
     {
       "@type": "MusicGroup",
       "name": "Джаз-трио «А3»"
-    },
-    {
-      "@type": "MusicEvent",
-      "name": "Джаз-трио «А3»",
-      "startDate": "2026-12-25T19:30:00+03:00",
-      "performer": {
-        "@type": "MusicGroup",
-        "name": "Джаз-трио «А3»"
-      },
-      "location": {
-        "@type": "MusicVenue",
-        "name": "джаз-клуб «Ирей»",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Симферополь",
-          "addressCountry": "RU"
-        }
-      },
-      "description": "«Новогодний джазовый экспресс» в клубе «Ирей». Анна Шакель и трио «А3» исполнят рождественские стандарты и «Пять минут» из «Карнавальной ночи» в джазовой аранжировке.",
-      "image": "/images/events/b612a65d2636cf94b6ca5939f0aeecbc.jpg"
     },
     {
       "@type": "MusicEvent",
@@ -67,7 +47,7 @@
           "addressCountry": "RU"
         }
       },
-      "description": "«Новогодний джаз при свечах» в музыкальной гостиной Крымской астрофизической обсерватории. Анна Шакель и трио «А3» исполнят рождественские стандарты и мелодии из советских фильмов.",
+      "description": "Новогодний джаз при свечах.",
       "image": "/images/events/220f08bc036a3de5ed7249405cda5617.jpg"
     },
     {
@@ -87,7 +67,7 @@
           "addressCountry": "RU"
         }
       },
-      "description": "Новогодний джазовый экспресс. Любимые мелодии из детства, новогодние песни в джазовых аранжировках.",
+      "description": "Новогодний джазовый экспресс. Любимые песни из советских кинофильмов и мультфильмов, мировые рождественские хиты и новогодние мелодии в джазовом исполнении.",
       "image": "/images/events/fec482bc5cadc8837a901782c898ec9d.jpg"
     },
     {
@@ -120,14 +100,14 @@
       },
       "location": {
         "@type": "MusicVenue",
-        "name": "Массандра, Егоровский зал",
+        "name": "Егоровский зал",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Ялта",
           "addressCountry": "RU"
         }
       },
-      "description": "«Рождественский концерт»",
+      "description": "Рождественский джаз в Массандре.",
       "image": "/images/events/e1405ba2580a0ca7289c3b06e7c19ad5.jpg"
     }
   ]
@@ -1100,7 +1080,7 @@ footer {
     </div>
     <h1 class="genre-hero-title">Джаз-трио «А3»</h1>
 <p class="venue-description">Джазовый коллектив с программами от неоклассики до джаза и мировых хитов. Выступает с Анной Шакель и Виктором Никулиным; среди программ — «Неоклассика и джаз» в «Снежинке» и «Ритм &amp; Грув» в Центре виноделия «Массандра».</p>
-<div class="venue-address-block"><span class="venue-hero-address">Играет: Севастополь, Симферополь, Научный, Ялта, Крым</span></div>
+<div class="venue-address-block"><span class="venue-hero-address">Играет: Севастополь, Научный, Симферополь, Ялта, Крым</span></div>
   </div>
 <div class="genre-hero-meta" id="upcoming-count"></div>
 </div>
