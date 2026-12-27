@@ -121,6 +121,25 @@
     "lon": 34.097093
   },
   {
+    "slug": "depo",
+    "name": "Депо",
+    "city": "Симферополь",
+    "address": "ул. Киевская, д. 4н",
+    "event_count": 19,
+    "aliases": [
+      "ДЕПО",
+      "Депо",
+      "Клуб «Депо»",
+      "Клуб ДЕПО",
+      "Клуб ДЕПО, ул. Киевская, д. 4н",
+      "Клуб ДЕПО, улица Киевская, 4Н"
+    ],
+    "description": "В «Депо» разброс широкий: сольники армянской эстрады соседствуют с рэпом, панк-роком и песнями под гармонь. Здесь выступали Ваграм Вазян и Авет Маркарян, проходил Крымский Рэп Фестиваль с Казяном. К концертной программе добавились Павел Пламенев, «Йорш», Scally Milano, Игорь Растеряев и «Рок-хиты. Поём с оркестром».",
+    "desc_baseline_count": 16,
+    "lat": 44.9474,
+    "lon": 34.1258
+  },
+  {
     "slug": "mramornaya-peschera",
     "name": "Мраморная пещера",
     "city": "Мраморное",
@@ -138,24 +157,6 @@
     "description_checked_at": "2026-12-14",
     "lat": 44.797184,
     "lon": 34.279458
-  },
-  {
-    "slug": "depo",
-    "name": "Депо",
-    "city": "Симферополь",
-    "address": "ул. Киевская, д. 4н",
-    "event_count": 18,
-    "aliases": [
-      "ДЕПО",
-      "Депо",
-      "Клуб «Депо»",
-      "Клуб ДЕПО",
-      "Клуб ДЕПО, ул. Киевская, д. 4н"
-    ],
-    "description": "В «Депо» разброс широкий: сольники армянской эстрады соседствуют с рэпом, панк-роком и песнями под гармонь. Здесь выступали Ваграм Вазян и Авет Маркарян, проходил Крымский Рэп Фестиваль с Казяном. К концертной программе добавились Павел Пламенев, «Йорш», Scally Milano, Игорь Растеряев и «Рок-хиты. Поём с оркестром».",
-    "desc_baseline_count": 16,
-    "lat": 44.9474,
-    "lon": 34.1258
   },
   {
     "slug": "dvorets-kultury-profsoyuzov",
@@ -3243,34 +3244,6 @@
     "lon": null
   },
   {
-    "slug": "otel-palmira-palace-resort-spa-g-yalta",
-    "name": "Отель Palmira Palace Resort & SPA, г. Ялта",
-    "city": "Ялта",
-    "address": "",
-    "event_count": 1,
-    "aliases": [
-      "Отель Palmira Palace Resort & SPA, г. Ялта"
-    ],
-    "description": null,
-    "desc_baseline_count": 0,
-    "lat": null,
-    "lon": null
-  },
-  {
-    "slug": "kontsert-holl-hrustalnyy",
-    "name": "концерт-холл «Хрустальный»",
-    "city": "Ялта",
-    "address": "",
-    "event_count": 1,
-    "aliases": [
-      "концерт-холл «Хрустальный»"
-    ],
-    "description": null,
-    "desc_baseline_count": 0,
-    "lat": null,
-    "lon": null
-  },
-  {
     "slug": "sevtyuz-osnovnaya-stsena",
     "name": "СевТЮЗ (Основная сцена)",
     "city": "Севастополь",
@@ -3286,6 +3259,20 @@
       "https://sevtyuz.ru/section-media/news/novogodnij-kruiz-hit-sevtyuza-vozvrashaetsya-na-scenu/"
     ],
     "description_checked_at": "2026-12-14",
+    "lat": null,
+    "lon": null
+  },
+  {
+    "slug": "otel-palmira-palace-resort-spa-g-yalta",
+    "name": "Отель Palmira Palace Resort & SPA, г. Ялта",
+    "city": "Ялта",
+    "address": "",
+    "event_count": 1,
+    "aliases": [
+      "Отель Palmira Palace Resort & SPA, г. Ялта"
+    ],
+    "description": null,
+    "desc_baseline_count": 0,
     "lat": null,
     "lon": null
   },
@@ -3311,6 +3298,20 @@
     "event_count": 1,
     "aliases": [
       "концертный зал «Юбилейный» (малый зал)"
+    ],
+    "description": null,
+    "desc_baseline_count": 0,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "slug": "kontsert-holl-hrustalnyy",
+    "name": "концерт-холл «Хрустальный»",
+    "city": "Ялта",
+    "address": "",
+    "event_count": 1,
+    "aliases": [
+      "концерт-холл «Хрустальный»"
     ],
     "description": null,
     "desc_baseline_count": 0,

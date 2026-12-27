@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Скельская пещера — афиша в Севастополе · Местов.Нет</title>
-  <meta name="description" content="Концерты и живая музыка в Скельская пещера, в Севастополе. 6 ближайших событий. Расписание и билеты.">
+  <meta name="description" content="Концерты и живая музыка в Скельская пещера, в Севастополе. 5 ближайших событий. Расписание и билеты.">
   <link rel="canonical" href="https://mestov.net/venues/skelskaya-peschera">
   <meta property="og:title" content="Скельская пещера — афиша в Севастополе · Местов.Нет">
-  <meta property="og:description" content="Концерты и живая музыка в Скельская пещера, в Севастополе. 6 ближайших событий. Расписание и билеты.">
+  <meta property="og:description" content="Концерты и живая музыка в Скельская пещера, в Севастополе. 5 ближайших событий. Расписание и билеты.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -34,21 +34,6 @@
         "addressLocality": "Севастополь",
         "addressCountry": "RU"
       }
-    },
-    {
-      "@type": "MusicEvent",
-      "name": "Матвей Блюмин",
-      "startDate": "2026-12-26T16:00:00+03:00",
-      "location": {
-        "@type": "MusicVenue",
-        "name": "Скельская пещера"
-      },
-      "description": "«В гостях у скрипки» — новогодняя программа Матвея Блюмина. На скрипке прозвучат классические произведения и хиты XX века. Концерт пройдёт в Скельской пещере у села Родникового.",
-      "performer": {
-        "@type": "MusicGroup",
-        "name": "Матвей Блюмин"
-      },
-      "image": "/images/events/3d963fae797d0568e82c63a90c4ec8a9.jpg"
     },
     {
       "@type": "MusicEvent",

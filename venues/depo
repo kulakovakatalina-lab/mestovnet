@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Депо — афиша в Симферополе · Местов.Нет</title>
-  <meta name="description" content="Концерты и живая музыка в Депо, в Симферополе. 3 ближайших событий. Расписание и билеты.">
+  <meta name="description" content="Концерты и живая музыка в Депо, в Симферополе. 4 ближайших событий. Расписание и билеты.">
   <link rel="canonical" href="https://mestov.net/venues/depo">
   <meta property="og:title" content="Депо — афиша в Симферополе · Местов.Нет">
-  <meta property="og:description" content="Концерты и живая музыка в Депо, в Симферополе. 3 ближайших событий. Расписание и билеты.">
+  <meta property="og:description" content="Концерты и живая музыка в Депо, в Симферополе. 4 ближайших событий. Расписание и билеты.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -50,6 +50,21 @@
         "name": "Севастопольский эстрадный оркестр Валентина Таева"
       },
       "image": "/images/events/auto-9b05799b32bd93c92fcf91fbd3e75a96.jpg"
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "Эстрадно-духовой оркестр Валентина Таева",
+      "startDate": "2027-01-08T20:00:00+03:00",
+      "location": {
+        "@type": "MusicVenue",
+        "name": "Депо"
+      },
+      "description": "Эстрадно-духовой оркестр Валентина Таева разгонит хиты русского рока, а мы споём их все вместе — громко, смело и от души. «Король и Шут», «Звери», «Кино» и другие любимые группы — знакомые песни, живой оркестровый звук и никакого стеснения.",
+      "performer": {
+        "@type": "MusicGroup",
+        "name": "Эстрадно-духовой оркестр Валентина Таева"
+      },
+      "image": "/images/events/152c6644c135809a425d043e6721ba4e.jpg"
     },
     {
       "@type": "MusicEvent",
@@ -1152,7 +1167,7 @@ ymaps.ready(function() {
 </script>
 
 <script>
-const VENUE_ALIASES = ["ДЕПО", "Депо", "Клуб «Депо»", "Клуб ДЕПО", "Клуб ДЕПО, ул. Киевская, д. 4н", "Депо"];
+const VENUE_ALIASES = ["ДЕПО", "Депо", "Клуб «Депо»", "Клуб ДЕПО", "Клуб ДЕПО, ул. Киевская, д. 4н", "Клуб ДЕПО, улица Киевская, 4Н", "Депо"];
 
 const GENRE_MAP = {
   'джаз':'jazz','рок':'rock','русский рок':'rock','панк-рок':'rock',

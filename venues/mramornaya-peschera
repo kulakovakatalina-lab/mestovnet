@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Мраморная пещера — афиша в Мраморном · Местов.Нет</title>
-  <meta name="description" content="Концерты и живая музыка в Мраморная пещера, в Мраморном. 2 ближайших событий. Расписание и билеты.">
+  <meta name="description" content="Концерты и живая музыка в Мраморная пещера, в Мраморном. 1 ближайших событий. Расписание и билеты.">
   <link rel="canonical" href="https://mestov.net/venues/mramornaya-peschera">
   <meta property="og:title" content="Мраморная пещера — афиша в Мраморном · Местов.Нет">
-  <meta property="og:description" content="Концерты и живая музыка в Мраморная пещера, в Мраморном. 2 ближайших событий. Расписание и билеты.">
+  <meta property="og:description" content="Концерты и живая музыка в Мраморная пещера, в Мраморном. 1 ближайших событий. Расписание и билеты.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -35,21 +35,6 @@
         "addressCountry": "RU",
         "streetAddress": "Нижнее плато Чатыр-Дага, в 8 км от села Мраморное, Симферопольский район"
       }
-    },
-    {
-      "@type": "MusicEvent",
-      "name": "Крымский камерный оркестр «Новая гармония»",
-      "startDate": "2026-12-26T16:00:00+03:00",
-      "location": {
-        "@type": "MusicVenue",
-        "name": "Мраморная пещера"
-      },
-      "description": "«Звуковой сплав. Новогодний» — концерт оркестра «Новая гармония» под управлением Дениса Карлова в Мраморной пещере. В программе — музыка Моцарта, Чайковского и Штрауса. 6+.",
-      "performer": {
-        "@type": "MusicGroup",
-        "name": "Крымский камерный оркестр «Новая гармония»"
-      },
-      "image": "/images/events/8018b6ee367c9f4d031ca7fa7da5421e.jpg"
     },
     {
       "@type": "MusicEvent",
