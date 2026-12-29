@@ -122,3 +122,15 @@ def test_unreadable_real_hai_petri_ocr_requests_review(monkeypatch, image, capsy
     monkeypatch.setattr(parser, "_ocr_image_text", lambda _: "7 ДЕКАБРЯ\n | 2.00\n ЛЬНЫЙ ДУЭТ\n СЕВАСТОПОЛЬ")
     assert parse({**POST, "text": ""}) == []
     assert "Проверить анонс: " + URL in capsys.readouterr().out
+
+
+def test_vk_schedule_keeps_artist_and_time_with_their_date():
+    poster = """30.12. Репетиция Нового года, 19:00
+02.01. Дуэт Хай’Петри, 21:00
+03.01. Квартирник, 19:00"""
+    concert = dict(SHOW, date="2026-12-30")
+    assert parser._poster_schedule_conflicts(concert, poster)
+    concert = dict(concert, source_url="https://vk.com/wall-233167471_1273")
+    parser.apply_source_corrections(concert)
+    assert concert["date"] == "2027-01-02"
+    assert not parser._poster_schedule_conflicts(concert, poster)

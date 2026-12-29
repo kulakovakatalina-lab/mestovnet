@@ -796,6 +796,9 @@ _SOURCE_CORRECTIONS = {
 
 
 def apply_source_corrections(event: dict) -> None:
+    if (event.get("source_url") == "https://vk.com/wall-233167471_1273"
+            and "хайпетри" in _normalize(event.get("artist") or "").replace(" ", "")):
+        event.update(date="2027-01-02", time="21:00")
     if (event.get("source_url") == "https://t.me/rocknroll_92/7052"
             and event.get("date") == "2026-08-07"):
         event.update(artist="Максим Шеремет", venue="Рок-н-рольщики (Севастополь)",
@@ -2061,6 +2064,23 @@ def _same_curated_venue(a: dict, b: dict) -> bool:
     return bool(city and city != "Крым" and city == _canon_city(b.get("source_city")) == MERGE_META[key][1])
 
 
+def _same_program(a: dict, b: dict) -> bool:
+    """Сравниваем содержательные слова независимо от порядка в заголовке."""
+    generic = {"концерт", "шоу", "оркестр", "при", "свечах", "сиянии", "группа"}
+
+    def words(value: str) -> set[str]:
+        return set(re.findall(r"[^\W_]+", value.casefold().replace("ё", "е"))) - generic
+
+    for left in (a.get("title"), a.get("artist")):
+        for right in (b.get("title"), b.get("artist")):
+            if not left or not right:
+                continue
+            lwords, rwords = words(left), words(right)
+            if len(lwords & rwords) >= 3 and (lwords <= rwords or rwords <= lwords):
+                return True
+    return False
+
+
 def _events_are_duplicates(a: dict, b: dict) -> bool:
     """Единый критерий содержательного дубля для парсера и проверок данных."""
     if not a.get("date") or a.get("date") != b.get("date"):
@@ -2079,6 +2099,22 @@ def _events_are_duplicates(a: dict, b: dict) -> bool:
         return True
     times_compatible = _times_are_compatible(ti, tj)
     same_source = bool(a.get("source_url") and a.get("source_url") == b.get("source_url"))
+
+    city = _canon_city(a.get("source_city"))
+    if vi and vj and ti and ti == tj and (
+        (city and city != "Крым" and city == _canon_city(b.get("source_city"))
+         and (_normalize_venue(vi) == _normalize_venue(vj) or _same_curated_venue(a, b)))
+        or (same_source and same_venue)
+    ):
+        if _same_program(a, b):
+            return True
+        if same_source:
+            # Каталог может вернуть заголовок программы вместо имени исполнителя.
+            for title_row, described_row in ((a, b), (b, a)):
+                title = _normalize(title_row.get("title") or title_row.get("artist") or "").removeprefix("концерт ")
+                description = _normalize(described_row.get("description") or "")
+                if len(title.split()) >= 3 and f" {title} " in f" {description} ":
+                    return True
 
     # Один пост может содержать расписание нескольких концертов в один день.
     # Поэтому URL+дата недостаточны: склеиваем только повтор одного и того же
@@ -2624,6 +2660,36 @@ def _poster_has_event_time(event: dict, poster_text: str) -> bool:
                                for hour, minute in _POSTER_TIME.findall(poster_text)))
 
 
+_POSTER_DAY_HEADING = re.compile(
+    r"(?m)^[ \t]*(\d{1,2})[./](\d{2})[.]?(?=[ \t\n]|$)"
+)
+
+
+def _poster_schedule_conflicts(event: dict, text: str) -> bool:
+    """Ищем исполнителя и время вместе внутри датированного блока афиши."""
+    headings = list(_POSTER_DAY_HEADING.finditer(text))
+    if len(headings) < 2:
+        return False
+    try:
+        event_day = date.fromisoformat(event.get("date") or "")
+    except ValueError:
+        return False
+    # Для подтверждения конфликта на плакате должны быть обе даты и только
+    # один блок с данным исполнителем и временем.
+    days = [(int(heading[1]), int(heading[2])) for heading in headings]
+    wanted = (event_day.day, event_day.month)
+    if wanted not in days:
+        return False
+    matches = set()
+    for i, heading in enumerate(headings):
+        end = headings[i + 1].start() if i + 1 < len(headings) else len(text)
+        block = text[heading.end():end]
+        if (_poster_has_event_time(event, block)
+                and _poster_artist_overlap(event.get("artist") or "", block)):
+            matches.add(days[i])
+    return len(matches) == 1 and wanted not in matches
+
+
 def _poster_announcement(post: dict, image_path: str) -> dict | None:
     """Читаем только отдельную афишу с датой и временем, без переноса чужих данных."""
     url = post.get("url") or ""
@@ -2890,6 +2956,10 @@ def process_channels(channels, all_events, get_posts_fn, days_back: int = DAYS_B
                         local_images[0] if local_images else "",
                     )
                     _apply_weekday_schedule_times(post, events)
+                    poster_text = ""
+                    if (events and len(local_images) == 1 and channel.get("type") == "venue"
+                            and post_url.startswith("https://vk.com/wall")):
+                        poster_text = _ocr_image_text(local_images[0])
                     _assign_event_images(events, local_images, multi_image_post=False)
 
                     for event in events:
@@ -2903,6 +2973,9 @@ def process_channels(channels, all_events, get_posts_fn, days_back: int = DAYS_B
 
                         event["source_url"] = post_url
                         apply_source_corrections(event)
+                        if poster_text and _poster_schedule_conflicts(event, poster_text):
+                            print(f"\n  Дата расходится с афишей: {post_url} {event['date']}")
+                            continue
                         _verify_music_excerpt(event, post)
                         all_events.append(event)
                         channel_events += 1

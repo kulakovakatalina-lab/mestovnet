@@ -12919,28 +12919,6 @@
     "moderation_decision_fingerprint": "42af5f0f3a05141947ee49c7b7cf2b6f71eb98efa70272cb6c13428de6458056"
   },
   {
-    "artist": "Jawa. Хиты «Сектор Газа»",
-    "venue": "Дворец культуры профсоюзов",
-    "date": "2026-10-23",
-    "time": "19:00",
-    "price": "от 2 500 ₽",
-    "event_type": "концерт",
-    "description": "Группа Jawa с участием музыкантов «Сектора Газа» исполнит хиты группы во Дворце культуры профсоюзов в Симферополе. Начало в 19:00.",
-    "source_url": "https://afisha.yandex.ru/simferopol/concert/gruppa-jawa-sektor-gaza",
-    "source_city": "Симферополь",
-    "genre": "рок",
-    "source_channel": "yandex_afisha",
-    "ticket_url": "https://afisha.yandex.ru/simferopol/concert/gruppa-jawa-sektor-gaza",
-    "id": "d0836853",
-    "image": "/images/events/cc3a3f27558985d459629e1973ea2f18.jpg",
-    "images": [
-      "/images/events/cc3a3f27558985d459629e1973ea2f18.jpg"
-    ],
-    "needs_review": false,
-    "review_reasons": [],
-    "moderation_status": "archived"
-  },
-  {
     "date": "2026-09-28",
     "time": "18:00",
     "artist": "Джедже, Anjelina, Мали",
@@ -15691,31 +15669,6 @@
     "moderation_status": "archived"
   },
   {
-    "date": "2026-10-25",
-    "time": "19:00",
-    "artist": "Jawa. Хиты «Сектор Газа»",
-    "venue": "Дом культуры «Корабел»",
-    "event_type": "концерт",
-    "price": "2000 - 3500",
-    "description": "Jawa. Хиты «Сектор Газа» — концерт в Дом культуры «Корабел», Керчь.",
-    "source_channel": "afisha_goroda",
-    "source_city": "Керчь",
-    "post_date": "2026-10-16T01:38:56.632973+00:00",
-    "image": "/images/events/a45148798317194e92ea5b4c16d2b2bd.jpg",
-    "source_url": "https://kerch.afishagoroda.ru/events/jawa-xity-sektor-gaza-1",
-    "id": "7ee9b24f",
-    "source_status": "active",
-    "source_last_checked_at": "2026-10-16T01:39:00.717291+00:00",
-    "auto_updated": true,
-    "auto_updated_fields": [
-      "genre"
-    ],
-    "genre": "поп",
-    "needs_review": false,
-    "review_reasons": [],
-    "moderation_status": "archived"
-  },
-  {
     "date": "2026-10-17",
     "time": "12:00",
     "artist": "Ольга Воронина",
@@ -17696,36 +17649,6 @@
     "review_reasons": [
       "нет цены"
     ],
-    "moderation_status": "archived"
-  },
-  {
-    "id": "3e1f0ed8",
-    "date": "2026-11-21",
-    "time": "18:00",
-    "artist": "Аура Шоу. Главная музыка столетия. Новая программа",
-    "event_type": "концерт",
-    "venue": "Центр культуры и искусства",
-    "price": "от 1 690 ₽",
-    "description": "Аура Шоу приглашает на долгожданное продолжение лучшей программы сезона — «Главная музыка столетия. Новая программа».\n\nСнова — живые струнные, свечи и хиты, которые меняли историю. Но теперь — другой ряд композиций. Другой срез эпохи.\n\nНеожиданные аранжировки Elton John, Queen, Louis Armstrong, Prince, Taylor Swift, Metallica, AC/DC, Ricky Martin, Whitney Houston, Linkin Park, Pink Floyd и другие звёзды, которые вы пропустили в первой части.\n\nЭто вечер для тех, кто хочет продлить встречу с «главной музыкой». Вы улыбнётесь, встретив «свою» песню — но на этот раз, возможно, совсем не ту, которую ждали.",
-    "source_city": "Севастополь",
-    "source_channel": "yandex_afisha",
-    "genre": "метал",
-    "source_url": "https://afisha.yandex.ru/sevastopol/concert/aura-shou-glavnaia-muzyka-stoletiia-novaia-programma?source=selection-events&rubricCode=concert&refererSelection=main_page_landing&refererSurface=selection",
-    "images": [
-      "/images/events/6d3b6dabf40e0781510d42c81f2f76f3.png",
-      "/images/events/b5306dafb6ac6fd0f44f1f94f3ea5e56.png"
-    ],
-    "image": "/images/events/6d3b6dabf40e0781510d42c81f2f76f3.png",
-    "post_date": "2026-11-21",
-    "auto_updated": true,
-    "auto_updated_fields": [
-      "artist",
-      "genre"
-    ],
-    "source_last_checked_at": "2026-11-08T02:46:58.547445+00:00",
-    "source_status": "active",
-    "needs_review": false,
-    "review_reasons": [],
     "moderation_status": "archived"
   },
   {
@@ -21661,44 +21584,6 @@
     "source_status": "active",
     "needs_review": false,
     "review_reasons": []
-  },
-  {
-    "id": "30be8c26",
-    "date": "2026-12-19",
-    "time": "18:00",
-    "artist": "Концерт «Космос в музыке»",
-    "event_type": "концерт",
-    "venue": "Астрофизическая обсерватория РАН",
-    "price": "1 700–3 000 ₽",
-    "description": "Концерт солистов камерного оркестра «Новая гармония».",
-    "source_city": "Научный",
-    "source_channel": "afisha_goroda",
-    "genre": "классика",
-    "source_url": "https://sim.afishagoroda.ru/events/koncert-kosmos-v-muzyke-nauchnyj-2026",
-    "field_sources": {
-      "id": "https://sim.afishagoroda.ru/events/koncert-kosmos-v-muzyke-nauchnyj-2026",
-      "date": "https://sim.afishagoroda.ru/events/koncert-kosmos-v-muzyke-nauchnyj-2026",
-      "time": "https://sim.afishagoroda.ru/events/koncert-kosmos-v-muzyke-nauchnyj-2026",
-      "artist": "https://sim.afishagoroda.ru/events/koncert-kosmos-v-muzyke-nauchnyj-2026",
-      "event_type": "https://sim.afishagoroda.ru/events/koncert-kosmos-v-muzyke-nauchnyj-2026",
-      "venue": "https://sim.afishagoroda.ru/events/koncert-kosmos-v-muzyke-nauchnyj-2026",
-      "price": "https://sim.afishagoroda.ru/events/koncert-kosmos-v-muzyke-nauchnyj-2026",
-      "description": "https://sim.afishagoroda.ru/events/koncert-kosmos-v-muzyke-nauchnyj-2026",
-      "source_city": "https://sim.afishagoroda.ru/events/koncert-kosmos-v-muzyke-nauchnyj-2026",
-      "source_channel": "https://sim.afishagoroda.ru/events/koncert-kosmos-v-muzyke-nauchnyj-2026",
-      "genre": "https://sim.afishagoroda.ru/events/koncert-kosmos-v-muzyke-nauchnyj-2026",
-      "image": "https://sim.afishagoroda.ru/events/koncert-kosmos-v-muzyke-nauchnyj-2026"
-    },
-    "additional_sources": [],
-    "images": [
-      "/images/events/3be2b44ac5a1f3a7ffc00a8a9df8d26a.jpg"
-    ],
-    "image": "/images/events/3be2b44ac5a1f3a7ffc00a8a9df8d26a.jpg",
-    "post_date": "2026-12-19T02:37:02.470468+00:00",
-    "source_status": "active",
-    "needs_review": false,
-    "review_reasons": [],
-    "moderation_status": "archived"
   },
   {
     "source_url": "https://krim-gf.ru/events/%d0%bd%d0%be%d0%b2%d0%be%d0%b3%d0%be%d0%b4%d0%bd%d1%8f%d1%8f-%d0%b4%d1%83%d1%8d%d0%bb%d1%8c/",

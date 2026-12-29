@@ -666,3 +666,20 @@ def test_confirmed_jazz_merges_survive_reparse_and_keep_other_sessions(old,targe
     for key in ['date','time','artist','source_city','venue','price','description','source_url','ticket_url','image','editorial_fields']:
         assert kept.get(key)==canonical.get(key)
     assert old in kept['merged_ids'] and rule['url'] in kept['additional_sources']
+
+
+def test_program_word_order_dedup_respects_session_and_venue():
+    from parser import _events_are_duplicates
+
+    first = {
+        "artist": "Аура Шоу. Новогодняя сказка. Оркестр при свечах",
+        "date": "2027-01-05", "time": "18:00", "source_city": "Севастополь",
+        "source_url": "https://example.com/1", "venue": "Центр культуры и искусства",
+    }
+    second = {
+        **first, "artist": "Оркестр при свечах. Аура шоу. Новогодняя сказка",
+        "source_url": "https://example.com/2", "venue": "Севастопольский ЦКиИ",
+    }
+    assert _events_are_duplicates(first, second)
+    assert not _events_are_duplicates(first, dict(second, time="16:30"))
+    assert not _events_are_duplicates(first, dict(second, venue="Клуб ДЕПО"))
