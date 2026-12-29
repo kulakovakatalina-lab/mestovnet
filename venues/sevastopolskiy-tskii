@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Севастопольский ЦКиИ — афиша в Севастополе · Местов.Нет</title>
-  <meta name="description" content="Концерты и живая музыка в Севастопольский ЦКиИ, в Севастополе. 5 ближайших событий. Расписание и билеты.">
+  <meta name="description" content="Концерты и живая музыка в Севастопольский ЦКиИ, в Севастополе. 4 ближайших событий. Расписание и билеты.">
   <link rel="canonical" href="https://mestov.net/venues/sevastopolskiy-tskii">
   <meta property="og:title" content="Севастопольский ЦКиИ — афиша в Севастополе · Местов.Нет">
-  <meta property="og:description" content="Концерты и живая музыка в Севастопольский ЦКиИ, в Севастополе. 5 ближайших событий. Расписание и билеты.">
+  <meta property="og:description" content="Концерты и живая музыка в Севастопольский ЦКиИ, в Севастополе. 4 ближайших событий. Расписание и билеты.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -35,21 +35,6 @@
         "addressCountry": "RU",
         "streetAddress": "ул. Ленина, 25"
       }
-    },
-    {
-      "@type": "MusicEvent",
-      "name": "Группа «Мюзик-экс», Марина Соколенко",
-      "startDate": "2026-12-27T18:00:00+03:00",
-      "location": {
-        "@type": "MusicVenue",
-        "name": "Севастопольский ЦКиИ"
-      },
-      "description": "«По волнам нашей памяти. Новогодний выпуск» — концерт советской эстрады 1970-х и 1980-х. Группа «Мюзик-экс» и Марина Соколенко исполнят песни из репертуара «Самоцветов», «Воскресенья» и «Песняров». 12+.",
-      "performer": {
-        "@type": "MusicGroup",
-        "name": "Группа «Мюзик-экс», Марина Соколенко"
-      },
-      "image": "/images/events/8537bd5705acd7a69d7ecb3746c9828c.jpg"
     },
     {
       "@type": "MusicEvent",

@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>г. Симферополь — афиша в Симферополе · Местов.Нет</title>
-  <meta name="description" content="Концерты и живая музыка в г. Симферополь, в Симферополе. 1 ближайших событий. Расписание и билеты.">
+  <meta name="description" content="Концерты и живая музыка в г. Симферополь, в Симферополе. 0 ближайших событий. Расписание и билеты.">
   <link rel="canonical" href="https://mestov.net/venues/g-simferopol">
   <meta property="og:title" content="г. Симферополь — афиша в Симферополе · Местов.Нет">
-  <meta property="og:description" content="Концерты и живая музыка в г. Симферополь, в Симферополе. 1 ближайших событий. Расписание и билеты.">
+  <meta property="og:description" content="Концерты и живая музыка в г. Симферополь, в Симферополе. 0 ближайших событий. Расписание и билеты.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -35,21 +35,6 @@
         "addressCountry": "RU",
         "streetAddress": "ул. Киевская, 115, Дворец культуры профсоюзов"
       }
-    },
-    {
-      "@type": "MusicEvent",
-      "name": "другие таланты нашего полуострова, лучшие артисты Крыма”, “музыканты, танцоры, народные ансамбли",
-      "startDate": "2026-12-27T18:00:00+03:00",
-      "location": {
-        "@type": "MusicVenue",
-        "name": "г. Симферополь"
-      },
-      "description": "Большой праздничный концерт «Новогодний фейерверк» — незабываемый вечер великолепной музыки, ярких выступлений и настоящего новогоднего настроения!",
-      "performer": {
-        "@type": "MusicGroup",
-        "name": "другие таланты нашего полуострова, лучшие артисты Крыма”, “музыканты, танцоры, народные ансамбли"
-      },
-      "image": "/images/events/ad57a2c84c6bb0e99d4d513a9d507eda.jpg"
     }
   ]
 }

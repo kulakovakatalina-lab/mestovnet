@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Гостиница &quot;Севастополь&quot; — афиша в Севастополе · Местов.Нет</title>
-  <meta name="description" content="Концерты и живая музыка в Гостиница &quot;Севастополь&quot;, в Севастополе. 1 ближайших событий. Расписание и билеты.">
+  <meta name="description" content="Концерты и живая музыка в Гостиница &quot;Севастополь&quot;, в Севастополе. 0 ближайших событий. Расписание и билеты.">
   <link rel="canonical" href="https://mestov.net/venues/gostinitsa-sevastopol">
   <meta property="og:title" content="Гостиница &quot;Севастополь&quot; — афиша в Севастополе · Местов.Нет">
-  <meta property="og:description" content="Концерты и живая музыка в Гостиница &quot;Севастополь&quot;, в Севастополе. 1 ближайших событий. Расписание и билеты.">
+  <meta property="og:description" content="Концерты и живая музыка в Гостиница &quot;Севастополь&quot;, в Севастополе. 0 ближайших событий. Расписание и билеты.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -35,21 +35,6 @@
         "addressCountry": "RU",
         "streetAddress": "проспект Нахимова, 8"
       }
-    },
-    {
-      "@type": "MusicEvent",
-      "name": "Время чудес",
-      "startDate": "2026-12-27T16:00:00+03:00",
-      "location": {
-        "@type": "MusicVenue",
-        "name": "Гостиница \"Севастополь\""
-      },
-      "description": "«Время чудес» — новогодняя программа камерного оркестра «Камерата Крыма» Крымской государственной филармонии. Прозвучат музыка из «Щелкунчика» Петра Чайковского и мелодии из кинофильмов. Концерт пройдёт в зале «Адмирал» отеля «Севастополь», проспект Нахимова, 8.",
-      "performer": {
-        "@type": "MusicGroup",
-        "name": "Камерный оркестр «Камерата Крыма»"
-      },
-      "image": "/images/events/auto-5433b2757d378c70f93ad088975b3016.jpg"
     }
   ]
 }

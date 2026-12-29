@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Группа «Мюзик-экс» — концерты в Крыму, Севастополь, Ялта · Местов.Нет</title>
-  <meta name="description" content="Расписание концертов Группа «Мюзик-экс» в Крыму (Севастополь, Ялта). 2 ближайших событий.">
+  <meta name="description" content="Расписание концертов Группа «Мюзик-экс» в Крыму (Севастополь, Ялта). 1 ближайших событий.">
   <link rel="canonical" href="https://mestov.net/artist/myuzikeks">
   <meta property="og:title" content="Группа «Мюзик-экс» — концерты в Крыму, Севастополь, Ялта · Местов.Нет">
-  <meta property="og:description" content="Расписание концертов Группа «Мюзик-экс» в Крыму (Севастополь, Ялта). 2 ближайших событий.">
+  <meta property="og:description" content="Расписание концертов Группа «Мюзик-экс» в Крыму (Севастополь, Ялта). 1 ближайших событий.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -29,26 +29,6 @@
     {
       "@type": "MusicGroup",
       "name": "Группа «Мюзик-экс»"
-    },
-    {
-      "@type": "MusicEvent",
-      "name": "Группа «Мюзик-экс»",
-      "startDate": "2026-12-27T18:00:00+03:00",
-      "performer": {
-        "@type": "MusicGroup",
-        "name": "Группа «Мюзик-экс»"
-      },
-      "location": {
-        "@type": "MusicVenue",
-        "name": "Севастопольский ЦКиИ",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Севастополь",
-          "addressCountry": "RU"
-        }
-      },
-      "description": "«По волнам нашей памяти. Новогодний выпуск» — концерт советской эстрады 1970-х и 1980-х. Группа «Мюзик-экс» и Марина Соколенко исполнят песни из репертуара «Самоцветов», «Воскресенья» и «Песняров». 12+.",
-      "image": "/images/events/8537bd5705acd7a69d7ecb3746c9828c.jpg"
     },
     {
       "@type": "MusicEvent",

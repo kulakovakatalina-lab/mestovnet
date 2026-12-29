@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>музыканты — концерты в Крыму, Симферополь · Местов.Нет</title>
-  <meta name="description" content="Расписание концертов музыканты в Крыму (Симферополь). 1 ближайших событий.">
+  <meta name="description" content="Расписание концертов музыканты в Крыму (Симферополь). 0 ближайших событий.">
   <link rel="canonical" href="https://mestov.net/artist/muzykanty">
   <meta property="og:title" content="музыканты — концерты в Крыму, Симферополь · Местов.Нет">
-  <meta property="og:description" content="Расписание концертов музыканты в Крыму (Симферополь). 1 ближайших событий.">
+  <meta property="og:description" content="Расписание концертов музыканты в Крыму (Симферополь). 0 ближайших событий.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -29,26 +29,6 @@
     {
       "@type": "MusicGroup",
       "name": "музыканты"
-    },
-    {
-      "@type": "MusicEvent",
-      "name": "музыканты",
-      "startDate": "2026-12-27T18:00:00+03:00",
-      "performer": {
-        "@type": "MusicGroup",
-        "name": "музыканты"
-      },
-      "location": {
-        "@type": "MusicVenue",
-        "name": "г. Симферополь, ул. Киевская, 115, Дворец культуры профсоюзов",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Симферополь",
-          "addressCountry": "RU"
-        }
-      },
-      "description": "Большой праздничный концерт «Новогодний фейерверк» — незабываемый вечер великолепной музыки, ярких выступлений и настоящего новогоднего настроения!",
-      "image": "/images/events/ad57a2c84c6bb0e99d4d513a9d507eda.jpg"
     }
   ]
 }

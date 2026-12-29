@@ -37,18 +37,18 @@
     },
     {
       "@type": "MusicEvent",
-      "name": "группа «Домино»",
-      "startDate": "2026-12-27T21:00:00+03:00",
+      "name": "кавер-дуэт «Последний вагон»",
+      "startDate": "2026-12-29T21:00:00+03:00",
       "location": {
         "@type": "MusicVenue",
         "name": "Рок-н-рольщики (Симферополь)"
       },
-      "description": "Новогодние треки и хиты русского поп-рока.",
+      "description": "Шансон-квартирник: главные хиты городского шансона.",
       "performer": {
         "@type": "MusicGroup",
-        "name": "группа «Домино»"
+        "name": "кавер-дуэт «Последний вагон»"
       },
-      "image": "/images/events/beb6a37df068cc168866ab2a63e1b009.jpg"
+      "image": "/images/events/9f376416ddc592b6dadb36736eb2efdb.jpg"
     }
   ]
 }

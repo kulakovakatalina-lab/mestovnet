@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ретрокинотеатр — афиша в Севастополе · Местов.Нет</title>
-  <meta name="description" content="Концерты и живая музыка в Ретрокинотеатр, в Севастополе. 1 ближайших событий. Расписание и билеты.">
+  <meta name="description" content="Концерты и живая музыка в Ретрокинотеатр, в Севастополе. 0 ближайших событий. Расписание и билеты.">
   <link rel="canonical" href="https://mestov.net/venues/retrokinoteatr">
   <meta property="og:title" content="Ретрокинотеатр — афиша в Севастополе · Местов.Нет">
-  <meta property="og:description" content="Концерты и живая музыка в Ретрокинотеатр, в Севастополе. 1 ближайших событий. Расписание и билеты.">
+  <meta property="og:description" content="Концерты и живая музыка в Ретрокинотеатр, в Севастополе. 0 ближайших событий. Расписание и билеты.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -35,21 +35,6 @@
         "addressCountry": "RU",
         "streetAddress": "ул. Ленина, 35"
       }
-    },
-    {
-      "@type": "MusicEvent",
-      "name": "Матвей Блюмин, Тимофей Блюмин, Марк Блюмин, Евгения Литвинова",
-      "startDate": "2026-12-27T18:00:00+03:00",
-      "location": {
-        "@type": "MusicVenue",
-        "name": "Ретрокинотеатр"
-      },
-      "description": "На концерте «Новогодняя скрипка» в Ретрокинотеатре на ул. Ленина, 35 музыканты исполнят фрагменты из «Щелкунчика» и «Лебединого озера» Чайковского и цикла «Времена года» Вивальди. Ведущая — музыковед Елена Карлова. 0+.",
-      "performer": {
-        "@type": "MusicGroup",
-        "name": "Матвей Блюмин, Тимофей Блюмин, Марк Блюмин, Евгения Литвинова"
-      },
-      "image": "/images/events/10c419bfe5e82f3c042c98e6810f62b1.jpg"
     }
   ]
 }
