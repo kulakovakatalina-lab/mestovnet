@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Новогодняя дуэль — концерты в Крыму, Симферополь · Местов.Нет</title>
-  <meta name="description" content="Расписание концертов Новогодняя дуэль в Крыму (Симферополь). 2 ближайших событий.">
+  <meta name="description" content="Расписание концертов Новогодняя дуэль в Крыму (Симферополь). 1 ближайших событий.">
   <link rel="canonical" href="https://mestov.net/artist/novogodnyaya-duel">
   <meta property="og:title" content="Новогодняя дуэль — концерты в Крыму, Симферополь · Местов.Нет">
-  <meta property="og:description" content="Расписание концертов Новогодняя дуэль в Крыму (Симферополь). 2 ближайших событий.">
+  <meta property="og:description" content="Расписание концертов Новогодняя дуэль в Крыму (Симферополь). 1 ближайших событий.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -29,26 +29,6 @@
     {
       "@type": "MusicGroup",
       "name": "Новогодняя дуэль"
-    },
-    {
-      "@type": "MusicEvent",
-      "name": "Новогодняя дуэль",
-      "startDate": "2026-12-29T18:30:00+03:00",
-      "performer": {
-        "@type": "MusicGroup",
-        "name": "Новогодняя дуэль"
-      },
-      "location": {
-        "@type": "MusicVenue",
-        "name": "Музыкальное училище им. П.И. Чайковского",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Симферополь",
-          "addressCountry": "RU"
-        }
-      },
-      "description": "«Новогодняя дуэль» — праздничный концерт оркестра ансамбля «Таврия» имени Л. Д. Чернышевой и оркестра русских народных инструментов. В программе — отечественная и зарубежная классика, инструментальные и вокальные номера. 29 декабря в 18:30, музыкальное училище имени П. И. Чайковского, Симферополь. 6+.",
-      "image": "/images/events/auto-12baf212a7c65f2bead82840475f1bad.jpg"
     },
     {
       "@type": "MusicEvent",

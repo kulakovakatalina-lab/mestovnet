@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Елена Голофеева — концерты в Крыму, Севастополь, Ялта, Крым · Местов.Нет</title>
-  <meta name="description" content="Расписание концертов Елена Голофеева в Крыму (Севастополь, Ялта, Крым). 3 ближайших событий.">
+  <meta name="description" content="Расписание концертов Елена Голофеева в Крыму (Севастополь, Ялта, Крым). 4 ближайших событий.">
   <link rel="canonical" href="https://mestov.net/artist/elena-golofeeva">
   <meta property="og:title" content="Елена Голофеева — концерты в Крыму, Севастополь, Ялта, Крым · Местов.Нет">
-  <meta property="og:description" content="Расписание концертов Елена Голофеева в Крыму (Севастополь, Ялта, Крым). 3 ближайших событий.">
+  <meta property="og:description" content="Расписание концертов Елена Голофеева в Крыму (Севастополь, Ялта, Крым). 4 ближайших событий.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -49,6 +49,26 @@
       },
       "description": "«Новогоднее настроение. Это будет красивый год» — программа для голоса и фортепиано. Поёт Елена Голофеева, аккомпанирует Максим Перов. Концерт пройдёт в Скельской пещере у села Родникового.",
       "image": "/images/events/ffdb9b25dbfb58d3774990eb74643e76.jpg"
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "Елена Голофеева",
+      "startDate": "2027-01-05T18:00:00+03:00",
+      "performer": {
+        "@type": "MusicGroup",
+        "name": "Елена Голофеева"
+      },
+      "location": {
+        "@type": "MusicVenue",
+        "name": "Круглый зал гостиницы КрАО, ул Научная, 56, п Научный, Бахчисарайский район",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Научный",
+          "addressCountry": "RU"
+        }
+      },
+      "description": "Уютный январский вечер в круглом зале гостиницы обсерватории начнётся концертом известной певицы Елены Голофеевой под аккомпанемент джазового трио Виктора Никулина, где прозвучат любимые рождественские и новогодние мелодии.",
+      "image": "/images/events/57e643a9030eaffe5af6b0b30100cb74.jpg"
     },
     {
       "@type": "MusicEvent",
@@ -1060,7 +1080,7 @@ footer {
     </div>
     <h1 class="genre-hero-title">Елена Голофеева</h1>
 <p class="venue-description">Вокалистка с джазом, свингом, латино и киномузыкой в репертуаре. Выступает с квартетом Виктора Никулина, участвует в программах дворца Дюльбер, Русского театра им. Горького и джазовых вечерах усадьбы «Родное гнездо».</p>
-<div class="venue-address-block"><span class="venue-hero-address">Играет: Севастополь, Ялта, Крым, Симферополь</span></div>
+<div class="venue-address-block"><span class="venue-hero-address">Играет: Севастополь, Ялта, Крым, Научный, Симферополь</span></div>
   </div>
 <div class="genre-hero-meta" id="upcoming-count"></div>
 </div>

@@ -16,11 +16,11 @@
 <!-- /Yandex.Metrika counter -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Театр им. Горького — афиша в Симферополе · Местов.Нет</title>
-  <meta name="description" content="Концерты и живая музыка в Театр им. Горького, в Симферополе. 1 ближайших событий. Расписание и билеты.">
-  <link rel="canonical" href="https://mestov.net/venues/teatr-im-gorkogo">
-  <meta property="og:title" content="Театр им. Горького — афиша в Симферополе · Местов.Нет">
-  <meta property="og:description" content="Концерты и живая музыка в Театр им. Горького, в Симферополе. 1 ближайших событий. Расписание и билеты.">
+  <title>станция «Курская» — афиша в Судаке · Местов.Нет</title>
+  <meta name="description" content="Концерты и живая музыка в станция «Курская», в Судаке. 1 ближайших событий. Расписание и билеты.">
+  <link rel="canonical" href="https://mestov.net/venues/stantsiya-kurskaya">
+  <meta property="og:title" content="станция «Курская» — афиша в Судаке · Местов.Нет">
+  <meta property="og:description" content="Концерты и живая музыка в станция «Курская», в Судаке. 1 ближайших событий. Расписание и билеты.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -28,33 +28,33 @@
   "@graph": [
     {
       "@type": "MusicVenue",
-      "name": "Театр им. Горького",
+      "name": "станция «Курская»",
       "address": {
         "@type": "PostalAddress",
-        "addressLocality": "Симферополь",
+        "addressLocality": "Судак",
         "addressCountry": "RU"
       }
     },
     {
       "@type": "MusicEvent",
-      "name": "Оркестр.2027",
-      "startDate": "2027-01-13T18:30:00+03:00",
+      "name": "Московский молодёжный камерный оркестр Ипполитовки",
+      "startDate": "2027-01-11",
       "location": {
         "@type": "MusicVenue",
-        "name": "Театр им. Горького"
+        "name": "станция «Курская»"
       },
-      "description": "«Оркестр.2027» — новогодний концерт Крымского академического симфонического оркестра в театре имени Горького в Симферополе.",
+      "description": "Московский молодёжный камерный оркестр Ипполитовки при поддержке проекта «Музыка в метро» устроил сюрприз для пассажиров, играя произведения Чайковского, Вивальди, Штрауса.",
       "performer": {
         "@type": "MusicGroup",
-        "name": "Крымский академический симфонический оркестр"
+        "name": "Московский молодёжный камерный оркестр Ипполитовки"
       },
-      "image": "/images/events/auto-f17b88f0450481d2c044b4f6c7a15ab2.jpg"
+      "image": "/images/events/9412ee59a21d634019b25f2f4537815b.jpg"
     }
   ]
 }
 </script>
   <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Местов.Нет", "item": "https://mestov.net/"}, {"@type": "ListItem", "position": 2, "name": "Симферополь", "item": "https://mestov.net/cities/simferopol.html"}, {"@type": "ListItem", "position": 3, "name": "Театр им. Горького"}]}
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Местов.Нет", "item": "https://mestov.net/"}, {"@type": "ListItem", "position": 2, "name": "Судак", "item": "https://mestov.net/cities/sudak.html"}, {"@type": "ListItem", "position": 3, "name": "станция «Курская»"}]}
 </script>
   <style>
 
@@ -1063,11 +1063,11 @@ footer {
   <div class="genre-hero-info">
     <div class="genre-hero-eyebrow">
       <a href="/">Местов.Нет</a>
-      · <a href="/cities/simferopol.html">Симферополь</a>
+      · <a href="/cities/sudak.html">Судак</a>
     </div>
-    <h1 class="genre-hero-title">Театр им. Горького</h1>
+    <h1 class="genre-hero-title">станция «Курская»</h1>
 
-<p class="venue-description">Крымский академический русский драматический театр имени М. Горького находится в Симферополе на улице Пушкина, 15. Театр ведёт историю с 1821 года; помимо спектаклей, здесь проходят концертные программы.</p>
+
   </div>
 <div class="genre-hero-meta" id="upcoming-count"></div>
 </div>
@@ -1091,7 +1091,7 @@ footer {
 
 
 <script>
-const VENUE_ALIASES = ["Театр им. Горького", "Театр им. Горького"];
+const VENUE_ALIASES = ["станция «Курская»", "станция «Курская»"];
 
 const GENRE_MAP = {
   'джаз':'jazz','рок':'rock','русский рок':'rock','панк-рок':'rock',

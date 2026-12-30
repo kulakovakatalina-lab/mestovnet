@@ -16,11 +16,11 @@
 <!-- /Yandex.Metrika counter -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>концерт-холл «Хрустальный», 2 этаж, курортный комплекс «Marins Ялта-Интурист» — афиша в Ялте · Местов.Нет</title>
-  <meta name="description" content="Концерты и живая музыка в концерт-холл «Хрустальный», 2 этаж, курортный комплекс «Marins Ялта-Интурист», в Ялте. 1 ближайших событий. Расписание и билеты.">
-  <link rel="canonical" href="https://mestov.net/venues/kontsert-holl-hrustalnyy-2-etazh-kurortnyy-kompleks-marins-yalta-inturist">
-  <meta property="og:title" content="концерт-холл «Хрустальный», 2 этаж, курортный комплекс «Marins Ялта-Интурист» — афиша в Ялте · Местов.Нет">
-  <meta property="og:description" content="Концерты и живая музыка в концерт-холл «Хрустальный», 2 этаж, курортный комплекс «Marins Ялта-Интурист», в Ялте. 1 ближайших событий. Расписание и билеты.">
+  <title>Крымский академический русский драматический театр имени М. Горького — афиша в Симферополе · Местов.Нет</title>
+  <meta name="description" content="Концерты и живая музыка в Крымский академический русский драматический театр имени М. Горького, в Симферополе. 1 ближайших событий. Расписание и билеты.">
+  <link rel="canonical" href="https://mestov.net/venues/krymskiy-akademicheskiy-russkiy-dramaticheskiy-teatr-imeni-m-gorkogo">
+  <meta property="og:title" content="Крымский академический русский драматический театр имени М. Горького — афиша в Симферополе · Местов.Нет">
+  <meta property="og:description" content="Концерты и живая музыка в Крымский академический русский драматический театр имени М. Горького, в Симферополе. 1 ближайших событий. Расписание и билеты.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -28,33 +28,33 @@
   "@graph": [
     {
       "@type": "MusicVenue",
-      "name": "концерт-холл «Хрустальный», 2 этаж, курортный комплекс «Marins Ялта-Интурист»",
+      "name": "Крымский академический русский драматический театр имени М. Горького",
       "address": {
         "@type": "PostalAddress",
-        "addressLocality": "Ялта",
+        "addressLocality": "Симферополь",
         "addressCountry": "RU"
       }
     },
     {
       "@type": "MusicEvent",
-      "name": "Крымский академический симфонический оркестр",
-      "startDate": "2027-01-03T18:00:00+03:00",
+      "name": "Оркестр.2027",
+      "startDate": "2027-01-13T18:30:00+03:00",
       "location": {
         "@type": "MusicVenue",
-        "name": "концерт-холл «Хрустальный», 2 этаж, курортный комплекс «Marins Ялта-Интурист»"
+        "name": "Крымский академический русский драматический театр имени М. Горького"
       },
-      "description": "Концерт «Музыка и свечи» в исполнении Крымского академического симфонического оркестра. В программе - произведения Штрауса, Понкьелли, Андерсона и любимые новогодние мелодии. Вас ждёт встреча с прекрасной музыкой в неповторимой атмосфере свечного света.",
+      "description": "«Оркестр.2027» — новогодний концерт Крымского академического симфонического оркестра в театре имени Горького в Симферополе.",
       "performer": {
         "@type": "MusicGroup",
         "name": "Крымский академический симфонический оркестр"
       },
-      "image": "/images/events/b67d1181dc71e2067f24bebaa0d45dc6.jpg"
+      "image": "/images/events/de4fb760cb9a585fcbe850a54c75adca.jpg"
     }
   ]
 }
 </script>
   <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Местов.Нет", "item": "https://mestov.net/"}, {"@type": "ListItem", "position": 2, "name": "Ялта", "item": "https://mestov.net/cities/yalta.html"}, {"@type": "ListItem", "position": 3, "name": "концерт-холл «Хрустальный», 2 этаж, курортный комплекс «Marins Ялта-Интурист»"}]}
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Местов.Нет", "item": "https://mestov.net/"}, {"@type": "ListItem", "position": 2, "name": "Симферополь", "item": "https://mestov.net/cities/simferopol.html"}, {"@type": "ListItem", "position": 3, "name": "Крымский академический русский драматический театр имени М. Горького"}]}
 </script>
   <style>
 
@@ -1063,9 +1063,9 @@ footer {
   <div class="genre-hero-info">
     <div class="genre-hero-eyebrow">
       <a href="/">Местов.Нет</a>
-      · <a href="/cities/yalta.html">Ялта</a>
+      · <a href="/cities/simferopol.html">Симферополь</a>
     </div>
-    <h1 class="genre-hero-title">концерт-холл «Хрустальный», 2 этаж, курортный комплекс «Marins Ялта-Интурист»</h1>
+    <h1 class="genre-hero-title">Крымский академический русский драматический театр имени М. Горького</h1>
 
 
   </div>
@@ -1091,7 +1091,7 @@ footer {
 
 
 <script>
-const VENUE_ALIASES = ["концерт-холл «Хрустальный», 2 этаж, курортный комплекс «Marins Ялта-Интурист»", "концерт-холл «Хрустальный», 2 этаж, курортный комплекс «Marins Ялта-Интурист»"];
+const VENUE_ALIASES = ["Крымский академический русский драматический театр имени М. Горького", "Крымский академический русский драматический театр имени М. Горького"];
 
 const GENRE_MAP = {
   'джаз':'jazz','рок':'rock','русский рок':'rock','панк-рок':'rock',

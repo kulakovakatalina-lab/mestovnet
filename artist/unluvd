@@ -16,11 +16,11 @@
 <!-- /Yandex.Metrika counter -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Unluvd — концерты в Крыму, Севастополь, Симферополь · Местов.Нет</title>
-  <meta name="description" content="Расписание концертов Unluvd в Крыму (Севастополь, Симферополь). 0 ближайших событий.">
+  <title>Unluvd — концерты в Крыму, Симферополь, Севастополь · Местов.Нет</title>
+  <meta name="description" content="Расписание концертов Unluvd в Крыму (Симферополь, Севастополь). 1 ближайших событий.">
   <link rel="canonical" href="https://mestov.net/artist/unluvd">
-  <meta property="og:title" content="Unluvd — концерты в Крыму, Севастополь, Симферополь · Местов.Нет">
-  <meta property="og:description" content="Расписание концертов Unluvd в Крыму (Севастополь, Симферополь). 0 ближайших событий.">
+  <meta property="og:title" content="Unluvd — концерты в Крыму, Симферополь, Севастополь · Местов.Нет">
+  <meta property="og:description" content="Расписание концертов Unluvd в Крыму (Симферополь, Севастополь). 1 ближайших событий.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -29,6 +29,26 @@
     {
       "@type": "MusicGroup",
       "name": "Unluvd"
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "Unluvd",
+      "startDate": "2027-03-19T19:00:00+03:00",
+      "performer": {
+        "@type": "MusicGroup",
+        "name": "Unluvd"
+      },
+      "location": {
+        "@type": "MusicVenue",
+        "name": "Клуб «Депо»",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Симферополь",
+          "addressCountry": "RU"
+        }
+      },
+      "description": "Концерт в рамках тура «Новая эра 2027»! Границы между лирикой и рёвом гитар, романтикой и провокацией стёрты. Neverlove и Unluvd объединились, чтобы дарить драйв вне рамок метала и поп-музыки. Новая эра — это свобода в каждой секунде. Раздели её с нами!",
+      "image": "/images/events/068f377b4d739256901ca3677b542fb0.jpg"
     }
   ]
 }
@@ -1000,7 +1020,7 @@ footer {
     </div>
     <h1 class="genre-hero-title">Unluvd</h1>
 <p class="venue-description">Unluvd — акустическая анплагд-программа группы Neverlove: знакомые треки звучат ближе, честнее и атмосфернее. Августовские шоу — Jam Club в Симферополе и БТР в Севастополе.</p>
-<div class="venue-address-block"><span class="venue-hero-address">Играет: Севастополь, Симферополь</span></div>
+<div class="venue-address-block"><span class="venue-hero-address">Играет: Симферополь, Севастополь</span></div>
   </div>
 <div class="genre-hero-meta" id="upcoming-count"></div>
 </div>

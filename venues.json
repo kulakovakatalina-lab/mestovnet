@@ -4,7 +4,7 @@
     "name": "Арт-кафе «Снежинка»",
     "city": "Севастополь",
     "address": "ул. Большая Морская, 19",
-    "event_count": 69,
+    "event_count": 70,
     "aliases": [
       "Арт-кафе «Снежинка»",
       "Арт-кафе «Снежинка», Большая Морская, 19",
@@ -26,7 +26,7 @@
     "name": "Jam Club",
     "city": "Симферополь",
     "address": "",
-    "event_count": 61,
+    "event_count": 62,
     "aliases": [
       "Jam Club"
     ],
@@ -68,7 +68,7 @@
     "name": "Севастопольский ЦКиИ",
     "city": "Севастополь",
     "address": "ул. Ленина, 25",
-    "event_count": 31,
+    "event_count": 25,
     "aliases": [
       "СЦКИ",
       "СЦКИ, ул Ленина, 25, Севастополь",
@@ -85,7 +85,7 @@
     "name": "Ресторан «У Чёрного моря»",
     "city": "Севастополь",
     "address": "ул. Ленина, 8",
-    "event_count": 25,
+    "event_count": 24,
     "aliases": [
       "Ресто-бар «У Чёрного моря»",
       "Ресторан 'У Чёрного моря'",
@@ -121,7 +121,7 @@
     "name": "Музыкальное училище им. П.И. Чайковского",
     "city": "Симферополь",
     "address": "ул. Набережная имени 60-летия СССР, 31",
-    "event_count": 20,
+    "event_count": 19,
     "aliases": [
       "Музыкальное училище им. П. И. Чайковского",
       "Музыкальное училище им. П.И. Чайковского",
@@ -144,9 +144,8 @@
     "name": "Депо",
     "city": "Симферополь",
     "address": "ул. Киевская, д. 4н",
-    "event_count": 19,
+    "event_count": 18,
     "aliases": [
-      "ДЕПО",
       "Депо",
       "Клуб «Депо»",
       "Клуб ДЕПО",
@@ -156,21 +155,6 @@
     "desc_baseline_count": 16,
     "lat": 44.9474,
     "lon": 34.1258
-  },
-  {
-    "slug": "dvorets-kultury-profsoyuzov",
-    "name": "Дворец культуры профсоюзов",
-    "city": "Симферополь",
-    "address": "",
-    "event_count": 18,
-    "aliases": [
-      "ДК профсоюзов",
-      "Дворец культуры профсоюзов"
-    ],
-    "description": "На этой сцене встречаются шансон, хоровая музыка и оркестровые шоу. Здесь выступают Владимир Ждамиров, хор Сретенского монастыря и Jawa с песнями «Сектора Газа». А на «Симфонии оживших картин» музыка оркестра сопровождает мировую живопись в свете свечей.",
-    "desc_baseline_count": 10,
-    "lat": 44.964773,
-    "lon": 34.106607
   },
   {
     "slug": "tavrida-art",
@@ -185,6 +169,21 @@
     "desc_baseline_count": 17,
     "lat": 44.835312,
     "lon": 35.016803
+  },
+  {
+    "slug": "dvorets-kultury-profsoyuzov",
+    "name": "Дворец культуры профсоюзов",
+    "city": "Симферополь",
+    "address": "",
+    "event_count": 17,
+    "aliases": [
+      "ДК профсоюзов",
+      "Дворец культуры профсоюзов"
+    ],
+    "description": "На этой сцене встречаются шансон, хоровая музыка и оркестровые шоу. Здесь выступают Владимир Ждамиров, хор Сретенского монастыря и Jawa с песнями «Сектора Газа». А на «Симфонии оживших картин» музыка оркестра сопровождает мировую живопись в свете свечей.",
+    "desc_baseline_count": 10,
+    "lat": 44.964773,
+    "lon": 34.106607
   },
   {
     "slug": "kontsertnyy-zal-yubileynyy",
@@ -205,11 +204,27 @@
     "lon": 34.163783
   },
   {
+    "slug": "plyazh-kafe-van-gogh-massandrovskiy-plyazh",
+    "name": "Пляж-кафе Van Gogh, Массандровский пляж",
+    "city": "Ялта",
+    "address": "",
+    "event_count": 16,
+    "aliases": [
+      "Пляж-кафе Van Gogh, Массандровский пляж",
+      "кафе «Van Gogh», Массандровский пляж",
+      "пляж Van Gogh"
+    ],
+    "description": "Пляжный DJ-бар на Массандровском пляже в Ялте, работает ежедневно с 12:00 до 22:00 в тёплый сезон (с мая). Резиденты — Martin W., Scream, Pasha Rhino, Kardys, Kuznetsov, Busha, Spahova и другие — играют хаус и танцевальную электронику, иногда с тематическими вечеринками вроде Jazzy Brut или We Love House.",
+    "desc_baseline_count": 16,
+    "lat": 44.498096,
+    "lon": 34.178866
+  },
+  {
     "slug": "dk-korabel",
     "name": "ДК «Корабел»",
     "city": "Керчь",
     "address": "ул. Орджоникидзе, 88",
-    "event_count": 16,
+    "event_count": 15,
     "aliases": [
       "ДК «Корабел»",
       "ДК «Корабел», Малый зал",
@@ -227,27 +242,11 @@
     "lon": 36.427239
   },
   {
-    "slug": "plyazh-kafe-van-gogh-massandrovskiy-plyazh",
-    "name": "Пляж-кафе Van Gogh, Массандровский пляж",
-    "city": "Ялта",
-    "address": "",
-    "event_count": 16,
-    "aliases": [
-      "Пляж-кафе Van Gogh, Массандровский пляж",
-      "кафе «Van Gogh», Массандровский пляж",
-      "пляж Van Gogh"
-    ],
-    "description": "Пляжный DJ-бар на Массандровском пляже в Ялте, работает ежедневно с 12:00 до 22:00 в тёплый сезон (с мая). Резиденты — Martin W., Scream, Pasha Rhino, Kardys, Kuznetsov, Busha, Spahova и другие — играют хаус и танцевальную электронику, иногда с тематическими вечеринками вроде Jazzy Brut или We Love House.",
-    "desc_baseline_count": 16,
-    "lat": 44.498096,
-    "lon": 34.178866
-  },
-  {
     "slug": "krymskaya-astrofizicheskaya-observatoriya",
     "name": "Крымская астрофизическая обсерватория",
     "city": "Научный",
     "address": "ул. Научная, 46, п. Научный, Бахчисарайский р-н",
-    "event_count": 16,
+    "event_count": 15,
     "aliases": [
       "Астрофизическая обсерватория РАН",
       "Астрофизическая обсерватория РАН (Научный)",
@@ -277,27 +276,6 @@
     "desc_baseline_count": 0,
     "lat": null,
     "lon": null
-  },
-  {
-    "slug": "skelskaya-peschera",
-    "name": "Скельская пещера",
-    "city": "Севастополь",
-    "address": "",
-    "event_count": 13,
-    "aliases": [
-      "Скельская пещера",
-      "Скельская пещера, с. Родное",
-      "с. Родниковое"
-    ],
-    "description": "Скельская пещера в Балаклавском районе близ села Родниковое — памятник природы с большими залами и сильной естественной акустикой. Под её сводами проходят концерты: саксофонист Иван Сыч с программой «Блеск подземного саксофона», Любовь Фатеева и дуэт Donna Cello с киномузыкой. В пещере около +13 °C, часть мест стоячая.",
-    "desc_baseline_count": 4,
-    "description_sources": [
-      "https://t.me/crimea_event/5706",
-      "https://t.me/afisha_crimea/9288"
-    ],
-    "description_checked_at": "2026-12-13",
-    "lat": 44.460666,
-    "lon": 33.8685
   },
   {
     "slug": "el-capulco-0-0",
@@ -345,6 +323,27 @@
     "desc_baseline_count": 12,
     "lat": 44.567516,
     "lon": 33.728614
+  },
+  {
+    "slug": "skelskaya-peschera",
+    "name": "Скельская пещера",
+    "city": "Севастополь",
+    "address": "",
+    "event_count": 12,
+    "aliases": [
+      "Скельская пещера",
+      "Скельская пещера, с. Родное",
+      "с. Родниковое"
+    ],
+    "description": "Скельская пещера в Балаклавском районе близ села Родниковое — памятник природы с большими залами и сильной естественной акустикой. Под её сводами проходят концерты: саксофонист Иван Сыч с программой «Блеск подземного саксофона», Любовь Фатеева и дуэт Donna Cello с киномузыкой. В пещере около +13 °C, часть мест стоячая.",
+    "desc_baseline_count": 4,
+    "description_sources": [
+      "https://t.me/crimea_event/5706",
+      "https://t.me/afisha_crimea/9288"
+    ],
+    "description_checked_at": "2026-12-13",
+    "lat": 44.460666,
+    "lon": 33.8685
   },
   {
     "slug": "organnyy-zal-livadia",
@@ -652,20 +651,6 @@
     "lon": 34.186504
   },
   {
-    "slug": "nauchnyy",
-    "name": "Научный",
-    "city": "Научный",
-    "address": "",
-    "event_count": 5,
-    "aliases": [
-      "Научный"
-    ],
-    "description": null,
-    "desc_baseline_count": 0,
-    "lat": null,
-    "lon": null
-  },
-  {
     "slug": "bahchisarayskiy-rayonnyy-dom-kultury",
     "name": "Бахчисарайский районный дом культуры",
     "city": "Бахчисарай",
@@ -678,26 +663,6 @@
     "desc_baseline_count": 2,
     "lat": 44.755291,
     "lon": 33.857871
-  },
-  {
-    "slug": "chistye-prudy",
-    "name": "Чистые пруды",
-    "city": "Симферополь",
-    "address": "ул. Киевская, 80",
-    "event_count": 5,
-    "aliases": [
-      "Ресторан «Чистые пруды»",
-      "Чистые пруды"
-    ],
-    "description": "Площадка камерных концертов на Киевской, 80 в Симферополе. В программе «Через музыку к свету» здесь выступает оркестр «Новая гармония» Дениса Карлова. Музыку слушают при свете свечей.",
-    "desc_baseline_count": 3,
-    "description_sources": [
-      "https://t.me/afisha_crimea/9295",
-      "https://denyskarlov.com/"
-    ],
-    "description_checked_at": "2026-12-13",
-    "lat": null,
-    "lon": null
   },
   {
     "slug": "btr-bar-tyazhelogo-roka",
@@ -904,6 +869,26 @@
     "lon": null
   },
   {
+    "slug": "chistye-prudy",
+    "name": "Чистые пруды",
+    "city": "Симферополь",
+    "address": "ул. Киевская, 80",
+    "event_count": 4,
+    "aliases": [
+      "Ресторан «Чистые пруды»",
+      "Чистые пруды"
+    ],
+    "description": "Площадка камерных концертов на Киевской, 80 в Симферополе. В программе «Через музыку к свету» здесь выступает оркестр «Новая гармония» Дениса Карлова. Музыку слушают при свете свечей.",
+    "desc_baseline_count": 3,
+    "description_sources": [
+      "https://t.me/afisha_crimea/9295",
+      "https://denyskarlov.com/"
+    ],
+    "description_checked_at": "2026-12-13",
+    "lat": null,
+    "lon": null
+  },
+  {
     "slug": "retrokinoteatr",
     "name": "Ретрокинотеатр",
     "city": "Севастополь",
@@ -1088,6 +1073,20 @@
     "desc_baseline_count": 3,
     "lat": 44.497569,
     "lon": 34.17698
+  },
+  {
+    "slug": "nauchnyy",
+    "name": "Научный",
+    "city": "Научный",
+    "address": "",
+    "event_count": 3,
+    "aliases": [
+      "Научный"
+    ],
+    "description": null,
+    "desc_baseline_count": 0,
+    "lat": null,
+    "lon": null
   },
   {
     "slug": "kvartal-kultur-mira",
@@ -1498,6 +1497,24 @@
     ],
     "description": null,
     "desc_baseline_count": 0,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "slug": "sevastopolskiy-tsentr-kultury-i-iskusstv",
+    "name": "Севастопольский центр культуры и искусств",
+    "city": "Севастополь",
+    "address": "",
+    "event_count": 2,
+    "aliases": [
+      "Севастопольский центр культуры и искусств"
+    ],
+    "description": "Севастопольский центр культуры и искусств находится на улице Ленина, 25. В центре есть концертный, конференц- и выставочный залы; в афише — концерты и спектакли.",
+    "desc_baseline_count": 1,
+    "description_sources": [
+      "https://xn--h1aduu.xn--p1ai/istoriya/"
+    ],
+    "description_checked_at": "2026-12-20",
     "lat": null,
     "lon": null
   },
@@ -2965,24 +2982,6 @@
     "lon": null
   },
   {
-    "slug": "sevastopolskiy-tsentr-kultury-i-iskusstv",
-    "name": "Севастопольский центр культуры и искусств",
-    "city": "Севастополь",
-    "address": "",
-    "event_count": 1,
-    "aliases": [
-      "Севастопольский центр культуры и искусств"
-    ],
-    "description": "Севастопольский центр культуры и искусств находится на улице Ленина, 25. В центре есть концертный, конференц- и выставочный залы; в афише — концерты и спектакли.",
-    "desc_baseline_count": 1,
-    "description_sources": [
-      "https://xn--h1aduu.xn--p1ai/istoriya/"
-    ],
-    "description_checked_at": "2026-12-20",
-    "lat": null,
-    "lon": null
-  },
-  {
     "slug": "sevastopol-art-kafe-snezhinka",
     "name": "Севастополь, арт-кафе «Снежинка»",
     "city": "Севастополь",
@@ -3087,33 +3086,13 @@
     "lon": null
   },
   {
-    "slug": "teatr-im-gorkogo",
-    "name": "Театр им. Горького",
+    "slug": "krymskiy-akademicheskiy-russkiy-dramaticheskiy-teatr-imeni-m-gorkogo",
+    "name": "Крымский академический русский драматический театр имени М. Горького",
     "city": "Симферополь",
     "address": "",
     "event_count": 1,
     "aliases": [
-      "Театр им. Горького"
-    ],
-    "description": "Крымский академический русский драматический театр имени М. Горького находится в Симферополе на улице Пушкина, 15. Театр ведёт историю с 1821 года; помимо спектаклей, здесь проходят концертные программы.",
-    "desc_baseline_count": 1,
-    "description_sources": [
-      "https://rusteatrkrym.ru/krymskij-akademicheskij-russkij-dramaticheskij-teatr-imeni-m-gorkogo-2-2/kontakty/kontakty-i-kak-dobratsja/",
-      "https://www.culture.ru/institutes/10895/krymskii-akademicheskii-russkii-dramaticheskii-teatr-im-m-gorkogo",
-      "https://simferopol.kassa24.ru/event/orkestr2027-1"
-    ],
-    "description_checked_at": "2026-12-20",
-    "lat": null,
-    "lon": null
-  },
-  {
-    "slug": "stantsiya-kurskaya",
-    "name": "станция «Курская»",
-    "city": "Судак",
-    "address": "",
-    "event_count": 1,
-    "aliases": [
-      "станция «Курская»"
+      "Крымский академический русский драматический театр имени М. Горького"
     ],
     "description": null,
     "desc_baseline_count": 0,
@@ -3290,13 +3269,13 @@
     "lon": null
   },
   {
-    "slug": "kontsert-holl-hrustalnyy-2-etazh-kurortnyy-kompleks-marins-yalta-inturist",
-    "name": "концерт-холл «Хрустальный», 2 этаж, курортный комплекс «Marins Ялта-Интурист»",
-    "city": "Ялта",
+    "slug": "stantsiya-kurskaya",
+    "name": "станция «Курская»",
+    "city": "Судак",
     "address": "",
     "event_count": 1,
     "aliases": [
-      "концерт-холл «Хрустальный», 2 этаж, курортный комплекс «Marins Ялта-Интурист»"
+      "станция «Курская»"
     ],
     "description": null,
     "desc_baseline_count": 0,
@@ -3304,13 +3283,41 @@
     "lon": null
   },
   {
-    "slug": "bogatoe-uschele",
-    "name": "Богатое Ущелье",
+    "slug": "pryanichnyy-domik-bogatoe-uschele",
+    "name": "Пряничный домик, Богатое Ущелье",
     "city": "Севастополь",
     "address": "",
     "event_count": 1,
     "aliases": [
-      "Богатое Ущелье"
+      "Пряничный домик, Богатое Ущелье"
+    ],
+    "description": null,
+    "desc_baseline_count": 0,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "slug": "kontsert-holl-hrustalnyy",
+    "name": "концерт-холл «Хрустальный»",
+    "city": "Ялта",
+    "address": "",
+    "event_count": 1,
+    "aliases": [
+      "концерт-холл «Хрустальный»"
+    ],
+    "description": null,
+    "desc_baseline_count": 0,
+    "lat": null,
+    "lon": null
+  },
+  {
+    "slug": "kruglyy-zal-gostinitsy-krao-ul-nauchnaya-56-p-nauchnyy",
+    "name": "Круглый зал гостиницы КрАО, ул Научная, 56, п Научный",
+    "city": "Научный",
+    "address": "",
+    "event_count": 1,
+    "aliases": [
+      "Круглый зал гостиницы КрАО, ул Научная, 56, п Научный, Бахчисарайский район"
     ],
     "description": null,
     "desc_baseline_count": 0,

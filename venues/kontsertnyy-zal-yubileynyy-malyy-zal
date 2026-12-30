@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>концертный зал «Юбилейный» (малый зал) — афиша в Ялте · Местов.Нет</title>
-  <meta name="description" content="Концерты и живая музыка в концертный зал «Юбилейный» (малый зал), в Ялте. 1 ближайших событий. Расписание и билеты.">
+  <meta name="description" content="Концерты и живая музыка в концертный зал «Юбилейный» (малый зал), в Ялте. 0 ближайших событий. Расписание и билеты.">
   <link rel="canonical" href="https://mestov.net/venues/kontsertnyy-zal-yubileynyy-malyy-zal">
   <meta property="og:title" content="концертный зал «Юбилейный» (малый зал) — афиша в Ялте · Местов.Нет">
-  <meta property="og:description" content="Концерты и живая музыка в концертный зал «Юбилейный» (малый зал), в Ялте. 1 ближайших событий. Расписание и билеты.">
+  <meta property="og:description" content="Концерты и живая музыка в концертный зал «Юбилейный» (малый зал), в Ялте. 0 ближайших событий. Расписание и билеты.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -34,21 +34,6 @@
         "addressLocality": "Ялта",
         "addressCountry": "RU"
       }
-    },
-    {
-      "@type": "MusicEvent",
-      "name": "Крымское киноконцертное объединение",
-      "startDate": "2026-12-29T17:00:00+03:00",
-      "location": {
-        "@type": "MusicVenue",
-        "name": "концертный зал «Юбилейный» (малый зал)"
-      },
-      "description": "Музыкально-развлекательная программа «Анекдот под Новый год». В этот вечер академическая музыка встретится с искромётным юмором, а привычные концертные номера заиграют новыми красками. В программе – оперные арии, джазовые импровизации, инструментальные дуэли, музыкальные пародии и бессмертные музыкальные шедевры.",
-      "performer": {
-        "@type": "MusicGroup",
-        "name": "Крымское киноконцертное объединение"
-      },
-      "image": "/images/events/58e6507a5c14ec4af136a717d41aaa89.jpg"
     }
   ]
 }

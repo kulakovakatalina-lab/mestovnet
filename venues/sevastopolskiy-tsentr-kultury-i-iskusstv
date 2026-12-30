@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Севастопольский центр культуры и искусств — афиша в Севастополе · Местов.Нет</title>
-  <meta name="description" content="Концерты и живая музыка в Севастопольский центр культуры и искусств, в Севастополе. 1 ближайших событий. Расписание и билеты.">
+  <meta name="description" content="Концерты и живая музыка в Севастопольский центр культуры и искусств, в Севастополе. 2 ближайших событий. Расписание и билеты.">
   <link rel="canonical" href="https://mestov.net/venues/sevastopolskiy-tsentr-kultury-i-iskusstv">
   <meta property="og:title" content="Севастопольский центр культуры и искусств — афиша в Севастополе · Местов.Нет">
-  <meta property="og:description" content="Концерты и живая музыка в Севастопольский центр культуры и искусств, в Севастополе. 1 ближайших событий. Расписание и билеты.">
+  <meta property="og:description" content="Концерты и живая музыка в Севастопольский центр культуры и искусств, в Севастополе. 2 ближайших событий. Расписание и билеты.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -49,6 +49,21 @@
         "name": "Анна Шакель, Алим Куртмеметов, джаз-трио «А3», ENWAY (Энвер Каримов), «Новогодний джазовый экспресс»"
       },
       "image": "/images/events/fec482bc5cadc8837a901782c898ec9d.jpg"
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "Крымский академический симфонический оркестр",
+      "startDate": "2027-01-09T18:00:00+03:00",
+      "location": {
+        "@type": "MusicVenue",
+        "name": "Севастопольский центр культуры и искусств"
+      },
+      "description": "Новогодний музыкальный батл с участием Крымского академического симфонического оркестра.",
+      "performer": {
+        "@type": "MusicGroup",
+        "name": "Крымский академический симфонический оркестр"
+      },
+      "image": "/images/events/de4fb760cb9a585fcbe850a54c75adca.jpg"
     }
   ]
 }

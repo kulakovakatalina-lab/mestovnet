@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Депо — афиша в Симферополе · Местов.Нет</title>
-  <meta name="description" content="Концерты и живая музыка в Депо, в Симферополе. 2 ближайших событий. Расписание и билеты.">
+  <meta name="description" content="Концерты и живая музыка в Депо, в Симферополе. 3 ближайших событий. Расписание и билеты.">
   <link rel="canonical" href="https://mestov.net/venues/depo">
   <meta property="og:title" content="Депо — афиша в Симферополе · Местов.Нет">
-  <meta property="og:description" content="Концерты и живая музыка в Депо, в Симферополе. 2 ближайших событий. Расписание и билеты.">
+  <meta property="og:description" content="Концерты и живая музыка в Депо, в Симферополе. 3 ближайших событий. Расписание и билеты.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -35,6 +35,21 @@
         "addressCountry": "RU",
         "streetAddress": "ул. Киевская, д. 4н"
       }
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "Эстрадно-духовой оркестр Валентина Таева",
+      "startDate": "2027-01-08T20:00:00+03:00",
+      "location": {
+        "@type": "MusicVenue",
+        "name": "Депо"
+      },
+      "description": "«Рок-хиты. Поём с оркестром. 2.0» В этот вечер зал станет одной большой рок-сценой! Эстрадно-духовой оркестр Валентина Таева разгонит хиты русского рока, а мы споём их все вместе — громко, смело и от души. «Король и Шут», «Звери», «Кино» и другие любимые группы — знакомые песни, живой оркестровый звук и никакого стеснения.",
+      "performer": {
+        "@type": "MusicGroup",
+        "name": "Эстрадно-духовой оркестр Валентина Таева"
+      },
+      "image": "/images/events/152c6644c135809a425d043e6721ba4e.jpg"
     },
     {
       "@type": "MusicEvent",
@@ -53,7 +68,7 @@
     },
     {
       "@type": "MusicEvent",
-      "name": "Neverlove Unluvd",
+      "name": "Unluvd, Neverlove",
       "startDate": "2027-03-19T19:00:00+03:00",
       "location": {
         "@type": "MusicVenue",
@@ -62,7 +77,7 @@
       "description": "Концерт в рамках тура «Новая эра 2027»! Границы между лирикой и рёвом гитар, романтикой и провокацией стёрты. Neverlove и Unluvd объединились, чтобы дарить драйв вне рамок метала и поп-музыки. Новая эра — это свобода в каждой секунде. Раздели её с нами!",
       "performer": {
         "@type": "MusicGroup",
-        "name": "Neverlove Unluvd"
+        "name": "Unluvd, Neverlove"
       },
       "image": "/images/events/068f377b4d739256901ca3677b542fb0.jpg"
     }
@@ -1137,7 +1152,7 @@ ymaps.ready(function() {
 </script>
 
 <script>
-const VENUE_ALIASES = ["ДЕПО", "Депо", "Клуб «Депо»", "Клуб ДЕПО", "Клуб ДЕПО, ул. Киевская, д. 4н", "Депо"];
+const VENUE_ALIASES = ["Депо", "Клуб «Депо»", "Клуб ДЕПО", "Клуб ДЕПО, ул. Киевская, д. 4н", "Депо"];
 
 const GENRE_MAP = {
   'джаз':'jazz','рок':'rock','русский рок':'rock','панк-рок':'rock',

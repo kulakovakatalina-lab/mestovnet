@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Скельская пещера — афиша в Севастополе · Местов.Нет</title>
-  <meta name="description" content="Концерты и живая музыка в Скельская пещера, в Севастополе. 4 ближайших событий. Расписание и билеты.">
+  <meta name="description" content="Концерты и живая музыка в Скельская пещера, в Севастополе. 5 ближайших событий. Расписание и билеты.">
   <link rel="canonical" href="https://mestov.net/venues/skelskaya-peschera">
   <meta property="og:title" content="Скельская пещера — афиша в Севастополе · Местов.Нет">
-  <meta property="og:description" content="Концерты и живая музыка в Скельская пещера, в Севастополе. 4 ближайших событий. Расписание и билеты.">
+  <meta property="og:description" content="Концерты и живая музыка в Скельская пещера, в Севастополе. 5 ближайших событий. Расписание и билеты.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -34,6 +34,21 @@
         "addressLocality": "Севастополь",
         "addressCountry": "RU"
       }
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "Игорь Семдянкин",
+      "startDate": "2027-01-02T16:00:00+03:00",
+      "location": {
+        "@type": "MusicVenue",
+        "name": "Скельская пещера"
+      },
+      "description": "Игорь Семдянкин исполнит под гитару рок- и поп-хиты. В программе «С Новым годом, крошка!» — песни «Жуков», «Мумий Тролля» и «Агаты Кристи». Концерт пройдёт в Скельской пещере у села Родникового.",
+      "performer": {
+        "@type": "MusicGroup",
+        "name": "Игорь Семдянкин"
+      },
+      "image": "/images/events/42be8f002d69e6cc9f9f848b5c99b4b8.jpg"
     },
     {
       "@type": "MusicEvent",

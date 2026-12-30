@@ -1020,7 +1020,7 @@ footer {
 </footer>
 
 <script>
-const ARTIST_ALIASES = ["Rocking Ham", "Группа Rocking Ham", "Группа «Rocking Ham»", "Rocking Ham"];
+const ARTIST_ALIASES = ["Rocking Ham", "Группа Rocking Ham", "Rocking Ham"];
 const ARTIST_ALIAS_SET = new Set(ARTIST_ALIASES);
 
 const GENRE_MAP = {

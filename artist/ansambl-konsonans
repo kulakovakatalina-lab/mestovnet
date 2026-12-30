@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ансамбль «Консонанс» — концерты в Крыму, Севастополь · Местов.Нет</title>
-  <meta name="description" content="Расписание концертов Ансамбль «Консонанс» в Крыму (Севастополь). 1 ближайших событий.">
+  <meta name="description" content="Расписание концертов Ансамбль «Консонанс» в Крыму (Севастополь). 0 ближайших событий.">
   <link rel="canonical" href="https://mestov.net/artist/ansambl-konsonans">
   <meta property="og:title" content="Ансамбль «Консонанс» — концерты в Крыму, Севастополь · Местов.Нет">
-  <meta property="og:description" content="Расписание концертов Ансамбль «Консонанс» в Крыму (Севастополь). 1 ближайших событий.">
+  <meta property="og:description" content="Расписание концертов Ансамбль «Консонанс» в Крыму (Севастополь). 0 ближайших событий.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -29,26 +29,6 @@
     {
       "@type": "MusicGroup",
       "name": "Ансамбль «Консонанс»"
-    },
-    {
-      "@type": "MusicEvent",
-      "name": "Ансамбль «Консонанс»",
-      "startDate": "2026-12-29T19:00:00+03:00",
-      "performer": {
-        "@type": "MusicGroup",
-        "name": "Ансамбль «Консонанс»"
-      },
-      "location": {
-        "@type": "MusicVenue",
-        "name": "Арт-кафе «Снежинка»",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Севастополь",
-          "addressCountry": "RU"
-        }
-      },
-      "description": "Музыкальный киновечер с живой музыкой в исполнении ансамбля «Консонанс» и певицы Елены Голофеевой под кадры из любимых фильмов и мультфильмов.",
-      "image": "/images/events/auto-aae0ab3ac352a7e3539858accb43f9f6.jpg"
     }
   ]
 }
