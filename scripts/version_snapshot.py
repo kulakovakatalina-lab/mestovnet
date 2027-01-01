@@ -13,10 +13,21 @@ def git(*args):
 
 
 def live_revision():
-    data = json.loads(subprocess.check_output([
-        'curl', '--fail', '--silent', '--show-error', '--max-time', '30',
-        'https://mestov.net/deployment.json',
-    ], text=True))
+    curl = ['curl', '--fail', '--silent', '--show-error', '--max-time', '30']
+    try:
+        marker = subprocess.check_output(
+            [*curl, 'https://mestov.net/deployment.json'], text=True,
+        )
+    except subprocess.CalledProcessError as error:
+        # A CDN connection failure can leave the published marker available at origin.
+        if error.returncode not in {5, 6, 7, 18, 28, 52, 55, 56}:
+            raise
+        print('Сайт не ответил на запрос версии, проверяем маркер в Object Storage.')
+        marker = subprocess.check_output(
+            [*curl, 'https://storage.yandexcloud.net/mestov.net/deployment.json'],
+            text=True,
+        )
+    data = json.loads(marker)
     revision = data.get('revision', '')
     if not re.fullmatch(r'[0-9a-f]{40}', revision):
         raise ValueError('Invalid deployment revision')
