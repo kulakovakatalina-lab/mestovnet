@@ -24905,24 +24905,6 @@
   },
   {
     "date": "2027-01-02",
-    "time": "21:30",
-    "artist": "дуэт «Последний вагон»",
-    "event_type": "квартирник",
-    "venue": "Рок-н-рольщики (Симферополь)",
-    "price": "бесплатно",
-    "description": "Шансон-квартирник. Главные хиты городского шансона в исполнении дуэта «Последний вагон»",
-    "image": "/images/events/auto-65eef4384aca3f277ddbd24a0e8f2ad6.jpg",
-    "images": null,
-    "source_channel": "rocknroll_82",
-    "source_city": "Симферополь",
-    "post_date": "2027-01-01T08:11:01+00:00",
-    "source_url": "https://t.me/rocknroll_82/1440",
-    "id": "22e45ef0",
-    "needs_review": false,
-    "review_reasons": []
-  },
-  {
-    "date": "2027-01-02",
     "time": "21:00",
     "artist": "кавер-дуэт «Последний вагон»",
     "event_type": "квартирник",
@@ -24938,7 +24920,19 @@
     "id": "307d44d4",
     "genre": "каверы",
     "needs_review": false,
-    "review_reasons": []
+    "review_reasons": [],
+    "additional_sources": [
+      "https://t.me/rocknroll_82/1440"
+    ],
+    "merged_ids": [
+      "22e45ef0"
+    ],
+    "editorial_fields": [
+      "time"
+    ],
+    "field_sources": {
+      "time": "https://t.me/rocknroll_82/1461"
+    }
   },
   {
     "date": "2027-01-09",
