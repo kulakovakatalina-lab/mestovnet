@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ресторан «Эспаньола 1953» — афиша в Ялте · Местов.Нет</title>
-  <meta name="description" content="Концерты и живая музыка в Ресторан «Эспаньола 1953», в Ялте. 1 ближайших событий. Расписание и билеты.">
+  <meta name="description" content="Концерты и живая музыка в Ресторан «Эспаньола 1953», в Ялте. 0 ближайших событий. Расписание и билеты.">
   <link rel="canonical" href="https://mestov.net/venues/restoran-espanola-1953">
   <meta property="og:title" content="Ресторан «Эспаньола 1953» — афиша в Ялте · Местов.Нет">
-  <meta property="og:description" content="Концерты и живая музыка в Ресторан «Эспаньола 1953», в Ялте. 1 ближайших событий. Расписание и билеты.">
+  <meta property="og:description" content="Концерты и живая музыка в Ресторан «Эспаньола 1953», в Ялте. 0 ближайших событий. Расписание и билеты.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -34,21 +34,6 @@
         "addressLocality": "Ялта",
         "addressCountry": "RU"
       }
-    },
-    {
-      "@type": "MusicEvent",
-      "name": "Новогодняя программа «Гуляй, душа!»",
-      "startDate": "2026-12-31T22:00:00+03:00",
-      "location": {
-        "@type": "MusicVenue",
-        "name": "Ресторан «Эспаньола 1953»"
-      },
-      "description": "Праздничная программа с ведущим, кавер-группой и вокалисткой, DJ и любимыми хитами для танцев до самого утра, цыганское шоу.",
-      "performer": {
-        "@type": "MusicGroup",
-        "name": "Новогодняя программа «Гуляй, душа!»"
-      },
-      "image": "/images/events/ddb2f31b7f6ee4d4b0e7b6c27a6c18b6.jpg"
     }
   ]
 }

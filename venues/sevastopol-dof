@@ -16,11 +16,11 @@
 <!-- /Yandex.Metrika counter -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Круглый зал гостиницы КрАО, ул Научная, 56, п Научный — афиша в Научном · Местов.Нет</title>
-  <meta name="description" content="Концерты и живая музыка в Круглый зал гостиницы КрАО, ул Научная, 56, п Научный, в Научном. 1 ближайших событий. Расписание и билеты.">
-  <link rel="canonical" href="https://mestov.net/venues/kruglyy-zal-gostinitsy-krao-ul-nauchnaya-56-p-nauchnyy">
-  <meta property="og:title" content="Круглый зал гостиницы КрАО, ул Научная, 56, п Научный — афиша в Научном · Местов.Нет">
-  <meta property="og:description" content="Концерты и живая музыка в Круглый зал гостиницы КрАО, ул Научная, 56, п Научный, в Научном. 1 ближайших событий. Расписание и билеты.">
+  <title>Севастополь, ДОФ — афиша в Севастополе · Местов.Нет</title>
+  <meta name="description" content="Концерты и живая музыка в Севастополь, ДОФ, в Севастополе. 1 ближайших событий. Расписание и билеты.">
+  <link rel="canonical" href="https://mestov.net/venues/sevastopol-dof">
+  <meta property="og:title" content="Севастополь, ДОФ — афиша в Севастополе · Местов.Нет">
+  <meta property="og:description" content="Концерты и живая музыка в Севастополь, ДОФ, в Севастополе. 1 ближайших событий. Расписание и билеты.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -28,33 +28,34 @@
   "@graph": [
     {
       "@type": "MusicVenue",
-      "name": "Круглый зал гостиницы КрАО, ул Научная, 56, п Научный",
+      "name": "Севастополь, ДОФ",
       "address": {
         "@type": "PostalAddress",
-        "addressLocality": "Научный",
-        "addressCountry": "RU"
+        "addressLocality": "Севастополь",
+        "addressCountry": "RU",
+        "streetAddress": "улица Ленина, 9"
       }
     },
     {
       "@type": "MusicEvent",
-      "name": "Елена Голофеева, джаз-трио Виктора Никулина",
-      "startDate": "2027-01-05T18:00:00+03:00",
+      "name": "Артисты, коллективы города Севастополя под живой аккомпанемент эстрадного оркестра под управлением Заслуженного артиста Севастополя Валентина Таева",
+      "startDate": "2027-01-24T16:00:00+03:00",
       "location": {
         "@type": "MusicVenue",
-        "name": "Круглый зал гостиницы КрАО, ул Научная, 56, п Научный"
+        "name": "Севастополь, ДОФ"
       },
-      "description": "Уютный январский вечер в круглом зале гостиницы обсерватории начнётся концертом известной певицы Елены Голофеевой под аккомпанемент джазового трио Виктора Никулина, где прозвучат любимые рождественские и новогодние мелодии.",
+      "description": "Спектакль-концерт 'Высоцкий. Эпоха возвращается' посвящается дню памяти Великого автора. В этот вечер песни Владимира Высоцкого исполнят артисты и коллективы города Севастополя под живой аккомпанемент эстрадного оркестра под управлением Заслуженного артиста Севастополя Валентина Таева.",
       "performer": {
         "@type": "MusicGroup",
-        "name": "Елена Голофеева, джаз-трио Виктора Никулина"
+        "name": "Артисты, коллективы города Севастополя под живой аккомпанемент эстрадного оркестра под управлением Заслуженного артиста Севастополя Валентина Таева"
       },
-      "image": "/images/events/57e643a9030eaffe5af6b0b30100cb74.jpg"
+      "image": "/images/events/57d2886efa2370dfca9e8254a0521a76.jpg"
     }
   ]
 }
 </script>
   <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Местов.Нет", "item": "https://mestov.net/"}, {"@type": "ListItem", "position": 2, "name": "Научный", "item": "https://mestov.net/cities/nauchny.html"}, {"@type": "ListItem", "position": 3, "name": "Круглый зал гостиницы КрАО, ул Научная, 56, п Научный"}]}
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Местов.Нет", "item": "https://mestov.net/"}, {"@type": "ListItem", "position": 2, "name": "Севастополь", "item": "https://mestov.net/cities/sevastopol.html"}, {"@type": "ListItem", "position": 3, "name": "Севастополь, ДОФ"}]}
 </script>
   <style>
 
@@ -1063,10 +1064,10 @@ footer {
   <div class="genre-hero-info">
     <div class="genre-hero-eyebrow">
       <a href="/">Местов.Нет</a>
-      · <a href="/cities/nauchny.html">Научный</a>
+      · <a href="/cities/sevastopol.html">Севастополь</a>
     </div>
-    <h1 class="genre-hero-title">Круглый зал гостиницы КрАО, ул Научная, 56, п Научный</h1>
-
+    <h1 class="genre-hero-title">Севастополь, ДОФ</h1>
+<div class="venue-address-block"><span class="venue-hero-address">улица Ленина, 9, Севастополь</span></div>
 
   </div>
 <div class="genre-hero-meta" id="upcoming-count"></div>
@@ -1091,7 +1092,7 @@ footer {
 
 
 <script>
-const VENUE_ALIASES = ["Круглый зал гостиницы КрАО, ул Научная, 56, п Научный, Бахчисарайский район", "Круглый зал гостиницы КрАО, ул Научная, 56, п Научный"];
+const VENUE_ALIASES = ["Севастополь, ДОФ, улица Ленина, 9", "Севастополь, ДОФ"];
 
 const GENRE_MAP = {
   'джаз':'jazz','рок':'rock','русский рок':'rock','панк-рок':'rock',

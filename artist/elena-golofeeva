@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Елена Голофеева — концерты в Крыму, Севастополь, Ялта, Крым · Местов.Нет</title>
-  <meta name="description" content="Расписание концертов Елена Голофеева в Крыму (Севастополь, Ялта, Крым). 4 ближайших событий.">
+  <meta name="description" content="Расписание концертов Елена Голофеева в Крыму (Севастополь, Ялта, Крым). 3 ближайших событий.">
   <link rel="canonical" href="https://mestov.net/artist/elena-golofeeva">
   <meta property="og:title" content="Елена Голофеева — концерты в Крыму, Севастополь, Ялта, Крым · Местов.Нет">
-  <meta property="og:description" content="Расписание концертов Елена Голофеева в Крыму (Севастополь, Ялта, Крым). 4 ближайших событий.">
+  <meta property="og:description" content="Расписание концертов Елена Голофеева в Крыму (Севастополь, Ялта, Крым). 3 ближайших событий.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -53,26 +53,6 @@
     {
       "@type": "MusicEvent",
       "name": "Елена Голофеева",
-      "startDate": "2027-01-05T18:00:00+03:00",
-      "performer": {
-        "@type": "MusicGroup",
-        "name": "Елена Голофеева"
-      },
-      "location": {
-        "@type": "MusicVenue",
-        "name": "Круглый зал гостиницы КрАО, ул Научная, 56, п Научный, Бахчисарайский район",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Научный",
-          "addressCountry": "RU"
-        }
-      },
-      "description": "Уютный январский вечер в круглом зале гостиницы обсерватории начнётся концертом известной певицы Елены Голофеевой под аккомпанемент джазового трио Виктора Никулина, где прозвучат любимые рождественские и новогодние мелодии.",
-      "image": "/images/events/57e643a9030eaffe5af6b0b30100cb74.jpg"
-    },
-    {
-      "@type": "MusicEvent",
-      "name": "Елена Голофеева",
       "startDate": "2027-01-06T16:00:00+03:00",
       "performer": {
         "@type": "MusicGroup",
@@ -100,7 +80,7 @@
       },
       "location": {
         "@type": "MusicVenue",
-        "name": "Отель Palmira Palace Resort & SPA, г. Ялта",
+        "name": "Отель Palmira Palace Resort & SPA",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Ялта",
@@ -108,7 +88,7 @@
         }
       },
       "description": "Рождественский фестиваль-маркет «Скажите Jazz» в Palmira Palace. Елена Голофеева и джазовый состав исполнят праздничные стандарты, а вокальный ансамбль «Аксион» — рождественские колядки.",
-      "image": "/images/events/349119f411156bca8287683dde9e0288.jpg"
+      "image": "/images/events/2d98bc4cd5795009f4a94ee8fc385ed1.jpg"
     }
   ]
 }

@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Пряничный домик, Богатое Ущелье — афиша в Севастополе · Местов.Нет</title>
-  <meta name="description" content="Концерты и живая музыка в Пряничный домик, Богатое Ущелье, в Севастополе. 1 ближайших событий. Расписание и билеты.">
+  <meta name="description" content="Концерты и живая музыка в Пряничный домик, Богатое Ущелье, в Севастополе. 0 ближайших событий. Расписание и билеты.">
   <link rel="canonical" href="https://mestov.net/venues/pryanichnyy-domik-bogatoe-uschele">
   <meta property="og:title" content="Пряничный домик, Богатое Ущелье — афиша в Севастополе · Местов.Нет">
-  <meta property="og:description" content="Концерты и живая музыка в Пряничный домик, Богатое Ущелье, в Севастополе. 1 ближайших событий. Расписание и билеты.">
+  <meta property="og:description" content="Концерты и живая музыка в Пряничный домик, Богатое Ущелье, в Севастополе. 0 ближайших событий. Расписание и билеты.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -34,21 +34,6 @@
         "addressLocality": "Севастополь",
         "addressCountry": "RU"
       }
-    },
-    {
-      "@type": "MusicEvent",
-      "name": "Ганга Мантра",
-      "startDate": "2027-01-01T17:00:00+03:00",
-      "location": {
-        "@type": "MusicVenue",
-        "name": "Пряничный домик, Богатое Ущелье"
-      },
-      "description": "Концерт группы Ганга Мантра в Бельбекской Долине.",
-      "performer": {
-        "@type": "MusicGroup",
-        "name": "Ганга Мантра"
-      },
-      "image": "/images/events/auto-63db280e4122d9dc4654648e4e4d31e1.jpg"
     }
   ]
 }

@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>ENWAY (Энвер Каримов) — концерты в Крыму, Севастополь, Научный · Местов.Нет</title>
-  <meta name="description" content="Расписание концертов ENWAY (Энвер Каримов) в Крыму (Севастополь, Научный). 1 ближайших событий.">
+  <meta name="description" content="Расписание концертов ENWAY (Энвер Каримов) в Крыму (Севастополь, Научный). 2 ближайших событий.">
   <link rel="canonical" href="https://mestov.net/artist/enway-enver-karimov">
   <meta property="og:title" content="ENWAY (Энвер Каримов) — концерты в Крыму, Севастополь, Научный · Местов.Нет">
-  <meta property="og:description" content="Расписание концертов ENWAY (Энвер Каримов) в Крыму (Севастополь, Научный). 1 ближайших событий.">
+  <meta property="og:description" content="Расписание концертов ENWAY (Энвер Каримов) в Крыму (Севастополь, Научный). 2 ближайших событий.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -49,6 +49,26 @@
       },
       "description": "Новогодний джазовый экспресс. Любимые песни из советских кинофильмов и мультфильмов, мировые рождественские хиты и новогодние мелодии в джазовом исполнении.",
       "image": "/images/events/fec482bc5cadc8837a901782c898ec9d.jpg"
+    },
+    {
+      "@type": "MusicEvent",
+      "name": "ENWAY (Энвер Каримов)",
+      "startDate": "2027-01-03T18:00:00+03:00",
+      "performer": {
+        "@type": "MusicGroup",
+        "name": "ENWAY (Энвер Каримов)"
+      },
+      "location": {
+        "@type": "MusicVenue",
+        "name": "Севастополь Джаз",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Севастополь",
+          "addressCountry": "RU"
+        }
+      },
+      "description": "Большой праздничный концерт «Новогодний джазовый экспресс». Любимые новогодние песни, музыка из советских кинофильмов и золотая классика рождественского джаза в авторских джазовых аранжировках.",
+      "image": "/images/events/4821a63a2ed6311038db81618a98413d.jpg"
     }
   ]
 }

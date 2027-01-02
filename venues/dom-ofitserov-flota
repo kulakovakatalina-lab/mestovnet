@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Дом офицеров флота — афиша в Севастополе · Местов.Нет</title>
-  <meta name="description" content="Концерты и живая музыка в Дом офицеров флота, в Севастополе. 2 ближайших событий. Расписание и билеты.">
+  <meta name="description" content="Концерты и живая музыка в Дом офицеров флота, в Севастополе. 1 ближайших событий. Расписание и билеты.">
   <link rel="canonical" href="https://mestov.net/venues/dom-ofitserov-flota">
   <meta property="og:title" content="Дом офицеров флота — афиша в Севастополе · Местов.Нет">
-  <meta property="og:description" content="Концерты и живая музыка в Дом офицеров флота, в Севастополе. 2 ближайших событий. Расписание и билеты.">
+  <meta property="og:description" content="Концерты и живая музыка в Дом офицеров флота, в Севастополе. 1 ближайших событий. Расписание и билеты.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -32,23 +32,9 @@
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Севастополь",
-        "addressCountry": "RU"
+        "addressCountry": "RU",
+        "streetAddress": "ул. Ленина, 9"
       }
-    },
-    {
-      "@type": "MusicEvent",
-      "name": "Артисты, коллективы города Севастополя под живой аккомпанемент эстрадного оркестра под управлением Заслуженного артиста Севастополя Валентина Таева",
-      "startDate": "2027-01-24T16:00:00+03:00",
-      "location": {
-        "@type": "MusicVenue",
-        "name": "Дом офицеров флота"
-      },
-      "description": "Спектакль-концерт 'Высоцкий. Эпоха возвращается' посвящается дню памяти Великого автора. В этот вечер песни Владимира Высоцкого исполнят артисты и коллективы города Севастополя под живой аккомпанемент эстрадного оркестра под управлением Заслуженного артиста Севастополя Валентина Таева.",
-      "performer": {
-        "@type": "MusicGroup",
-        "name": "Артисты, коллективы города Севастополя под живой аккомпанемент эстрадного оркестра под управлением Заслуженного артиста Севастополя Валентина Таева"
-      },
-      "image": "/images/events/57d2886efa2370dfca9e8254a0521a76.jpg"
     },
     {
       "@type": "MusicEvent",
@@ -1081,7 +1067,7 @@ footer {
       · <a href="/cities/sevastopol.html">Севастополь</a>
     </div>
     <h1 class="genre-hero-title">Дом офицеров флота</h1>
-
+<div class="venue-address-block"><a href="#venue-map" class="venue-hero-address venue-hero-address-link">ул. Ленина, 9, Севастополь</a></div>
 <p class="venue-description">Афиша Дома офицеров флота смешанная: рок, шансон, оркестровые программы и юмористические вечера. Здесь выступали финалисты шоу «ВИА Суперстар» — группа «Лесоповал»; среди других гостей — Павел Пламенев, Jawa с песнями «Сектора Газа» и команда КВН «Союз».</p>
   </div>
 <div class="genre-hero-meta" id="upcoming-count"></div>
@@ -1112,7 +1098,7 @@ ymaps.ready(function() {
     });
   }
   var name = "Дом офицеров флота";
-  var addr = "Севастополь";
+  var addr = "ул. Ленина, 9, Севастополь";
   var routeUrl = "https://yandex.ru/maps/?rtext=~44.614062,33.525728";
   var el = document.getElementById('venue-map');
   if (!el) return;
@@ -1136,7 +1122,7 @@ ymaps.ready(function() {
 </script>
 
 <script>
-const VENUE_ALIASES = ["ДОФ", "Дом офицеров флота", "Дом офицеров флота"];
+const VENUE_ALIASES = ["ДОФ", "Дом офицеров флота", "Дом офицеров флота (ул. Ленина, 9)", "Дом офицеров флота"];
 
 const GENRE_MAP = {
   'джаз':'jazz','рок':'rock','русский рок':'rock','панк-рок':'rock',

@@ -17,10 +17,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Новый Херсонес, Музей Христианства — афиша в Севастополе · Местов.Нет</title>
-  <meta name="description" content="Концерты и живая музыка в Новый Херсонес, Музей Христианства, в Севастополе. 4 ближайших событий. Расписание и билеты.">
+  <meta name="description" content="Концерты и живая музыка в Новый Херсонес, Музей Христианства, в Севастополе. 3 ближайших событий. Расписание и билеты.">
   <link rel="canonical" href="https://mestov.net/venues/novyy-hersones-muzey-hristianstva">
   <meta property="og:title" content="Новый Херсонес, Музей Христианства — афиша в Севастополе · Местов.Нет">
-  <meta property="og:description" content="Концерты и живая музыка в Новый Херсонес, Музей Христианства, в Севастополе. 4 ближайших событий. Расписание и билеты.">
+  <meta property="og:description" content="Концерты и живая музыка в Новый Херсонес, Музей Христианства, в Севастополе. 3 ближайших событий. Расписание и билеты.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -34,21 +34,6 @@
         "addressLocality": "Севастополь",
         "addressCountry": "RU"
       }
-    },
-    {
-      "@type": "MusicEvent",
-      "name": "Джазовый оркестр City Big Band. Новогодний концерт",
-      "startDate": "2026-12-30T19:00:00+03:00",
-      "location": {
-        "@type": "MusicVenue",
-        "name": "Новый Херсонес, Музей Христианства"
-      },
-      "description": "Севастопольский джазовый оркестр City Big Band и вокалистка Елена Голофеева исполнят новогоднюю программу: отечественные мелодии в оркестровых аранжировках и мировую джазовую классику. Концертный зал Музея Христианства в Новом Херсонесе. 90 минут, 6+.",
-      "performer": {
-        "@type": "MusicGroup",
-        "name": "Джазовый оркестр City Big Band. Новогодний концерт"
-      },
-      "image": "/images/events/auto-9077cb8532624861e5e5aa729e8c0e86.jpg"
     },
     {
       "@type": "MusicEvent",

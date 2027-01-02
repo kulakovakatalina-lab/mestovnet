@@ -16,11 +16,11 @@
 <!-- /Yandex.Metrika counter -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Отель Palmira Palace Resort &amp; SPA, г. Ялта — афиша в Ялте · Местов.Нет</title>
-  <meta name="description" content="Концерты и живая музыка в Отель Palmira Palace Resort &amp; SPA, г. Ялта, в Ялте. 1 ближайших событий. Расписание и билеты.">
-  <link rel="canonical" href="https://mestov.net/venues/otel-palmira-palace-resort-spa-g-yalta">
-  <meta property="og:title" content="Отель Palmira Palace Resort &amp; SPA, г. Ялта — афиша в Ялте · Местов.Нет">
-  <meta property="og:description" content="Концерты и живая музыка в Отель Palmira Palace Resort &amp; SPA, г. Ялта, в Ялте. 1 ближайших событий. Расписание и билеты.">
+  <title>Отель Palmira Palace Resort &amp; SPA — афиша в Ялте · Местов.Нет</title>
+  <meta name="description" content="Концерты и живая музыка в Отель Palmira Palace Resort &amp; SPA, в Ялте. 1 ближайших событий. Расписание и билеты.">
+  <link rel="canonical" href="https://mestov.net/venues/otel-palmira-palace-resort-spa">
+  <meta property="og:title" content="Отель Palmira Palace Resort &amp; SPA — афиша в Ялте · Местов.Нет">
+  <meta property="og:description" content="Концерты и живая музыка в Отель Palmira Palace Resort &amp; SPA, в Ялте. 1 ближайших событий. Расписание и билеты.">
   <meta property="og:type" content="website">
   <script type="application/ld+json">
 {
@@ -28,7 +28,7 @@
   "@graph": [
     {
       "@type": "MusicVenue",
-      "name": "Отель Palmira Palace Resort & SPA, г. Ялта",
+      "name": "Отель Palmira Palace Resort & SPA",
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Ялта",
@@ -41,20 +41,20 @@
       "startDate": "2027-01-07T13:00:00+03:00",
       "location": {
         "@type": "MusicVenue",
-        "name": "Отель Palmira Palace Resort & SPA, г. Ялта"
+        "name": "Отель Palmira Palace Resort & SPA"
       },
       "description": "Рождественский фестиваль-маркет «Скажите Jazz» в Palmira Palace. Елена Голофеева и джазовый состав исполнят праздничные стандарты, а вокальный ансамбль «Аксион» — рождественские колядки.",
       "performer": {
         "@type": "MusicGroup",
         "name": "Елена Голофеева, Руслан Кривцун, Андрей Морозов, Александр Мелентьев, ансамбль «Аксион»"
       },
-      "image": "/images/events/349119f411156bca8287683dde9e0288.jpg"
+      "image": "/images/events/2d98bc4cd5795009f4a94ee8fc385ed1.jpg"
     }
   ]
 }
 </script>
   <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Местов.Нет", "item": "https://mestov.net/"}, {"@type": "ListItem", "position": 2, "name": "Ялта", "item": "https://mestov.net/cities/yalta.html"}, {"@type": "ListItem", "position": 3, "name": "Отель Palmira Palace Resort & SPA, г. Ялта"}]}
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Местов.Нет", "item": "https://mestov.net/"}, {"@type": "ListItem", "position": 2, "name": "Ялта", "item": "https://mestov.net/cities/yalta.html"}, {"@type": "ListItem", "position": 3, "name": "Отель Palmira Palace Resort & SPA"}]}
 </script>
   <style>
 
@@ -1065,7 +1065,7 @@ footer {
       <a href="/">Местов.Нет</a>
       · <a href="/cities/yalta.html">Ялта</a>
     </div>
-    <h1 class="genre-hero-title">Отель Palmira Palace Resort &amp; SPA, г. Ялта</h1>
+    <h1 class="genre-hero-title">Отель Palmira Palace Resort &amp; SPA</h1>
 
 
   </div>
@@ -1091,7 +1091,7 @@ footer {
 
 
 <script>
-const VENUE_ALIASES = ["Отель Palmira Palace Resort & SPA, г. Ялта", "Отель Palmira Palace Resort & SPA, г. Ялта"];
+const VENUE_ALIASES = ["Отель Palmira Palace Resort & SPA", "Отель Palmira Palace Resort & SPA"];
 
 const GENRE_MAP = {
   'джаз':'jazz','рок':'rock','русский рок':'rock','панк-рок':'rock',
