@@ -3145,8 +3145,28 @@ def _event_conflict_facts(event: dict) -> dict:
 
 
 def _events_same_physical_event(left: dict, right: dict) -> bool:
-    """Use the established conservative duplicate contract for a safe merge."""
-    return _events_are_duplicates(left, right)
+    if _events_are_duplicates(left, right):
+        return True
+    # В карточке билетов название программы может заменить имя исполнителя.
+    # Требуем взаимного подтверждения обоих названий в описаниях.
+    if not all(left.get(key) and left[key] == right.get(key)
+               for key in ("source_url", "date", "time", "source_city", "event_type")):
+        return False
+    for row, other in ((left, right), (right, left)):
+        name = _normalize(row.get("artist") or "")
+        description = _normalize(other.get("description") or "")
+        if len(name) < 6 or is_generic_artist(row):
+            return False
+        if f" {name} " in f" {description} ":
+            continue
+        # «Крымский ... оркестр» → «Крымского ... оркестра».
+        words = name.split()
+        if len(words) < 3 or not name.endswith(" оркестр"):
+            return False
+        genitive = " ".join(re.sub(r"ский$", "ского", word) for word in words) + "а"
+        if f" {genitive} " not in f" {description} ":
+            return False
+    return True
 
 
 def _events_are_distinct_sessions(left: dict, right: dict) -> bool:
@@ -3174,12 +3194,14 @@ def _write_event_id_diagnostic(conflicts: list[dict], path: str | None = None) -
 
 
 def finalize_event_ids(events: list[dict], existing: list[dict] | None = None,
-                       stage: str = "pre-write", diagnostic_path: str | None = None) -> list[dict]:
+                       stage: str = "pre-write", diagnostic_path: str | None = None,
+                       *, isolate_conflicts: bool = False) -> list[dict]:
     """Assign stable IDs and fail closed on unresolved collisions.
 
     Existing IDs are immutable. Same-physical-event rows are consolidated by
     the normal duplicate contract; different sessions keep both rows and get
-    a SHA-256-derived alternate ID. Other collisions are diagnosed and raised.
+    a SHA-256-derived alternate ID. Other collisions raise by default.
+    Daily imports isolate them and retain the last unambiguous published row.
     """
     existing = existing or []
     existing_by_id: dict[str, list[dict]] = {}
@@ -3213,7 +3235,8 @@ def finalize_event_ids(events: list[dict], existing: list[dict] | None = None,
                                   if any(_events_same_physical_event(row, old)
                                          for old in existing_by_id.get(event_id, []))]
             if archived_positions:
-                keep_local = archived_positions[0]
+                keep_local = next((i for i in archived_positions
+                                   if rows[i] in existing_by_id[event_id]), archived_positions[0])
                 archive = rows[keep_local]
                 merged = _merge_events(rows)
                 merged.update(archive)
@@ -3286,7 +3309,16 @@ def finalize_event_ids(events: list[dict], existing: list[dict] | None = None,
 
     if conflicts:
         diagnostic = _write_event_id_diagnostic(conflicts, diagnostic_path)
-        raise EventIdentityConflict(conflicts, diagnostic)
+        if not isolate_conflicts:
+            raise EventIdentityConflict(conflicts, diagnostic)
+        blocked = {item["id"] for item in conflicts}
+        result = [row for row in result if str(row.get("id")) not in blocked]
+        for event_id in sorted(blocked):
+            published = existing_by_id.get(event_id, [])
+            if len(published) == 1:
+                result.append(dict(published[0]))
+        print(f"::warning::Пропущены изменения для {len(blocked)} конфликтных ID. "
+              f"Подробности в live-music-report ({diagnostic})")
     return result
 
 
@@ -3562,7 +3594,8 @@ def main(days_back: int = DAYS_BACK, dry_run: bool = False):
               f"{len(removed_excluded_artists)} "
               f"({', '.join(sorted({str(e.get('artist')) for e in removed_excluded_artists}))})")
     merged = finalize_event_ids(
-        merged, existing=existing_before_cleanup, stage="after-archive-restoration"
+        merged, existing=existing_before_cleanup, stage="after-archive-restoration",
+        isolate_conflicts=True,
     )
 
     _print_validation_report(before_validation, accepted_count, rejected, restored_count)

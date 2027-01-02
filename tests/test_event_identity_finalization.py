@@ -126,3 +126,32 @@ def test_synthetic_legacy_eight_character_hash_collision_is_disambiguated(monkey
     assert len(set(by_time.values())) == 2
     assert {event["time"]: event["id"] for event in reversed_run} == by_time
     assert set(by_time) == {"21:00", "22:30"}
+
+
+@pytest.mark.parametrize("published", [True, False])
+def test_daily_conflicts_isolated(tmp_path, published):
+    first = _shadow_event(time=None)
+    other = _shadow_event(id="12345678", date="2027-01-03")
+    diagnostic = tmp_path / "conflicts.json"
+    result = parser.finalize_event_ids(
+        [first, dict(first, venue="Другая площадка"), other],
+        existing=[first] if published else [], isolate_conflicts=True,
+        diagnostic_path=str(diagnostic),
+    )
+    assert result == ([other, first] if published else [other])
+    assert json.loads(diagnostic.read_text())["conflict_count"] == 1
+
+
+def test_orchestra_program_preserves_archive_in_either_order():
+    published = _shadow_event(
+        artist="Крымский академический симфонический оркестр",
+        venue="Крымский академический русский драматический театр имени М. Горького",
+        description="«Оркестр.2027» — новогодний концерт",
+        source_url="https://simferopol.kassa24.ru/event/orkestr2027-1",
+        event_type="концерт",
+    )
+    new = dict(published, artist="Оркестр.2027", venue="Театр им. Горького",
+               description="Новогодний концерт Крымского академического симфонического оркестра")
+    for pair in ([new, published], [published, new]):
+        merged, = parser.finalize_event_ids(pair, existing=[published])
+        assert published.items() <= merged.items()
